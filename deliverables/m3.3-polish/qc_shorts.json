@@ -1,0 +1,122 @@
+{
+  "kind": "shorts",
+  "output": "why-life-feels-shorter_shorts.mp4",
+  "generated_at": "2026-12-14T18:09:10+00:00",
+  "output_sha256": "59a7a77fabb8d3af3a4b75c39ca9c37176c8cb9784fefaf56c69b41dec5febf1",
+  "render_json_sha256": "a51df272fea81e6fc64341f7c88a4d890175497b1dba8fae9ea0b1d1fb4bec0a",
+  "inputs_digest": "0c75581534639a423735899d4570eda17c6636539e971985ecf53b8f49c8dc77",
+  "checks": [
+    {
+      "check": "output unchanged since render (sha256)",
+      "ok": true,
+      "detail": "59a7a77fabb8d3af"
+    },
+    {
+      "check": "inputs unchanged since render (sha256 manifest)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "video stream h264",
+      "ok": true,
+      "detail": "h264"
+    },
+    {
+      "check": "resolution",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "check": "pixel format yuv420p",
+      "ok": true,
+      "detail": "yuv420p"
+    },
+    {
+      "check": "audio stream aac 48k",
+      "ok": true,
+      "detail": "aac 48000"
+    },
+    {
+      "check": "duration matches timeline",
+      "ok": true,
+      "detail": "71.70s vs 71.70s"
+    },
+    {
+      "check": "integrated loudness -14 LUFS (+/-2)",
+      "ok": true,
+      "detail": "-14.0 LUFS"
+    },
+    {
+      "check": "true peak <= -1 dBTP",
+      "ok": true,
+      "detail": "-1.5 dBTP"
+    },
+    {
+      "check": "no dead air > 3s",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no black segments > 1s",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "subtitles unchanged since render (sha256)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "subtitles generated",
+      "ok": true,
+      "detail": "24 cues"
+    },
+    {
+      "check": "subtitle cues ordered, non-overlapping",
+      "ok": true,
+      "detail": "0 overlaps"
+    },
+    {
+      "check": "subtitles within video duration",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "subtitle line length <= 50 chars",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "subtitle timing source",
+      "ok": true,
+      "detail": "words"
+    },
+    {
+      "check": "all assets licensed for commercial use",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "claims backed by quoted, verified evidence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "production (natural) voice",
+      "ok": true,
+      "detail": "voice mode: production (deepgram)"
+    },
+    {
+      "check": "visual variety (no 3 identical moves in a row, >=3 distinct treatments)",
+      "ok": true,
+      "detail": "13 distinct, longest run 1"
+    },
+    {
+      "check": "upstream approvals present and current",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "passed": true,
+  "report_digest": "fe838cf17b77b6377535a5e6ba6376e322b8dbb818e5d4c3e2b92347a13d4738"
+}

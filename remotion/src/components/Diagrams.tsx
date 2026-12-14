@@ -19,10 +19,11 @@ export const RibbonDiagram: React.FC<{d: Ribbon}> = ({d}) => {
   const prev = steps.length > 1 ? steps[steps.length - 2] : null;
   const k = interpolate(t, [step.at, step.at + 1.1], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: reveal});
   const total = prev ? prev.total + (step.total - prev.total) * k : step.total;
-  const W = width * 0.72;
-  const H = 120;
+  const vertical = height > width;
+  const W = width * (vertical ? 0.86 : 0.72);
+  const H = vertical ? 150 : 120;
   const x0 = (width - W) / 2;
-  const y0 = height * 0.46;
+  const y0 = height * (vertical ? 0.4 : 0.46);
   const n = Math.round(total);
   const gap = Math.max(2, 12 - n * 0.2);
   const cellW = (W - gap * (n - 1)) / n;
@@ -30,7 +31,7 @@ export const RibbonDiagram: React.FC<{d: Ribbon}> = ({d}) => {
   return (
     <div style={{position: 'absolute', inset: 0, opacity: appear}}>
       {d.title ? (
-        <div style={{position: 'absolute', left: x0, top: y0 - 150, fontFamily: fonts.text, fontWeight: 600, fontSize: 30, letterSpacing: 5, textTransform: 'uppercase', color: palette.fog}}>
+        <div style={{position: 'absolute', left: x0, top: y0 - 150, fontFamily: fonts.text, fontWeight: 600, fontSize: 38, letterSpacing: 4, textTransform: 'uppercase', color: palette.fog}}>
           {d.title}
         </div>
       ) : null}
@@ -84,7 +85,7 @@ export const BarsDiagram: React.FC<{d: Bars}> = ({d}) => {
   return (
     <div style={{position: 'absolute', inset: 0}}>
       {d.title ? (
-        <div style={{position: 'absolute', left: x0, top: height * 0.22, fontFamily: fonts.text, fontWeight: 600, fontSize: 30, letterSpacing: 5, textTransform: 'uppercase', color: palette.fog}}>
+        <div style={{position: 'absolute', left: x0, top: height * 0.22, fontFamily: fonts.text, fontWeight: 600, fontSize: 38, letterSpacing: 4, textTransform: 'uppercase', color: palette.fog}}>
           {d.title}
         </div>
       ) : null}
@@ -103,7 +104,7 @@ export const BarsDiagram: React.FC<{d: Bars}> = ({d}) => {
         );
       })}
       {d.note ? (
-        <div style={{position: 'absolute', left: x0, top: height * 0.34 + d.items.length * 150 + 20, fontFamily: fonts.text, fontWeight: 600, fontSize: 22, color: 'rgba(242,230,207,0.6)'}}>{d.note}</div>
+        <div style={{position: 'absolute', left: x0, top: height * 0.34 + d.items.length * 150 + 20, fontFamily: fonts.text, fontWeight: 600, fontSize: 30, color: 'rgba(242,230,207,0.8)'}}>{d.note}</div>
       ) : null}
     </div>
   );
@@ -116,13 +117,14 @@ export const DotsDiagram: React.FC<{d: Dots}> = ({d}) => {
   const t = frame / fps;
   const p = interpolate(t, [d.at, d.at + (d.duration ?? 3)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.bezier(0.33, 0, 0.2, 1)});
   const shown = Math.round(d.total * p);
-  const cols = Math.ceil(Math.sqrt((d.total * 16) / 7));
+  const vertical = height > width;
+  const cols = vertical ? Math.ceil(Math.sqrt(d.total * 1.15)) : Math.ceil(Math.sqrt((d.total * 16) / 7));
   const rows = Math.ceil(d.total / cols);
-  const W = width * 0.6;
+  const W = width * (vertical ? 0.8 : 0.6);
   const cell = W / cols;
   const H = rows * cell;
   const x0 = (width - W) / 2;
-  const y0 = height * 0.27;
+  const y0 = height * (vertical ? 0.2 : 0.27);
   // Deterministic shuffle so every render (and re-render) reveals the same order.
   const order = React.useMemo(() => {
     const idx = Array.from({length: d.total}, (_, i) => i);
@@ -139,11 +141,11 @@ export const DotsDiagram: React.FC<{d: Dots}> = ({d}) => {
   return (
     <div style={{position: 'absolute', inset: 0}}>
       {d.title ? (
-        <div style={{position: 'absolute', left: x0, top: y0 - 140, fontFamily: fonts.text, fontWeight: 600, fontSize: 30, letterSpacing: 5, textTransform: 'uppercase', color: palette.fog}}>{d.title}</div>
+        <div style={{position: 'absolute', left: x0, top: y0 - 140, fontFamily: fonts.text, fontWeight: 600, fontSize: 38, letterSpacing: 4, textTransform: 'uppercase', color: palette.fog}}>{d.title}</div>
       ) : null}
-      <div style={{position: 'absolute', left: x0, top: y0 - 95, fontFamily: fonts.display, fontWeight: 700, fontSize: 72, color: palette.amber}}>
+      <div style={{position: 'absolute', left: x0, top: y0 - 95, fontFamily: fonts.display, fontWeight: 700, fontSize: 84, color: palette.amber}}>
         {shown.toLocaleString('en-US')}
-        <span style={{fontFamily: fonts.text, fontWeight: 600, fontSize: 30, color: palette.parchment, marginLeft: 18}}>{d.counterLabel ?? ''}</span>
+        <span style={{fontFamily: fonts.text, fontWeight: 600, fontSize: 40, color: palette.parchment, marginLeft: 18}}>{d.counterLabel ?? ''}</span>
       </div>
       <svg style={{position: 'absolute', left: x0, top: y0}} width={W} height={H}>
         {order.map((r, i) =>
@@ -153,7 +155,7 @@ export const DotsDiagram: React.FC<{d: Dots}> = ({d}) => {
         )}
       </svg>
       {d.note ? (
-        <div style={{position: 'absolute', left: x0, top: y0 + H + 24, fontFamily: fonts.text, fontWeight: 600, fontSize: 24, color: 'rgba(242,230,207,0.65)'}}>{d.note}</div>
+        <div style={{position: 'absolute', left: x0, top: y0 + H + 24, fontFamily: fonts.text, fontWeight: 600, fontSize: 32, color: 'rgba(242,230,207,0.8)'}}>{d.note}</div>
       ) : null}
     </div>
   );

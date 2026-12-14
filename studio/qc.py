@@ -66,7 +66,7 @@ def run_qc(project, script: dict, kind: str = "final") -> dict:
 
     # -- integrity: the file and its inputs are exactly what was rendered ----
     check("output unchanged since render (sha256)", out_sha == meta.get("output_sha256"), out_sha[:16])
-    if kind == "final":
+    if kind in ("final", "shorts"):
         current = project.input_manifest(script, meta.get("extra_inputs", []))
         changed = [k for k in set(current["files"]) | set(meta["inputs"]["files"])
                    if current["files"].get(k) != meta["inputs"]["files"].get(k)]
@@ -81,7 +81,7 @@ def run_qc(project, script: dict, kind: str = "final") -> dict:
     v = next((s for s in info["streams"] if s["codec_type"] == "video"), None)
     a = next((s for s in info["streams"] if s["codec_type"] == "audio"), None)
     fmt = script["format"]
-    want = (fmt["width"], fmt["height"]) if kind != "preview" else (meta["width"], meta["height"])
+    want = (1080, 1920) if kind == "shorts" else (fmt["width"], fmt["height"]) if kind != "preview" else (meta["width"], meta["height"])
     check("video stream h264", v is not None and v.get("codec_name") == "h264", v and v.get("codec_name"))
     check("resolution", v is not None and (v.get("width"), v.get("height")) == want,
           v and f"{v.get('width')}x{v.get('height')}")

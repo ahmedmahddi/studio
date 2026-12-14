@@ -1,0 +1,42 @@
+{
+  "id": "why-we-forget",
+  "title": "Why We Forget: The 140-Year Hunt for How Memory Works",
+  "kind": "long",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "voice": {
+    "provider": "azure",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "preview_provider": "flite"
+  },
+  "music": null,
+  "transition": {
+    "type": "fade",
+    "duration": 0.7
+  },
+  "subtitles": {
+    "burn": true
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "narration": "Replace with narration.",
+      "claims": [],
+      "background": {
+        "type": "color",
+        "color": "#101018",
+        "color2": "#2a2040"
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "Why We Forget: The 140-Year Hunt for How Memory Works",
+          "style": "title"
+        }
+      ]
+    }
+  ]
+}

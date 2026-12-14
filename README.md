@@ -44,6 +44,7 @@ python -m studio image-brief my-film             # ChatGPT prompt package from i
 python -m studio import-images my-film images.zip   # owner's ChatGPT downloads, any filenames
 python -m studio remotion-render my-film --preview-voice   # optional cinematic backend (docs/REMOTION.md)
 python -m studio remotion-render my-film --review          # natural voice, watermarked, before narration approval
+python -m studio remotion-render my-film --vertical        # 9:16 Shorts adaptation of the same plan; then: qc my-film --shorts
 python -m studio audition my-film --voices aura-2-draco-en,aura-2-pluto-en --scene s1
 ```
 

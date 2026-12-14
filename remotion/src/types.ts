@@ -8,10 +8,11 @@ export type Keyframe = {
 
 export type Layer = {
   src: string;
+  aspect?: number; // image width / height (from the bridge)
   depth: number;
   opacity?: number;
-  // Placement of the cut-out inside the frame (applied before parallax), used to match
-  // a generated layer to its plate: x/y offsets in % of the frame, scale about `origin`.
+  // Placement of the cut-out in IMAGE space (applied before parallax), so it stays aligned with
+  // its plate in any frame shape: x/y offsets in % of the image, scale about `origin` (% of the image).
   x?: number;
   y?: number;
   scale?: number;
@@ -87,6 +88,8 @@ export type Shot = {
   duration: number;
   kind: 'plate' | 'diagram' | 'color';
   src?: string;
+  aspect?: number; // plate image width / height (from the bridge)
+  focus?: [number, number]; // image point (0..1) kept as central as the cover crop allows
   layers?: Layer[];
   camera?: Keyframe[];
   blur?: number; // px blur of the plate (e.g. a title card over a defocused plate)
@@ -114,4 +117,5 @@ export type DocumentaryProps = {
   cues: Cue[];
   watermark?: string;
   fadeOutSeconds?: number;
+  frame?: 'landscape' | 'vertical';
 };

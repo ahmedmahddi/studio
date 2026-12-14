@@ -22,7 +22,7 @@ const ShotView: React.FC<{shot: Shot}> = ({shot}) => {
   return (
     <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 40%, ${c1} 0%, ${c0} 75%)`}}>
       {shot.src ? (
-        <CameraPlate src={shot.src} camera={shot.camera} layers={shot.layers} grade={shot.grade} tint={shot.tint} blur={shot.blur} dim={shot.dim} />
+        <CameraPlate src={shot.src} aspect={shot.aspect} focus={shot.focus} camera={shot.camera} layers={shot.layers} grade={shot.grade} tint={shot.tint} blur={shot.blur} dim={shot.dim} />
       ) : null}
       {shot.diagram?.type === 'ribbon' ? <RibbonDiagram d={shot.diagram} /> : null}
       {shot.diagram?.type === 'bars' ? <BarsDiagram d={shot.diagram} /> : null}

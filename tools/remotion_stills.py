@@ -25,10 +25,13 @@ def main() -> None:
     ap.add_argument("--at", type=float, nargs="*", help="seconds; default: 60%% into every shot")
     ap.add_argument("--out")
     ap.add_argument("--scale", type=float, default=0.5)
+    ap.add_argument("--vertical", action="store_true", help="the 9:16 adaptation")
+    ap.add_argument("--voice", choices=["preview", "production"], default="preview")
     a = ap.parse_args()
     p = Project(a.project)
-    props, _, _ = rb.build_props(p, read_json(p.dir / a.plan), "preview", None, None)
-    build = p.build_dir / "remotion"
+    props, _, _ = rb.build_props(p, read_json(p.dir / a.plan), a.voice, None, None,
+                                 frame="vertical" if a.vertical else "landscape")
+    build = p.build_dir / ("remotion_vertical" if a.vertical else "remotion")
     public = build / "public"
     rb.stage_public(p, props, public)
     props_path = build / "props_stills.json"
@@ -59,7 +62,7 @@ def main() -> None:
     from PIL import Image, ImageDraw
     ims = [Image.open(f) for f in files]
     w, h = ims[0].size
-    cols = 3
+    cols = 5 if a.vertical else 3
     rows = (len(ims) + cols - 1) // cols
     sheet = Image.new("RGB", (cols * w, rows * (h + 28)), "#0E1116")
     d = ImageDraw.Draw(sheet)

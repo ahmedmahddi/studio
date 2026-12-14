@@ -81,6 +81,13 @@ def _cue_time(cue: dict, timeline: dict, timings: dict) -> float:
         return sc["start"] + off
     if cue.get("at") == "end":
         return sc["start"] + sc["duration"] + off
+    if "word" in cue:          # {"scene": "s3", "word": 4} -> the start of that spoken word
+        words = (timings.get(cue["scene"]) or {}).get("words") or []
+        j = int(cue["word"])
+        if j >= len(words):
+            raise StudioError(f"Cue word {j} beyond the narration of {cue['scene']} ({len(words)} words)")
+        w = words[j]
+        return sc["speech_start"] + (w["end"] if cue.get("edge") == "end" else w["start"]) + off
     sents = (timings.get(cue["scene"]) or {}).get("sentences") or []
     i = int(cue.get("sentence", 0))
     base = sc["speech_start"] + (sents[i]["start"] if i < len(sents) else 0.0)
@@ -108,11 +115,29 @@ def _resolve_src(project, ref: str | None, manifest: dict | None) -> str | None:
     return ref
 
 
-def build_props(project, plan: dict, voice_mode: str, until: float | None, watermark: str | None) -> tuple[dict, dict, dict]:
+FORMATS = ("landscape", "vertical")
+
+
+def _image_aspect(project, rel: str) -> float:
+    from PIL import Image
+    with Image.open(project.path(rel)) as im:
+        return round(im.width / im.height, 5)
+
+
+def build_props(project, plan: dict, voice_mode: str, until: float | None, watermark: str | None,
+                frame: str = "landscape") -> tuple[dict, dict, dict]:
+    """`frame`: "landscape" (the script's format) or "vertical" (9:16 Shorts adaptation of the
+    same plan: per-shot `vfocus`/`vcamera` and per-text `v` overrides apply)."""
+    if frame not in FORMATS:
+        raise StudioError(f"frame must be one of {FORMATS}")
+    vertical = frame == "vertical"
     script = project.load_script()
     timings = _timings(project, voice_mode)
-    timeline = build_timeline(script, {k: v["duration"] for k, v in timings.items()})
-    fmt = script["format"]
+    timeline = build_timeline(script, {k: v["duration"] for k, v in timings.items()},
+                              lead_first=plan.get("lead_in"), outro_extra=float(plan.get("outro_extra", 0.0)))
+    fmt = dict(script["format"])
+    if vertical:
+        fmt["width"], fmt["height"] = 1080, 1920
     total = timeline["total"] if until is None else min(until, timeline["total"])
     try:
         manifest = load_manifest(project)
@@ -133,15 +158,27 @@ def build_props(project, plan: dict, voice_mode: str, until: float | None, water
         for k in ("camera", "grade", "tint", "blur", "dim", "colors", "atmosphere", "diagram"):
             if k in spec:
                 shot[k] = spec[k]
+        if vertical and "vcamera" in spec:
+            shot["camera"] = spec["vcamera"]
+        focus = spec.get("vfocus" if vertical else "focus") or spec.get("focus")
+        if focus:
+            shot["focus"] = focus           # point of the image (0..1) kept as central as the crop allows
         if spec.get("src"):
             shot["src"] = _resolve_src(project, spec["src"], manifest)
+            shot["aspect"] = _image_aspect(project, shot["src"])
         if spec.get("layers"):
             shot["layers"] = [dict(l, src=_resolve_src(project, l["src"], manifest)) for l in spec["layers"]]
+            for l in shot["layers"]:
+                l["aspect"] = _image_aspect(project, l["src"])
         if spec.get("transition") and i:
             shot["transitionIn"] = spec["transition"]
         texts = []
         for tx in spec.get("texts", []):
-            item = {k: v for k, v in tx.items() if k not in ("cue", "until_cue")}
+            if vertical and tx.get("v") is False:
+                continue            # a text the vertical cut leaves out
+            item = {k: v for k, v in tx.items() if k not in ("cue", "until_cue", "v")}
+            if vertical and isinstance(tx.get("v"), dict):
+                item.update(tx["v"])
             item["at"] = round(_cue_time(tx["cue"], timeline, timings) - t0, 3) if "cue" in tx else tx.get("at", 0.0)
             if "until_cue" in tx:
                 item["until"] = round(_cue_time(tx["until_cue"], timeline, timings) - t0, 3)
@@ -178,7 +215,7 @@ def build_props(project, plan: dict, voice_mode: str, until: float | None, water
             cues.append({"t": round(t, 3), "kind": "hit", "label": h.get("label", "")})
     props = {"fps": fmt["fps"], "width": fmt["width"], "height": fmt["height"], "duration": round(total, 3),
              "shots": shots, "subtitles": subs, "cues": sorted(cues, key=lambda c: c["t"]),
-             "fadeOutSeconds": plan.get("fade_out", 0.0)}
+             "fadeOutSeconds": plan.get("fade_out", 0.0), "frame": frame}
     if watermark:
         props["watermark"] = watermark
     return props, timeline, timings
@@ -230,8 +267,14 @@ def stage_public(project, props: dict, public: Path) -> None:
 
 # ------------------------------------------------------------------ render --
 def mix_audio(project, script: dict, timeline: dict, timings: dict, voice_mode: str, total: float,
-              out: Path, log: Path) -> bool:
-    """Narration + ducked music + loudness normalisation: the same chain as render.py."""
+              out: Path, log: Path, scoring: dict | None = None) -> bool:
+    """Narration + ducked music + loudness normalisation: the same chain as render.py.
+
+    `scoring` (the plan's "music" block) only shapes how the approved music bed is used:
+    `start_offset` (s into the bed, e.g. to land a chord resolution on the last word),
+    `fade_in`/`fade_out` (s), and `swell` {"cue": ..., "db": +dB, "ramp": s} for the ending.
+    """
+    scoring = scoring or {}
     d = project.narration_dir if voice_mode == "production" else project.preview_narration_dir
     narr = out.with_name("narration_track.wav")
     has_voice = build_narration_track({sid: d / f"{sid}.wav" for sid in timings}, timeline, narr, log)
@@ -243,9 +286,39 @@ def mix_audio(project, script: dict, timeline: dict, timings: dict, voice_mode: 
     if music:
         inputs += ["-stream_loop", "-1", "-i", str(project.path(music["file"]))]
         mi = 1 if has_voice else 0
-        graph.append(f"[{mi}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.3f},"
-                     f"volume={float(music.get('volume', 0.25))},afade=t=in:d=1.5,"
-                     f"afade=t=out:st={max(total - 3.0, 0):.3f}:d=3[mus]")
+        off = float(scoring.get("start_offset", 0.0))
+        fin, fout = float(scoring.get("fade_in", 1.5)), float(scoring.get("fade_out", 3.0))
+        swell = ""
+        if scoring.get("swell"):
+            sw = scoring["swell"]
+            t0 = _cue_time(sw["cue"], timeline, timings)
+            g = 10 ** (float(sw.get("db", 3.0)) / 20)
+            ramp = max(0.1, float(sw.get("ramp", 1.5)))
+            swell = f"volume='1+{g - 1:.4f}*clip((t-{t0:.3f})/{ramp:.3f},0,1)':eval=frame,"
+        vol = float(music.get("volume", 0.25))
+        base = "aresample=48000,aformat=channel_layouts=stereo"
+        rs = scoring.get("resolve")
+        if rs:
+            # Crossfade into a passage of the same bed (e.g. F -> C) placed so that its chord change
+            # (`chord_at`, seconds into the bed) lands on the cue: a cadence on the last line.
+            t_land = _cue_time(rs["cue"], timeline, timings)
+            lead, xf, chord_at = float(rs.get("lead", 6.0)), float(rs.get("xfade", 2.0)), float(rs["chord_at"])
+            p = max(0.0, t_land - lead)
+            seg_from = chord_at - lead
+            inputs += ["-i", str(project.path(music["file"]))]
+            ms = mi + 1
+            graph.append(f"[{mi}:a]{base},atrim={off:.3f}:{off + total:.3f},asetpts=PTS-STARTPTS,"
+                         f"afade=t=out:st={p:.3f}:d={xf:.3f}[m1]")
+            graph.append(f"[{ms}:a]{base},atrim={seg_from:.3f}:{seg_from + max(0.1, total - p):.3f},"
+                         f"asetpts=PTS-STARTPTS,afade=t=in:d={xf:.3f},"
+                         f"adelay={int(p * 1000)}|{int(p * 1000)}[m2]")
+            graph.append("[m1][m2]amix=inputs=2:normalize=0:duration=longest[mb]")
+            src = "[mb]"
+        else:
+            graph.append(f"[{mi}:a]{base},atrim={off:.3f}:{off + total:.3f},asetpts=PTS-STARTPTS[mb]")
+            src = "[mb]"
+        graph.append(f"{src}atrim=0:{total:.3f},volume={vol},{swell}afade=t=in:d={fin:.3f},"
+                     f"afade=t=out:st={max(total - fout, 0):.3f}:d={fout:.3f}[mus]")
     if not inputs:
         return False
     if has_voice and music:
@@ -263,7 +336,7 @@ def mix_audio(project, script: dict, timeline: dict, timings: dict, voice_mode: 
 
 def render(project, plan_name: str, voice_mode: str = "preview", until: float | None = None,
            out_name: str | None = None, concurrency: int | None = None, crf: int = 20,
-           scale: float = 1.0, review: bool = False) -> dict:
+           scale: float = 1.0, review: bool = False, frame: str = "landscape") -> dict:
     if not (REMOTION_DIR / "node_modules" / "@remotion" / "cli").exists():
         raise StudioError("Remotion is not installed: run `npm ci` in remotion/ (see docs/REMOTION.md)")
     plan_path = project.dir / plan_name
@@ -273,7 +346,8 @@ def render(project, plan_name: str, voice_mode: str = "preview", until: float | 
         label = "REVIEW COPY - NARRATION NOT YET APPROVED"
     else:
         label = None if voice_mode == "production" else "DRAFT VOICE - NOT FOR PUBLISHING"
-    props, timeline, timings = build_props(project, plan, voice_mode, until, label)
+    props, timeline, timings = build_props(project, plan, voice_mode, until, label, frame=frame)
+    vertical = frame == "vertical"
     publishable = voice_mode == "production" and not review and until is None and out_name is None
     # Every file this render reads beyond the script's own inputs (before staging renames them).
     extra = [plan_name] + (["image_manifest.json"] if (project.dir / "image_manifest.json").exists() else [])
@@ -281,7 +355,7 @@ def render(project, plan_name: str, voice_mode: str = "preview", until: float | 
         extra += [shot["src"]] if shot.get("src") else []
         extra += [l["src"] for l in shot.get("layers", [])]
     extra = list(dict.fromkeys(extra))
-    build = project.build_dir / "remotion"
+    build = project.build_dir / ("remotion_vertical" if vertical else "remotion")
     build.mkdir(parents=True, exist_ok=True)
     log = build / "render.log"
     log.write_text("", encoding="utf-8")
@@ -310,12 +384,16 @@ def render(project, plan_name: str, voice_mode: str = "preview", until: float | 
         raise StudioError(f"Remotion render failed (see {log})")
 
     audio = build / "mix.wav"
-    has_audio = mix_audio(project, script, timeline, timings, voice_mode, props["duration"], audio, log)
-    if publishable:     # the same file name and metadata as the FFmpeg final, so QC and approval apply unchanged
+    has_audio = mix_audio(project, script, timeline, timings, voice_mode, props["duration"], audio, log,
+                          scoring=plan.get("music"))
+    if publishable and vertical:    # the Shorts adaptation: its own file, metadata and QC (`qc --shorts`)
+        out = project.output_dir / f"{project.id}_shorts.mp4"
+    elif publishable:   # the same file name and metadata as the FFmpeg final, so QC and approval apply unchanged
         from .render import output_name
         out = project.output_dir / output_name(project.id, "final")
     else:
-        out = project.output_dir / (out_name or f"{project.id}_remotion_{'review' if review else 'draft'}.mp4")
+        tag = ("review" if review else "draft") + ("_shorts" if vertical else "")
+        out = project.output_dir / (out_name or f"{project.id}_remotion_{tag}.mp4")
     project.output_dir.mkdir(parents=True, exist_ok=True)
     args = ["-i", str(silent)] + (["-i", str(audio)] if has_audio else []) + ["-map", "0:v"]
     if has_audio:
@@ -325,7 +403,8 @@ def render(project, plan_name: str, voice_mode: str = "preview", until: float | 
     srt = out.with_suffix(".srt")
     write_srt([(c["start"], c["end"], c["text"]) for c in props["subtitles"]], srt)
     meta = {"engine": "remotion", "remotion": read_json(REMOTION_DIR / "package.json")["dependencies"]["remotion"],
-            "kind": "final" if publishable else ("review" if review else "draft"),
+            "kind": ("shorts" if vertical else "final") if publishable else ("review" if review else "draft"),
+            "frame": frame,
             "plan": plan_name, "plan_sha256": sha256_file(plan_path), "voice_mode": voice_mode,
             "review": review, "watermark": label, "voice": script.get("voice"),
             "output": out.name, "output_sha256": sha256_file(out),
@@ -338,5 +417,6 @@ def render(project, plan_name: str, voice_mode: str = "preview", until: float | 
             "shots": [{"id": s["id"], "kind": s["kind"], "transition": (s.get("transitionIn") or {}).get("kind", "cut"),
                        "camera": _camera_move(s.get("camera"))} for s in props["shots"]],
             "props": props, "browser": chrome or "remotion-managed"}
-    write_json(project.output_dir / "render_final.json" if publishable else out.with_suffix(".json"), meta)
+    meta_name = ("render_shorts.json" if vertical else "render_final.json") if publishable else None
+    write_json(project.output_dir / meta_name if meta_name else out.with_suffix(".json"), meta)
     return meta

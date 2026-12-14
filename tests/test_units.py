@@ -403,6 +403,16 @@ class ImageImportTest(unittest.TestCase):
 class RemotionPlanTest(unittest.TestCase):
     """The edit plan is anchored to narration sentences and must tile the timeline exactly."""
 
+    def test_word_cue_uses_word_timings(self):
+        from studio.remotion_bridge import _cue_time
+        timeline = {"scenes": [{"id": "s1", "start": 0.0, "duration": 5.0, "speech_start": 0.35}]}
+        timings = {"s1": {"sentences": [{"start": 0.0, "end": 2.0}],
+                          "words": [{"start": 0.0, "end": 0.3}, {"start": 0.4, "end": 0.9}]}}
+        self.assertAlmostEqual(_cue_time({"scene": "s1", "word": 1}, timeline, timings), 0.75)
+        self.assertAlmostEqual(_cue_time({"scene": "s1", "word": 1, "edge": "end", "offset": 0.1}, timeline, timings), 1.35)
+        with self.assertRaises(StudioError):
+            _cue_time({"scene": "s1", "word": 5}, timeline, timings)
+
     def test_camera_move_names(self):
         from studio.remotion_bridge import _camera_move
         self.assertEqual(_camera_move(None), "locked")
@@ -442,7 +452,7 @@ class RemotionPlanTest(unittest.TestCase):
             {"text": "One.", "start": 0.0, "end": 1.5}, {"text": "Two.", "start": 2.0, "end": 4.0}]})
         write_json(p.preview_narration_dir / "s2.json", {"duration": 3.0, "sentences": [
             {"text": "Three.", "start": 0.0, "end": 3.0}]})
-        (root / "a.jpg").write_bytes(b"x")
+        __import__("PIL.Image").Image.new("RGB", (32, 18)).save(root / "a.jpg")
         return p
 
     def test_shots_follow_sentences_and_tile_the_timeline(self):

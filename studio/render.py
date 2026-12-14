@@ -35,10 +35,14 @@ RENDER_VERSION = 2
 
 
 def output_name(pid: str, kind: str) -> str:
-    return {"final": f"{pid}.mp4", "draft": f"{pid}_draft.mp4", "preview": f"{pid}_preview.mp4"}[kind]
+    return {"final": f"{pid}.mp4", "draft": f"{pid}_draft.mp4", "preview": f"{pid}_preview.mp4",
+            "shorts": f"{pid}_shorts.mp4"}[kind]
 
 
-def build_timeline(script: dict, narr: dict[str, float]) -> dict:
+def build_timeline(script: dict, narr: dict[str, float], lead_first: float | None = None,
+                   outro_extra: float = 0.0) -> dict:
+    """Scene timing from narration lengths. `lead_first`: silence before the first word (hook
+    edits start speaking sooner); `outro_extra`: extra hold after the last word (the ending)."""
     fps = script["format"]["fps"]
     default = script.get("transition", {"type": "fade", "duration": 0.7})
     tdur = float(default.get("duration", 0.7))
@@ -52,8 +56,8 @@ def build_timeline(script: dict, narr: dict[str, float]) -> dict:
         if nxt is not None:
             t_out = 1.0 / fps if nxt.get("transition", default.get("type")) == "cut" else tdur
         speech = narr.get(sc["id"], 0.0)
-        lead = LEAD_FIRST if i == 0 else t_in + LEAD
-        tail = TAIL + t_out + (OUTRO if nxt is None else 0.0)
+        lead = (LEAD_FIRST if lead_first is None else lead_first) if i == 0 else t_in + LEAD
+        tail = TAIL + t_out + (OUTRO + outro_extra if nxt is None else 0.0)
         dur = max(float(sc.get("min_duration", 0)), lead + speech + tail)
         dur = round(dur * fps) / fps
         if i:

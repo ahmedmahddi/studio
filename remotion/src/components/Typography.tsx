@@ -4,11 +4,11 @@ import {curves, fonts, palette} from '../theme';
 import type {TextItem} from '../types';
 
 const STYLE: Record<TextItem['style'], React.CSSProperties> = {
-  title: {fontFamily: fonts.display, fontWeight: 700, fontSize: 112, lineHeight: 1.02, letterSpacing: -1.5, color: palette.parchment},
-  kicker: {fontFamily: fonts.text, fontWeight: 600, fontSize: 30, letterSpacing: 7, textTransform: 'uppercase', color: palette.amber},
-  label: {fontFamily: fonts.text, fontWeight: 600, fontSize: 36, letterSpacing: 3, textTransform: 'uppercase', color: palette.parchment},
-  quote: {fontFamily: fonts.display, fontWeight: 700, fontSize: 64, lineHeight: 1.15, color: palette.parchment, fontStyle: 'normal'},
-  source: {fontFamily: fonts.text, fontWeight: 600, fontSize: 24, letterSpacing: 1, color: 'rgba(242,230,207,0.85)', textShadow: '0 1px 2px rgba(0,0,0,0.9), 0 0 18px rgba(0,0,0,0.75)'},
+  title: {fontFamily: fonts.display, fontWeight: 700, fontSize: 120, lineHeight: 1.02, letterSpacing: -1.5, color: palette.parchment},
+  kicker: {fontFamily: fonts.text, fontWeight: 700, fontSize: 38, letterSpacing: 7, textTransform: 'uppercase', color: palette.amber},
+  label: {fontFamily: fonts.text, fontWeight: 700, fontSize: 46, letterSpacing: 2.5, textTransform: 'uppercase', color: palette.parchment, textShadow: '0 1px 3px rgba(0,0,0,0.9), 0 0 22px rgba(0,0,0,0.7)'},
+  quote: {fontFamily: fonts.display, fontWeight: 700, fontSize: 76, lineHeight: 1.15, color: palette.parchment, fontStyle: 'normal'},
+  source: {fontFamily: fonts.text, fontWeight: 600, fontSize: 32, letterSpacing: 0.5, color: 'rgba(242,230,207,0.92)', textShadow: '0 1px 2px rgba(0,0,0,0.9), 0 0 18px rgba(0,0,0,0.75)'},
   stat: {fontFamily: fonts.display, fontWeight: 700, fontSize: 88, color: palette.amber},
 };
 
@@ -25,8 +25,9 @@ export const Text: React.FC<{item: TextItem}> = ({item}) => {
   if (out <= 0) return null;
   const align = item.align ?? (item.style === 'label' || item.style === 'source' ? 'left' : 'center');
   const x = (item.x ?? 0.5) * width;
-  // Keep on-screen text out of the subtitle zone (bottom ~22% of the frame).
-  const y = Math.min(item.y ?? 0.5, 0.76) * height;
+  // Keep on-screen text out of the subtitle zone (bottom ~22% of a 16:9 frame; in 9:16 the
+  // captions and the Shorts interface take the lower ~40%).
+  const y = Math.min(item.y ?? 0.5, height > width ? 0.6 : 0.76) * height;
   const box: React.CSSProperties = {
     position: 'absolute',
     left: align === 'left' ? x : x - width * 0.4,

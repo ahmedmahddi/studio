@@ -213,7 +213,7 @@ def cmd_qc(a):
     from .qc import run_qc
     p = Project(a.project)
     t = time.time()
-    kind = "preview" if a.preview else ("draft" if a.draft else "final")
+    kind = "preview" if a.preview else ("draft" if a.draft else ("shorts" if a.shorts else "final"))
     report = run_qc(p, p.load_script(), kind)
     for c in report["checks"]:
         print(f"  [{'PASS' if c['ok'] else 'FAIL'}] {c['check']}  {c['detail']}")
@@ -350,7 +350,8 @@ def cmd_remotion(a):
             check_gates(conn, p, "draft" if a.review else "render", p.load_script())
     t = time.time()
     meta = rrender(p, a.plan, "preview" if a.preview_voice else "production",
-                   until=a.until, out_name=a.out, concurrency=a.concurrency, scale=a.scale, review=a.review)
+                   until=a.until, out_name=a.out, concurrency=a.concurrency, scale=a.scale, review=a.review,
+                   frame="vertical" if a.vertical else "landscape")
     log_stage(p, f"remotion_render_{meta['kind']}", t, {"plan": a.plan, "output": meta["output"]})
     print(f"Done: {meta['output']} ({meta['duration']:.1f}s, Remotion {meta['remotion']})")
 
@@ -410,6 +411,7 @@ def main(argv=None):
     s = sub.add_parser("qc"); s.add_argument("project")
     g = s.add_mutually_exclusive_group()
     g.add_argument("--draft", action="store_true"); g.add_argument("--preview", action="store_true")
+    g.add_argument("--shorts", action="store_true", help="the 9:16 adaptation (remotion-render --vertical)")
     s.set_defaults(fn=cmd_qc)
     s = sub.add_parser("report", help="licensing + production time/cost reports")
     s.add_argument("project")
@@ -437,6 +439,7 @@ def main(argv=None):
     s.add_argument("--review", action="store_true",
                    help="natural voice before narration approval: watermarked review copy")
     s.add_argument("--until", type=float, help="render only the first N seconds")
+    s.add_argument("--vertical", action="store_true", help="9:16 Shorts adaptation of the same plan")
     s.add_argument("--out"); s.add_argument("--concurrency", type=int); s.add_argument("--scale", type=float, default=1.0)
     s.set_defaults(fn=cmd_remotion)
     s = sub.add_parser("credits", help="free-credit ledger, caps and halts")
