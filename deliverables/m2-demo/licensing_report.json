@@ -1,0 +1,152 @@
+{
+  "project": "why-life-feels-shorter",
+  "generated_at": "2026-12-14T12:48:52+00:00",
+  "render_kind": "preview",
+  "assets": [
+    {
+      "path": "assets/visuals/s1_loc-2016851546.jpg",
+      "scenes": [
+        "s1"
+      ],
+      "source": "Library of Congress",
+      "title": "Old clock, U.S. Supreme Court, [Washington, D.C.]",
+      "source_url": "https://www.loc.gov/pictures/item/2016851546/",
+      "license": "No known restrictions on publication",
+      "license_evidence": "No known restrictions on publication. For more information, see National Photo Company Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/275_npco.html",
+      "author": "Unknown",
+      "attribution_required": false,
+      "attribution": "Library of Congress, Prints & Photographs Division (LC-DIG-npcc-28720 (digital file from original))",
+      "retrieved_at": "2026-12-14T12:26:10+00:00",
+      "sha256": "1097cd10e0094c1cc2380c7ff1ca94bf947e13cbbf2c36d0cd4a665d21b25269",
+      "sha256_verified": true,
+      "derivative": null
+    },
+    {
+      "path": "assets/visuals/s3_loc-96518671.jpg",
+      "scenes": [
+        "s3"
+      ],
+      "source": "Library of Congress",
+      "title": "[Crowd of street-railroad strikers, Bayonne, New Jersey]",
+      "source_url": "https://www.loc.gov/pictures/item/96518671/",
+      "license": "No known restrictions on publication",
+      "license_evidence": "No known restrictions on publication.",
+      "author": "Unknown",
+      "attribution_required": false,
+      "attribution": "Library of Congress, Prints & Photographs Division (LC-USZ62-117096 (b&w film copy neg.))",
+      "retrieved_at": "2026-12-14T11:47:13+00:00",
+      "sha256": "e9aa1f5bfda16253abd6f28f2fb4ee2f9c922e64b862bd782df7ea29d02824cb",
+      "sha256_verified": true,
+      "derivative": null
+    },
+    {
+      "path": "assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg",
+      "scenes": [
+        "s5"
+      ],
+      "source": "Wikimedia Commons",
+      "title": "Houghton 2002M-44 - James by Notman, 1880",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Houghton_2002M-44_-_James_by_Notman,_1880.jpg",
+      "license": "Public domain",
+      "license_evidence": "Public domain",
+      "author": "J. Notman, Boston (photographer)",
+      "attribution_required": false,
+      "attribution": "J. Notman, Boston (photographer) / Wikimedia Commons / Public domain",
+      "retrieved_at": "2026-12-14T12:43:00+00:00",
+      "sha256": "4c8d0e3d132cf104de8f02b9a91fe32e847038d118c241fd8f32a8080cd1e486",
+      "sha256_verified": true,
+      "derivative": null
+    },
+    {
+      "path": "assets/visuals/s6_loc-2014680263.jpg",
+      "scenes": [
+        "s6"
+      ],
+      "source": "Library of Congress",
+      "title": "[Assembly line] Vicker Sons & Maxim Gun Factory",
+      "source_url": "https://www.loc.gov/pictures/item/2014680263/",
+      "license": "No known restrictions on publication",
+      "license_evidence": "No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html",
+      "author": "Bain News Service",
+      "attribution_required": false,
+      "attribution": "Library of Congress, Prints & Photographs Division (LC-DIG-ggbain-00265 (digital file from original neg.))",
+      "retrieved_at": "2026-12-14T12:12:39+00:00",
+      "sha256": "ec9b3c0b14238bd944982dd8b695b5dd1bac208d042511ac16de11fd5900c1a7",
+      "sha256_verified": true,
+      "derivative": null
+    },
+    {
+      "path": "assets/visuals/s6_layer1_loc-2025667132.jpg",
+      "scenes": [
+        "s6"
+      ],
+      "source": "Library of Congress",
+      "title": "Bathing beach, Monument Beach, Mass.",
+      "source_url": "https://www.loc.gov/pictures/item/2025667132/",
+      "license": "No known restrictions on publication",
+      "license_evidence": "No known restrictions on publication.",
+      "author": "Unknown",
+      "attribution_required": false,
+      "attribution": "Library of Congress, Prints & Photographs Division (LC-DIG-pcrd-1a05411 (digital file from original, front)\nLC-DIG-pcrd-2a05411 (digital file from original, back))",
+      "retrieved_at": "2026-12-14T12:13:42+00:00",
+      "sha256": "f47b5466a0dc467df18c2a03b14ef63d0405a8f84560f8e570b2a20572e35174",
+      "sha256_verified": true,
+      "derivative": null
+    },
+    {
+      "path": "assets/visuals/s7_nasa-nhq-2020-1221-earth-views.mp4",
+      "scenes": [
+        "s7"
+      ],
+      "source": "NASA Image and Video Library",
+      "title": "Earth Views from the ISS - No Music",
+      "source_url": "https://images.nasa.gov/details/NHQ_2020_1221_Earth%20Views",
+      "license": "US Government work (public domain)",
+      "license_evidence": "NASA media usage guidelines: NASA material is generally not subject to US copyright; no third-party credit found in metadata",
+      "author": "HQ",
+      "attribution_required": false,
+      "attribution": "NASA (HQ)",
+      "retrieved_at": "2026-12-14T12:43:11+00:00",
+      "sha256": "575fc160feb4e2fc8a91286369ac19aed2730c128b74c851429f80f6d11e6358",
+      "sha256_verified": true,
+      "derivative": "segment 1200.0s + 20.0s, stream copy (no re-encode); only this segment was fetched, so the full original was not hashed"
+    },
+    {
+      "path": "assets/music/pad.wav",
+      "scenes": [
+        "music bed"
+      ],
+      "source": "generated",
+      "title": "Ambient pad (original)",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": null,
+      "author": null,
+      "attribution_required": false,
+      "attribution": null,
+      "retrieved_at": "2026-12-14T11:43:40+00:00",
+      "sha256": "c88bde24126924b3db1d6594ca71cd37b89ec5b528f78d582c5e03a43c0bde97",
+      "sha256_verified": true,
+      "derivative": null
+    }
+  ],
+  "generated": [
+    {
+      "item": "Charts, text cards, gradients, transitions",
+      "license": "Owned (generated in-house by studio)"
+    },
+    {
+      "item": "Inter typeface (bundled)",
+      "license": "SIL Open Font License 1.1",
+      "note": "see fonts/LICENSE.txt; OFL places no restriction on documents/videos made with it"
+    }
+  ],
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-orion-en",
+    "preview_provider": "flite",
+    "preview_voice": "slt",
+    "tempo": 1.0
+  },
+  "disclosure": "Narration is AI-generated (synthetic voice). Required by Deepgram ToS s.3.5 and appropriate under YouTube's altered/synthetic content policy."
+}

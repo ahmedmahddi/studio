@@ -1,0 +1,90 @@
+{
+  "project": "why-life-feels-shorter",
+  "generated_at": "2026-12-14T12:48:52+00:00",
+  "render_kind": "preview",
+  "machine": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "stage_seconds": {
+    "acquire": 391.78,
+    "narrate_preview": 2.54,
+    "render_preview": 33.5,
+    "qc_preview": 5.93
+  },
+  "total_machine_seconds": 433.8,
+  "video_seconds": 68.26666666666667,
+  "cost": {
+    "cash_spent_usd": 0.0,
+    "subscriptions_used": "none beyond existing ChatGPT Plus / Claude",
+    "narration_provider": "flite",
+    "narration_characters": 897,
+    "free_allowance_consumed": "none (local preview voice)",
+    "archives": "Library of Congress, Wikimedia Commons, NASA: free public APIs, no keys"
+  },
+  "log": [
+    {
+      "stage": "acquire",
+      "finished_at": "2026-12-14T12:13:46+00:00",
+      "seconds": 320.89,
+      "job_id": null,
+      "scenes_acquired": 4
+    },
+    {
+      "stage": "acquire",
+      "finished_at": "2026-12-14T12:37:01+00:00",
+      "seconds": 13.19,
+      "job_id": null,
+      "scenes_acquired": 1
+    },
+    {
+      "stage": "acquire",
+      "finished_at": "2026-12-14T12:43:11+00:00",
+      "seconds": 57.7,
+      "job_id": null,
+      "scenes_acquired": 2
+    },
+    {
+      "stage": "acquire",
+      "finished_at": "2026-12-14T12:44:55+00:00",
+      "seconds": 0.0,
+      "job_id": "9",
+      "scenes_acquired": 0
+    },
+    {
+      "stage": "narrate_preview",
+      "finished_at": "2026-12-14T12:46:50+00:00",
+      "seconds": 2.54,
+      "job_id": "10",
+      "provider": "flite",
+      "characters": 897
+    },
+    {
+      "stage": "render_preview",
+      "finished_at": "2026-12-14T12:47:13+00:00",
+      "seconds": 20.27,
+      "job_id": "11",
+      "duration": 68.26666666666667,
+      "resolution": "640x360"
+    },
+    {
+      "stage": "qc_preview",
+      "finished_at": "2026-12-14T12:47:17+00:00",
+      "seconds": 3.05,
+      "job_id": "12",
+      "passed": false
+    },
+    {
+      "stage": "render_preview",
+      "finished_at": "2026-12-14T12:48:11+00:00",
+      "seconds": 13.23,
+      "job_id": "14",
+      "duration": 68.26666666666667,
+      "resolution": "640x360"
+    },
+    {
+      "stage": "qc_preview",
+      "finished_at": "2026-12-14T12:48:14+00:00",
+      "seconds": 2.88,
+      "job_id": "15",
+      "passed": false
+    }
+  ]
+}

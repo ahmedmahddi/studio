@@ -8,8 +8,8 @@ remain before a publishable final.**
 
 No agent can or will do either.
 
-The demo deliverables are on the GitHub release
-[`m2-demo-preview`](https://github.com/ahmedmahddi/studio/releases/tag/m2-demo-preview):
+The demo deliverables are committed in [`deliverables/m2-demo/`](../deliverables/m2-demo/), with SHA-256 checksums. GitHub releases could not be created from the build session.
+The folder holds:
 
 - preview MP4 and SRT
 - licensing, research, QC and production reports
@@ -25,7 +25,7 @@ The demo deliverables are on the GitHub release
 | **T3 Fixes** | See the next table. | |
 | **T4 Visual production** | A per-scene compositor:<br>- Backgrounds: archive video, photos (cover or contain-with-blur), gradients, animated charts (bar, line, fraction, timeline, counter).<br>- Layers: animated text cards (fade, slide), picture-in-picture, chart overlays.<br>- Look: grades, vignette, grain, letterbox.<br>- Motion: 10 eased camera moves plus `auto`, which never repeats a move back to back.<br>- QC checks visual variety. | `studio/scene.py`, `studio/graphics.py`; demo frame sheet |
 | **T5 Parallel production** | SQLite job queue:<br>- per-project states, one running job per project, configurable concurrency<br>- dependencies, retries with exponential backoff, cascade cancel and retry<br>- leases with heartbeat, crash recovery, checkpoints<br>- CPU and disk limits that hold heavy jobs | `studio/jobs.py`; integration JobQueueTest (4 tests) |
-| **T6 Validation** | Demo "Why Life Feels Shorter as You Get Older": original script, 9 sources, 7 claims (each with quoted evidence), 6 archive visuals including one video segment, 7 scenes. Produced through the job queue. | Release; section "Demo run" below |
+| **T6 Validation** | Demo "Why Life Feels Shorter as You Get Older": original script, 9 sources, 7 claims (each with quoted evidence), 6 archive visuals including one video segment, 7 scenes. Produced through the job queue. | [`deliverables/m2-demo/`](../deliverables/m2-demo/); section "Demo run" below |
 
 ### T3 fixes in detail
 
@@ -96,7 +96,7 @@ pip install -r requirements.txt
 python -m studio doctor
 ```
 
-1. Watch the preview MP4 from the release and read `licensing_report.md` and `research_report.md`.
+1. Watch `deliverables/m2-demo/why-life-feels-shorter_preview.mp4` and read `licensing_report.md` and `research_report.md`.
 2. If they are acceptable:
    `python -m studio approve why-life-feels-shorter script`, then `sources`, then `assets`.
 3. Optional, and possible without a key:

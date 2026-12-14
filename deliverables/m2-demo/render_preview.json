@@ -1,0 +1,135 @@
+{
+  "render_version": 2,
+  "project": "why-life-feels-shorter",
+  "kind": "preview",
+  "voice_mode": "preview",
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-orion-en",
+    "preview_provider": "flite",
+    "preview_voice": "slt",
+    "tempo": 1.0
+  },
+  "output": "why-life-feels-shorter_preview.mp4",
+  "output_sha256": "7ef407796862e3db9bf2d31962e8bdcd8af6d8d69e4cfc1727291924b4fa11a3",
+  "srt": "why-life-feels-shorter_preview.srt",
+  "srt_sha256": "e520e2c2a09c7902276060aa32433e040a0b9729d15ac30ac3907ae5bdbcea4b",
+  "inputs": {
+    "files": {
+      "assets.json": "4835b919b300087f0cc9d2bd9151168809fc893ea97cf08c0edd4b1c10c3fe29",
+      "assets/music/pad.wav": "c88bde24126924b3db1d6594ca71cd37b89ec5b528f78d582c5e03a43c0bde97",
+      "assets/visuals/s1_loc-2016851546.jpg": "1097cd10e0094c1cc2380c7ff1ca94bf947e13cbbf2c36d0cd4a665d21b25269",
+      "assets/visuals/s3_loc-96518671.jpg": "e9aa1f5bfda16253abd6f28f2fb4ee2f9c922e64b862bd782df7ea29d02824cb",
+      "assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg": "4c8d0e3d132cf104de8f02b9a91fe32e847038d118c241fd8f32a8080cd1e486",
+      "assets/visuals/s6_layer1_loc-2025667132.jpg": "f47b5466a0dc467df18c2a03b14ef63d0405a8f84560f8e570b2a20572e35174",
+      "assets/visuals/s6_loc-2014680263.jpg": "ec9b3c0b14238bd944982dd8b695b5dd1bac208d042511ac16de11fd5900c1a7",
+      "assets/visuals/s7_nasa-nhq-2020-1221-earth-views.mp4": "575fc160feb4e2fc8a91286369ac19aed2730c128b74c851429f80f6d11e6358",
+      "script.json": "f8832239eda5b117eee38b328b47c3d552b97d2d1025de06b884448be169bfe0",
+      "sources.json": "29797cf301d84d2ccde61421cc52ed92007bbc16c33b5da63157541ae3c59542",
+      "narration/preview/s1.wav": "140811d8527b42f1cf107a24e2b734eedced69260eda620fba790544a5994cce",
+      "narration/preview/s1.json": "dd967fd57675c52a7f22ee867bd8228ed08384f3a31ce9b08cc6fc51bc539b94",
+      "narration/preview/s2.wav": "26201bfc80b5bc08036f1f227eaf70763e80f52b59035db856308ee5c909a4c9",
+      "narration/preview/s2.json": "1b73910b5835266512d8dc02f3eb7b98981851bebcd43a6e07ab69ea48500535",
+      "narration/preview/s3.wav": "b394a0ae3a7b6ced3b48af6c82bc6d8aa2e70f424767caaf8e7d7bb92253aca6",
+      "narration/preview/s3.json": "95641f407f8c05b9db84f5351b8a81ab7a77c50646c8c7831ed331f37684f593",
+      "narration/preview/s4.wav": "5364eabc2212035b6e7a1d3d9160031011b37640c0dd33b4614ef518575bb8a1",
+      "narration/preview/s4.json": "8285326f0daa7da8ead4dc7af15f09f054bd92b7871dcd472051411cd81ccca1",
+      "narration/preview/s5.wav": "055824d9f776d690b9b45039c82ecb926b2de866eb0e72491883c1faad075bb2",
+      "narration/preview/s5.json": "2f0dc8ce4562fc38fd6afacafc9cfc644df8a35ff73111385ba3e8df81e7b334",
+      "narration/preview/s6.wav": "20a767b044a843fc72d8bef4689fd429e871e454bc95cbcafe2b3c5dbb7d9641",
+      "narration/preview/s6.json": "b13a6ff9445e9c5a25cad8b7d0bba4015813881d78a9a3f78112e92f73c8b992",
+      "narration/preview/s7.wav": "2f2673fd31ea25fac56c31f6a696f94547aca9463f0179382a43d5fee48a5997",
+      "narration/preview/s7.json": "902f681a29c13a6999089844c7f53b34c2c879263bf9a74dc5f664718b5e9890"
+    },
+    "digest": "30c28ac5e3f2a4111d1001e7681217e8778cef5e54bda4d1fe832f1223bc17f1"
+  },
+  "width": 640,
+  "height": 360,
+  "fps": 30,
+  "duration": 68.26666666666667,
+  "timeline": {
+    "scenes": [
+      {
+        "id": "s1",
+        "start": 0.0,
+        "duration": 11.3,
+        "transition_in": null,
+        "transition_in_duration": 0.0,
+        "speech_start": 0.8,
+        "speech_duration": 9.444,
+        "motion": "push_left"
+      },
+      {
+        "id": "s2",
+        "start": 10.7,
+        "duration": 7.4,
+        "transition_in": "smoothleft",
+        "transition_in_duration": 0.6,
+        "speech_start": 11.6,
+        "speech_duration": 5.451,
+        "motion": "pan_right"
+      },
+      {
+        "id": "s3",
+        "start": 17.5,
+        "duration": 12.3,
+        "transition_in": "fadeblack",
+        "transition_in_duration": 0.6,
+        "speech_start": 18.4,
+        "speech_duration": 10.352,
+        "motion": "drift_tl"
+      },
+      {
+        "id": "s4",
+        "start": 29.2,
+        "duration": 7.366666666666666,
+        "transition_in": "wipeleft",
+        "transition_in_duration": 0.6,
+        "speech_start": 30.099999999999998,
+        "speech_duration": 5.431,
+        "motion": "zoom_out"
+      },
+      {
+        "id": "s5",
+        "start": 35.96666666666667,
+        "duration": 10.2,
+        "transition_in": "fade",
+        "transition_in_duration": 0.6,
+        "speech_start": 36.86666666666667,
+        "speech_duration": 8.264,
+        "motion": "zoom_in"
+      },
+      {
+        "id": "s6",
+        "start": 45.56666666666667,
+        "duration": 10.866666666666667,
+        "transition_in": "circleopen",
+        "transition_in_duration": 0.6,
+        "speech_start": 46.46666666666667,
+        "speech_duration": 8.907,
+        "motion": "pan_up"
+      },
+      {
+        "id": "s7",
+        "start": 55.833333333333336,
+        "duration": 12.433333333333334,
+        "transition_in": "fade",
+        "transition_in_duration": 0.6,
+        "speech_start": 56.733333333333334,
+        "speech_duration": 9.092,
+        "motion": "zoom_in"
+      }
+    ],
+    "total": 68.26666666666667
+  },
+  "subtitle_timing": [
+    "sentences"
+  ],
+  "cues": 25,
+  "music": {
+    "file": "assets/music/pad.wav",
+    "volume": 0.3
+  },
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "host": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39"
+}
