@@ -219,6 +219,226 @@
         "original_sha256": "8b43a6013ce6939350f60431d901c6e4ba7a7b93b84bd663fbc8c9b017c58080",
         "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
       }
+    },
+    {
+      "path": "assets/generated/sy11_nineteen_thousand_people.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-11",
+      "title": "SY-11: Nineteen thousand people",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:00+00:00",
+      "provenance_file": "assets/provenance/sy11_nineteen_thousand_people.json",
+      "sha256": "d3250bc3e1407a2c674e0f58a9d140a0e75b4236262d58615fb944cca2488391",
+      "download": {
+        "original_sha256": "cec6ff3f0db0fa1c256240df6c4bfe24d4ac50475ef9b796a0d22e14e736d206",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy12_looking_back.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-12",
+      "title": "SY-12: Looking back: a long lit road",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:00+00:00",
+      "provenance_file": "assets/provenance/sy12_looking_back.json",
+      "sha256": "99f9ed3f142b8c5ff115d41f0999c318f1b695801b3e746161baa4d66073fa6f",
+      "download": {
+        "original_sha256": "65d8dbbacee2c6daa033760d075fec928defd46b9ec48c2715c2e8ac1c2c0cc3",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy13_looking_forward.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-13",
+      "title": "SY-13: Looking forward: a short grey road",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:01+00:00",
+      "provenance_file": "assets/provenance/sy13_looking_forward.json",
+      "sha256": "6c737bb03ebca53469942eae706d930d6aa878d506b13264b047084a93f2612b",
+      "download": {
+        "original_sha256": "b66ddf1bf7e29bcc194ad4ee7596c6e991d74c6a04e345d2ba26a124a9564a7b",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy14_every_age_looks_back.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-14",
+      "title": "SY-14: Every age looks back",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:01+00:00",
+      "provenance_file": "assets/provenance/sy14_every_age_looks_back.json",
+      "sha256": "823028100723e03cbe828640a97c4f5813ac588a29a102d90b5947336dcb5325",
+      "download": {
+        "original_sha256": "2a8114768e6ddbbe024aaf3b1efe9b57c3c6ee917252fe5d2f4a4600bd04ab1f",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy15_the_story_settles_down.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-15",
+      "title": "SY-15: The story settles down",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:01+00:00",
+      "provenance_file": "assets/provenance/sy15_the_story_settles_down.json",
+      "sha256": "37d0e0684b1a7ca92b82f47d947890de30c3c2767eaf9331d454011239c50877",
+      "download": {
+        "original_sha256": "3c1647514fd16294b87175562a4375b139df3ff6336f525aca594486698e7e61",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy16_paying_for_the_future.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-16",
+      "title": "SY-16: Paying for the future",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:01+00:00",
+      "provenance_file": "assets/provenance/sy16_paying_for_the_future.json",
+      "sha256": "3b1892e4f9cfa08db861d3fc4328f740fa0348331c64f644fdc8d9b7f7eae157",
+      "download": {
+        "original_sha256": "7264d6433154a15fc70a35d3a78acd946cb5999c87c282f7d62d26d57f533027",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy17_a_gift_for_a_future_self.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-17",
+      "title": "SY-17: A gift for a future self",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:01+00:00",
+      "provenance_file": "assets/provenance/sy17_a_gift_for_a_future_self.json",
+      "sha256": "46deb9348961ba435a91510cb0c06194a64b9591e32df97a24294183ea0f0e43",
+      "download": {
+        "original_sha256": "87906ee7163de323afff9a43f6472ac7f4a0abd09a81e42e1deb1f1a33400cfb",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy18_you_are_here.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-18",
+      "title": "SY-18: You are here: the map ends today",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:01+00:00",
+      "provenance_file": "assets/provenance/sy18_you_are_here.json",
+      "sha256": "3602f5c2b2a5d85c4d44c5d89e83c798e1bf7a66e2dae0354326dbcefb362026",
+      "download": {
+        "original_sha256": "0065a26b8b5fb64ad53d98812f0c30d2256e3367be338054ee16a6a30773daa7",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy19_chapter_2_plate.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-19",
+      "title": "SY-19: Chapter 2 plate: the darkroom",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:01+00:00",
+      "provenance_file": "assets/provenance/sy19_chapter_2_plate.json",
+      "sha256": "6294f4cd7566b183e71ad2a4835acb9e33f740a6928a7cc3cdc1cf3f203cbaae",
+      "download": {
+        "original_sha256": "07360a28005c976a5b5605d00678f79821db2b19655b65cd0b06c4014dd6917a",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy20_different_people_compared.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-20",
+      "title": "SY-20: Different people, compared",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:01+00:00",
+      "provenance_file": "assets/provenance/sy20_different_people_compared.json",
+      "sha256": "181975cf539a829bbb3869f95a8ebed3fe3978cd82f2af58a4207fb3b4155dd0",
+      "download": {
+        "original_sha256": "a61f5b44ce616c2c7f671f7e97283797cd8a1177dffeb078f919c3f37d65812e",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
     }
   ]
 }
