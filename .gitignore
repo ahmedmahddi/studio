@@ -10,3 +10,4 @@ library/
 projects/*/auditions/
 remotion/node_modules/
 remotion/out/
+editorial/data/substack_posts*.json

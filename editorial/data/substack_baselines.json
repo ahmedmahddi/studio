@@ -1,0 +1,5057 @@
+{
+ "meta": {
+  "collected_at": "2026-12-14T18:51:08+00:00",
+  "source": "substack.com public JSON (category leaderboards, profile posts)",
+  "engagement": "reactions (likes) + comments + restacks, as shown publicly on each post",
+  "lift": "post engagement / median engagement of the same publication's recent free posts",
+  "categories": [
+   134,
+   114,
+   18,
+   355,
+   96
+  ]
+ },
+ "publications": [
+  {
+   "publication": "Your Local Epidemiologist",
+   "id": 281219,
+   "posts": 50,
+   "median_engagement": 678.0,
+   "window": [
+    "2026-09-15",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "publication": "Neuroscience & Wellness",
+   "id": 6144248,
+   "posts": 36,
+   "median_engagement": 212.0,
+   "window": [
+    "2026-07-21",
+    "2026-11-27"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "publication": "Ground Truths",
+   "id": 587835,
+   "posts": 38,
+   "median_engagement": 359.0,
+   "window": [
+    "2025-12-14",
+    "2026-12-05"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "publication": "Astral Codex Ten",
+   "id": 89120,
+   "posts": 98,
+   "median_engagement": 594.0,
+   "window": [
+    "2026-09-24",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 4
+    }
+   ]
+  },
+  {
+   "publication": "Dr. Mary Claire",
+   "id": 3988778,
+   "posts": 90,
+   "median_engagement": 287.0,
+   "window": [
+    "2026-03-14",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 5
+    }
+   ]
+  },
+  {
+   "publication": "Unbiased Science",
+   "id": 800524,
+   "posts": 64,
+   "median_engagement": 130.5,
+   "window": [
+    "2026-08-26",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 6
+    }
+   ]
+  },
+  {
+   "publication": "Vinay Prasad's Observations and Thoughts",
+   "id": 231792,
+   "posts": 52,
+   "median_engagement": 223.5,
+   "window": [
+    "2026-11-04",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 8
+    }
+   ]
+  },
+  {
+   "publication": "The Forbidden Files",
+   "id": 6028997,
+   "posts": 50,
+   "median_engagement": 1012.0,
+   "window": [
+    "2026-07-08",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "publication": "Inside Medicine",
+   "id": 1183526,
+   "posts": 80,
+   "median_engagement": 117.0,
+   "window": [
+    "2026-06-15",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 11
+    }
+   ]
+  },
+  {
+   "publication": "StayCurious Metabolism",
+   "id": 2682303,
+   "posts": 8,
+   "median_engagement": 287.5,
+   "window": [
+    "2026-09-02",
+    "2026-10-21"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 12
+    }
+   ]
+  },
+  {
+   "publication": "a16z Frontier",
+   "id": 811657,
+   "posts": 100,
+   "median_engagement": 63.0,
+   "window": [
+    "2026-03-25",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 13
+    }
+   ]
+  },
+  {
+   "publication": "Simon Hill",
+   "id": 7101268,
+   "posts": 28,
+   "median_engagement": 16.0,
+   "window": [
+    "2026-10-21",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 14
+    }
+   ]
+  },
+  {
+   "publication": "Hidden Brain",
+   "id": 17816,
+   "posts": 100,
+   "median_engagement": 1.0,
+   "window": [
+    "2025-12-12",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "publication": "The Microdose",
+   "id": 371945,
+   "posts": 100,
+   "median_engagement": 41.5,
+   "window": [
+    "2026-05-11",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 16
+    }
+   ]
+  },
+  {
+   "publication": "Rob Henderson's Newsletter",
+   "id": 800237,
+   "posts": 12,
+   "median_engagement": 388.5,
+   "window": [
+    "2026-08-30",
+    "2026-10-25"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 17
+    }
+   ]
+  },
+  {
+   "publication": "Science Briefing",
+   "id": 6780459,
+   "posts": 68,
+   "median_engagement": 1.0,
+   "window": [
+    "2026-06-21",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 18
+    }
+   ]
+  },
+  {
+   "publication": "Experimental History",
+   "id": 656797,
+   "posts": 76,
+   "median_engagement": 909.5,
+   "window": [
+    "2025-03-18",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 20
+    }
+   ]
+  },
+  {
+   "publication": "Steve Magness",
+   "id": 3879730,
+   "posts": 88,
+   "median_engagement": 91.0,
+   "window": [
+    "2026-05-31",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 22
+    }
+   ]
+  },
+  {
+   "publication": "Due Diligence and Art",
+   "id": 870364,
+   "posts": 46,
+   "median_engagement": 398.0,
+   "window": [
+    "2026-09-28",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 23
+    }
+   ]
+  },
+  {
+   "publication": "The Intrinsic Perspective",
+   "id": 332996,
+   "posts": 56,
+   "median_engagement": 356.0,
+   "window": [
+    "2025-04-18",
+    "2026-12-02"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 25
+    }
+   ]
+  },
+  {
+   "publication": "Scientific China",
+   "id": 1430389,
+   "posts": 20,
+   "median_engagement": 7.0,
+   "window": [
+    "2025-12-31",
+    "2026-12-06"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 26
+    }
+   ]
+  },
+  {
+   "publication": "The Expert Witness Newsletter",
+   "id": 40486,
+   "posts": 36,
+   "median_engagement": 47.5,
+   "window": [
+    "2026-04-13",
+    "2026-12-07"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 28
+    }
+   ]
+  },
+  {
+   "publication": "Starts With A Bang",
+   "id": 3253406,
+   "posts": 96,
+   "median_engagement": 34.0,
+   "window": [
+    "2026-06-27",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 29
+    }
+   ]
+  },
+  {
+   "publication": "Cremieux Recueil",
+   "id": 1163860,
+   "posts": 78,
+   "median_engagement": 141.0,
+   "window": [
+    "2026-06-09",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 30
+    }
+   ]
+  },
+  {
+   "publication": "All About Psychology",
+   "id": 2907918,
+   "posts": 100,
+   "median_engagement": 73.0,
+   "window": [
+    "2026-02-08",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 31
+    }
+   ]
+  },
+  {
+   "publication": "Roberto Burioni, medico",
+   "id": 5291416,
+   "posts": 18,
+   "median_engagement": 100.0,
+   "window": [
+    "2026-10-11",
+    "2026-12-03"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 33
+    }
+   ]
+  },
+  {
+   "publication": "Beautiful Minds Newsletter",
+   "id": 25822,
+   "posts": 94,
+   "median_engagement": 41.0,
+   "window": [
+    "2026-04-05",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 34
+    }
+   ]
+  },
+  {
+   "publication": "Space Ambition",
+   "id": 1058891,
+   "posts": 100,
+   "median_engagement": 139.0,
+   "window": [
+    "2026-03-13",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 36
+    }
+   ]
+  },
+  {
+   "publication": "Infinite Flow",
+   "id": 5286872,
+   "posts": 94,
+   "median_engagement": 6.0,
+   "window": [
+    "2025-10-07",
+    "2026-12-02"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 38
+    }
+   ]
+  },
+  {
+   "publication": "Psychiatry at the Margins",
+   "id": 1201860,
+   "posts": 92,
+   "median_engagement": 128.5,
+   "window": [
+    "2026-05-12",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 39
+    }
+   ]
+  },
+  {
+   "publication": "Gideon M-K: Health Nerd",
+   "id": 1180515,
+   "posts": 50,
+   "median_engagement": 60.0,
+   "window": [
+    "2026-04-07",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 42
+    }
+   ]
+  },
+  {
+   "publication": "Beyond the Metro Map",
+   "id": 4791147,
+   "posts": 52,
+   "median_engagement": 39.0,
+   "window": [
+    "2026-01-05",
+    "2026-10-28"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 43
+    }
+   ]
+  },
+  {
+   "publication": "Voice for Science and Solidarity by Geert Vanden Bossche",
+   "id": 555295,
+   "posts": 100,
+   "median_engagement": 109.5,
+   "window": [
+    "2026-03-25",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 44
+    }
+   ]
+  },
+  {
+   "publication": "Think Stack 101",
+   "id": 7105438,
+   "posts": 40,
+   "median_engagement": 11.5,
+   "window": [
+    "2025-11-30",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 45
+    }
+   ]
+  },
+  {
+   "publication": "LLM Watch",
+   "id": 1428667,
+   "posts": 28,
+   "median_engagement": 27.0,
+   "window": [
+    "2025-11-13",
+    "2026-10-11"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 46
+    }
+   ]
+  },
+  {
+   "publication": "Everything Is Amazing",
+   "id": 119484,
+   "posts": 66,
+   "median_engagement": 102.0,
+   "window": [
+    "2026-03-03",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 47
+    }
+   ]
+  },
+  {
+   "publication": "Psychology of Relationships",
+   "id": 4933370,
+   "posts": 38,
+   "median_engagement": 59.0,
+   "window": [
+    "2026-01-15",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 48
+    }
+   ]
+  },
+  {
+   "publication": "Science Matters",
+   "id": 3975534,
+   "posts": 100,
+   "median_engagement": 60.5,
+   "window": [
+    "2025-04-12",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 49
+    }
+   ]
+  },
+  {
+   "publication": "Play Makes Us Human",
+   "id": 1304855,
+   "posts": 38,
+   "median_engagement": 57.0,
+   "window": [
+    "2026-08-04",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 50
+    }
+   ]
+  },
+  {
+   "publication": "Natural Selections",
+   "id": 423962,
+   "posts": 94,
+   "median_engagement": 148.0,
+   "window": [
+    "2025-06-24",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 51
+    }
+   ]
+  },
+  {
+   "publication": "Self-Brain Surgery™ with Dr. Lee Warren",
+   "id": 860079,
+   "posts": 14,
+   "median_engagement": 49.0,
+   "window": [
+    "2026-11-01",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 53
+    }
+   ]
+  },
+  {
+   "publication": "The Christian Mind Reset's Substack",
+   "id": 7169974,
+   "posts": 28,
+   "median_engagement": 144.5,
+   "window": [
+    "2026-02-12",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 55
+    }
+   ]
+  },
+  {
+   "publication": "Physiologically Speaking",
+   "id": 549308,
+   "posts": 28,
+   "median_engagement": 39.0,
+   "window": [
+    "2026-07-24",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 56
+    }
+   ]
+  },
+  {
+   "publication": "Conspicuous Cognition",
+   "id": 2203516,
+   "posts": 40,
+   "median_engagement": 239.5,
+   "window": [
+    "2025-12-14",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 57
+    }
+   ]
+  },
+  {
+   "publication": "Popular Rationalism",
+   "id": 475124,
+   "posts": 92,
+   "median_engagement": 52.0,
+   "window": [
+    "2026-11-06",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 58
+    }
+   ]
+  },
+  {
+   "publication": "News from Those Nerdy Girls",
+   "id": 366170,
+   "posts": 84,
+   "median_engagement": 23.0,
+   "window": [
+    "2026-07-28",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 59
+    }
+   ]
+  },
+  {
+   "publication": "Rupert Sheldrake",
+   "id": 4069978,
+   "posts": 32,
+   "median_engagement": 167.0,
+   "window": [
+    "2025-12-11",
+    "2026-10-27"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 60
+    }
+   ]
+  },
+  {
+   "publication": "Physics Explained",
+   "id": 7062389,
+   "posts": 20,
+   "median_engagement": 165.0,
+   "window": [
+    "2026-01-17",
+    "2026-12-05"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 61
+    }
+   ]
+  },
+  {
+   "publication": "The Bendy Bulletin",
+   "id": 3098344,
+   "posts": 38,
+   "median_engagement": 41.0,
+   "window": [
+    "2026-08-16",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 62
+    }
+   ]
+  },
+  {
+   "publication": "Thinking in Bets",
+   "id": 1216432,
+   "posts": 88,
+   "median_engagement": 39.5,
+   "window": [
+    "2025-01-03",
+    "2026-11-30"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 63
+    }
+   ]
+  },
+  {
+   "publication": "Science Is Fun",
+   "id": 9158250,
+   "posts": 36,
+   "median_engagement": 42.0,
+   "window": [
+    "2026-06-22",
+    "2026-12-01"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 64
+    }
+   ]
+  },
+  {
+   "publication": "The Skeptical Cardiologist",
+   "id": 79026,
+   "posts": 36,
+   "median_engagement": 53.5,
+   "window": [
+    "2026-05-02",
+    "2026-11-23"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 65
+    }
+   ]
+  },
+  {
+   "publication": "Jonathan Shedler",
+   "id": 5261072,
+   "posts": 80,
+   "median_engagement": 191.5,
+   "window": [
+    "2026-02-16",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 66
+    }
+   ]
+  },
+  {
+   "publication": "LIL Science ",
+   "id": 817707,
+   "posts": 96,
+   "median_engagement": 198.0,
+   "window": [
+    "2023-11-26",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 67
+    }
+   ]
+  },
+  {
+   "publication": "NerdNews",
+   "id": 4072343,
+   "posts": 68,
+   "median_engagement": 15.0,
+   "window": [
+    "2026-10-22",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 68
+    }
+   ]
+  },
+  {
+   "publication": "ПостНаука",
+   "id": 9159356,
+   "posts": 29,
+   "median_engagement": 3,
+   "window": [
+    "2026-06-02",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 69
+    }
+   ]
+  },
+  {
+   "publication": "Janna Levin's Higher Dimensions",
+   "id": 1506074,
+   "posts": 54,
+   "median_engagement": 24.0,
+   "window": [
+    "2025-12-09",
+    "2026-12-03"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 70
+    }
+   ]
+  },
+  {
+   "publication": "The Noösphere",
+   "id": 585796,
+   "posts": 16,
+   "median_engagement": 326.5,
+   "window": [
+    "2026-10-22",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 71
+    }
+   ]
+  },
+  {
+   "publication": "Universiteit van Vlaanderen",
+   "id": 5646057,
+   "posts": 98,
+   "median_engagement": 7.0,
+   "window": [
+    "2026-04-26",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 72
+    }
+   ]
+  },
+  {
+   "publication": "Gabriel's Archive",
+   "id": 7277898,
+   "posts": 50,
+   "median_engagement": 51.0,
+   "window": [
+    "2026-10-26",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 73
+    }
+   ]
+  },
+  {
+   "publication": "The Virology Controls Studies Project",
+   "id": 2692591,
+   "posts": 58,
+   "median_engagement": 139.0,
+   "window": [
+    "2026-01-08",
+    "2026-12-02"
+   ],
+   "categories": [
+    {
+     "category": 134,
+     "rank": 75
+    }
+   ]
+  },
+  {
+   "publication": "How To Think More and Better",
+   "id": 2991652,
+   "posts": 82,
+   "median_engagement": 145.0,
+   "window": [
+    "2026-06-28",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "publication": "future/proof",
+   "id": 2825099,
+   "posts": 90,
+   "median_engagement": 1329.0,
+   "window": [
+    "2025-08-31",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "publication": "Stoic Wisdoms",
+   "id": 1801333,
+   "posts": 24,
+   "median_engagement": 421.0,
+   "window": [
+    "2026-09-17",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "publication": "The Creative Act: Thoughtforms & Innerworks",
+   "id": 362838,
+   "posts": 32,
+   "median_engagement": 79.5,
+   "window": [
+    "2026-06-05",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 4
+    }
+   ]
+  },
+  {
+   "publication": "The Stoic Manual",
+   "id": 1356163,
+   "posts": 58,
+   "median_engagement": 104.0,
+   "window": [
+    "2026-10-09",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 5
+    }
+   ]
+  },
+  {
+   "publication": "Smart is Sexy",
+   "id": 3851508,
+   "posts": 8,
+   "median_engagement": 620.0,
+   "window": [
+    "2026-11-08",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 6
+    }
+   ]
+  },
+  {
+   "publication": "Philosophy Quotes",
+   "id": 1696884,
+   "posts": 80,
+   "median_engagement": 108.0,
+   "window": [
+    "2026-09-30",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 7
+    }
+   ]
+  },
+  {
+   "publication": "ŽIŽEK GOADS AND PRODS",
+   "id": 2152876,
+   "posts": 48,
+   "median_engagement": 313.5,
+   "window": [
+    "2026-07-02",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 8
+    }
+   ]
+  },
+  {
+   "publication": "Wise & Wealthy",
+   "id": 3420968,
+   "posts": 62,
+   "median_engagement": 147.0,
+   "window": [
+    "2026-06-15",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "publication": "Classical Wisdom",
+   "id": 335372,
+   "posts": 72,
+   "median_engagement": 54.0,
+   "window": [
+    "2026-10-05",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 12
+    }
+   ]
+  },
+  {
+   "publication": "Aether Pirates of the Matterium!",
+   "id": 681568,
+   "posts": 74,
+   "median_engagement": 982.0,
+   "window": [
+    "2025-12-25",
+    "2026-12-05"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 13
+    }
+   ]
+  },
+  {
+   "publication": "Mini Philosophy",
+   "id": 1059983,
+   "posts": 48,
+   "median_engagement": 154.5,
+   "window": [
+    "2026-07-10",
+    "2026-11-19"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 14
+    }
+   ]
+  },
+  {
+   "publication": "How To Be Feminine",
+   "id": 8844501,
+   "posts": 100,
+   "median_engagement": 49.0,
+   "window": [
+    "2026-11-07",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "publication": "Philosopheasy",
+   "id": 1849515,
+   "posts": 46,
+   "median_engagement": 28.0,
+   "window": [
+    "2026-10-05",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 17
+    }
+   ]
+  },
+  {
+   "publication": "Buddhist Philosophy",
+   "id": 4251608,
+   "posts": 56,
+   "median_engagement": 174.0,
+   "window": [
+    "2026-03-03",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 18
+    }
+   ]
+  },
+  {
+   "publication": "Letters from Nela",
+   "id": 6661137,
+   "posts": 45,
+   "median_engagement": 651,
+   "window": [
+    "2025-10-22",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 19
+    }
+   ]
+  },
+  {
+   "publication": "Postanly Weekly",
+   "id": 11353,
+   "posts": 64,
+   "median_engagement": 24.0,
+   "window": [
+    "2026-04-08",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 20
+    }
+   ]
+  },
+  {
+   "publication": "More to Hate",
+   "id": 950263,
+   "posts": 8,
+   "median_engagement": 330.5,
+   "window": [
+    "2026-10-02",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 21
+    }
+   ]
+  },
+  {
+   "publication": "Escaping Flatland",
+   "id": 313411,
+   "posts": 52,
+   "median_engagement": 691.0,
+   "window": [
+    "2025-04-08",
+    "2026-12-06"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 22
+    }
+   ]
+  },
+  {
+   "publication": "midnight crumbs",
+   "id": 6050454,
+   "posts": 30,
+   "median_engagement": 598.0,
+   "window": [
+    "2026-08-19",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 23
+    }
+   ]
+  },
+  {
+   "publication": "Callie Coles",
+   "id": 7301451,
+   "posts": 40,
+   "median_engagement": 414.0,
+   "window": [
+    "2026-09-26",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 24
+    }
+   ]
+  },
+  {
+   "publication": "crystal clear",
+   "id": 1252275,
+   "posts": 38,
+   "median_engagement": 421.0,
+   "window": [
+    "2026-04-17",
+    "2026-12-01"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 26
+    }
+   ]
+  },
+  {
+   "publication": "Unsolicited Advice",
+   "id": 1867388,
+   "posts": 42,
+   "median_engagement": 76.0,
+   "window": [
+    "2026-08-16",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 27
+    }
+   ]
+  },
+  {
+   "publication": "Commonplace Philosophy",
+   "id": 1266270,
+   "posts": 70,
+   "median_engagement": 69.0,
+   "window": [
+    "2026-07-24",
+    "2026-12-07"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 28
+    }
+   ]
+  },
+  {
+   "publication": "South Dakota Voices",
+   "id": 3150226,
+   "posts": 100,
+   "median_engagement": 33.5,
+   "window": [
+    "2026-08-26",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 29
+    }
+   ]
+  },
+  {
+   "publication": "Deconstructionology with Jim Palmer ",
+   "id": 2156203,
+   "posts": 56,
+   "median_engagement": 39.5,
+   "window": [
+    "2026-11-03",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 30
+    }
+   ]
+  },
+  {
+   "publication": "The 1 Minute Read",
+   "id": 8169958,
+   "posts": 100,
+   "median_engagement": 63.0,
+   "window": [
+    "2026-03-19",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 31
+    }
+   ]
+  },
+  {
+   "publication": "Stoicism: Philosophy as a Way of Life",
+   "id": 1148467,
+   "posts": 32,
+   "median_engagement": 51.5,
+   "window": [
+    "2026-06-09",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 32
+    }
+   ]
+  },
+  {
+   "publication": "Matriarchal Blessing",
+   "id": 860502,
+   "posts": 50,
+   "median_engagement": 1011.0,
+   "window": [
+    "2026-03-25",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 33
+    }
+   ]
+  },
+  {
+   "publication": "The Winner Cast",
+   "id": 3007609,
+   "posts": 32,
+   "median_engagement": 21.5,
+   "window": [
+    "2025-06-28",
+    "2026-12-07"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 34
+    }
+   ]
+  },
+  {
+   "publication": "Internet Leverage",
+   "id": 9038539,
+   "posts": 35,
+   "median_engagement": 20,
+   "window": [
+    "2026-06-02",
+    "2026-12-06"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 35
+    }
+   ]
+  },
+  {
+   "publication": "Existential Espresso",
+   "id": 1058622,
+   "posts": 62,
+   "median_engagement": 113.0,
+   "window": [
+    "2025-07-06",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 36
+    }
+   ]
+  },
+  {
+   "publication": "Overcoming Bias",
+   "id": 1245641,
+   "posts": 100,
+   "median_engagement": 54.5,
+   "window": [
+    "2026-07-21",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 37
+    }
+   ]
+  },
+  {
+   "publication": "Savage Minds",
+   "id": 65949,
+   "posts": 98,
+   "median_engagement": 51.0,
+   "window": [
+    "2026-11-28",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 38
+    }
+   ]
+  },
+  {
+   "publication": "Ed Winters",
+   "id": 3166106,
+   "posts": 94,
+   "median_engagement": 191.0,
+   "window": [
+    "2025-09-04",
+    "2026-12-03"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 39
+    }
+   ]
+  },
+  {
+   "publication": "Sin's room",
+   "id": 1843649,
+   "posts": 70,
+   "median_engagement": 37.0,
+   "window": [
+    "2026-09-29",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 40
+    }
+   ]
+  },
+  {
+   "publication": "FarStellar",
+   "id": 6782995,
+   "posts": 8,
+   "median_engagement": 491.0,
+   "window": [
+    "2026-10-11",
+    "2026-11-01"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 41
+    }
+   ]
+  },
+  {
+   "publication": "New York Journal of Philosophy",
+   "id": 4535024,
+   "posts": 43,
+   "median_engagement": 127,
+   "window": [
+    "2025-03-20",
+    "2026-12-02"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 42
+    }
+   ]
+  },
+  {
+   "publication": "Athenaum Kulübü",
+   "id": 2668112,
+   "posts": 24,
+   "median_engagement": 68.0,
+   "window": [
+    "2026-06-13",
+    "2026-12-01"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 44
+    }
+   ]
+  },
+  {
+   "publication": "default.blog",
+   "id": 27459,
+   "posts": 28,
+   "median_engagement": 94.0,
+   "window": [
+    "2026-06-29",
+    "2026-11-30"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 45
+    }
+   ]
+  },
+  {
+   "publication": "Practical Stoic Advice",
+   "id": 2632097,
+   "posts": 28,
+   "median_engagement": 20.0,
+   "window": [
+    "2026-08-16",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 46
+    }
+   ]
+  },
+  {
+   "publication": "Mami Onami",
+   "id": 3019425,
+   "posts": 70,
+   "median_engagement": 17.0,
+   "window": [
+    "2026-07-12",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 47
+    }
+   ]
+  },
+  {
+   "publication": "Johnathan Bi",
+   "id": 2648818,
+   "posts": 34,
+   "median_engagement": 23.0,
+   "window": [
+    "2026-05-18",
+    "2026-11-22"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 48
+    }
+   ]
+  },
+  {
+   "publication": "Brad Stulberg",
+   "id": 2899840,
+   "posts": 92,
+   "median_engagement": 106.0,
+   "window": [
+    "2026-04-30",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 49
+    }
+   ]
+  },
+  {
+   "publication": "Nietzsche Wisdoms",
+   "id": 6345214,
+   "posts": 22,
+   "median_engagement": 86.0,
+   "window": [
+    "2026-06-20",
+    "2026-11-19"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 52
+    }
+   ]
+  },
+  {
+   "publication": "The Ghost",
+   "id": 1214650,
+   "posts": 96,
+   "median_engagement": 54.5,
+   "window": [
+    "2025-10-07",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 54
+    }
+   ]
+  },
+  {
+   "publication": "The Micro-Philosopher",
+   "id": 2956085,
+   "posts": 30,
+   "median_engagement": 48.0,
+   "window": [
+    "2026-05-12",
+    "2026-11-28"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 55
+    }
+   ]
+  },
+  {
+   "publication": "Alexander Dugin",
+   "id": 2827487,
+   "posts": 48,
+   "median_engagement": 103.5,
+   "window": [
+    "2026-11-04",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 56
+    }
+   ]
+  },
+  {
+   "publication": "Profound Ideas ",
+   "id": 5021667,
+   "posts": 70,
+   "median_engagement": 427.0,
+   "window": [
+    "2026-01-30",
+    "2026-12-03"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 57
+    }
+   ]
+  },
+  {
+   "publication": "Beauty Matters",
+   "id": 7288516,
+   "posts": 18,
+   "median_engagement": 221.0,
+   "window": [
+    "2025-12-16",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 58
+    }
+   ]
+  },
+  {
+   "publication": "No Solutions… Only Trade-Offs",
+   "id": 2884202,
+   "posts": 10,
+   "median_engagement": 285.5,
+   "window": [
+    "2026-04-14",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 59
+    }
+   ]
+  },
+  {
+   "publication": "Offerings",
+   "id": 390088,
+   "posts": 18,
+   "median_engagement": 57.0,
+   "window": [
+    "2026-05-10",
+    "2026-12-05"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 60
+    }
+   ]
+  },
+  {
+   "publication": "Life Wisdom - Words of Taoism",
+   "id": 2742048,
+   "posts": 60,
+   "median_engagement": 407.0,
+   "window": [
+    "2026-01-17",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 62
+    }
+   ]
+  },
+  {
+   "publication": "The Career Archetypes",
+   "id": 2149804,
+   "posts": 44,
+   "median_engagement": 74.5,
+   "window": [
+    "2026-02-19",
+    "2026-11-30"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 63
+    }
+   ]
+  },
+  {
+   "publication": "Slow Life Letters",
+   "id": 807939,
+   "posts": 100,
+   "median_engagement": 319.5,
+   "window": [
+    "2025-01-05",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 64
+    }
+   ]
+  },
+  {
+   "publication": "OberThinking ",
+   "id": 4442367,
+   "posts": 70,
+   "median_engagement": 48.0,
+   "window": [
+    "2026-06-02",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 65
+    }
+   ]
+  },
+  {
+   "publication": "Reclaim Your Energy",
+   "id": 7288492,
+   "posts": 54,
+   "median_engagement": 112.0,
+   "window": [
+    "2026-07-16",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 66
+    }
+   ]
+  },
+  {
+   "publication": "Next Level Human",
+   "id": 1649072,
+   "posts": 76,
+   "median_engagement": 73.5,
+   "window": [
+    "2026-06-20",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 68
+    }
+   ]
+  },
+  {
+   "publication": "Rupert Spira - The Transparency of Things",
+   "id": 4588228,
+   "posts": 54,
+   "median_engagement": 75.0,
+   "window": [
+    "2026-08-27",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 69
+    }
+   ]
+  },
+  {
+   "publication": "The Philosopher's Substack",
+   "id": 1260214,
+   "posts": 100,
+   "median_engagement": 6.5,
+   "window": [
+    "2026-09-05",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 70
+    }
+   ]
+  },
+  {
+   "publication": "The Unintuitive",
+   "id": 1297581,
+   "posts": 66,
+   "median_engagement": 134.0,
+   "window": [
+    "2025-11-14",
+    "2026-12-06"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 71
+    }
+   ]
+  },
+  {
+   "publication": "Hello, Writer! by Linda Caroll",
+   "id": 18039,
+   "posts": 32,
+   "median_engagement": 385.5,
+   "window": [
+    "2026-09-11",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 72
+    }
+   ]
+  },
+  {
+   "publication": "Bentham's Newsletter",
+   "id": 707415,
+   "posts": 82,
+   "median_engagement": 118.0,
+   "window": [
+    "2026-10-21",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 73
+    }
+   ]
+  },
+  {
+   "publication": "Rewired Reality",
+   "id": 364621,
+   "posts": 64,
+   "median_engagement": 41.5,
+   "window": [
+    "2026-05-06",
+    "2026-12-03"
+   ],
+   "categories": [
+    {
+     "category": 114,
+     "rank": 75
+    }
+   ]
+  },
+  {
+   "publication": "The Culturist",
+   "id": 2242126,
+   "posts": 28,
+   "median_engagement": 282.0,
+   "window": [
+    "2026-08-19",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "publication": "Chartbook",
+   "id": 192845,
+   "posts": 8,
+   "median_engagement": 167.0,
+   "window": [
+    "2026-10-31",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "publication": "The Humanity Archive",
+   "id": 5961897,
+   "posts": 36,
+   "median_engagement": 233.0,
+   "window": [
+    "2026-09-15",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 5
+    }
+   ]
+  },
+  {
+   "publication": "Ancient Origins UNLEASHED",
+   "id": 1035345,
+   "posts": 22,
+   "median_engagement": 37.0,
+   "window": [
+    "2026-08-15",
+    "2026-12-05"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 6
+    }
+   ]
+  },
+  {
+   "publication": "My Life in the Past ",
+   "id": 2873864,
+   "posts": 30,
+   "median_engagement": 322.0,
+   "window": [
+    "2026-04-02",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 7
+    }
+   ]
+  },
+  {
+   "publication": "Beauty is truth",
+   "id": 2946679,
+   "posts": 42,
+   "median_engagement": 868.0,
+   "window": [
+    "2026-01-01",
+    "2026-11-05"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 8
+    }
+   ]
+  },
+  {
+   "publication": "Niall Ferguson's Time Machine",
+   "id": 3072903,
+   "posts": 10,
+   "median_engagement": 90.0,
+   "window": [
+    "2026-11-18",
+    "2026-12-01"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 9
+    }
+   ]
+  },
+  {
+   "publication": "Mythology: Gods and Monsters",
+   "id": 2653565,
+   "posts": 30,
+   "median_engagement": 49.0,
+   "window": [
+    "2026-11-30",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "publication": "Letters of Note",
+   "id": 57577,
+   "posts": 96,
+   "median_engagement": 137.5,
+   "window": [
+    "2025-08-17",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 12
+    }
+   ]
+  },
+  {
+   "publication": "Sweary History with James Fell",
+   "id": 314691,
+   "posts": 64,
+   "median_engagement": 213.5,
+   "window": [
+    "2026-10-26",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 13
+    }
+   ]
+  },
+  {
+   "publication": "The Antiquarian",
+   "id": 12616377,
+   "posts": 100,
+   "median_engagement": 0.0,
+   "window": [
+    "2026-10-16",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 14
+    }
+   ]
+  },
+  {
+   "publication": "History Can't Hide from Kahlil Greene",
+   "id": 4019192,
+   "posts": 76,
+   "median_engagement": 269.0,
+   "window": [
+    "2026-09-07",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "publication": "Footnotes by Jemar Tisby",
+   "id": 242650,
+   "posts": 74,
+   "median_engagement": 134.0,
+   "window": [
+    "2026-07-14",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 16
+    }
+   ]
+  },
+  {
+   "publication": "World Politics & History",
+   "id": 4446452,
+   "posts": 100,
+   "median_engagement": 68.5,
+   "window": [
+    "2026-10-05",
+    "2026-12-04"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 17
+    }
+   ]
+  },
+  {
+   "publication": "Dead Language Society",
+   "id": 1225872,
+   "posts": 44,
+   "median_engagement": 284.5,
+   "window": [
+    "2026-01-21",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 18
+    }
+   ]
+  },
+  {
+   "publication": "Reckoning with Jason Herbert",
+   "id": 1121109,
+   "posts": 88,
+   "median_engagement": 41.5,
+   "window": [
+    "2026-08-27",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 19
+    }
+   ]
+  },
+  {
+   "publication": "The Western Spirit",
+   "id": 5336464,
+   "posts": 38,
+   "median_engagement": 70.0,
+   "window": [
+    "2026-08-12",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 20
+    }
+   ]
+  },
+  {
+   "publication": "Londonist: Time Machine",
+   "id": 1663685,
+   "posts": 8,
+   "median_engagement": 147.5,
+   "window": [
+    "2026-11-18",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 21
+    }
+   ]
+  },
+  {
+   "publication": "Clarity with Michael Oren",
+   "id": 1942729,
+   "posts": 70,
+   "median_engagement": 158.0,
+   "window": [
+    "2026-04-09",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 22
+    }
+   ]
+  },
+  {
+   "publication": "PREVAIL by Greg Olear",
+   "id": 20695,
+   "posts": 64,
+   "median_engagement": 247.5,
+   "window": [
+    "2026-08-16",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 23
+    }
+   ]
+  },
+  {
+   "publication": "weird medieval guys ",
+   "id": 1533137,
+   "posts": 25,
+   "median_engagement": 820,
+   "window": [
+    "2023-03-30",
+    "2026-11-18"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 24
+    }
+   ]
+  },
+  {
+   "publication": "The Roots of Progress",
+   "id": 1056206,
+   "posts": 88,
+   "median_engagement": 77.0,
+   "window": [
+    "2025-06-26",
+    "2026-12-03"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 25
+    }
+   ]
+  },
+  {
+   "publication": "Orígenes - Historia y Arqueología",
+   "id": 2001106,
+   "posts": 54,
+   "median_engagement": 58.0,
+   "window": [
+    "2026-06-30",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 26
+    }
+   ]
+  },
+  {
+   "publication": "History of the Present",
+   "id": 1061857,
+   "posts": 24,
+   "median_engagement": 109.0,
+   "window": [
+    "2026-01-04",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 27
+    }
+   ]
+  },
+  {
+   "publication": "The Curiosity Newsletter",
+   "id": 509888,
+   "posts": 96,
+   "median_engagement": 3.0,
+   "window": [
+    "2021-11-13",
+    "2026-11-28"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 28
+    }
+   ]
+  },
+  {
+   "publication": "De Ongelooflijke",
+   "id": 6045448,
+   "posts": 100,
+   "median_engagement": 82.5,
+   "window": [
+    "2026-02-04",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 29
+    }
+   ]
+  },
+  {
+   "publication": "Historical Snapshots",
+   "id": 69997,
+   "posts": 18,
+   "median_engagement": 21.0,
+   "window": [
+    "2026-08-27",
+    "2026-11-26"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 30
+    }
+   ]
+  },
+  {
+   "publication": "Civic Renaissance with Alexandra Hudson",
+   "id": 250833,
+   "posts": 36,
+   "median_engagement": 21.0,
+   "window": [
+    "2026-01-09",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 31
+    }
+   ]
+  },
+  {
+   "publication": "The Ancient Near East Today",
+   "id": 3497924,
+   "posts": 100,
+   "median_engagement": 14.5,
+   "window": [
+    "2025-05-01",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 32
+    }
+   ]
+  },
+  {
+   "publication": "Noted",
+   "id": 1032351,
+   "posts": 46,
+   "median_engagement": 176.0,
+   "window": [
+    "2025-12-31",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 33
+    }
+   ]
+  },
+  {
+   "publication": "The Martyr Made Substack",
+   "id": 408190,
+   "posts": 42,
+   "median_engagement": 378.0,
+   "window": [
+    "2025-02-13",
+    "2026-11-29"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 34
+    }
+   ]
+  },
+  {
+   "publication": "History, Etc",
+   "id": 269538,
+   "posts": 32,
+   "median_engagement": 65.5,
+   "window": [
+    "2025-12-08",
+    "2026-11-27"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 35
+    }
+   ]
+  },
+  {
+   "publication": "Maddie (Books Behind Borders)",
+   "id": 3596148,
+   "posts": 66,
+   "median_engagement": 378.0,
+   "window": [
+    "2026-09-24",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 38
+    }
+   ]
+  },
+  {
+   "publication": "The Memory Hole",
+   "id": 462385,
+   "posts": 8,
+   "median_engagement": 150.5,
+   "window": [
+    "2025-09-28",
+    "2026-09-05"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 39
+    }
+   ]
+  },
+  {
+   "publication": "Women of History",
+   "id": 11538429,
+   "posts": 13,
+   "median_engagement": 120,
+   "window": [
+    "2026-10-06",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 41
+    }
+   ]
+  },
+  {
+   "publication": "Studying History",
+   "id": 4163057,
+   "posts": 44,
+   "median_engagement": 50.0,
+   "window": [
+    "2025-07-10",
+    "2026-10-27"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 42
+    }
+   ]
+  },
+  {
+   "publication": "A History of Mankind",
+   "id": 769005,
+   "posts": 34,
+   "median_engagement": 48.0,
+   "window": [
+    "2026-09-16",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 43
+    }
+   ]
+  },
+  {
+   "publication": "The Grim Historian",
+   "id": 3392251,
+   "posts": 72,
+   "median_engagement": 289.5,
+   "window": [
+    "2026-09-15",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 44
+    }
+   ]
+  },
+  {
+   "publication": "Marginalia with Beth Allison Barr",
+   "id": 1229088,
+   "posts": 62,
+   "median_engagement": 136.0,
+   "window": [
+    "2025-09-14",
+    "2026-11-14"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 46
+    }
+   ]
+  },
+  {
+   "publication": "The Lioness Writes",
+   "id": 7319150,
+   "posts": 16,
+   "median_engagement": 91.5,
+   "window": [
+    "2026-12-03",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 47
+    }
+   ]
+  },
+  {
+   "publication": "Look Up London",
+   "id": 5103451,
+   "posts": 100,
+   "median_engagement": 38.5,
+   "window": [
+    "2026-02-04",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 48
+    }
+   ]
+  },
+  {
+   "publication": "The Habsburg Way",
+   "id": 3423920,
+   "posts": 16,
+   "median_engagement": 58.5,
+   "window": [
+    "2026-07-07",
+    "2026-11-19"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 49
+    }
+   ]
+  },
+  {
+   "publication": "The Abrahamic Metacritique",
+   "id": 1991565,
+   "posts": 24,
+   "median_engagement": 104.0,
+   "window": [
+    "2026-05-26",
+    "2026-10-11"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 50
+    }
+   ]
+  },
+  {
+   "publication": "The Insane Archive",
+   "id": 7846240,
+   "posts": 40,
+   "median_engagement": 16.5,
+   "window": [
+    "2026-07-07",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 51
+    }
+   ]
+  },
+  {
+   "publication": "Bitchy History",
+   "id": 1712576,
+   "posts": 70,
+   "median_engagement": 97.0,
+   "window": [
+    "2026-07-16",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 52
+    }
+   ]
+  },
+  {
+   "publication": "Brooke Teegarden",
+   "id": 1669787,
+   "posts": 60,
+   "median_engagement": 499.0,
+   "window": [
+    "2026-06-11",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 53
+    }
+   ]
+  },
+  {
+   "publication": "History in Pictures",
+   "id": 9967,
+   "posts": 86,
+   "median_engagement": 46.0,
+   "window": [
+    "2026-10-05",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 54
+    }
+   ]
+  },
+  {
+   "publication": "The American Tribune",
+   "id": 1732308,
+   "posts": 18,
+   "median_engagement": 73.0,
+   "window": [
+    "2026-10-16",
+    "2026-12-07"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 55
+    }
+   ]
+  },
+  {
+   "publication": "9/11 Revisionist",
+   "id": 1453922,
+   "posts": 48,
+   "median_engagement": 69.5,
+   "window": [
+    "2026-05-28",
+    "2026-11-20"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 56
+    }
+   ]
+  },
+  {
+   "publication": "Rutger Bregman",
+   "id": 2862829,
+   "posts": 10,
+   "median_engagement": 425.0,
+   "window": [
+    "2026-05-10",
+    "2026-11-30"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 57
+    }
+   ]
+  },
+  {
+   "publication": "Civil War Memory",
+   "id": 754396,
+   "posts": 86,
+   "median_engagement": 58.0,
+   "window": [
+    "2026-09-11",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 58
+    }
+   ]
+  },
+  {
+   "publication": "Perspectives: Past, Present, and Future, by Patrick Wyman",
+   "id": 9314,
+   "posts": 76,
+   "median_engagement": 35.0,
+   "window": [
+    "2021-03-18",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 59
+    }
+   ]
+  },
+  {
+   "publication": "Тамара Эйдельман",
+   "id": 2823824,
+   "posts": 100,
+   "median_engagement": 17.5,
+   "window": [
+    "2026-07-20",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 60
+    }
+   ]
+  },
+  {
+   "publication": "ZEITGEIST",
+   "id": 1675190,
+   "posts": 8,
+   "median_engagement": 160.0,
+   "window": [
+    "2026-12-03",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 61
+    }
+   ]
+  },
+  {
+   "publication": "Cliodynamica by Peter Turchin",
+   "id": 4230478,
+   "posts": 58,
+   "median_engagement": 115.0,
+   "window": [
+    "2026-03-15",
+    "2026-12-05"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 64
+    }
+   ]
+  },
+  {
+   "publication": "African History Extra",
+   "id": 448231,
+   "posts": 100,
+   "median_engagement": 66.0,
+   "window": [
+    "2025-12-28",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 65
+    }
+   ]
+  },
+  {
+   "publication": "ALTFEL by Madalin Ionescu",
+   "id": 6826315,
+   "posts": 52,
+   "median_engagement": 38.0,
+   "window": [
+    "2026-10-09",
+    "2026-12-07"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 67
+    }
+   ]
+  },
+  {
+   "publication": "Gray Mirror",
+   "id": 49766,
+   "posts": 66,
+   "median_engagement": 326.0,
+   "window": [
+    "2024-07-24",
+    "2026-11-19"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 68
+    }
+   ]
+  },
+  {
+   "publication": "The Blueprint",
+   "id": 3542087,
+   "posts": 19,
+   "median_engagement": 106,
+   "window": [
+    "2025-12-21",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 70
+    }
+   ]
+  },
+  {
+   "publication": "World War II Today",
+   "id": 363095,
+   "posts": 18,
+   "median_engagement": 16.0,
+   "window": [
+    "2026-11-01",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 71
+    }
+   ]
+  },
+  {
+   "publication": "Queer Archive Fever",
+   "id": 2655733,
+   "posts": 96,
+   "median_engagement": 29.0,
+   "window": [
+    "2025-02-15",
+    "2026-12-04"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 72
+    }
+   ]
+  },
+  {
+   "publication": "Medieval Musings",
+   "id": 2051940,
+   "posts": 44,
+   "median_engagement": 56.5,
+   "window": [
+    "2026-05-23",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 73
+    }
+   ]
+  },
+  {
+   "publication": "History Never Ended",
+   "id": 5102155,
+   "posts": 86,
+   "median_engagement": 73.0,
+   "window": [
+    "2026-05-06",
+    "2026-12-07"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 74
+    }
+   ]
+  },
+  {
+   "publication": "Artlust",
+   "id": 1847458,
+   "posts": 80,
+   "median_engagement": 31.5,
+   "window": [
+    "2026-10-21",
+    "2026-12-01"
+   ],
+   "categories": [
+    {
+     "category": 18,
+     "rank": 75
+    }
+   ]
+  },
+  {
+   "publication": "Entre Nous with Esther Perel",
+   "id": 6642981,
+   "posts": 28,
+   "median_engagement": 8.5,
+   "window": [
+    "2026-10-05",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 1
+    }
+   ]
+  },
+  {
+   "publication": "The Urban Monk",
+   "id": 9473462,
+   "posts": 94,
+   "median_engagement": 1.0,
+   "window": [
+    "2026-06-24",
+    "2026-12-07"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "publication": "Elevate with Yung Pueblo ",
+   "id": 237123,
+   "posts": 68,
+   "median_engagement": 153.0,
+   "window": [
+    "2026-05-09",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "publication": "The Psychology of Your 20s’ Substack",
+   "id": 6384939,
+   "posts": 26,
+   "median_engagement": 616.0,
+   "window": [
+    "2026-07-06",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 4
+    }
+   ]
+  },
+  {
+   "publication": "The Good Trade",
+   "id": 4533619,
+   "posts": 24,
+   "median_engagement": 1.5,
+   "window": [
+    "2026-08-11",
+    "2026-08-26"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 5
+    }
+   ]
+  },
+  {
+   "publication": "The Quiet Life with Susan Cain",
+   "id": 2050901,
+   "posts": 44,
+   "median_engagement": 250.5,
+   "window": [
+    "2026-06-07",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 6
+    }
+   ]
+  },
+  {
+   "publication": "XO, MU by Melissa Urban",
+   "id": 1190296,
+   "posts": 68,
+   "median_engagement": 103.5,
+   "window": [
+    "2026-04-13",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 7
+    }
+   ]
+  },
+  {
+   "publication": "Between a Shot and Hard Place",
+   "id": 531463,
+   "posts": 66,
+   "median_engagement": 15.0,
+   "window": [
+    "2026-10-24",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 8
+    }
+   ]
+  },
+  {
+   "publication": "The Vajenda",
+   "id": 269202,
+   "posts": 68,
+   "median_engagement": 184.0,
+   "window": [
+    "2026-05-10",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 9
+    }
+   ]
+  },
+  {
+   "publication": "Better Brain by Dr. Julie",
+   "id": 2220170,
+   "posts": 16,
+   "median_engagement": 236.5,
+   "window": [
+    "2026-03-11",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "publication": "Nedra Nuggets",
+   "id": 1168892,
+   "posts": 18,
+   "median_engagement": 190.0,
+   "window": [
+    "2026-07-07",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 11
+    }
+   ]
+  },
+  {
+   "publication": "The Habit Healers",
+   "id": 3414417,
+   "posts": 26,
+   "median_engagement": 5.0,
+   "window": [
+    "2026-12-02",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 12
+    }
+   ]
+  },
+  {
+   "publication": "diaries of a thought daughter",
+   "id": 4221134,
+   "posts": 17,
+   "median_engagement": 724,
+   "window": [
+    "2025-03-08",
+    "2026-12-02"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 13
+    }
+   ]
+  },
+  {
+   "publication": "Primal Question with Mike Foster",
+   "id": 4079958,
+   "posts": 100,
+   "median_engagement": 52.5,
+   "window": [
+    "2025-12-26",
+    "2026-12-03"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "publication": "Sarah Intelligator, Esq",
+   "id": 8844408,
+   "posts": 31,
+   "median_engagement": 16,
+   "window": [
+    "2026-05-16",
+    "2026-12-04"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 16
+    }
+   ]
+  },
+  {
+   "publication": "Two Percent with Michael Easter",
+   "id": 1475459,
+   "posts": 52,
+   "median_engagement": 15.0,
+   "window": [
+    "2026-10-06",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 18
+    }
+   ]
+  },
+  {
+   "publication": "healthful radiance",
+   "id": 3767576,
+   "posts": 62,
+   "median_engagement": 31.0,
+   "window": [
+    "2026-07-21",
+    "2026-12-07"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 19
+    }
+   ]
+  },
+  {
+   "publication": "Epic Retirement Australia & New Zealand",
+   "id": 1311856,
+   "posts": 48,
+   "median_engagement": 15.0,
+   "window": [
+    "2026-07-11",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 20
+    }
+   ]
+  },
+  {
+   "publication": "Introvert's Intro",
+   "id": 5960483,
+   "posts": 25,
+   "median_engagement": 544,
+   "window": [
+    "2025-08-23",
+    "2026-10-23"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 21
+    }
+   ]
+  },
+  {
+   "publication": "MarathonGuide",
+   "id": 5525080,
+   "posts": 90,
+   "median_engagement": 37.0,
+   "window": [
+    "2026-03-23",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 22
+    }
+   ]
+  },
+  {
+   "publication": "Neuroscience & Neuroplasticity",
+   "id": 6317843,
+   "posts": 24,
+   "median_engagement": 61.5,
+   "window": [
+    "2026-10-17",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 23
+    }
+   ]
+  },
+  {
+   "publication": "Breathing Space by Camille Styles",
+   "id": 3031175,
+   "posts": 58,
+   "median_engagement": 81.0,
+   "window": [
+    "2026-04-12",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 24
+    }
+   ]
+  },
+  {
+   "publication": "Mayim Bialik's Breakdown",
+   "id": 4612872,
+   "posts": 28,
+   "median_engagement": 62.5,
+   "window": [
+    "2026-09-21",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 25
+    }
+   ]
+  },
+  {
+   "publication": "Healing The Source",
+   "id": 2080885,
+   "posts": 54,
+   "median_engagement": 8.0,
+   "window": [
+    "2026-04-10",
+    "2026-12-02"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 26
+    }
+   ]
+  },
+  {
+   "publication": "Love Weekly with Jillian Turecki",
+   "id": 1913520,
+   "posts": 38,
+   "median_engagement": 138.0,
+   "window": [
+    "2026-01-08",
+    "2026-12-03"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 27
+    }
+   ]
+  },
+  {
+   "publication": "perfume & letters",
+   "id": 3834323,
+   "posts": 100,
+   "median_engagement": 719.5,
+   "window": [
+    "2026-02-28",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 28
+    }
+   ]
+  },
+  {
+   "publication": "The Dopamine Dispatch",
+   "id": 3228320,
+   "posts": 16,
+   "median_engagement": 305.5,
+   "window": [
+    "2026-05-31",
+    "2026-12-06"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 29
+    }
+   ]
+  },
+  {
+   "publication": "Understandably",
+   "id": 9723,
+   "posts": 100,
+   "median_engagement": 48.0,
+   "window": [
+    "2026-10-06",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 30
+    }
+   ]
+  },
+  {
+   "publication": "Holistic Healing",
+   "id": 4617362,
+   "posts": 20,
+   "median_engagement": 141.0,
+   "window": [
+    "2026-08-22",
+    "2026-12-07"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 31
+    }
+   ]
+  },
+  {
+   "publication": "RGNR - Nous c'est la Vie !",
+   "id": 2131421,
+   "posts": 15,
+   "median_engagement": 69,
+   "window": [
+    "2023-11-27",
+    "2026-12-06"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 32
+    }
+   ]
+  },
+  {
+   "publication": "The Female Edge",
+   "id": 5526693,
+   "posts": 12,
+   "median_engagement": 131.0,
+   "window": [
+    "2026-11-17",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 33
+    }
+   ]
+  },
+  {
+   "publication": "Au Microb'scope",
+   "id": 2177703,
+   "posts": 28,
+   "median_engagement": 98.5,
+   "window": [
+    "2025-10-21",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 34
+    }
+   ]
+  },
+  {
+   "publication": "Dr. Rubin's Substack",
+   "id": 1310697,
+   "posts": 100,
+   "median_engagement": 235.5,
+   "window": [
+    "2025-12-05",
+    "2026-11-19"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 36
+    }
+   ]
+  },
+  {
+   "publication": "The Wake Up Label Letter",
+   "id": 2937891,
+   "posts": 74,
+   "median_engagement": 7.0,
+   "window": [
+    "2026-10-14",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 37
+    }
+   ]
+  },
+  {
+   "publication": "the wellness rains edit",
+   "id": 10338382,
+   "posts": 54,
+   "median_engagement": 3.0,
+   "window": [
+    "2026-09-12",
+    "2026-12-02"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 40
+    }
+   ]
+  },
+  {
+   "publication": "Hot Girl Walk®",
+   "id": 7367298,
+   "posts": 54,
+   "median_engagement": 16.0,
+   "window": [
+    "2026-07-08",
+    "2026-12-07"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 41
+    }
+   ]
+  },
+  {
+   "publication": "Yoga For Tired People",
+   "id": 2697818,
+   "posts": 42,
+   "median_engagement": 73.0,
+   "window": [
+    "2026-08-27",
+    "2026-11-26"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 44
+    }
+   ]
+  },
+  {
+   "publication": "Strong After 50",
+   "id": 5708809,
+   "posts": 58,
+   "median_engagement": 54.0,
+   "window": [
+    "2026-04-21",
+    "2026-12-02"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 45
+    }
+   ]
+  },
+  {
+   "publication": "The Next Big Idea Club Book of the Day Newsletter",
+   "id": 2530642,
+   "posts": 100,
+   "median_engagement": 15.0,
+   "window": [
+    "2026-10-12",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 46
+    }
+   ]
+  },
+  {
+   "publication": "Boy Problems with Liz Plank",
+   "id": 539644,
+   "posts": 58,
+   "median_engagement": 410.0,
+   "window": [
+    "2026-07-23",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 47
+    }
+   ]
+  },
+  {
+   "publication": "Nutrivore Newsletter",
+   "id": 7155814,
+   "posts": 8,
+   "median_engagement": 7.0,
+   "window": [
+    "2026-10-22",
+    "2026-12-03"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 48
+    }
+   ]
+  },
+  {
+   "publication": "The MCAS Community by Mast Cell 360",
+   "id": 6507100,
+   "posts": 80,
+   "median_engagement": 2.0,
+   "window": [
+    "2026-10-30",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 49
+    }
+   ]
+  },
+  {
+   "publication": "Off-grid with Marjory Wildcraft",
+   "id": 2639302,
+   "posts": 26,
+   "median_engagement": 29.0,
+   "window": [
+    "2026-09-02",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 51
+    }
+   ]
+  },
+  {
+   "publication": "מהתיאוריה לצלחת",
+   "id": 3746638,
+   "posts": 100,
+   "median_engagement": 60.5,
+   "window": [
+    "2026-07-04",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 52
+    }
+   ]
+  },
+  {
+   "publication": "Lies are Unbekoming",
+   "id": 355417,
+   "posts": 66,
+   "median_engagement": 159.0,
+   "window": [
+    "2026-11-25",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 53
+    }
+   ]
+  },
+  {
+   "publication": "Dr.Sircus",
+   "id": 2055741,
+   "posts": 64,
+   "median_engagement": 48.5,
+   "window": [
+    "2026-09-15",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 54
+    }
+   ]
+  },
+  {
+   "publication": "Heather's IBS Newsletter - Help for Irritable Bowel Syndrome",
+   "id": 3229797,
+   "posts": 100,
+   "median_engagement": 4.0,
+   "window": [
+    "2026-10-08",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 56
+    }
+   ]
+  },
+  {
+   "publication": "Are You Okay?",
+   "id": 1198404,
+   "posts": 72,
+   "median_engagement": 74.0,
+   "window": [
+    "2026-08-07",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 57
+    }
+   ]
+  },
+  {
+   "publication": "What the Body Knows",
+   "id": 2963466,
+   "posts": 64,
+   "median_engagement": 38.5,
+   "window": [
+    "2026-01-27",
+    "2026-12-02"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 58
+    }
+   ]
+  },
+  {
+   "publication": "Ebby’s Substack",
+   "id": 2335419,
+   "posts": 26,
+   "median_engagement": 125.0,
+   "window": [
+    "2025-04-05",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 59
+    }
+   ]
+  },
+  {
+   "publication": "The Science of Being ",
+   "id": 4428274,
+   "posts": 14,
+   "median_engagement": 1831.0,
+   "window": [
+    "2025-05-08",
+    "2026-11-20"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 60
+    }
+   ]
+  },
+  {
+   "publication": "The Happiness Planner",
+   "id": 2941058,
+   "posts": 100,
+   "median_engagement": 18.0,
+   "window": [
+    "2026-03-08",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 62
+    }
+   ]
+  },
+  {
+   "publication": "Menopause: The Inside Info",
+   "id": 3316860,
+   "posts": 24,
+   "median_engagement": 29.5,
+   "window": [
+    "2026-06-22",
+    "2026-12-04"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 63
+    }
+   ]
+  },
+  {
+   "publication": "mixtapes by gor",
+   "id": 3325367,
+   "posts": 100,
+   "median_engagement": 1671.0,
+   "window": [
+    "2026-01-29",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 64
+    }
+   ]
+  },
+  {
+   "publication": "Horton Barbell Daily Workouts",
+   "id": 2110361,
+   "posts": 12,
+   "median_engagement": 3.0,
+   "window": [
+    "2026-11-14",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 65
+    }
+   ]
+  },
+  {
+   "publication": "Liberating Motherhood",
+   "id": 666106,
+   "posts": 34,
+   "median_engagement": 135.0,
+   "window": [
+    "2026-11-09",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 66
+    }
+   ]
+  },
+  {
+   "publication": "Humaning with Mark Groves",
+   "id": 1149980,
+   "posts": 66,
+   "median_engagement": 79.0,
+   "window": [
+    "2026-02-04",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 67
+    }
+   ]
+  },
+  {
+   "publication": "Victor",
+   "id": 7599935,
+   "posts": 100,
+   "median_engagement": 126.5,
+   "window": [
+    "2026-11-01",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 68
+    }
+   ]
+  },
+  {
+   "publication": "Actually Honest with Libby Ward",
+   "id": 3521473,
+   "posts": 20,
+   "median_engagement": 22.0,
+   "window": [
+    "2026-01-27",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 69
+    }
+   ]
+  },
+  {
+   "publication": "Ask E. Jean",
+   "id": 324097,
+   "posts": 10,
+   "median_engagement": 594.0,
+   "window": [
+    "2026-11-17",
+    "2026-12-05"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 70
+    }
+   ]
+  },
+  {
+   "publication": "EGK's thoughts on Biomechanics",
+   "id": 2729527,
+   "posts": 68,
+   "median_engagement": 35.5,
+   "window": [
+    "2026-04-18",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 71
+    }
+   ]
+  },
+  {
+   "publication": "Plateful Health",
+   "id": 2470203,
+   "posts": 62,
+   "median_engagement": 18.0,
+   "window": [
+    "2025-09-02",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 72
+    }
+   ]
+  },
+  {
+   "publication": "Tell Me 3 Good Things",
+   "id": 2110411,
+   "posts": 98,
+   "median_engagement": 191.0,
+   "window": [
+    "2026-10-07",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 73
+    }
+   ]
+  },
+  {
+   "publication": "Dr Paddy Barrett",
+   "id": 328885,
+   "posts": 76,
+   "median_engagement": 40.0,
+   "window": [
+    "2026-02-07",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 74
+    }
+   ]
+  },
+  {
+   "publication": "Brain Health Kitchen",
+   "id": 619720,
+   "posts": 24,
+   "median_engagement": 27.0,
+   "window": [
+    "2026-08-08",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 355,
+     "rank": 75
+    }
+   ]
+  },
+  {
+   "publication": "✿ shit you should care about ✿",
+   "id": 1185682,
+   "posts": 10,
+   "median_engagement": 205.0,
+   "window": [
+    "2026-09-15",
+    "2026-12-04"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 2
+    }
+   ]
+  },
+  {
+   "publication": "The New Yorker",
+   "id": 6420945,
+   "posts": 80,
+   "median_engagement": 247.5,
+   "window": [
+    "2026-03-11",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 3
+    }
+   ]
+  },
+  {
+   "publication": "The Art of Noticing",
+   "id": 14431,
+   "posts": 22,
+   "median_engagement": 144.0,
+   "window": [
+    "2026-08-07",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 4
+    }
+   ]
+  },
+  {
+   "publication": "Everything Happens with Kate Bowler",
+   "id": 5305716,
+   "posts": 92,
+   "median_engagement": 306.0,
+   "window": [
+    "2026-08-30",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 6
+    }
+   ]
+  },
+  {
+   "publication": "Vale Tutto - di Selvaggia Lucarelli",
+   "id": 2659632,
+   "posts": 10,
+   "median_engagement": 370.0,
+   "window": [
+    "2026-09-06",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 7
+    }
+   ]
+  },
+  {
+   "publication": "Sam Harris",
+   "id": 471923,
+   "posts": 10,
+   "median_engagement": 396.0,
+   "window": [
+    "2026-04-03",
+    "2026-11-23"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 9
+    }
+   ]
+  },
+  {
+   "publication": "House Inhabit",
+   "id": 556800,
+   "posts": 62,
+   "median_engagement": 142.0,
+   "window": [
+    "2026-05-06",
+    "2026-12-05"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 10
+    }
+   ]
+  },
+  {
+   "publication": "milk and cookies",
+   "id": 2080220,
+   "posts": 34,
+   "median_engagement": 328.0,
+   "window": [
+    "2026-10-12",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 12
+    }
+   ]
+  },
+  {
+   "publication": "Jas Singh",
+   "id": 4194785,
+   "posts": 11,
+   "median_engagement": 19,
+   "window": [
+    "2025-05-14",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 13
+    }
+   ]
+  },
+  {
+   "publication": "Cool Stories About Art ",
+   "id": 5916870,
+   "posts": 8,
+   "median_engagement": 54.0,
+   "window": [
+    "2026-08-23",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 14
+    }
+   ]
+  },
+  {
+   "publication": "Abortion, Every Day",
+   "id": 11153,
+   "posts": 76,
+   "median_engagement": 284.5,
+   "window": [
+    "2026-10-19",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 15
+    }
+   ]
+  },
+  {
+   "publication": "Dean Blundell",
+   "id": 4163578,
+   "posts": 72,
+   "median_engagement": 1772.5,
+   "window": [
+    "2026-12-06",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 16
+    }
+   ]
+  },
+  {
+   "publication": "FRESH HELL Tina Brown's Diary",
+   "id": 3009844,
+   "posts": 94,
+   "median_engagement": 797.0,
+   "window": [
+    "2026-03-17",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 17
+    }
+   ]
+  },
+  {
+   "publication": "Happy Doggo",
+   "id": 692273,
+   "posts": 100,
+   "median_engagement": 1463.5,
+   "window": [
+    "2025-02-25",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 18
+    }
+   ]
+  },
+  {
+   "publication": "The AnteSocial by eM&M",
+   "id": 2094320,
+   "posts": 10,
+   "median_engagement": 182.0,
+   "window": [
+    "2026-12-01",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 19
+    }
+   ]
+  },
+  {
+   "publication": "The Creative Pragmatist",
+   "id": 1224534,
+   "posts": 56,
+   "median_engagement": 93.0,
+   "window": [
+    "2026-09-03",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 21
+    }
+   ]
+  },
+  {
+   "publication": "Hallelujah Anyway",
+   "id": 6250259,
+   "posts": 96,
+   "median_engagement": 1120.5,
+   "window": [
+    "2026-03-09",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 23
+    }
+   ]
+  },
+  {
+   "publication": "Shoddy Goods, from meh.com, by Jason Toon",
+   "id": 2972030,
+   "posts": 100,
+   "median_engagement": 49.0,
+   "window": [
+    "2025-12-30",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 24
+    }
+   ]
+  },
+  {
+   "publication": "The Scene",
+   "id": 804916,
+   "posts": 100,
+   "median_engagement": 20.5,
+   "window": [
+    "2025-09-27",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 25
+    }
+   ]
+  },
+  {
+   "publication": "Always On with Marina Hyde",
+   "id": 8383871,
+   "posts": 11,
+   "median_engagement": 164,
+   "window": [
+    "2026-10-12",
+    "2026-12-02"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 26
+    }
+   ]
+  },
+  {
+   "publication": "Raj Shamani",
+   "id": 7623236,
+   "posts": 43,
+   "median_engagement": 786,
+   "window": [
+    "2026-01-27",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 27
+    }
+   ]
+  },
+  {
+   "publication": "Recomendo",
+   "id": 1243269,
+   "posts": 96,
+   "median_engagement": 55.0,
+   "window": [
+    "2026-01-18",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 28
+    }
+   ]
+  },
+  {
+   "publication": "Londonist: Things To Do ",
+   "id": 2665400,
+   "posts": 100,
+   "median_engagement": 7.0,
+   "window": [
+    "2026-10-11",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 29
+    }
+   ]
+  },
+  {
+   "publication": "Granted",
+   "id": 1285137,
+   "posts": 100,
+   "median_engagement": 918.5,
+   "window": [
+    "2023-09-01",
+    "2026-11-19"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 30
+    }
+   ]
+  },
+  {
+   "publication": "After School by Casey Lewis",
+   "id": 35408,
+   "posts": 8,
+   "median_engagement": 61.5,
+   "window": [
+    "2026-12-08",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 31
+    }
+   ]
+  },
+  {
+   "publication": "Maybe Baby",
+   "id": 33628,
+   "posts": 40,
+   "median_engagement": 386.5,
+   "window": [
+    "2026-07-19",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 32
+    }
+   ]
+  },
+  {
+   "publication": "postcards by hasif",
+   "id": 4236573,
+   "posts": 94,
+   "median_engagement": 433.0,
+   "window": [
+    "2026-07-26",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 33
+    }
+   ]
+  },
+  {
+   "publication": "Evie Magazine",
+   "id": 5157151,
+   "posts": 34,
+   "median_engagement": 5.0,
+   "window": [
+    "2026-11-16",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 34
+    }
+   ]
+  },
+  {
+   "publication": "Oldster Magazine",
+   "id": 469928,
+   "posts": 62,
+   "median_engagement": 156.0,
+   "window": [
+    "2026-11-02",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 35
+    }
+   ]
+  },
+  {
+   "publication": "Group Life by Priya Parker",
+   "id": 2891371,
+   "posts": 38,
+   "median_engagement": 62.0,
+   "window": [
+    "2026-07-05",
+    "2026-12-04"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 37
+    }
+   ]
+  },
+  {
+   "publication": "Good Thing Going",
+   "id": 3777538,
+   "posts": 98,
+   "median_engagement": 426.0,
+   "window": [
+    "2025-09-08",
+    "2026-12-01"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 38
+    }
+   ]
+  },
+  {
+   "publication": "FIERCE by mitú",
+   "id": 8140964,
+   "posts": 100,
+   "median_engagement": 15.0,
+   "window": [
+    "2026-09-29",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 39
+    }
+   ]
+  },
+  {
+   "publication": "Emily in Your Phone with Emily Amick",
+   "id": 673282,
+   "posts": 56,
+   "median_engagement": 109.5,
+   "window": [
+    "2026-09-17",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 41
+    }
+   ]
+  },
+  {
+   "publication": "Lora",
+   "id": 7787706,
+   "posts": 43,
+   "median_engagement": 28,
+   "window": [
+    "2026-02-04",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 42
+    }
+   ]
+  },
+  {
+   "publication": "Philippa Perry",
+   "id": 4202295,
+   "posts": 32,
+   "median_engagement": 187.0,
+   "window": [
+    "2026-10-16",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 43
+    }
+   ]
+  },
+  {
+   "publication": "TRIGGERnometry",
+   "id": 2773202,
+   "posts": 40,
+   "median_engagement": 36.0,
+   "window": [
+    "2026-10-25",
+    "2026-11-12"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 44
+    }
+   ]
+  },
+  {
+   "publication": "Goods Unite Us",
+   "id": 6613666,
+   "posts": 96,
+   "median_engagement": 15.5,
+   "window": [
+    "2025-12-29",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 45
+    }
+   ]
+  },
+  {
+   "publication": "The Present Age",
+   "id": 2282,
+   "posts": 20,
+   "median_engagement": 170.0,
+   "window": [
+    "2026-09-14",
+    "2026-11-20"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 46
+    }
+   ]
+  },
+  {
+   "publication": "Burned Haystack ",
+   "id": 2673531,
+   "posts": 90,
+   "median_engagement": 586.0,
+   "window": [
+    "2026-04-07",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 47
+    }
+   ]
+  },
+  {
+   "publication": "Freddie deBoer",
+   "id": 295937,
+   "posts": 38,
+   "median_engagement": 334.0,
+   "window": [
+    "2026-08-25",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 48
+    }
+   ]
+  },
+  {
+   "publication": "Fisher’s Island ",
+   "id": 33317,
+   "posts": 22,
+   "median_engagement": 37.0,
+   "window": [
+    "2025-10-26",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 49
+    }
+   ]
+  },
+  {
+   "publication": "The Balanced Blonde",
+   "id": 1628357,
+   "posts": 8,
+   "median_engagement": 90.0,
+   "window": [
+    "2026-06-16",
+    "2026-07-31"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 51
+    }
+   ]
+  },
+  {
+   "publication": "Londonist: Keys to the City",
+   "id": 4824283,
+   "posts": 10,
+   "median_engagement": 12.0,
+   "window": [
+    "2026-11-16",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 52
+    }
+   ]
+  },
+  {
+   "publication": "The Coffman Chronicle",
+   "id": 3358962,
+   "posts": 46,
+   "median_engagement": 26.0,
+   "window": [
+    "2026-11-11",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 53
+    }
+   ]
+  },
+  {
+   "publication": "Outspoken with Dr Naomi Wolf",
+   "id": 676930,
+   "posts": 22,
+   "median_engagement": 173.0,
+   "window": [
+    "2026-09-02",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 54
+    }
+   ]
+  },
+  {
+   "publication": "Numb at the Lodge",
+   "id": 1071360,
+   "posts": 48,
+   "median_engagement": 137.5,
+   "window": [
+    "2025-01-18",
+    "2026-11-21"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 56
+    }
+   ]
+  },
+  {
+   "publication": "The Fifth Column (A Podcast)",
+   "id": 815642,
+   "posts": 36,
+   "median_engagement": 67.0,
+   "window": [
+    "2026-09-20",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 58
+    }
+   ]
+  },
+  {
+   "publication": "Sean of the South",
+   "id": 1453078,
+   "posts": 98,
+   "median_engagement": 412.0,
+   "window": [
+    "2026-06-29",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 59
+    }
+   ]
+  },
+  {
+   "publication": "Campaign Zero with DeRay",
+   "id": 7625220,
+   "posts": 11,
+   "median_engagement": 38,
+   "window": [
+    "2026-01-30",
+    "2026-12-01"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 60
+    }
+   ]
+  },
+  {
+   "publication": "The Joanna Nicola Edit",
+   "id": 7461867,
+   "posts": 26,
+   "median_engagement": 5.5,
+   "window": [
+    "2026-01-15",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 61
+    }
+   ]
+  },
+  {
+   "publication": "Night Club 101",
+   "id": 3642491,
+   "posts": 100,
+   "median_engagement": 8.5,
+   "window": [
+    "2025-12-11",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 62
+    }
+   ]
+  },
+  {
+   "publication": "The Coastal Insider",
+   "id": 3705341,
+   "posts": 100,
+   "median_engagement": 0.0,
+   "window": [
+    "2025-12-19",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 64
+    }
+   ]
+  },
+  {
+   "publication": "Lapham's Quarterly",
+   "id": 5197810,
+   "posts": 12,
+   "median_engagement": 15.5,
+   "window": [
+    "2026-11-22",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 65
+    }
+   ]
+  },
+  {
+   "publication": "Five Things I've Learned",
+   "id": 1226301,
+   "posts": 66,
+   "median_engagement": 3.0,
+   "window": [
+    "2026-07-12",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 67
+    }
+   ]
+  },
+  {
+   "publication": "Mia Freedman’s Babble",
+   "id": 888343,
+   "posts": 100,
+   "median_engagement": 77.5,
+   "window": [
+    "2024-06-01",
+    "2026-11-30"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 68
+    }
+   ]
+  },
+  {
+   "publication": "Atticus ",
+   "id": 3015606,
+   "posts": 80,
+   "median_engagement": 46.5,
+   "window": [
+    "2026-02-20",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 69
+    }
+   ]
+  },
+  {
+   "publication": "MONOGATARI",
+   "id": 8589207,
+   "posts": 30,
+   "median_engagement": 10.0,
+   "window": [
+    "2026-05-22",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 70
+    }
+   ]
+  },
+  {
+   "publication": "The Mothership",
+   "id": 11240273,
+   "posts": 12,
+   "median_engagement": 10.5,
+   "window": [
+    "2026-10-07",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 72
+    }
+   ]
+  },
+  {
+   "publication": "nss magazine",
+   "id": 6862108,
+   "posts": 100,
+   "median_engagement": 3.0,
+   "window": [
+    "2026-09-19",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 73
+    }
+   ]
+  },
+  {
+   "publication": "Simon Sinek",
+   "id": 9131183,
+   "posts": 16,
+   "median_engagement": 392.5,
+   "window": [
+    "2026-07-27",
+    "2026-11-11"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 74
+    }
+   ]
+  },
+  {
+   "publication": "1-800-BRIDESMAID ",
+   "id": 1895148,
+   "posts": 100,
+   "median_engagement": 6.0,
+   "window": [
+    "2025-07-09",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": 96,
+     "rank": 75
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,693 @@
+{
+ "meta": {
+  "collected_at": "2026-12-14T18:55:00+00:00",
+  "source": "substack.com public JSON (category leaderboards, profile posts)",
+  "engagement": "reactions (likes) + comments + restacks, as shown publicly on each post",
+  "lift": "post engagement / median engagement of the same publication's recent free posts",
+  "categories": [
+   134,
+   114,
+   18,
+   355
+  ],
+  "handles": [
+   "erikhoel",
+   "experimentalhistory",
+   "robkhenderson",
+   "tedgioia",
+   "jonathanhaidt",
+   "freyaindia",
+   "gurwinder",
+   "sashagusev",
+   "tomaspueyo",
+   "antonhowes",
+   "henryoliver",
+   "asimovpress",
+   "worksinprogress",
+   "kevinmitchell",
+   "lettersofnote",
+   "laphamsquarterly",
+   "cremieux",
+   "colingorrie",
+   "weirdmedievalguys",
+   "davidrobson",
+   "adamkucharski",
+   "scottalexander",
+   "henrikkarlsson",
+   "massimopigliucci",
+   "agnescallard",
+   "jehsmith",
+   "michaelshermer",
+   "ericturkheimer",
+   "stuartritchie",
+   "peterturchin",
+   "ethansiegel",
+   "johnhorgan",
+   "derekthompson",
+   "carlzimmer",
+   "hiddenbrain",
+   "stevemagness",
+   "bradstulberg",
+   "samkriss",
+   "lukeburgis",
+   "thepsmiths",
+   "noahsmith",
+   "jamesclear",
+   "marksonmanson",
+   "psychologytoday",
+   "edwardslingerland",
+   "robertwright",
+   "nonzero",
+   "alexkantrowitz",
+   "danwilliams",
+   "dwilliams",
+   "conspicuouscognition",
+   "paulbloom",
+   "smallpotatoes",
+   "richardhanania",
+   "steveStewartWilliams",
+   "stevestewartwilliams",
+   "jesse",
+   "benjaminbratton",
+   "josephheath",
+   "davidepstein",
+   "theglp",
+   "lisafeldmanbarrett",
+   "anilseth",
+   "christofkoch",
+   "sapolsky",
+   "bigthink",
+   "ianleslie"
+  ]
+ },
+ "publications": [
+  {
+   "publication": "The Intrinsic Perspective",
+   "id": 332996,
+   "posts": 84,
+   "median_engagement": 356.0,
+   "window": [
+    "2025-04-18",
+    "2026-12-02"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Experimental History",
+   "id": 656797,
+   "posts": 114,
+   "median_engagement": 909.5,
+   "window": [
+    "2025-03-18",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Rob Henderson's Newsletter",
+   "id": 800237,
+   "posts": 18,
+   "median_engagement": 388.5,
+   "window": [
+    "2026-08-30",
+    "2026-10-25"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "The Honest Broker",
+   "id": 296132,
+   "posts": 87,
+   "median_engagement": 662,
+   "window": [
+    "2026-07-24",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "After Babel",
+   "id": 1221094,
+   "posts": 144,
+   "median_engagement": 375.0,
+   "window": [
+    "2025-11-10",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "GIRLS",
+   "id": 192043,
+   "posts": 72,
+   "median_engagement": 322.0,
+   "window": [
+    "2024-06-04",
+    "2026-11-25"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "The Prism",
+   "id": 589242,
+   "posts": 39,
+   "median_engagement": 1097,
+   "window": [
+    "2022-04-25",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "The Infinitesimal",
+   "id": 2719736,
+   "posts": 31,
+   "median_engagement": 87,
+   "window": [
+    "2024-07-05",
+    "2026-11-30"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Uncharted Territories",
+   "id": 347533,
+   "posts": 69,
+   "median_engagement": 237,
+   "window": [
+    "2026-05-31",
+    "2026-12-04"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Age of Invention, by Anton Howes",
+   "id": 18480,
+   "posts": 135,
+   "median_engagement": 75,
+   "window": [
+    "2022-07-15",
+    "2026-09-28"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "The Common Reader",
+   "id": 120973,
+   "posts": 120,
+   "median_engagement": 108.5,
+   "window": [
+    "2026-09-03",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Asimov Press",
+   "id": 76313,
+   "posts": 138,
+   "median_engagement": 99.5,
+   "window": [
+    "2025-11-10",
+    "2026-12-07"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "The Works in Progress Newsletter",
+   "id": 90387,
+   "posts": 138,
+   "median_engagement": 166.5,
+   "window": [
+    "2026-07-09",
+    "2026-12-12"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Letters of Note",
+   "id": 57577,
+   "posts": 144,
+   "median_engagement": 137.5,
+   "window": [
+    "2025-08-17",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Lapham's Quarterly",
+   "id": 5197810,
+   "posts": 18,
+   "median_engagement": 15.5,
+   "window": [
+    "2026-11-22",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Cremieux Recueil",
+   "id": 1163860,
+   "posts": 117,
+   "median_engagement": 141,
+   "window": [
+    "2026-06-09",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Dead Language Society",
+   "id": 1225872,
+   "posts": 66,
+   "median_engagement": 284.5,
+   "window": [
+    "2026-01-21",
+    "2026-12-09"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "weird medieval guys ",
+   "id": 1533137,
+   "posts": 25,
+   "median_engagement": 820,
+   "window": [
+    "2023-03-30",
+    "2026-11-18"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Understanding the unseen",
+   "id": 1496088,
+   "posts": 150,
+   "median_engagement": 39.5,
+   "window": [
+    "2026-01-22",
+    "2026-11-25"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Escaping Flatland",
+   "id": 313411,
+   "posts": 78,
+   "median_engagement": 691.0,
+   "window": [
+    "2025-04-08",
+    "2026-12-06"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Skeptic",
+   "id": 526352,
+   "posts": 147,
+   "median_engagement": 74,
+   "window": [
+    "2024-01-26",
+    "2025-04-02"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Cliodynamica by Peter Turchin",
+   "id": 4230478,
+   "posts": 87,
+   "median_engagement": 115,
+   "window": [
+    "2026-03-15",
+    "2026-12-05"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Derek Thompson",
+   "id": 2880588,
+   "posts": 63,
+   "median_engagement": 738,
+   "window": [
+    "2026-05-05",
+    "2026-12-11"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Hidden Brain",
+   "id": 17816,
+   "posts": 150,
+   "median_engagement": 1.0,
+   "window": [
+    "2025-12-12",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Steve Magness",
+   "id": 3879730,
+   "posts": 132,
+   "median_engagement": 91.0,
+   "window": [
+    "2026-05-31",
+    "2026-12-14"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Brad Stulberg",
+   "id": 2899840,
+   "posts": 138,
+   "median_engagement": 106.0,
+   "window": [
+    "2026-04-30",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Numb at the Lodge",
+   "id": 1071360,
+   "posts": 72,
+   "median_engagement": 137.5,
+   "window": [
+    "2025-01-18",
+    "2026-11-21"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Luke Burgis Newsletter ",
+   "id": 44153,
+   "posts": 12,
+   "median_engagement": 28.0,
+   "window": [
+    "2026-05-07",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Mr. and Mrs. Psmith’s Bookshelf",
+   "id": 1271258,
+   "posts": 150,
+   "median_engagement": 234.0,
+   "window": [
+    "2024-05-13",
+    "2026-12-07"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Perspectives on Contemporary American Politics",
+   "id": 664216,
+   "posts": 13,
+   "median_engagement": 0,
+   "window": [
+    "2022-09-01",
+    "2023-10-14"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "NonZero Newsletter",
+   "id": 17302,
+   "posts": 18,
+   "median_engagement": 52.5,
+   "window": [
+    "2026-09-22",
+    "2026-11-20"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Conspicuous Cognition",
+   "id": 2203516,
+   "posts": 60,
+   "median_engagement": 239.5,
+   "window": [
+    "2025-12-14",
+    "2026-12-13"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Small Potatoes",
+   "id": 1900014,
+   "posts": 90,
+   "median_engagement": 140.5,
+   "window": [
+    "2025-11-24",
+    "2026-11-16"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Richard Hanania's Newsletter",
+   "id": 98102,
+   "posts": 69,
+   "median_engagement": 171,
+   "window": [
+    "2026-09-28",
+    "2026-11-27"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "The Nature-Nurture-Nietzsche Newsletter",
+   "id": 318964,
+   "posts": 81,
+   "median_engagement": 36,
+   "window": [
+    "2026-07-21",
+    "2026-12-10"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "In Due Course",
+   "id": 1796678,
+   "posts": 132,
+   "median_engagement": 337.0,
+   "window": [
+    "2023-09-29",
+    "2026-10-24"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "Range Widely",
+   "id": 1024339,
+   "posts": 138,
+   "median_engagement": 143.5,
+   "window": [
+    "2025-06-03",
+    "2026-11-24"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  },
+  {
+   "publication": "The Ruffian",
+   "id": 54748,
+   "posts": 24,
+   "median_engagement": 139.0,
+   "window": [
+    "2026-06-01",
+    "2026-12-08"
+   ],
+   "categories": [
+    {
+     "category": "curated",
+     "rank": null
+    }
+   ]
+  }
+ ]
+}
