@@ -39,7 +39,7 @@ class Studio:
     def project_dir(self, pid: str) -> Path:
         return self.root / "projects" / pid
 
-    def make_project(self, pid: str, voice: str = "test") -> Path:
+    def make_project(self, pid: str, voice: str = "test", preview: str = "test") -> Path:
         self.cli("new", pid, "--title", f"Test {pid}", "--series", "tests", check=0)
         d = self.project_dir(pid)
         img = d / "assets" / "visuals" / "pattern.png"
@@ -49,7 +49,7 @@ class Studio:
         script = {
             "id": pid, "title": f"Test {pid}", "kind": "long",
             "format": {"width": 320, "height": 180, "fps": 12},
-            "voice": {"provider": voice, "preview_provider": "test"},
+            "voice": {"provider": voice, "preview_provider": preview},
             "transition": {"type": "fade", "duration": 0.4},
             "subtitles": {"burn": True},
             "scenes": [

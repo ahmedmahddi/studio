@@ -46,8 +46,10 @@ def licensing(project: Project, script: dict, kind: str) -> list[Path]:
                      "license_evidence": a.get("license_evidence"), "author": a.get("author"),
                      "attribution_required": a.get("attribution_required"), "attribution": a.get("attribution"),
                      "retrieved_at": a.get("retrieved_at"), "sha256": a.get("sha256"), "sha256_verified": ok_hash})
+        rows[-1]["derivative"] = (a.get("download") or {}).get("derivative")
         if a.get("attribution"):
-            credits.append(f"- {a.get('title') or Path(path).name}: {a['attribution']}. Source: {a.get('source_url')}")
+            attribution = " ".join(str(a["attribution"]).split())        # call numbers can span lines
+            credits.append(f"- {a.get('title') or Path(path).name}: {attribution}. Source: {a.get('source_url')}")
     voice = script.get("voice") or {}
     generated = [
         {"item": "Charts, text cards, gradients, transitions", "license": "Owned (generated in-house by studio)"},
@@ -63,20 +65,22 @@ def licensing(project: Project, script: dict, kind: str) -> list[Path]:
     lines = [f"# Licensing report: {script['title']}", "", f"Generated {data['generated_at']} for the {kind} render.",
              "", "| File | Scenes | Source | Licence | Attribution | SHA-256 ok |", "|---|---|---|---|---|---|"]
     for r in rows:
-        lines.append(f"| `{Path(r['path']).name}` | {', '.join(r['scenes'])} | [{r['source']}]({r['source_url']}) | "
+        src = f"[{r['source']}]({r['source_url']})" if r.get("source_url") else str(r["source"])
+        lines.append(f"| `{Path(r['path']).name}` | {', '.join(r['scenes'])} | {src} | "
                      f"{r['license']} | {'required' if r['attribution_required'] else 'not required'} | "
                      f"{'yes' if r['sha256_verified'] else '**NO**'} |")
     lines += ["", "## Licence evidence", ""]
     for r in rows:
-        lines.append(f"- `{Path(r['path']).name}`: {r['license_evidence']} (retrieved {r['retrieved_at']}; "
-                     f"author: {r['author']})")
+        extra = [f"retrieved {r['retrieved_at']}"] + [f"author: {r['author']}"] * bool(r.get("author")) + \
+                [f"derivative: {r['derivative']}"] * bool(r.get("derivative"))
+        lines.append(f"- `{Path(r['path']).name}`: {r['license_evidence'] or r['license']} ({'; '.join(extra)})")
     lines += ["", "## Generated and bundled material", ""]
     lines += [f"- {g['item']}: {g['license']}" + (f" ({g['note']})" if g.get("note") else "") for g in generated]
     lines += ["", "## Voice", "",
               f"- Production provider: `{voice.get('provider')}` voice `{voice.get('voice')}`; "
               f"preview provider: `{voice.get('preview_provider', 'flite')}` (CMU Flite, permissive licence, "
               "draft use only).", "", "## Paste into the video description", "", "```",
-              "Narration: AI-generated voice.", "Image credits:"] + \
+              "Narration: AI-generated voice.", "Visual credits:"] + \
              [c[2:] for c in credits] + ["Charts and graphics: original.", "```", ""]
     (out / "licensing_report.md").write_text("\n".join(lines), encoding="utf-8")
     return [out / "licensing_report.md", out / "licensing_report.json"]

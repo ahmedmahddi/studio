@@ -125,6 +125,7 @@ class DeepgramProvider(Provider):
 class CloudflareProvider(Provider):
     name = "cloudflare"
     production = True
+    raw_ext = ".mp3"
     min_interval = 0.5
 
     def synth(self, text, voice, raw: Path, workdir):

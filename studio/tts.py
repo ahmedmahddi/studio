@@ -36,6 +36,7 @@ def split_sentences(text: str) -> list[str]:
 class Provider:
     name = "base"
     production = False
+    raw_ext = ".wav"          # container the provider writes; FFmpeg picks its muxer from this
     min_interval = 0.0          # seconds between API calls (free-tier rate limits)
 
     def synth(self, text: str, voice: dict, raw: Path, workdir: Path) -> list[dict] | None:
@@ -199,7 +200,7 @@ def narrate(project, script: dict, mode: str = "production", force: bool = False
         pcm, sentences, words, t = bytearray(), [], [], 0.0
         any_words = True
         for i, sent in enumerate(split_sentences(text)):
-            raw, norm = work / f"{sc['id']}_{i}_raw.audio", work / f"{sc['id']}_{i}.wav"
+            raw, norm = work / f"{sc['id']}_{i}_raw{provider.raw_ext}", work / f"{sc['id']}_{i}.wav"
             raw.unlink(missing_ok=True)
             w = provider.synth(sent, voice, raw, work)
             w = _normalise(raw, norm, w)

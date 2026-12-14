@@ -55,8 +55,10 @@ TEXT_STYLES = {
 }
 
 
-def text_card(text: str, style: str, frame_w: int, frame_h: int, out: Path) -> tuple[int, int]:
-    size_f, width_f, weight, colour, panel = TEXT_STYLES.get(style, TEXT_STYLES["caption"])
+def text_card(text: str, style: str, frame_w: int, frame_h: int, out: Path,
+              panel: bool | None = None) -> tuple[int, int]:
+    size_f, width_f, weight, colour, style_panel = TEXT_STYLES.get(style, TEXT_STYLES["caption"])
+    panel = style_panel if panel is None else panel     # a layer may force a backing panel on/off
     font = _font(max(12, int(frame_h * size_f)), weight)
     probe = ImageDraw.Draw(Image.new("RGBA", (8, 8)))
     if style == "quote":

@@ -13,6 +13,8 @@ import unittest
 from tests.helpers import Studio
 
 HAVE_FFMPEG = shutil.which("ffmpeg") is not None
+HAVE_FLITE = HAVE_FFMPEG and " flite " in subprocess.run(
+    ["ffmpeg", "-hide_banner", "-filters"], capture_output=True, text=True).stdout
 
 
 @unittest.skipUnless(HAVE_FFMPEG, "FFmpeg not installed")
@@ -80,6 +82,22 @@ class ProductionFlowTest(unittest.TestCase):
         r = s.cli("qc", "draft", "--draft")
         self.assertEqual(r.returncode, 2)
         self.assertIn("[FAIL] production (natural) voice", r.stdout)
+
+    @unittest.skipUnless(HAVE_FLITE, "FFmpeg built without libflite")
+    def test_ungated_preview_with_real_preview_voice(self):
+        """Owner-free technical preview: real Flite voice, watermark, QC fails honestly."""
+        s = self.s
+        d = s.make_project("pv", voice="deepgram", preview="flite")
+        r = s.cli("render", "pv", "--preview")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        meta = json.loads((d / "narration" / "preview" / "a.json").read_text())
+        self.assertEqual(meta["provider"], "flite")
+        self.assertFalse(meta["production"])
+        self.assertTrue((d / "output" / "pv_preview.mp4").exists())
+        r = s.cli("qc", "pv", "--preview")
+        self.assertEqual(r.returncode, 2)
+        self.assertIn("[FAIL] production (natural) voice", r.stdout)
+        self.assertIn("[FAIL] upstream approvals", r.stdout)
 
     def test_qc_fails_closed_when_measurement_unparsable(self):
         s = self.s

@@ -191,7 +191,7 @@ def render_scene(project, sc: dict, motion: str, dur: float, w: int, h: int, fps
         if layer["type"] in ("text", "image"):
             png = work / f"layer{i}.png"
             if layer["type"] == "text":
-                lw, lh = text_card(layer["text"], layer.get("style", "caption"), w, h, png)
+                lw, lh = text_card(layer["text"], layer.get("style", "caption"), w, h, png, panel=layer.get("panel"))
             else:
                 from PIL import Image
                 with Image.open(project.path(layer["src"])) as im:

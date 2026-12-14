@@ -56,14 +56,15 @@
       "layers": [
         {
           "type": "text",
-          "text": "A 60-second documentary",
+          "text": "A short documentary",
           "style": "kicker",
           "position": {
             "x": 0.5,
-            "y": 0.3
+            "y": 0.27
           },
           "start": 0.5,
-          "end": 4.2
+          "end": 4.2,
+          "panel": true
         },
         {
           "type": "text",
@@ -71,7 +72,8 @@
           "style": "title",
           "start": 0.7,
           "end": 4.4,
-          "animate": "slide_up"
+          "animate": "slide_up",
+          "panel": true
         },
         {
           "type": "text",
@@ -332,7 +334,7 @@
           "style": "label",
           "position": {
             "x": 0.72,
-            "y": 0.13
+            "y": 0.74
           },
           "start": 5.0,
           "animate": "fade"
