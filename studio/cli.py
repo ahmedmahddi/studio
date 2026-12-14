@@ -306,6 +306,16 @@ def cmd_sample(a):
     make_sample(a.project)
 
 
+def cmd_audition(a):
+    from .tts import audition
+    from .project import normalise
+    p = Project(a.project)
+    script = normalise(read_json(p.script_path))     # only narration text matters; visuals may be pending
+    scenes = a.scene or [sc["id"] for sc in script["scenes"][:2]]
+    for r in audition(p, script, a.voices.split(","), scenes):
+        print(f"  {r['voice']}: {r['file']} ({r['seconds']}s, {r['characters']} chars)")
+
+
 def cmd_credits(a):
     from . import credits
     if a.clear_halt is not None:
@@ -373,6 +383,10 @@ def main(argv=None):
     s.add_argument("--max-attempts", type=int, default=3)
     s.add_argument("--after", type=int, action="append", help="job id this job depends on (repeatable)")
     s.set_defaults(fn=cmd_enqueue)
+    s = sub.add_parser("audition", help="same passage in several production voices (choose a narrator)")
+    s.add_argument("project"); s.add_argument("--voices", required=True, help="comma-separated Aura-2 voice ids")
+    s.add_argument("--scene", action="append", help="scene id(s) to read (default: first two)")
+    s.set_defaults(fn=cmd_audition)
     s = sub.add_parser("credits", help="free-credit ledger, caps and halts")
     s.add_argument("--json", action="store_true")
     s.add_argument("--clear-halt", nargs="?", const="", metavar="PROVIDER",

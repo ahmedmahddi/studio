@@ -106,32 +106,33 @@
       "provenance_file": "assets/provenance/s6_layer1.json"
     },
     {
-      "path": "assets/visuals/s1_loc-2016851546.jpg",
+      "path": "assets/visuals/s1_loc-2016805490.jpg",
       "type": "image",
       "source": "Library of Congress",
-      "source_id": "loc:2016851546",
-      "title": "Old clock, U.S. Supreme Court, [Washington, D.C.]",
-      "source_url": "https://www.loc.gov/pictures/item/2016851546/",
-      "file_url": "https://cdn.loc.gov/service/pnp/npcc/28700/28720v.jpg",
-      "license": "No known restrictions on publication",
-      "license_evidence": "No known restrictions on publication. For more information, see National Photo Company Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/275_npco.html",
+      "source_id": "loc:2016805490",
+      "title": "Children's bathing beach, Lincoln Park, Chicago, Ill.",
+      "source_url": "https://www.loc.gov/pictures/item/2016805490/",
+      "file_url": "https://cdn.loc.gov/service/pnp/det/4a10000/4a12000/4a12800/4a12887v.jpg",
+      "license": "Public domain",
+      "license_evidence": "LoC: No known restrictions on publication. Date: c1905.",
       "license_url": null,
       "author": "Unknown",
+      "rights_basis": "created 1905: more than 120 years ago",
       "attribution_required": false,
-      "attribution": "Library of Congress, Prints & Photographs Division (LC-DIG-npcc-28720 (digital file from original))",
+      "attribution": "Library of Congress, Prints & Photographs Division (LC-DIG-det-4a12887 (digital file from original))",
       "commercial_use": true,
-      "retrieved_at": "2026-12-14T12:26:10+00:00",
-      "sha256": "1097cd10e0094c1cc2380c7ff1ca94bf947e13cbbf2c36d0cd4a665d21b25269",
+      "retrieved_at": "2026-12-14T13:37:21+00:00",
+      "sha256": "1520fc3507d297d9c6e43c02ec8f63c2e16b599e23cd3cd80da095e2dd4b4495",
       "download": {
-        "downloaded_bytes": 137042,
-        "original_sha256": "e42ab7c2969f82b46aea3345670036579ebd21e0a8574cbcc1d6ae6c3f95e377",
+        "downloaded_bytes": 120869,
+        "original_sha256": "2446d44854f4a2cd73440d7a8eec033a81ae29733b5d193d491b409e2d5d8685",
         "original_size": [
-          795,
-          1024
+          1024,
+          804
         ],
         "size": [
-          795,
-          1024
+          1024,
+          804
         ]
       },
       "provenance_file": "assets/provenance/s1.json"
@@ -148,10 +149,11 @@
       "license_evidence": "Public domain",
       "license_url": null,
       "author": "J. Notman, Boston (photographer)",
+      "rights_basis": "created 1880: more than 120 years ago",
       "attribution_required": false,
       "attribution": "J. Notman, Boston (photographer) / Wikimedia Commons / Public domain",
       "commercial_use": true,
-      "retrieved_at": "2026-12-14T12:43:00+00:00",
+      "retrieved_at": "2026-12-14T14:22:01+00:00",
       "sha256": "4c8d0e3d132cf104de8f02b9a91fe32e847038d118c241fd8f32a8080cd1e486",
       "download": {
         "downloaded_bytes": 361742,
@@ -179,10 +181,11 @@
       "license_evidence": "NASA media usage guidelines: NASA material is generally not subject to US copyright; no third-party credit found in metadata",
       "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
       "author": "HQ",
+      "rights_basis": "work of NASA, a US federal agency: no US copyright (17 U.S.C. 105); no third-party credit in metadata; NASA insignia not used",
       "attribution_required": false,
       "attribution": "NASA (HQ)",
       "commercial_use": true,
-      "retrieved_at": "2026-12-14T12:43:11+00:00",
+      "retrieved_at": "2026-12-14T14:22:13+00:00",
       "sha256": "575fc160feb4e2fc8a91286369ac19aed2730c128b74c851429f80f6d11e6358",
       "download": {
         "downloaded_bytes": 12048119,

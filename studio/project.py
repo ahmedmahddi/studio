@@ -26,7 +26,7 @@ TRANSITIONS = {"fade", "fadeblack", "fadewhite", "dissolve", "wipeleft", "wiperi
                "smoothleft", "smoothup", "circleopen", "circleclose", "radial", "hblur", "cut"}
 BACKGROUNDS = {"image", "video", "color", "chart"}
 LAYERS = {"text", "image", "chart"}
-CHARTS = {"bar", "line", "fraction", "timeline", "counter"}
+CHARTS = {"bar", "line", "fraction", "timeline", "counter", "dots"}
 TEXT_ANIM = {"fade", "slide_up", "slide_left", "none"}
 GRADES = {None, "none", "warm", "cool", "mono", "sepia", "teal_orange", "faded"}
 

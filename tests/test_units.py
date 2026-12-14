@@ -261,3 +261,60 @@ class AcquisitionTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Milestone21Test(unittest.TestCase):
+    def setUp(self):
+        import tempfile
+        self.proj = _FakeProject(Path(tempfile.mkdtemp()))
+
+    def _loc_item(self, date, medium="photographic print", url="https://tile.loc.gov/x/1v.jpg"):
+        return {"item": {"title": "t", "rights_information": "No known restrictions on publication.",
+                         "created_published_date": date, "medium": medium, "creators": []},
+                "resources": [{"larger": url}]}
+
+    def test_loc_item_requires_basis_and_rejects_stereographs(self):
+        from studio import acquire
+        with mock.patch.object(acquire.http, "get_json", return_value=self._loc_item("c1902")):
+            cand, rej = acquire.loc_item("1")
+        self.assertIsNone(rej)
+        self.assertEqual(cand["license"], "Public domain")
+        self.assertIn("1902", cand["rights_basis"])
+        with mock.patch.object(acquire.http, "get_json", return_value=self._loc_item("1925")):
+            cand, rej = acquire.loc_item("2")
+        self.assertIsNone(cand)
+        self.assertIn("basis", rej["reason"])
+        with mock.patch.object(acquire.http, "get_json",
+                               return_value=self._loc_item("1901", medium="1 photographic print on stereo card")):
+            cand, rej = acquire.loc_item("3")
+        self.assertIsNone(cand)
+        self.assertIn("stereograph", rej["reason"])
+
+    def test_prune_removes_only_unused_acquired_visuals(self):
+        from studio.acquire import prune_unused
+        from studio.util import write_json
+        vis = self.proj.dir / "assets/visuals"
+        vis.mkdir(parents=True)
+        for n in ("a.jpg", "b.jpg"):
+            (vis / n).write_bytes(b"x")
+        write_json(self.proj.assets_path, {"assets": [{"path": "assets/visuals/a.jpg"}, {"path": "assets/visuals/b.jpg"},
+                                                      {"path": "assets/fonts/Inter.ttf"}]})
+        script = {"scenes": [{"background": {"src": "assets/visuals/a.jpg"}, "layers": []}]}
+        self.assertEqual(prune_unused(self.proj, script), ["assets/visuals/b.jpg"])
+        self.assertFalse((vis / "b.jpg").exists())
+        kept = [a["path"] for a in json.loads(self.proj.assets_path.read_text())["assets"]]
+        self.assertEqual(kept, ["assets/visuals/a.jpg", "assets/fonts/Inter.ttf"])
+
+    def test_dots_chart_reveals_progressively(self):
+        from studio.graphics import Chart
+        c = Chart({"kind": "dots", "total": 120, "title": "T"}, 640, 360)
+
+        def ink(img):
+            return sum(1 for px in img.getdata() if px[3] > 200)
+        self.assertLess(ink(c.frame(0.1)), ink(c.frame(1.0)))
+        self.assertEqual(c.frame(1.0).size, (640, 360))
+
+    def test_audition_rejects_unknown_voice_ids(self):
+        from studio.tts import audition
+        with self.assertRaises(StudioError):
+            audition(None, {"scenes": []}, ["aura-2-x-en; rm -rf /"], None)

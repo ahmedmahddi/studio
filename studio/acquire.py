@@ -59,44 +59,58 @@ def search_loc(query: str, media: str, limit: int = 20):
     data = http.get_json("https://www.loc.gov/pictures/search/", {"q": query, "fo": "json", "c": limit})
     found, rejected = [], []
     for r in data.get("results", []):
-        pk = r.get("pk")
-        try:
-            item = http.get_json(f"https://www.loc.gov/pictures/item/{pk}/", {"fo": "json"})
-        except StudioError as exc:
-            rejected.append({"id": f"loc:{pk}", "reason": f"item metadata unavailable: {exc}"})
-            continue
-        it = item.get("item", {})
-        rights = (it.get("rights_information") or "").strip()
-        if canonical(rights) != LOC_NO_KNOWN:
-            rejected.append({"id": f"loc:{pk}", "reason": f"rights: {rights[:120] or 'none stated'}"})
-            continue
-        date = it.get("created_published_date") or ""
-        basis = pd_basis(date)
-        if not basis:                       # "no known restrictions" alone is not a licence
-            rejected.append({"id": f"loc:{pk}", "reason": f"no documented public-domain basis (date: {date or 'unknown'})"})
-            continue
-        lic = "Public domain"
-        res = (item.get("resources") or [{}])[0]
-        url = None
-        for k in ("largest", "larger", "large", "medium"):
-            u = res.get(k)
-            if u and re.search(r"\.(jpe?g|png)$", u, re.I):
-                url = u
-                break
-        if not url:
-            rejected.append({"id": f"loc:{pk}", "reason": "no downloadable JPEG/PNG"})
-            continue
-        creators = ", ".join(c.get("title", "") for c in it.get("creators", []) if isinstance(c, dict))
-        found.append(Candidate(
-            id=f"loc:{pk}", source="Library of Congress", title=it.get("title", ""), file_url=url,
-            source_url=f"https://www.loc.gov/pictures/item/{pk}/", width=None, height=None, media="image",
-            license=lic, license_evidence=f"LoC: {rights} Date: {date}", rights_basis=basis,
-            author=creators or "Unknown",
-            attribution=f"Library of Congress, Prints & Photographs Division ({it.get('reproduction_number') or pk})",
-            meta={"item": {k: it.get(k) for k in ("title", "rights_information", "creators", "created_published_date",
-                                                  "reproduction_number", "medium", "call_number")},
-                  "resource": res}))
+        cand, why = loc_item(r.get("pk"))
+        if cand:
+            found.append(cand)
+        else:
+            rejected.append(why)
     return found, rejected
+
+
+def loc_item(pk) -> tuple[Candidate | None, dict | None]:
+    """One LoC picture item -> (candidate, None) or (None, rejection). One request."""
+    try:
+        item = http.get_json(f"https://www.loc.gov/pictures/item/{pk}/", {"fo": "json"})
+    except StudioError as exc:
+        return None, {"id": f"loc:{pk}", "reason": f"item metadata unavailable: {exc}"}
+    it = item.get("item", {})
+    rights = (it.get("rights_information") or "").strip()
+    if canonical(rights) != LOC_NO_KNOWN:
+        return None, {"id": f"loc:{pk}", "reason": f"rights: {rights[:120] or 'none stated'}"}
+    date = it.get("created_published_date") or ""
+    basis = pd_basis(date)
+    if not basis:                       # "no known restrictions" alone is not a licence
+        return None, {"id": f"loc:{pk}", "reason": f"no documented public-domain basis (date: {date or 'unknown'})"}
+    lic = "Public domain"
+    res = (item.get("resources") or [{}])[0]
+    url = None
+    # Prefer the uncompressed master (TIFF) when it fits the size limit: the service JPEGs
+    # are often only ~1024 px wide, too soft for 1080p.
+    for k in ("largest", "larger"):
+        u, size = res.get(k), res.get(f"{k}_s") or 0
+        if u and re.search(r"\.tiff?$", u, re.I) and 0 < size <= MAX_IMAGE_BYTES:
+            url = u
+            break
+    for k in ("largest", "larger", "large", "medium"):
+        if url:
+            break
+        u = res.get(k)
+        if u and re.search(r"\.(jpe?g|png)$", u, re.I):
+            url = u
+    if not url:
+        return None, {"id": f"loc:{pk}", "reason": "no downloadable JPEG/PNG"}
+    if "/stereo/" in url or re.search(r"stereo", f"{it.get('medium', '')} {it.get('title', '')}", re.I):
+        return None, {"id": f"loc:{pk}", "reason": "stereograph (side-by-side pair): unsuitable for video"}
+    creators = ", ".join(c.get("title", "") for c in it.get("creators", []) if isinstance(c, dict))
+    return Candidate(
+        id=f"loc:{pk}", source="Library of Congress", title=it.get("title", ""), file_url=url,
+        source_url=f"https://www.loc.gov/pictures/item/{pk}/", width=None, height=None, media="image",
+        license=lic, license_evidence=f"LoC: {rights} Date: {date}", rights_basis=basis,
+        author=creators or "Unknown",
+        attribution=f"Library of Congress, Prints & Photographs Division ({it.get('reproduction_number') or pk})",
+        meta={"item": {k: it.get(k) for k in ("title", "rights_information", "creators", "created_published_date",
+                                              "reproduction_number", "medium", "call_number")},
+              "resource": res}), None
 
 
 # -------------------------------------------------------------- Commons ----
@@ -230,6 +244,8 @@ def _check_magic(body: bytes, media: str) -> str:
         return ".jpg"
     if body[:8] == b"\x89PNG\r\n\x1a\n":
         return ".png"
+    if media == "image" and body[:4] in (b"II*\x00", b"MM\x00*"):
+        return ".tif"                      # archive masters; re-encoded to JPEG below
     if media == "video":
         if body[:4] == b"\x1a\x45\xdf\xa3":
             return ".webm"
@@ -306,12 +322,18 @@ def _download(cand: Candidate, dest_base: Path, clip: dict | None = None) -> tup
     info = {"downloaded_bytes": len(body), "original_sha256": hashlib.sha256(body).hexdigest()}
     if cand["media"] == "image":
         from PIL import Image
+        Image.MAX_IMAGE_PIXELS = 400_000_000              # archive masters are large but trusted sources
         with Image.open(io.BytesIO(body)) as im:
             im.load()
             info["original_size"] = list(im.size)
+            if im.mode in ("I;16", "I;16B", "I;16L", "I"):  # 16-bit greyscale masters
+                im = im.point(lambda v: v * (1 / 256)).convert("L")
             if max(im.size) > MAX_EDGE:                    # keep laptop renders light
                 im.thumbnail((MAX_EDGE, MAX_EDGE), Image.LANCZOS)
                 info["derivative"] = f"downscaled to {im.size[0]}x{im.size[1]}"
+            if ext == ".tif":
+                info["derivative"] = (info.get("derivative", "") + "; " if info.get("derivative") else "") + \
+                    "TIFF master re-encoded as JPEG q92"
             im = im.convert("RGB")
             out = dest_base.with_suffix(".jpg")
             im.save(out, quality=92)
@@ -358,7 +380,11 @@ def acquire_scene(project, scene: dict, frame_aspect: float, force: bool = False
             if src not in SEARCHERS:
                 raise StudioError(f"Unknown acquisition source {src!r}")
             try:
-                if src == "commons" and spec.get("commons_category"):
+                pinned = spec.get("id") or ""
+                if src == "loc" and pinned.startswith("loc:"):     # pinned: one request, no search
+                    cand, why = loc_item(pinned[4:])
+                    found, rejected = ([cand], []) if cand else ([], [why])
+                elif src == "commons" and spec.get("commons_category"):
                     found, rejected = search_commons(query, media, category=spec["commons_category"])
                 else:
                     found, rejected = SEARCHERS[src](query, media)
@@ -455,4 +481,28 @@ def acquire_project(project, force: bool = False) -> int:
                 write_json(project.script_path, script)      # checkpoint after each asset
                 checkpoint(f"acquired {tag}")
                 n += 1 if entry else 0
+    prune_unused(project, script)
     return n
+
+
+def prune_unused(project, script: dict) -> list[str]:
+    """Drop acquired visuals the script no longer uses (file + register entry), so the
+    licence register and report describe exactly what is in the video."""
+    used = {sc.get("background", {}).get("src") for sc in script["scenes"]}
+    used |= {l.get("src") for sc in script["scenes"] for l in sc.get("layers", [])}
+    used.add((script.get("music") or {}).get("file"))
+    if not project.assets_path.exists():
+        return []
+    reg = read_json(project.assets_path)
+    keep, removed = [], []
+    for a in reg["assets"]:
+        if a["path"] in used or not a["path"].startswith("assets/visuals/"):
+            keep.append(a)
+        else:
+            project.path(a["path"]).unlink(missing_ok=True)
+            removed.append(a["path"])
+    if removed:
+        reg["assets"] = keep
+        write_json(project.assets_path, reg)
+        print(f"Pruned {len(removed)} unused visual(s): {', '.join(removed)}")
+    return removed

@@ -20,7 +20,7 @@ import shutil
 import subprocess
 import wave
 from pathlib import Path
-from .util import StudioError, read_json, run_ffmpeg, sha1, write_json
+from .util import StudioError, now_iso, read_json, run_ffmpeg, sha1, write_json
 
 SAMPLE_RATE = 48000
 ENGINE_VERSION = 2
@@ -189,7 +189,7 @@ def _preflight(project, script, voice, name, outdir, mode, tempo, force, only) -
 
 
 def narrate(project, script: dict, mode: str = "production", force: bool = False,
-            only: list[str] | None = None) -> dict:
+            only: list[str] | None = None, outdir_override=None) -> dict:
     """Produce narration for every scene; return {scene_id: timing dict}."""
     voice = dict(script.get("voice") or {})
     if mode == "production":
@@ -204,6 +204,8 @@ def narrate(project, script: dict, mode: str = "production", force: bool = False
         provider = get_provider(name)
     else:
         raise StudioError(mode)
+    if outdir_override is not None:          # auditions: never the project's narration folders
+        outdir = outdir_override
     outdir.mkdir(parents=True, exist_ok=True)
     work = project.build_dir / "tts"
     work.mkdir(parents=True, exist_ok=True)
@@ -290,3 +292,35 @@ def load_timings(project, script: dict, mode: str = "production") -> dict:
 
 
 __all__ = ["narrate", "load_timings", "register", "Provider", "PROVIDERS", "split_sentences"]
+
+
+def audition(project, script: dict, voices: list[str], scenes: list[str]) -> list[dict]:
+    """Narrate the same passage with several production voices so the owner can choose a narrator.
+
+    Output goes to projects/<id>/auditions/<voice>/ plus one joined <voice>.mp3 per voice. These files
+    are never used for rendering. Credit use goes through the same safeguards as narration;
+    word alignment is skipped (not needed to judge a voice)."""
+    for name in voices:                 # validate every id before spending anything
+        if not re.fullmatch(r"aura-2-[a-z]+-en", name):
+            raise StudioError(f"Not an Aura-2 English voice id: {name!r}")
+    root = project.dir / "auditions"
+    out = []
+    for name in voices:
+        v = dict(script.get("voice") or {}, voice=name, align=False)
+        res = narrate(project, dict(script, voice=v), mode="production", only=scenes,
+                      outdir_override=root / name)
+        parts = [root / name / f"{sid}.wav" for sid in scenes if sid in res]
+        mp3 = root / f"{name}.mp3"
+        inputs, filt = [], []
+        for i, wav in enumerate(parts):
+            inputs += ["-i", str(wav)]
+            filt.append(f"[{i}:a]apad=pad_dur=0.45[a{i}]")
+        graph = ";".join(filt) + ";" + "".join(f"[a{i}]" for i in range(len(parts))) + \
+            f"concat=n={len(parts)}:v=0:a=1[out]"
+        run_ffmpeg([*inputs, "-filter_complex", graph, "-map", "[out]", "-c:a", "libmp3lame", "-b:a", "192k",
+                    str(mp3)])
+        out.append({"voice": name, "file": str(mp3.relative_to(project.dir)).replace("\\", "/"),
+                    "seconds": round(sum(res[sid]["duration"] for sid in scenes if sid in res), 2),
+                    "characters": sum(len(sc.get("narration", "")) for sc in script["scenes"] if sc["id"] in scenes)})
+    write_json(root / "auditions.json", {"scenes": scenes, "voices": out, "created_at": now_iso()})
+    return out

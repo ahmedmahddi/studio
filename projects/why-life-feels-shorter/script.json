@@ -30,26 +30,25 @@
     {
       "id": "s1",
       "claims": [
-        "c-common",
-        "c-janet"
+        "c-common"
       ],
-      "narration": "Ask almost anyone: the years seem to speed up with age. In 1877, French philosopher Paul Janet proposed a simple reason: proportion.",
+      "narration": "A childhood summer could feel endless. Now whole years seem to vanish. Ask almost anyone: time speeds up as we age.",
+      "direction": "HOOK. Open cold on children at a summer beach, 1905: the felt memory of endless time. Slow push-in, warm grade. Title arrives only after the hook line lands.",
       "background": {
         "type": "image",
-        "motion": "push_left",
+        "motion": "zoom_in",
         "fit": "auto",
         "acquire": {
-          "query": "old clock",
+          "query": "children beach",
           "sources": [
             "loc"
           ],
-          "id": "loc:2016851546",
-          "min_width": 1200
-        },
-        "src": "assets/visuals/s1_loc-2016851546.jpg"
+          "id": "loc:2016805490",
+          "min_width": 1000
+        }
       },
       "look": {
-        "grade": "sepia",
+        "grade": "warm",
         "grain": 0.25,
         "vignette": true
       },
@@ -58,30 +57,21 @@
           "type": "text",
           "text": "A short documentary",
           "style": "kicker",
+          "panel": true,
           "position": {
             "x": 0.5,
-            "y": 0.27
+            "y": 0.3
           },
-          "start": 0.5,
-          "end": 4.2,
-          "panel": true
+          "start": 5.0,
+          "animate": "fade"
         },
         {
           "type": "text",
           "text": "Why Life Feels Shorter",
           "style": "title",
-          "start": 0.7,
-          "end": 4.4,
-          "animate": "slide_up",
-          "panel": true
-        },
-        {
-          "type": "text",
-          "text": "Paul Janet, 1877",
-          "style": "label",
-          "position": "upper_left",
+          "panel": true,
           "start": 5.2,
-          "animate": "slide_left"
+          "animate": "slide_up"
         }
       ]
     },
@@ -91,7 +81,8 @@
         "c-janet"
       ],
       "transition": "smoothleft",
-      "narration": "To a ten-year-old, one year is a tenth of life. To a fifty-year-old, it is just one fiftieth.",
+      "narration": "In 1877, the philosopher Paul Janet offered a simple answer. At ten, a year is a tenth of your life. At fifty, just a fiftieth.",
+      "direction": "THE CLASSIC ANSWER. Clean animated graphic: two pie charts fill to 1/10 and 1/50 in sync with the narration.",
       "background": {
         "type": "chart",
         "color": "#0d1220",
@@ -124,6 +115,14 @@
       "layers": [
         {
           "type": "text",
+          "text": "Paul Janet, 1877",
+          "style": "label",
+          "position": "upper_left",
+          "start": 0.6,
+          "animate": "slide_left"
+        },
+        {
+          "type": "text",
           "text": "Janet (1877), as described by William James (1890)",
           "style": "source",
           "position": {
@@ -140,51 +139,39 @@
         "c-surveys"
       ],
       "transition": "fadeblack",
-      "narration": "Modern surveys complicate the story. Among 1,865 adults, age made little difference to time's felt speed, except when people judged the last ten years.",
+      "narration": "But when researchers asked 1,865 adults, age barely changed how fast time felt, except when they looked back over the last decade.",
+      "direction": "THE TWIST. One dot per person: 1,865 adults fill the frame as the counter runs, then the finding lands as a caption. Owned procedural graphic (no identifiable people).",
       "background": {
-        "type": "image",
-        "motion": "auto",
-        "fit": "auto",
-        "acquire": {
-          "query": "crowd street",
-          "sources": [
-            "loc",
-            "commons"
-          ],
-          "min_width": 1200
+        "type": "chart",
+        "color": "#0d1a1f",
+        "color2": "#1d2a3a",
+        "start": 0.2,
+        "box": {
+          "x": 0.08,
+          "y": 0.07,
+          "w": 0.84,
+          "h": 0.66
         },
-        "src": "assets/visuals/s3_loc-96518671.jpg"
-      },
-      "look": {
-        "grade": "mono",
-        "grain": 0.2
+        "chart": {
+          "kind": "dots",
+          "total": 1865,
+          "label": "adults surveyed",
+          "title": "Friedman & Janssen (2010)",
+          "note": "Aged 16 to 80, from two countries",
+          "duration": 3.0
+        }
       },
       "layers": [
-        {
-          "type": "chart",
-          "box": {
-            "x": 0.6,
-            "y": 0.1,
-            "w": 0.34,
-            "h": 0.36
-          },
-          "start": 2.3,
-          "chart": {
-            "kind": "counter",
-            "to": 1865,
-            "label": "adults surveyed",
-            "duration": 2.0
-          }
-        },
         {
           "type": "text",
           "text": "Age effect: very small, except for the last 10 years",
           "style": "caption",
           "position": {
-            "x": 0.32,
-            "y": 0.16
+            "x": 0.5,
+            "y": 0.8
           },
-          "start": 6.0
+          "start": 6.0,
+          "animate": "slide_up"
         }
       ]
     },
@@ -194,17 +181,18 @@
         "c-pressure"
       ],
       "transition": "wipeleft",
-      "narration": "In that research, feeling busy and rushed predicted a fast-moving sense of time better than age itself.",
+      "narration": "So what did predict it? Feeling busy and rushed.",
+      "direction": "THE REAL CULPRIT. Animated bars: feeling rushed (10%) outgrows age (4%); the two are labelled as different survey questions, per the source caveat.",
       "background": {
         "type": "chart",
         "color": "#0f1a1c",
-        "color2": "#1d2c3f",
+        "color2": "#2a1d2c",
         "start": 0.3,
         "box": {
           "x": 0.1,
           "y": 0.07,
           "w": 0.8,
-          "h": 0.78
+          "h": 0.74
         },
         "chart": {
           "kind": "bar",
@@ -223,7 +211,9 @@
           ],
           "note": "Friedman & Janssen (2010), reported by BPS Research Digest"
         }
-      }
+      },
+      "layers": [],
+      "min_duration": 7.0
     },
     {
       "id": "s5",
@@ -231,7 +221,8 @@
         "c-james"
       ],
       "transition": "fade",
-      "narration": "Memory may explain the rest. In 1890, William James argued that routine makes our years \"grow hollow and collapse\" when we look back.",
+      "narration": "Memory may explain the rest. In 1890, William James wrote that routine makes the years \"grow hollow and collapse\" when we look back.",
+      "direction": "THE MECHANISM. Portrait of William James (Notman, 1880). Slow push-in; his words appear as a pull quote.",
       "background": {
         "type": "image",
         "motion": "zoom_in",
@@ -263,13 +254,13 @@
         },
         {
           "type": "text",
-          "text": "the years grow hollow and collapse",
+          "text": "“the years grow hollow and collapse”",
           "style": "quote",
           "position": {
             "x": 0.5,
-            "y": 0.72
+            "y": 0.74
           },
-          "start": 5.4,
+          "start": 5.2,
           "animate": "slide_up"
         }
       ]
@@ -280,20 +271,20 @@
         "c-routine"
       ],
       "transition": "circleopen",
-      "narration": "Experiments agree: routine tasks are remembered as shorter than varied ones, while novel experiences, like holidays, stretch out in hindsight.",
+      "narration": "Experiments agree: routine tasks are remembered as shorter than varied ones, and a holiday that flies by feels long in hindsight.",
+      "direction": "ROUTINE VS NOVELTY. Rows of identical desks in a typing room, 1902 (mono), then a sunny beach postcard, 1905, slides in as a contrast window.",
       "background": {
         "type": "image",
-        "motion": "auto",
+        "motion": "pan_left",
         "fit": "auto",
         "acquire": {
-          "query": "assembly line factory",
+          "query": "typewriting",
           "sources": [
-            "loc",
-            "commons"
+            "loc"
           ],
-          "min_width": 1200
-        },
-        "src": "assets/visuals/s6_loc-2014680263.jpg"
+          "id": "loc:2016795719",
+          "min_width": 1000
+        }
       },
       "look": {
         "grade": "mono",
@@ -306,7 +297,7 @@
           "style": "label",
           "position": "upper_left",
           "start": 0.6,
-          "end": 5.2
+          "end": 5.6
         },
         {
           "type": "image",
@@ -315,18 +306,17 @@
             "y": 0.42
           },
           "width": 0.4,
-          "start": 4.6,
+          "start": 5.0,
           "animate": "slide_left",
           "acquire": {
             "query": "bathing beach",
             "sources": [
-              "loc",
-              "commons"
+              "loc"
             ],
+            "id": "loc:2025667132",
             "min_width": 900,
             "min_short_edge": 500
-          },
-          "src": "assets/visuals/s6_layer1_loc-2025667132.jpg"
+          }
         },
         {
           "type": "text",
@@ -336,7 +326,7 @@
             "x": 0.72,
             "y": 0.74
           },
-          "start": 5.0,
+          "start": 5.4,
           "animate": "fade"
         }
       ]
@@ -344,10 +334,12 @@
     {
       "id": "s7",
       "claims": [
-        "c-bejan"
+        "c-bejan",
+        "c-routine"
       ],
       "transition": "fade",
-      "narration": "One physicist even proposes that ageing minds register fewer new images each day. Either way, fresh experiences may make our years feel longer.",
+      "narration": "One physicist even proposes that ageing minds take in fewer new images each day. Either way: fill your years with firsts, and they may stretch out behind you.",
+      "direction": "PAYOFF. Earth from orbit (NASA, ISS): the widest possible view of a lifetime. The proposal is flagged on screen as unproven; the takeaway lands as the closing line.",
       "background": {
         "type": "video",
         "motion": "zoom_in",
@@ -385,9 +377,9 @@
         },
         {
           "type": "text",
-          "text": "Fresh experiences, longer years",
+          "text": "Fill your years with firsts",
           "style": "title",
-          "start": 6.5,
+          "start": 8.0,
           "animate": "slide_up"
         }
       ]

@@ -252,6 +252,49 @@ class Chart:
         return img
 
 
+    def draw_dots(self, p):
+        """A grid of `total` dots (one per person) appearing in a fixed random order, with a counter.
+
+        Optional `highlight`: how many dots end up in the accent colour (e.g. a sub-group)."""
+        import math
+        import random
+        img, d, top = self.base()
+        total = int(self.s["total"])
+        hi = int(self.s.get("highlight", 0))
+        pad = int(40 * self.u)
+        head = int(self.h * 0.16)                        # room for the counter line
+        x0, y0, x1, y1 = pad, top + head, self.w - pad, self.h - int(70 * self.u)
+        aw, ah = max(1, x1 - x0), max(1, y1 - y0)
+        cols = max(1, math.ceil(math.sqrt(total * aw / ah)))
+        rows = math.ceil(total / cols)
+        step = min(aw / cols, ah / rows)
+        r = max(1.0, step * 0.36)
+        ox = x0 + (aw - step * cols) / 2
+        if not hasattr(self, "_order"):
+            self._order = list(range(total))
+            random.Random(int(self.s.get("seed", 7))).shuffle(self._order)
+        shown = int(round(total * ease(p)))
+        lit = set(self._order[:shown])
+        last_row = (rows - 1) * cols
+        tail_off = (cols - (total - last_row)) * step / 2       # centre an incomplete last row
+        for i in range(total):
+            cx = ox + (i % cols + 0.5) * step + (tail_off if i >= last_row else 0)
+            cy = y0 + (i // cols + 0.5) * step
+            if i in lit:
+                col = PALETTE["accent"] if i < hi else PALETTE["accent2"]
+            else:
+                col = (*PALETTE["text"], 28)
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=col)
+        txt = f"{shown:,}"
+        big = _font(int(head * 0.78), "display")
+        d.text((pad, top - int(6 * self.u)), txt, font=big, fill=PALETTE["accent"])
+        lab = self.s.get("label", "")
+        if lab:
+            tx = pad + d.textlength(txt, font=big) + int(18 * self.u)
+            d.text((tx, top + head * 0.38), lab, font=self.f_label, fill=PALETTE["text"])
+        return img
+
+
 def render_chart(spec: dict, w: int, h: int, fps: int, anim: float, out: Path) -> None:
     """Animate for `anim` seconds; the compositor holds the final frame."""
     w, h = w // 2 * 2, h // 2 * 2
