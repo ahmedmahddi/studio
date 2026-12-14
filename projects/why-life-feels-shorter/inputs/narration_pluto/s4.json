@@ -1,0 +1,74 @@
+{
+  "provider": "deepgram",
+  "production": true,
+  "mode": "production",
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-pluto-en",
+    "preview_voice": "slt",
+    "tempo": 1.0,
+    "_project": "why-life-feels-shorter"
+  },
+  "text": "So what did predict it? Feeling busy and rushed.",
+  "duration": 3.16,
+  "sentences": [
+    {
+      "text": "So what did predict it?",
+      "start": 0.0,
+      "end": 1.16
+    },
+    {
+      "text": "Feeling busy and rushed.",
+      "start": 1.44,
+      "end": 3.16
+    }
+  ],
+  "words": [
+    {
+      "w": "So",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "w": "what",
+      "start": 0.24,
+      "end": 0.48
+    },
+    {
+      "w": "did",
+      "start": 0.48,
+      "end": 0.64
+    },
+    {
+      "w": "predict",
+      "start": 0.64,
+      "end": 0.96
+    },
+    {
+      "w": "it?",
+      "start": 0.96,
+      "end": 1.2
+    },
+    {
+      "w": "Feeling",
+      "start": 1.48,
+      "end": 2.04
+    },
+    {
+      "w": "busy",
+      "start": 2.04,
+      "end": 2.36
+    },
+    {
+      "w": "and",
+      "start": 2.36,
+      "end": 2.68
+    },
+    {
+      "w": "rushed.",
+      "start": 2.68,
+      "end": 3.08
+    }
+  ],
+  "cache_key": "18040f2d462c759a"
+}

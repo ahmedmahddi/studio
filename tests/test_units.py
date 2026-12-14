@@ -403,6 +403,28 @@ class ImageImportTest(unittest.TestCase):
 class RemotionPlanTest(unittest.TestCase):
     """The edit plan is anchored to narration sentences and must tile the timeline exactly."""
 
+    def test_camera_move_names(self):
+        from studio.remotion_bridge import _camera_move
+        self.assertEqual(_camera_move(None), "locked")
+        self.assertEqual(_camera_move([{"t": 0, "scale": 1.0}, {"t": 3, "scale": 1.1, "x": -1}]), "push-in+pan-left")
+        self.assertEqual(_camera_move([{"t": 0, "scale": 1.1}, {"t": 3, "scale": 1.0}]), "pull-out")
+        self.assertEqual(_camera_move([{"t": 0, "scale": 1.0}, {"t": 3, "scale": 1.005}]), "locked")
+
+    def test_extra_inputs_change_the_manifest_digest(self):
+        import tempfile
+        from studio.project import Project
+        root = Path(tempfile.mkdtemp())
+        proj = Project.__new__(Project)
+        proj.id, proj.dir = "x", root
+        for f in ("script.json", "sources.json", "assets.json", "plan.json"):
+            (root / f).write_text("{}", encoding="utf-8")
+        script = {"scenes": []}
+        base = proj.input_manifest(script)["digest"]
+        with_plan = proj.input_manifest(script, ["plan.json"])
+        self.assertNotEqual(base, with_plan["digest"])
+        (root / "plan.json").write_text('{"changed": 1}', encoding="utf-8")
+        self.assertNotEqual(with_plan["digest"], proj.input_manifest(script, ["plan.json"])["digest"])
+
     def _project(self):
         import tempfile
         from studio.util import write_json

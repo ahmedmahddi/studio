@@ -1,0 +1,11 @@
+# Approval log: why-life-feels-shorter
+
+Approvals are enforced by `studio.db`, which is local and not in git. This file keeps the durable record.
+On a fresh machine they must be re-recorded from the owner's words below; they are never invented.
+
+| Date | Gate | Given by | Owner's words | Recorded as |
+|---|---|---|---|---|
+| 2026-12-14 | narrator choice | owner (chat) | "3 c and its just me remotion" | Aura-2 `aura-2-pluto-en`; Remotion under the free licence for individuals |
+| 2026-12-14 | script, sources, assets | owner (chat) | "I approve the script, sources and assets, go ahead" | `approve <stage> --by owner`, note quoting the message |
+| pending | narration | owner | n/a | Needed before the clean final render |
+| pending | final | owner | n/a | Needed after QC passes, before publishing |

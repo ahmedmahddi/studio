@@ -159,3 +159,14 @@ Everything else runs from the studio as before.
   registered in `assets.json`.
 - Manim inserts for equation-heavy topics in future videos.
 - Cache the webpack bundle between renders (saves about 10 s per render).
+
+## Producing a final with Remotion
+
+1. `remotion-render <project> --preview-voice`: a watermarked draft. No gates.
+2. `remotion-render <project> --review`: the natural voice, watermarked. Needs the script, sources and assets
+   approvals. It is for judging the recorded narration.
+3. `remotion-render <project>`: the clean final. Needs every gate up to narration.
+   - It writes `output/<project>.mp4`, `.srt` and `render_final.json`, the same names as the FFmpeg final.
+   - The metadata lists every extra input (edit plan, image manifest, images) in `extra_inputs`, hashed in `inputs`.
+   - So `qc` and `approve final` work unchanged, and they refuse if any of those files changes afterwards.
+   - The visual-variety QC check is judged per shot (camera move, transition, kind).

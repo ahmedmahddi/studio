@@ -1,0 +1,169 @@
+{
+  "provider": "deepgram",
+  "production": true,
+  "mode": "production",
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-pluto-en",
+    "preview_voice": "slt",
+    "tempo": 1.0,
+    "_project": "why-life-feels-shorter"
+  },
+  "text": "One physicist even proposes that ageing minds take in fewer new images each day. Either way: fill your years with firsts, and they may stretch out behind you.",
+  "duration": 10.28,
+  "sentences": [
+    {
+      "text": "One physicist even proposes that ageing minds take in fewer new images each day.",
+      "start": 0.0,
+      "end": 5.36
+    },
+    {
+      "text": "Either way: fill your years with firsts, and they may stretch out behind you.",
+      "start": 5.64,
+      "end": 10.28
+    }
+  ],
+  "words": [
+    {
+      "w": "One",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "w": "physicist",
+      "start": 0.4,
+      "end": 0.96
+    },
+    {
+      "w": "even",
+      "start": 0.96,
+      "end": 1.36
+    },
+    {
+      "w": "proposes",
+      "start": 1.36,
+      "end": 1.92
+    },
+    {
+      "w": "that",
+      "start": 1.92,
+      "end": 2.16
+    },
+    {
+      "w": "ageing",
+      "start": 2.16,
+      "end": 2.56
+    },
+    {
+      "w": "minds",
+      "start": 2.56,
+      "end": 3.04
+    },
+    {
+      "w": "take",
+      "start": 3.04,
+      "end": 3.36
+    },
+    {
+      "w": "in",
+      "start": 3.36,
+      "end": 3.52
+    },
+    {
+      "w": "fewer",
+      "start": 3.52,
+      "end": 3.92
+    },
+    {
+      "w": "new",
+      "start": 3.92,
+      "end": 4.16
+    },
+    {
+      "w": "images",
+      "start": 4.16,
+      "end": 4.64
+    },
+    {
+      "w": "each",
+      "start": 4.64,
+      "end": 4.96
+    },
+    {
+      "w": "day.",
+      "start": 4.96,
+      "end": 5.28
+    },
+    {
+      "w": "Either",
+      "start": 5.68,
+      "end": 6.08
+    },
+    {
+      "w": "way:",
+      "start": 6.08,
+      "end": 6.64
+    },
+    {
+      "w": "fill",
+      "start": 6.72,
+      "end": 6.96
+    },
+    {
+      "w": "your",
+      "start": 6.96,
+      "end": 7.2
+    },
+    {
+      "w": "years",
+      "start": 7.2,
+      "end": 7.52
+    },
+    {
+      "w": "with",
+      "start": 7.52,
+      "end": 7.84
+    },
+    {
+      "w": "firsts,",
+      "start": 7.84,
+      "end": 8.64
+    },
+    {
+      "w": "and",
+      "start": 8.64,
+      "end": 8.8
+    },
+    {
+      "w": "they",
+      "start": 8.8,
+      "end": 8.96
+    },
+    {
+      "w": "may",
+      "start": 8.96,
+      "end": 9.2
+    },
+    {
+      "w": "stretch",
+      "start": 9.2,
+      "end": 9.52
+    },
+    {
+      "w": "out",
+      "start": 9.52,
+      "end": 9.76
+    },
+    {
+      "w": "behind",
+      "start": 9.76,
+      "end": 10.08
+    },
+    {
+      "w": "you.",
+      "start": 10.08,
+      "end": 10.32
+    }
+  ],
+  "cache_key": "fa755629777bdb55"
+}

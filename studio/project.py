@@ -134,10 +134,16 @@ class Project:
                            "qc": sha256_file(qc) if qc.exists() else None})
         raise StudioError(f"Unknown stage {stage}")
 
-    def input_manifest(self, script: dict) -> dict:
-        """SHA-256 of every input that determines the rendered output."""
+    def input_manifest(self, script: dict, extra: list[str] | tuple = ()) -> dict:
+        """SHA-256 of every input that determines the rendered output.
+
+        `extra`: further project-relative inputs of the engine that rendered (e.g. the Remotion
+        edit plan and the images it uses); recorded in the render metadata as `extra_inputs`.
+        """
         files = {"script.json": self.script_path, "sources.json": self.sources_path,
                  "assets.json": self.assets_path}
+        for rel in extra:
+            files[rel] = self.path(rel)
         for rel in self.asset_files(script):
             files[rel] = self.path(rel)
         for p in self.narration_files(script):

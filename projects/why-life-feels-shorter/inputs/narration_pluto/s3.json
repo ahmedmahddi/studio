@@ -1,0 +1,134 @@
+{
+  "provider": "deepgram",
+  "production": true,
+  "mode": "production",
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-pluto-en",
+    "preview_voice": "slt",
+    "tempo": 1.0,
+    "_project": "why-life-feels-shorter"
+  },
+  "text": "But when researchers asked 1,865 adults, age barely changed how fast time felt, except when they looked back over the last decade.",
+  "duration": 9.32,
+  "sentences": [
+    {
+      "text": "But when researchers asked 1,865 adults, age barely changed how fast time felt, except when they looked back over the last decade.",
+      "start": 0.0,
+      "end": 9.32
+    }
+  ],
+  "words": [
+    {
+      "w": "But",
+      "start": 0.0,
+      "end": 0.24
+    },
+    {
+      "w": "when",
+      "start": 0.24,
+      "end": 0.4
+    },
+    {
+      "w": "researchers",
+      "start": 0.4,
+      "end": 0.96
+    },
+    {
+      "w": "asked",
+      "start": 0.96,
+      "end": 1.36
+    },
+    {
+      "w": "1,865",
+      "start": 1.36,
+      "end": 3.12
+    },
+    {
+      "w": "adults,",
+      "start": 3.12,
+      "end": 3.84
+    },
+    {
+      "w": "age",
+      "start": 4.0,
+      "end": 4.32
+    },
+    {
+      "w": "barely",
+      "start": 4.32,
+      "end": 4.72
+    },
+    {
+      "w": "changed",
+      "start": 4.72,
+      "end": 5.12
+    },
+    {
+      "w": "how",
+      "start": 5.12,
+      "end": 5.36
+    },
+    {
+      "w": "fast",
+      "start": 5.36,
+      "end": 5.68
+    },
+    {
+      "w": "time",
+      "start": 5.68,
+      "end": 6.08
+    },
+    {
+      "w": "felt,",
+      "start": 6.08,
+      "end": 6.72
+    },
+    {
+      "w": "except",
+      "start": 7.04,
+      "end": 7.28
+    },
+    {
+      "w": "when",
+      "start": 7.28,
+      "end": 7.52
+    },
+    {
+      "w": "they",
+      "start": 7.52,
+      "end": 7.68
+    },
+    {
+      "w": "looked",
+      "start": 7.68,
+      "end": 7.84
+    },
+    {
+      "w": "back",
+      "start": 7.84,
+      "end": 8.08
+    },
+    {
+      "w": "over",
+      "start": 8.08,
+      "end": 8.4
+    },
+    {
+      "w": "the",
+      "start": 8.4,
+      "end": 8.56
+    },
+    {
+      "w": "last",
+      "start": 8.56,
+      "end": 8.8
+    },
+    {
+      "w": "decade.",
+      "start": 8.8,
+      "end": 9.2
+    }
+  ],
+  "cache_key": "4a425381a22e9a05"
+}

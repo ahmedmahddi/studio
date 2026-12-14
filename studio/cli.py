@@ -129,7 +129,9 @@ def _check_final(conn, p: Project, script: dict) -> None:
         raise StudioError("QC did not pass; final approval refused.")
     if not p.output_mp4.exists() or sha256_file(p.output_mp4) != qc.get("output_sha256"):
         raise StudioError("The MP4 differs from the one QC examined (sha256 mismatch). Re-run QC.")
-    if p.input_manifest(script)["digest"] != qc.get("inputs_digest"):
+    rmeta = p.output_dir / "render_final.json"
+    extra = read_json(rmeta).get("extra_inputs", []) if rmeta.exists() else []
+    if p.input_manifest(script, extra)["digest"] != qc.get("inputs_digest"):
         raise StudioError("Production inputs changed after QC (manifest digest mismatch). Re-render and re-run QC.")
     check_gates(conn, p, "render", script)               # upstream approvals still current
 
@@ -338,12 +340,16 @@ def cmd_import_images(a):
 def cmd_remotion(a):
     from .remotion_bridge import render as rrender
     p = Project(a.project)
-    if not a.preview_voice:                     # natural voice = publishable: same gates as `render`
+    if a.review and a.preview_voice:
+        raise StudioError("--review renders the natural voice; drop --preview-voice")
+    if not a.preview_voice:
         with db.connect() as conn:
             db.get_project(conn, a.project)
-            check_gates(conn, p, "render", p.load_script())
+            # A review copy (watermarked, for judging the recorded narration) needs the content gates;
+            # the clean, publishable render needs the narration approval too, like `render`.
+            check_gates(conn, p, "draft" if a.review else "render", p.load_script())
     meta = rrender(p, a.plan, "preview" if a.preview_voice else "production",
-                   until=a.until, out_name=a.out, concurrency=a.concurrency, scale=a.scale)
+                   until=a.until, out_name=a.out, concurrency=a.concurrency, scale=a.scale, review=a.review)
     print(f"Done: {meta['output']} ({meta['duration']:.1f}s, Remotion {meta['remotion']})")
 
 
@@ -426,6 +432,8 @@ def main(argv=None):
     s = sub.add_parser("remotion-render", help="optional cinematic backend: render an edit plan with Remotion")
     s.add_argument("project"); s.add_argument("--plan", default="cinematic.json")
     s.add_argument("--preview-voice", action="store_true", help="use the preview narration (watermarked)")
+    s.add_argument("--review", action="store_true",
+                   help="natural voice before narration approval: watermarked review copy")
     s.add_argument("--until", type=float, help="render only the first N seconds")
     s.add_argument("--out"); s.add_argument("--concurrency", type=int); s.add_argument("--scale", type=float, default=1.0)
     s.set_defaults(fn=cmd_remotion)

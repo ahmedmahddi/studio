@@ -25,10 +25,26 @@ from pathlib import Path
 
 from .imagebrief import load as load_manifest
 from .render import build_narration_track, build_timeline
-from .subtitles import cues_for_scene, polish
+from .subtitles import cues_for_scene, polish, write_srt
 from .util import ROOT, FONTS_DIR, StudioError, read_json, run_ffmpeg, sha256_file, write_json
 
 REMOTION_DIR = ROOT / "remotion"
+
+
+def _camera_move(keys: list[dict] | None) -> str:
+    """Name a shot's camera move (push-in, pull-out, pan-left ... or locked) for variety QC."""
+    if not keys or len(keys) < 2:
+        return "locked"
+    a, b = keys[0], keys[-1]
+    ds, dx, dy = b.get("scale", 1) - a.get("scale", 1), b.get("x", 0) - a.get("x", 0), b.get("y", 0) - a.get("y", 0)
+    parts = []
+    if abs(ds) >= 0.015:
+        parts.append("push-in" if ds > 0 else "pull-out")
+    if abs(dx) >= 0.5:
+        parts.append("pan-left" if dx < 0 else "pan-right")
+    if abs(dy) >= 0.5:
+        parts.append("tilt-up" if dy < 0 else "tilt-down")
+    return "+".join(parts) or "locked"
 
 
 def find_browser() -> str | None:
@@ -247,14 +263,24 @@ def mix_audio(project, script: dict, timeline: dict, timings: dict, voice_mode: 
 
 def render(project, plan_name: str, voice_mode: str = "preview", until: float | None = None,
            out_name: str | None = None, concurrency: int | None = None, crf: int = 20,
-           scale: float = 1.0) -> dict:
+           scale: float = 1.0, review: bool = False) -> dict:
     if not (REMOTION_DIR / "node_modules" / "@remotion" / "cli").exists():
         raise StudioError("Remotion is not installed: run `npm ci` in remotion/ (see docs/REMOTION.md)")
     plan_path = project.dir / plan_name
     plan = read_json(plan_path)
     script = project.load_script()
-    label = None if voice_mode == "production" else "DRAFT VOICE - NOT FOR PUBLISHING"
+    if review:      # natural voice, before its approval: watermarked, never the publishable file
+        label = "REVIEW COPY - NARRATION NOT YET APPROVED"
+    else:
+        label = None if voice_mode == "production" else "DRAFT VOICE - NOT FOR PUBLISHING"
     props, timeline, timings = build_props(project, plan, voice_mode, until, label)
+    publishable = voice_mode == "production" and not review and until is None and out_name is None
+    # Every file this render reads beyond the script's own inputs (before staging renames them).
+    extra = [plan_name] + (["image_manifest.json"] if (project.dir / "image_manifest.json").exists() else [])
+    for shot in props["shots"]:
+        extra += [shot["src"]] if shot.get("src") else []
+        extra += [l["src"] for l in shot.get("layers", [])]
+    extra = list(dict.fromkeys(extra))
     build = project.build_dir / "remotion"
     build.mkdir(parents=True, exist_ok=True)
     log = build / "render.log"
@@ -284,16 +310,32 @@ def render(project, plan_name: str, voice_mode: str = "preview", until: float | 
 
     audio = build / "mix.wav"
     has_audio = mix_audio(project, script, timeline, timings, voice_mode, props["duration"], audio, log)
-    out = project.output_dir / (out_name or f"{project.id}_remotion_{'final' if voice_mode == 'production' else 'draft'}.mp4")
+    if publishable:     # the same file name and metadata as the FFmpeg final, so QC and approval apply unchanged
+        from .render import output_name
+        out = project.output_dir / output_name(project.id, "final")
+    else:
+        out = project.output_dir / (out_name or f"{project.id}_remotion_{'review' if review else 'draft'}.mp4")
     project.output_dir.mkdir(parents=True, exist_ok=True)
     args = ["-i", str(silent)] + (["-i", str(audio)] if has_audio else []) + ["-map", "0:v"]
     if has_audio:
         args += ["-map", "1:a", "-c:a", "aac", "-b:a", "192k", "-ar", "48000"]
     args += ["-c:v", "copy", "-movflags", "+faststart", "-t", f"{props['duration']:.3f}", str(out)]
     run_ffmpeg(args, log=log)
+    srt = out.with_suffix(".srt")
+    write_srt([(c["start"], c["end"], c["text"]) for c in props["subtitles"]], srt)
     meta = {"engine": "remotion", "remotion": read_json(REMOTION_DIR / "package.json")["dependencies"]["remotion"],
+            "kind": "final" if publishable else ("review" if review else "draft"),
             "plan": plan_name, "plan_sha256": sha256_file(plan_path), "voice_mode": voice_mode,
-            "output": out.name, "output_sha256": sha256_file(out), "duration": props["duration"],
+            "review": review, "watermark": label, "voice": script.get("voice"),
+            "output": out.name, "output_sha256": sha256_file(out),
+            "srt": srt.name, "srt_sha256": sha256_file(srt),
+            "subtitle_timing": sorted({"words" if t.get("words") else "sentences" for t in timings.values()}) or ["none"],
+            "extra_inputs": extra,
+            "inputs": project.input_manifest(script, extra) if voice_mode == "production" else None,
+            "width": props["width"], "height": props["height"], "fps": props["fps"],
+            "duration": props["duration"], "timeline": timeline,
+            "shots": [{"id": s["id"], "kind": s["kind"], "transition": (s.get("transitionIn") or {}).get("kind", "cut"),
+                       "camera": _camera_move(s.get("camera"))} for s in props["shots"]],
             "props": props, "browser": chrome or "remotion-managed"}
-    write_json(out.with_suffix(".json"), meta)
+    write_json(project.output_dir / "render_final.json" if publishable else out.with_suffix(".json"), meta)
     return meta

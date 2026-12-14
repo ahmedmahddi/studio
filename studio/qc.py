@@ -67,7 +67,7 @@ def run_qc(project, script: dict, kind: str = "final") -> dict:
     # -- integrity: the file and its inputs are exactly what was rendered ----
     check("output unchanged since render (sha256)", out_sha == meta.get("output_sha256"), out_sha[:16])
     if kind == "final":
-        current = project.input_manifest(script)
+        current = project.input_manifest(script, meta.get("extra_inputs", []))
         changed = [k for k in set(current["files"]) | set(meta["inputs"]["files"])
                    if current["files"].get(k) != meta["inputs"]["files"].get(k)]
         check("inputs unchanged since render (sha256 manifest)", not changed, ", ".join(sorted(changed)[:5]))
@@ -138,8 +138,11 @@ def run_qc(project, script: dict, kind: str = "final") -> dict:
     check("claims backed by quoted, verified evidence", not claims, "; ".join(claims[:4]))
     check("production (natural) voice", meta.get("voice_mode") == "production",
           f"voice mode: {meta.get('voice_mode')} ({(meta.get('voice') or {}).get('provider')})")
-    motions = [(s.get("motion"), sc["background"]["type"]) for s, sc in
-               zip(meta["timeline"]["scenes"], script["scenes"])]
+    if meta.get("engine") == "remotion":    # judged per shot: camera move + transition into it
+        motions = [(s["camera"], s["transition"], s["kind"]) for s in meta.get("shots", [])]
+    else:
+        motions = [(s.get("motion"), sc["background"]["type"]) for s, sc in
+                   zip(meta["timeline"]["scenes"], script["scenes"])]
     runs = max((sum(1 for _ in g) for _, g in itertools.groupby(motions)), default=0)
     distinct = len(set(motions))
     check("visual variety (no 3 identical moves in a row, >=3 distinct treatments)",

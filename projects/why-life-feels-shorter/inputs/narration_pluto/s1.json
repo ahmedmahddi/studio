@@ -1,0 +1,139 @@
+{
+  "provider": "deepgram",
+  "production": true,
+  "mode": "production",
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-pluto-en",
+    "preview_voice": "slt",
+    "tempo": 1.0,
+    "_project": "why-life-feels-shorter"
+  },
+  "text": "A childhood summer could feel endless. Now whole years seem to vanish. Ask almost anyone: time speeds up as we age.",
+  "duration": 8.0,
+  "sentences": [
+    {
+      "text": "A childhood summer could feel endless.",
+      "start": 0.0,
+      "end": 2.28
+    },
+    {
+      "text": "Now whole years seem to vanish.",
+      "start": 2.56,
+      "end": 4.44
+    },
+    {
+      "text": "Ask almost anyone: time speeds up as we age.",
+      "start": 4.72,
+      "end": 8.0
+    }
+  ],
+  "words": [
+    {
+      "w": "A",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "w": "childhood",
+      "start": 0.32,
+      "end": 0.72
+    },
+    {
+      "w": "summer",
+      "start": 0.72,
+      "end": 1.2
+    },
+    {
+      "w": "could",
+      "start": 1.2,
+      "end": 1.44
+    },
+    {
+      "w": "feel",
+      "start": 1.44,
+      "end": 1.76
+    },
+    {
+      "w": "endless.",
+      "start": 1.76,
+      "end": 2.16
+    },
+    {
+      "w": "Now",
+      "start": 2.56,
+      "end": 2.96
+    },
+    {
+      "w": "whole",
+      "start": 2.96,
+      "end": 3.28
+    },
+    {
+      "w": "years",
+      "start": 3.28,
+      "end": 3.6
+    },
+    {
+      "w": "seem",
+      "start": 3.6,
+      "end": 3.92
+    },
+    {
+      "w": "to",
+      "start": 3.92,
+      "end": 4.08
+    },
+    {
+      "w": "vanish.",
+      "start": 4.08,
+      "end": 4.48
+    },
+    {
+      "w": "Ask",
+      "start": 4.76,
+      "end": 5.16
+    },
+    {
+      "w": "almost",
+      "start": 5.16,
+      "end": 5.56
+    },
+    {
+      "w": "anyone:",
+      "start": 5.56,
+      "end": 6.28
+    },
+    {
+      "w": "time",
+      "start": 6.28,
+      "end": 6.68
+    },
+    {
+      "w": "speeds",
+      "start": 6.68,
+      "end": 7.0
+    },
+    {
+      "w": "up",
+      "start": 7.0,
+      "end": 7.24
+    },
+    {
+      "w": "as",
+      "start": 7.24,
+      "end": 7.48
+    },
+    {
+      "w": "we",
+      "start": 7.48,
+      "end": 7.64
+    },
+    {
+      "w": "age.",
+      "start": 7.64,
+      "end": 7.96
+    }
+  ],
+  "cache_key": "f1d1449e5f92b90c"
+}

@@ -1,0 +1,159 @@
+{
+  "provider": "deepgram",
+  "production": true,
+  "mode": "production",
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-pluto-en",
+    "preview_voice": "slt",
+    "tempo": 1.0,
+    "_project": "why-life-feels-shorter"
+  },
+  "text": "In 1877, the philosopher Paul Janet offered a simple answer. At ten, a year is a tenth of your life. At fifty, just a fiftieth.",
+  "duration": 10.4,
+  "sentences": [
+    {
+      "text": "In 1877, the philosopher Paul Janet offered a simple answer.",
+      "start": 0.0,
+      "end": 4.64
+    },
+    {
+      "text": "At ten, a year is a tenth of your life.",
+      "start": 4.92,
+      "end": 8.0
+    },
+    {
+      "text": "At fifty, just a fiftieth.",
+      "start": 8.28,
+      "end": 10.4
+    }
+  ],
+  "words": [
+    {
+      "w": "In",
+      "start": 0.0,
+      "end": 0.32
+    },
+    {
+      "w": "1877,",
+      "start": 0.32,
+      "end": 1.76
+    },
+    {
+      "w": "the",
+      "start": 1.76,
+      "end": 1.92
+    },
+    {
+      "w": "philosopher",
+      "start": 1.92,
+      "end": 2.48
+    },
+    {
+      "w": "Paul",
+      "start": 2.48,
+      "end": 2.8
+    },
+    {
+      "w": "Janet",
+      "start": 2.8,
+      "end": 3.2
+    },
+    {
+      "w": "offered",
+      "start": 3.2,
+      "end": 3.68
+    },
+    {
+      "w": "a",
+      "start": 3.68,
+      "end": 3.84
+    },
+    {
+      "w": "simple",
+      "start": 3.84,
+      "end": 4.16
+    },
+    {
+      "w": "answer.",
+      "start": 4.16,
+      "end": 4.56
+    },
+    {
+      "w": "At",
+      "start": 4.96,
+      "end": 5.36
+    },
+    {
+      "w": "ten,",
+      "start": 5.36,
+      "end": 6.0
+    },
+    {
+      "w": "a",
+      "start": 6.16,
+      "end": 6.4
+    },
+    {
+      "w": "year",
+      "start": 6.4,
+      "end": 6.64
+    },
+    {
+      "w": "is",
+      "start": 6.64,
+      "end": 6.88
+    },
+    {
+      "w": "a",
+      "start": 6.88,
+      "end": 7.04
+    },
+    {
+      "w": "tenth",
+      "start": 7.04,
+      "end": 7.36
+    },
+    {
+      "w": "of",
+      "start": 7.36,
+      "end": 7.52
+    },
+    {
+      "w": "your",
+      "start": 7.52,
+      "end": 7.68
+    },
+    {
+      "w": "life.",
+      "start": 7.68,
+      "end": 8.0
+    },
+    {
+      "w": "At",
+      "start": 8.32,
+      "end": 8.64
+    },
+    {
+      "w": "fifty,",
+      "start": 8.64,
+      "end": 9.36
+    },
+    {
+      "w": "just",
+      "start": 9.44,
+      "end": 9.76
+    },
+    {
+      "w": "a",
+      "start": 9.76,
+      "end": 9.92
+    },
+    {
+      "w": "fiftieth.",
+      "start": 9.92,
+      "end": 10.4
+    }
+  ],
+  "cache_key": "cc36e4cd126514ed"
+}
