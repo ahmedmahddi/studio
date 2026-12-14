@@ -55,14 +55,24 @@ Last updated: Milestone 2. For the milestone's results and test evidence, see
 ### Visual acquisition
 
 - **Sources** and how each is accessed:
-  - Library of Congress (`/pictures/search` JSON plus the item's `rights_information`)
+  - Library of Congress (`/pictures/search` JSON plus the item's `rights_information`; a pinned
+    `loc:<id>` costs one request; TIFF masters under 60 MB are preferred over the ~1024 px service
+    JPEGs; stereographs are rejected)
   - Wikimedia Commons (search, or `commons_category` listing; `extmetadata` licence and
     restrictions)
   - NASA Image and Video Library (third-party credit and logo exclusion)
-- **Licence policy** (`licensing.py`):
-  - Accepted: Public domain, CC0, CC BY 1.0–4.0, LoC "No known restrictions on publication",
-    US Government work, and Owned.
-  - Rejected: BY-SA, NC, ND, GFDL, anything with restrictions, and anything unrecognised.
+- **Licence policy** (`licensing.py`, tightened in M2.1):
+  - Accepted: CC0, CC BY 1.0–4.0, Owned, and Public domain / US Government work **only with a
+    documented `rights_basis`**: created more than 120 years ago, author dead more than 70 years
+    (Commons PD-old tag), or a work of a US federal agency (NASA).
+  - LoC "No known restrictions on publication" alone is **no longer accepted**: it is LoC's
+    statement that it knows of no restriction, not a licence. Commons files tagged only PD-US
+    are rejected (public domain in the US is not enough for worldwide commercial use).
+  - Rejected: BY-SA, NC, ND, GFDL, anything with restrictions, anything unrecognised.
+  - Editorial screen on top: no identifiable modern people (personality rights) and no visible
+    modern trademarks. These are checked on a contact sheet before the assets gate.
+  - `acquire` prunes files and register entries the script no longer uses, so the licensing
+    report lists exactly what is in the video.
 - **Provenance.** Every accepted file records source, source and file URLs, licence plus the raw
   licence evidence, author, attribution, retrieval time, SHA-256 and any derivative step. The
   full search log, including every rejection and its reason, goes to `assets/provenance/`.

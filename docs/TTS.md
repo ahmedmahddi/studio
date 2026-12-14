@@ -87,6 +87,12 @@ remain open:
   used.
 - **Caching.** Narration is cached by text, voice and provider, so re-renders cost no credit.
 
+## Choosing the narrator
+
+`python -m studio audition <project> --voices a,b,c --scene s1 --scene s2` reads the same passage
+in several Aura-2 voices into `projects/<id>/auditions/`, metered like any narration (about $0.01
+per voice). The chosen voice goes into the script's `voice.voice`; it is the channel's narrator.
+
 ## Owner setup (about 5 minutes, one time, free)
 
 1. Create a Deepgram account at deepgram.com. **Do not add a payment method.**
@@ -102,7 +108,21 @@ Optional second provider: create a Cloudflare account (free plan, no card) and a
 *Workers AI: Read/Edit*. Then set `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`, and use
 `"voice": {"provider": "cloudflare", "voice": "orion"}` in the script.
 
-## Budget
+## Budget and credit safeguards (M2.1)
+
+Every metered call (Deepgram TTS and STT, Cloudflare) goes through `studio/credits.py`:
+
+- **Before each request**, the cost is estimated and checked against caps in the local ledger
+  (`usage` table): total spend may not reach the $200 credit minus a $20 reserve; $2 per project;
+  $5 per day; at most 2,000 characters per request. Caps can be lowered in `budget.json`.
+- **A cap breach fails the job immediately** with exit code 4 (`NoRetryError`): no retry, no
+  request sent.
+- **HTTP 402** (credit exhausted) or **401/403** halts the provider in `credit_halts`. Nothing
+  is sent to it again until the owner clears the halt (`credits --clear-halt deepgram`).
+- `narrate` prints a pre-flight estimate before it spends anything.
+- `python -m studio credits` shows spend by provider, day and project. The API key has the
+  Member role, which cannot read Deepgram's balance, so the local ledger is the source of truth;
+  it counts list prices, so it over- rather than under-estimates.
 
 A 60-second video is about 900 characters. With Aura-2 plus STT alignment, that costs about
 $0.03 of credit; a 15-minute video costs about $0.45. The $200 credit therefore covers several

@@ -38,7 +38,9 @@ python -m studio approve my-film narration       # owner: after listening
 python -m studio render my-film                  # final
 python -m studio qc my-film                      # fail-closed; bound to output + input hashes
 python -m studio approve my-film final           # owner: after watching; requires passing QC
-python -m studio report my-film                  # licensing, research, production (time + cost)
+python -m studio report my-film                  # licensing, research, production, storyboard
+python -m studio credits                         # metered spend vs caps (never billed)
+python -m studio audition my-film --voices aura-2-draco-en,aura-2-pluto-en --scene s1
 ```
 
 ### Unattended runs: the job queue
@@ -75,7 +77,7 @@ projects/<id>/
 {
   "id": "s5", "narration": "...", "claims": ["c-james"],
   "background": {
-    "type": "image",                     // image | video | color | chart
+    "type": "image",                     // image | video | color | chart (bar, fraction, counter, dots, ...)
     "fit": "contain_blur",               // auto | cover | contain_blur
     "motion": "auto",                    // zoom_in|zoom_out|pan_*|drift_tl|drift_br|push_*|static|auto
     "acquire": {"query": "William James", "sources": ["commons", "loc", "nasa"],

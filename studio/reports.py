@@ -4,6 +4,8 @@
                              SHA-256; plus a ready-to-paste credits block
   research_report.md         each claim -> scenes -> quoted evidence -> source
   production_report.md/.json wall-clock time per stage, machine, and cost
+  storyboard.md + storyboard/ one frame per scene from the latest render, with timing,
+                             narration, claims, visual direction and the licence of each visual
 """
 from __future__ import annotations
 
@@ -12,7 +14,7 @@ from pathlib import Path
 
 from . import db
 from .project import Project
-from .util import FONTS_DIR, now_iso, read_json, sha256_file, write_json
+from .util import FONTS_DIR, now_iso, read_json, run_ffmpeg, sha256_file, write_json
 
 
 
@@ -151,6 +153,60 @@ def production(project: Project, script: dict, kind: str) -> list[Path]:
     return [project.output_dir / "production_report.md", project.output_dir / "production_report.json"]
 
 
+def storyboard(project: Project, script: dict, kind: str) -> list[Path]:
+    """Frame grabs from the rendered video (one per scene, taken once the scene's text has
+    appeared) plus a table a reviewer can read without opening the video."""
+    manifest_path = project.output_dir / f"render_{'preview' if kind == 'preview' else 'final'}.json"
+    if not manifest_path.exists():
+        return []
+    man = read_json(manifest_path)
+    video = project.output_dir / man["output"]
+    if not video.exists() or sha256_file(video) != man["output_sha256"]:
+        return []                               # never describe a video we cannot vouch for
+    timing = {t["id"]: t for t in man["timeline"]["scenes"]}
+    reg = {a["path"]: a for a in read_json(project.assets_path).get("assets", [])} \
+        if project.assets_path.exists() else {}
+    frames_dir = project.output_dir / "storyboard"
+    frames_dir.mkdir(exist_ok=True)
+    lines = [f"# Storyboard: {script['title']}", "",
+             f"From `{man['output']}` ({man['kind']}, {man['width']}x{man['height']}, "
+             f"{man['duration']:.1f} s, SHA-256 `{man['output_sha256'][:16]}…`). "
+             "Frames are taken late in each scene, after its on-screen text has appeared.", ""]
+    for sc in script["scenes"]:
+        t = timing.get(sc["id"])
+        if not t:
+            continue
+        at = t["start"] + min(t["duration"] - 0.4, max(t["duration"] * 0.8, 1.0))
+        frame = frames_dir / f"{sc['id']}.jpg"
+        run_ffmpeg(["-ss", f"{at:.2f}", "-i", str(video), "-frames:v", "1", "-vf", "scale=960:-2",
+                    "-q:v", "3", str(frame)])
+        bg = sc["background"]
+        if bg.get("type") == "chart":
+            visual = f"Procedural {bg['chart']['kind']} chart, generated in-house (owned)"
+        else:
+            a = reg.get(bg.get("src"), {})
+            visual = (f"{a.get('title', bg.get('src'))} ({a.get('source', '?')}; {a.get('license', '?')}; "
+                      f"basis: {a.get('rights_basis') or 'n/a'})")
+        insets = [reg.get(l.get("src"), {}).get("title", l.get("src")) for l in sc.get("layers", [])
+                  if l["type"] == "image"]
+        text = [l["text"] for l in sc.get("layers", []) if l["type"] == "text"]
+        lines += [f"## {sc['id']} · {t['start']:.1f}–{t['start'] + t['duration']:.1f} s", "",
+                  f"![{sc['id']}](storyboard/{sc['id']}.jpg)", "",
+                  f"- **Narration:** {sc['narration']}",
+                  f"- **Claims:** {', '.join(sc.get('claims', [])) or 'none'}",
+                  f"- **Direction:** {sc.get('direction', '')}",
+                  f"- **Visual:** {visual}"]
+        if insets:
+            lines.append(f"- **Inset:** {'; '.join(map(str, insets))}")
+        if text:
+            lines.append(f"- **On-screen text:** {' / '.join(text)}")
+        lines += [f"- **Motion / transition in:** {t.get('motion') or '-'} / {t.get('transition_in') or 'cut'}", ""]
+    out = project.output_dir / "storyboard.md"
+    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return [out]
+
+
 def write_reports(project: Project, kind: str = "final") -> list[Path]:
     script = project.load_script()
-    return licensing(project, script, kind) + [research(project, script)] + production(project, script, kind)
+    return (licensing(project, script, kind) + [research(project, script)] + production(project, script, kind)
+            + storyboard(project, script, kind))
