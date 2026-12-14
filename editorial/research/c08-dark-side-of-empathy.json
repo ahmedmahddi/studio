@@ -1,0 +1,197 @@
+{
+  "concept_id": "c08-dark-side-of-empathy",
+  "working_title": "The Dark Side of Empathy",
+  "logline": "Why one face can move us more than a million deaths, and what happened when scientists went back to check the experiments behind that famous idea.",
+  "core_question": "Is empathy a reliable guide to doing good, or a spotlight that makes us care intensely about the few and go numb to the many?",
+  "claims": [
+    {
+      "text": "Slovic argues that people who will make great efforts for a single identified victim often become numbly indifferent to victims who are 'one of many', and that statistics of mass death fail to spark feeling. He calls this psychic numbing and links it to the repeated neglect of genocide.",
+      "citation": "Slovic, P. (2007). \"If I look at the mass I will never act\": Psychic numbing and genocide. Judgment and Decision Making, 2(2), 79-95.",
+      "doi_or_url": "https://doi.org/10.1017/S1930297500000061 (open access)",
+      "quote": "These same good people, however, often become numbly indifferent to the plight of individuals who are “one of many” in a much greater problem. ... The reported numbers of deaths represent dry statistics, “human beings with the tears dried off,” that fail to spark emotion or feeling and thus fail to motivate action.",
+      "locator": "abstract (Crossref record for 10.1017/S1930297500000061)",
+      "status": "verified",
+      "note": "This is an essay and review drawing on earlier experiments, not a single new study. The 'tears dried off' phrase is a quotation within the abstract that Slovic attributes to others (Paul Brodeur, as commonly cited; attribution not checked). Volume, issue and pages confirmed via Crossref."
+    },
+    {
+      "text": "Västfjäll, Slovic and colleagues found that affect and valuation of lives may begin to decline as soon as there are two endangered lives rather than one ('compassion fade'). The decline was reversed when multiple lives were described in a more unitary way.",
+      "citation": "Västfjäll, D., Slovic, P., Mayorga, M., & Peters, E. (2014). Compassion fade: Affect and charity are greatest for a single child in need. PLOS ONE, 9(6), e100115.",
+      "doi_or_url": "https://doi.org/10.1371/journal.pone.0100115",
+      "quote": "In our first two studies, we demonstrated that valuation of lives is associated with affective feelings (self-reported and psychophysiological) and that a decline in compassion may begin with the second endangered life. In Study 3, this fading of compassion was reversed by describing multiple lives in a more unitary fashion.",
+      "locator": "abstract (Europe PMC / PubMed 24940738)",
+      "status": "verified",
+      "note": "Open access, so the figures can be redrawn with credit. The studies used hypothetical donations, and the 'one vs two' effect is exactly what later replications challenge (see the Majumder et al. and Maier et al. claims)."
+    },
+    {
+      "text": "Small, Loewenstein and Slovic (2007) reported that people gave more to an identifiable victim (a named girl) than to statistical victims, and that prompting deliberative thinking reduced giving to the identifiable victim without increasing giving to statistical victims.",
+      "citation": "Small, D. A., Loewenstein, G., & Slovic, P. (2007). Sympathy and callousness: The impact of deliberative thought on donations to identifiable and statistical victims. Organizational Behavior and Human Decision Processes, 102(2), 143-153.",
+      "doi_or_url": "https://doi.org/10.1016/j.obhdp.2006.01.005",
+      "quote": "Sympathy and callousness: The impact of deliberative thought on donations to identifiable and statistical victims",
+      "locator": "title / metadata only (Crossref). Findings summarised from search-result snippets of author-hosted PDFs (CMU, Wharton), which could not be opened",
+      "status": "secondary",
+      "note": "This is the seminal identifiable-victim study, but the abstract was not opened. A preregistered replication (Maier, Wong & Feldman 2024, below) found no identifiable victim effect. Present it as the classic claim, then show the replication."
+    },
+    {
+      "text": "A preregistered far replication of Small et al. (2007), Studies 1 and 3, with hypothetical donations found no support for the identifiable victim effect or for its debiasing. A robust Bayesian re-analysis of the Lee & Feeley (2016) meta-analysis also suggested publication bias.",
+      "citation": "Maier, M., Wong, Y. C., & Feldman, G. (2024). Revisiting and rethinking the identifiable victim effect: Replication and extension of Small, Loewenstein, and Slovic (2007). Collabra: Psychology, 9(1).",
+      "doi_or_url": "https://doi.org/10.1525/collabra.90203",
+      "quote": "We found no empirical support for the identifiable victim effect (ηp2 = .000, 95% CI [.000, .003]) and subsequently no support for debiasing such a phenomenon (ηp2 = .001, 95% CI[.000, .012]). These findings suggest that the identifiable victim may be better framed in terms of ‘scope-insensitivity’.",
+      "locator": "abstract (Crossref record for 10.1525/collabra.90203)",
+      "status": "verified",
+      "note": "The abstract itself spells the meta-analysis authors as 'Lee and Freely', a typo for Lee & Feeley. Crossref lists volume 9; the year on the record is 2024. Hypothetical, not real, donations, run online. A far replication is not proof the original was false, but it is a major caveat for the film's central example."
+    },
+    {
+      "text": "Kogut & Ritov reported a 'singularity effect': contributions to a single identified victim exceeded contributions to an identified group when each was judged separately, but the preference reversed in joint evaluation.",
+      "citation": "Kogut, T., & Ritov, I. (2005). The singularity effect of identified victims in separate and joint evaluations. Organizational Behavior and Human Decision Processes, 97(2), 106-116.",
+      "doi_or_url": "https://doi.org/10.1016/j.obhdp.2005.02.003",
+      "quote": "The singularity effect of identified victims in separate and joint evaluations",
+      "locator": "title / metadata only (Crossref). The finding was summarised from WebSearch snippets of the authors' hosted PDF, which could not be opened",
+      "status": "secondary",
+      "note": "The companion paper is Kogut & Ritov (2005), 'The \"identified victim\" effect: An identified group, or just a single individual?', Journal of Behavioral Decision Making 18(3), 157-167, doi:10.1002/bdm.492 (metadata only). A secondary source describes a design of one sick child versus a group of eight children; this was not verified."
+    },
+    {
+      "text": "A preregistered close replication of Kogut & Ritov (2005, JBDM, Experiment 2) with 2,003 US online participants found no difference between a single identified and a single unidentified victim, and no singularity-by-identifiability interaction. It did find support for an ingroup bias in helping.",
+      "citation": "Majumder, R., Tai, Y. L., Ziano, I., & Feldman, G. (2024). Revisiting the impact of singularity on the Identified Victim Effect: Replication and extension of Kogut and Ritov (2005a) Study 2. Judgment and Decision Making, 19, e26.",
+      "doi_or_url": "https://doi.org/10.1017/jdm.2024.31",
+      "quote": "The replication findings failed to provide empirical support for the identified single victim effect hypothesis since we found no evidence of differences in willingness to contribute when comparing a single identified victim to a single unidentified victim (η2p = .00, 90% CI [0.00, 0.00]), and no indication for the target article’s interaction between singularity and identifiability (original: η2p = .062, 90% CI [0.01, 0.15]; replication: η2p = .00, 90% CI [0.00, 0.00]).",
+      "locator": "abstract (Crossref record for 10.1017/jdm.2024.31)",
+      "status": "verified",
+      "note": "N = 2,003, MTurk via CloudResearch, hypothetical contributions. Authors, volume and article number confirmed via Crossref."
+    },
+    {
+      "text": "Across two large online studies (N = 924 and N = 1,085), help appeals focused on one identified individual were no more effective than appeals about a group or statistics.",
+      "citation": "Hart, P. S., Lane, D., & Chinn, S. (2018). The elusive power of the individual victim: Failure to find a difference in the effectiveness of charitable appeals focused on one compared to many victims. PLOS ONE, 13(7), e0199535.",
+      "doi_or_url": "https://doi.org/10.1371/journal.pone.0199535",
+      "quote": "In both Study 1 and Study 2 no significant differences were found between the individual and the group conditions.",
+      "locator": "abstract (Europe PMC / PubMed 30020998)",
+      "status": "verified",
+      "note": "Open access. The outcomes included emotional responses, donation intentions and policy support."
+    },
+    {
+      "text": "A meta-analysis of identifiable-victim studies reported a significant but small overall effect, about r = .05.",
+      "citation": "Lee, S., & Feeley, T. H. (2016). The identifiable victim effect: A meta-analytic review. Social Influence, 11(3), 199-215.",
+      "doi_or_url": "https://doi.org/10.1080/15534510.2016.1216891",
+      "quote": "The identifiable victim effect: a meta-analytic review",
+      "locator": "title / metadata only (Crossref). The r = .05 figure came from WebSearch summaries; abstract not opened",
+      "status": "secondary",
+      "note": "Do not put r = .05 on screen until the abstract is checked. Maier et al. (2024) re-analysed this meta-analysis and reported evidence of publication bias."
+    },
+    {
+      "text": "Batson et al. (1995) found that participants induced to feel empathy for a specific person were more likely to violate a justice principle and allocate resources preferentially to that person. In Experiment 2 this meant moving a child, 'Sheri Summers', ahead of others into an immediate-help group, at others' expense.",
+      "citation": "Batson, C. D., Klein, T. R., Highberger, L., & Shaw, L. L. (1995). Immorality from empathy-induced altruism: When compassion and justice conflict. Journal of Personality and Social Psychology, 68(6), 1042-1054.",
+      "doi_or_url": "https://doi.org/10.1037/0022-3514.68.6.1042",
+      "quote": "Immorality from empathy-induced altruism: When compassion and justice conflict.",
+      "locator": "title / metadata (Crossref). Design details from WebSearch snippets of the ProQuest abstract, not opened directly",
+      "status": "secondary",
+      "note": "This is a 1990s lab study with small samples (exact N not verified) and to our knowledge no large preregistered replication. 'Sheri Summers' is a fictional child from the experimental materials, not a real person. The 'waiting list' framing is a paraphrase; the search snippets describe 'moving Sheri into the Immediate Help Group'."
+    },
+    {
+      "text": "Singer & Klimecki distinguish empathy (feeling with someone) from compassion (feeling for someone, with care and motivation to help), and argue that the two have different neural and behavioural consequences.",
+      "citation": "Singer, T., & Klimecki, O. M. (2014). Empathy and compassion. Current Biology, 24(18), R875-R878.",
+      "doi_or_url": "https://doi.org/10.1016/j.cub.2014.06.054 (PubMed 25247366)",
+      "quote": "Empathy makes it possible to resonate with others' positive and negative feelings alike--we can thus feel happy when we vicariously share the joy of others and we can share the experience of suffering when we empathize with someone in pain. Importantly, in empathy one feels with someone, but one does not confuse oneself with the other",
+      "locator": "abstract / opening (Europe PMC / PubMed 25247366)",
+      "status": "verified",
+      "note": "This is a short primer (Current Biology 'Quick guide' style), not an empirical paper. The compassion-vs-empathic-distress distinction is developed in the body text, which was not opened."
+    },
+    {
+      "text": "In a training study, empathy training increased negative affect and activity in anterior insula and anterior midcingulate cortex in response to videos of suffering. Subsequent compassion training reversed the negative affect and increased positive affect and activity in a different network.",
+      "citation": "Klimecki, O. M., Leiberg, S., Ricard, M., & Singer, T. (2014). Differential pattern of functional brain plasticity after compassion and empathy training. Social Cognitive and Affective Neuroscience, 9(6), 873-879.",
+      "doi_or_url": "https://doi.org/10.1093/scan/nst060 (PubMed 23576808)",
+      "quote": "In contrast, subsequent compassion training could reverse the increase in negative effect and, in contrast, augment self-reports of positive affect. In addition, compassion training increased activations in a non-overlapping brain network spanning ventral striatum, pregenual anterior cingulate cortex and medial orbitofrontal cortex.",
+      "locator": "abstract (Europe PMC / PubMed 23576808)",
+      "status": "verified",
+      "note": "Small fMRI sample (exact N not verified here). Compassion training always followed empathy training (no counterbalancing), and one co-author (Matthieu Ricard) is a meditation teacher, which raises allegiance questions. Treat it as suggestive. ('negative effect' is a typo for 'affect' in the original abstract.)"
+    },
+    {
+      "text": "Paul Bloom argues that empathy is 'narrow in its focus, rendering it innumerate and subject to bias', and that compassion is a better guide to moral action.",
+      "citation": "Bloom, P. (2017). Empathy and its discontents. Trends in Cognitive Sciences, 21(1), 24-31. (Book: Against Empathy: The Case for Rational Compassion, 2016.)",
+      "doi_or_url": "https://doi.org/10.1016/j.tics.2016.11.004 (PubMed 27916513)",
+      "quote": "However, empathy is narrow in its focus, rendering it innumerate and subject to bias. It can motivate cruelty and aggression and lead to burnout and exhaustion. Compassion is distinct from empathy in its neural instantiation and its behavioral consequences and is a better prod to moral action",
+      "locator": "abstract (Europe PMC / PubMed 27916513)",
+      "status": "verified",
+      "note": "This is an opinion and review piece, an argument rather than a finding. Present Bloom as one side and include counter-arguments (e.g. that empathy motivates much helping, and that the definitions differ across researchers)."
+    }
+  ],
+  "replication_and_controversy": "This topic sits right on a replication fault line. The 'one face beats a million' idea is intuitive and widely repeated, but the specific lab effects behind it are fragile. Lee & Feeley's (2016) meta-analysis reportedly found only a small effect (r ~ .05, abstract not opened). Maier, Wong & Feldman (2024) re-analysed it, found signs of publication bias, and in a preregistered replication of Small et al. (2007) found no identifiable victim effect. Majumder et al. (2024; N = 2,003) failed to replicate Kogut & Ritov's single-identified-victim effect. Hart et al. (2018) found no single-vs-group difference in two large studies. What may survive is scope insensitivity: donations barely scale with the number of victims, which Maier et al. themselves suggest as a better framing. Batson 1995 (partiality from empathy) is a small 1990s lab study without known large replications. Singer/Klimecki compassion training is a small fMRI study without counterbalancing. Do NOT claim: that 'people give more to one child than to eight' as settled fact; that 'compassion fade begins at two' as robust; that empathy is 'bad' (Bloom's is an argument); or that the Stanford Prison Experiment or Milgram show anything about empathy (the SPE is discredited: demand characteristics and guard coaching, per Le Texier 2019; avoid it). Avoid the frequently misattributed 'one death is a tragedy, a million a statistic' quote; it is commonly attributed to Stalin without a reliable source, so if used, flag it as apocryphal.",
+  "story_beats": [
+    "Hook: a single painted face lit in amber, then the camera pulls back to thousands of tiny figures. The narrator asks: which one did you feel something for?",
+    "The classic idea: Slovic's psychic numbing. 'Statistics are human beings with the tears dried off.' Why genocides were ignored while one child in a well made world news.",
+    "The experiments everyone cites: one named girl versus statistics (Small et al. 2007); one sick child versus a group (Kogut & Ritov 2005); compassion fading at two (Västfjäll et al. 2014).",
+    "The darker turn: Batson's 1995 study, where feeling for one fictional child made people willing to move her ahead of others who had waited. Empathy as unfairness.",
+    "Bloom's provocation: empathy is a spotlight, 'innumerate and subject to bias'. Is the solution to feel less?",
+    "The twist: in the 2010s-2020s, researchers re-ran the famous studies with thousands of participants and preregistered plans. The single-victim effect largely vanished (Hart et al. 2018; Majumder et al. 2024; Maier et al. 2024).",
+    "What survives: not 'one beats many' but scope insensitivity, where we give roughly the same whether 1 or 1,000 are at risk. The numbing is in our failure to scale, not in a magic single face.",
+    "The alternative: empathy versus compassion. Singer and Klimecki's lab separates feeling with from feeling for; their training study (small, early) suggests compassion is less exhausting.",
+    "Payoff: empathy is not the villain and not the hero. It is a narrow beam. The film ends on deliberately building systems (rules, institutions, numbers we act on) that care when our feelings can't scale.",
+    "Closing image: the scarf character walks into the crowd of tiny figures, which slowly become individually lit, one lantern at a time."
+  ],
+  "visual_ideas": [
+    "Painted 'spotlight' metaphor: a single lit face in a dark field of silhouettes; the beam widens and dims as numbers grow.",
+    "Info-graphic: a flat donation curve versus a rising 'number of lives' line to illustrate scope insensitivity. Use real numbers only from the Västfjäll 2014 open-access figures or the Maier 2024 data.",
+    "Replication scoreboard card: original study, replication, N, outcome (Small 2007 vs Maier 2024; Kogut & Ritov 2005 vs Majumder 2024).",
+    "Batson's 'Immediate Help Group' as a painted queue of anonymous children's silhouettes with one moved forward. Fictional and abstract, never a real child's photo.",
+    "Empathy vs compassion: two painted brains or two lanterns, one flickering (distress), one steady (care). Avoid fake fMRI blobs; if brain imagery is used, label it schematic.",
+    "Archival: avoid real atrocity images. Use abstract counts (dots, grains of sand). No identifiable victims, especially children."
+  ],
+  "youtube": {
+    "queries": [
+      "youtube \"against empathy\" Paul Bloom identifiable victim effect video views",
+      "youtube \"Against Empathy\" Paul Bloom talk OR \"Is empathy bad\" video views",
+      "youtube psychic numbing \"the more who die the less we care\" video",
+      "youtube \"identifiable victim effect\" OR \"why we care about one person but not millions\" video"
+    ],
+    "videos": [
+      {
+        "title": "Why I'm against empathy | Paul Bloom",
+        "channel": "Big Think",
+        "views": "about 514K (third-party aggregator snapshot, undated)",
+        "published": "unknown",
+        "url": "https://rosetta.to/u/bigthink/why-i-m-against-empathy-paul-bloom",
+        "angle": "Talking-head argument from Bloom's book; no replication discussion."
+      },
+      {
+        "title": "Why empathy is a bad thing (animated interview with Paul Bloom)",
+        "channel": "The Atlantic",
+        "views": "unknown",
+        "published": "c. 2016",
+        "url": "https://webarchive.library.unt.edu/web/20161103125848/http://www.theatlantic.com/video/index/474588/why-empathy-is-a-bad-thing",
+        "angle": "Short animated version of the 'against empathy' argument."
+      },
+      {
+        "title": "Why We Have More Sympathy for Baby Jessica Than for Darfur",
+        "channel": "Big Think",
+        "views": "about 7.6K (aggregator snapshot)",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=XrpDDGd6wGU",
+        "angle": "Identifiable victim effect as settled fact."
+      },
+      {
+        "title": "The more who die, the less we care (Paul Slovic, TEDxKakumaCamp)",
+        "channel": "TEDx (hosting on YouTube not confirmed)",
+        "views": "unknown",
+        "published": "June 2018 (per University of Oregon repository)",
+        "url": "https://scholarsbank.uoregon.edu/xmlui/handle/1794/23303",
+        "angle": "Slovic's own talk on psychic numbing and genocide."
+      },
+      {
+        "title": "Paul Slovic: Confronting the Deadly Arithmetic of Compassion",
+        "channel": "Talks at Google",
+        "views": "unknown",
+        "published": "October 2021",
+        "url": "https://talksatgoogle.libsyn.com/ep184-paul-slovic-confronting-the-deadly-arithmetic-of-compassion",
+        "angle": "Long-form lecture."
+      }
+    ],
+    "saturation": "medium",
+    "gap": "The searches found existing videos that present Bloom's 'against empathy' argument and the identifiable-victim effect as settled. None found addresses the 2018-2024 replication failures (Hart 2018, Majumder 2024, Maier 2024), or the reframing from 'one face' to 'scope insensitivity'. A cinematic film can own the 'famous effect meets replication' arc while keeping the real moral question."
+  },
+  "risks": [
+    "Scientific: the central example (the identifiable victim effect) has failed recent preregistered replications. The film must be built around that, not hide it.",
+    "Scientific: Batson 1995 and Klimecki 2014 are small studies. Present them as illustrative, not definitive.",
+    "Sensitivity: genocide and child suffering. No real victim images, no named real children (Baby Jessica / Rokia references should stay as historical mentions, with care), and no graphic atrocity footage.",
+    "Sensitivity: do not imply that charities or donors are foolish; avoid shaming viewers.",
+    "Legal: Bloom's book and articles are copyrighted; use only brief quotation with attribution. Slovic 2007 (JDM) is open access, but check its licence before reproducing figures.",
+    "Avoid the Stanford Prison Experiment and the apocryphal 'one death is a tragedy' Stalin quote, or flag them explicitly."
+  ]
+}

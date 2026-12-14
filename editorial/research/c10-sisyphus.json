@@ -1,0 +1,189 @@
+{
+  "concept_id": "c10-sisyphus",
+  "working_title": "One Must Imagine Sisyphus Happy",
+  "logline": "A king condemned to push a boulder forever has become a symbol of modern work. We put Camus's famous line against what psychology actually knows about meaning, effort and 'useless' jobs.",
+  "core_question": "Can endless, repetitive effort be meaningful, and what does the evidence say makes work feel worth doing?",
+  "claims": [
+    {
+      "text": "In Homer's Odyssey, Book 11, Odysseus sees Sisyphus in the underworld endlessly pushing a huge stone uphill, only for it to roll back down each time.",
+      "citation": "Homer, Odyssey 11.593-600 (Greek line numbers). Trans. Samuel Butler (1900), public domain; also trans. Butcher & Lang (1879), public domain.",
+      "doi_or_url": "https://cts.perseids.org/read/greekLit/tlg0012/tlg002/perseus-eng4/11.435-12.260 ; https://en.wikisource.org/wiki/The_Odyssey_(Butler)/Book_XI ; archive.org items theodyssey01727gut (Butler) and theodysseydonein01728gut (Butcher & Lang)",
+      "quote": "And I saw Sisyphus at his endless task raising his prodigious stone with both his hands.",
+      "locator": "Book XI, Butler translation (as rendered in the Perseus/CTS edition, revised by Power & Nagy, shown in WebSearch results)",
+      "status": "secondary",
+      "note": "The archive.org metadata for the Gutenberg Butler and Butcher & Lang texts was opened, but the text files are served from hosts blocked in this sandbox, so the exact line could not be read. Wording varies between printings (one version begins 'I also saw Sisyphus'). Before narration, copy the line from a PD 1900 Butler or 1879 Butcher & Lang printing, not from the Power & Nagy revision (that revision may carry its own copyright). Line numbers 11.593-600 are from memory; check them. Homer does not say why Sisyphus is punished. The 'cheating death' stories come from later sources."
+    },
+    {
+      "text": "Camus's essay The Myth of Sisyphus (Le Mythe de Sisyphe, 1942) ends with the line 'Il faut imaginer Sisyphe heureux', rendered in Justin O'Brien's 1955 English translation as 'One must imagine Sisyphus happy.'",
+      "citation": "Camus, A. (1942). Le Mythe de Sisyphe. Paris: Gallimard. English trans. J. O'Brien (1955), The Myth of Sisyphus and Other Essays. New York: Knopf.",
+      "doi_or_url": "https://www.penguin.co.uk/books/56970/the-myth-of-sisyphus-by-albert-camus-trans-justin-obrien-intro-james-wood/9780141182001",
+      "quote": "One must imagine Sisyphus happy.",
+      "locator": "final sentence of the essay (confirmed only via WebSearch summaries of university-hosted excerpts and Wikipedia; the book itself was not opened)",
+      "status": "secondary",
+      "note": "COPYRIGHT: Camus died in 1960, so the French text is in copyright in the EU until the end of 2030 (life + 70). The O'Brien translation is © 1955 Knopf, renewed 1983 (per the Vintage edition notice shown in search results). Only brief quotation for commentary is acceptable: the single closing sentence and perhaps one more short line, attributed, and never long passages. Archive.org copies of the full text in search results look unauthorised; do not use them. Verify the line against a physical or licensed edition before narration."
+    },
+    {
+      "text": "The Meaning in Life Questionnaire (MLQ) is a 10-item measure with two five-item subscales: the presence of meaning and the search for meaning.",
+      "citation": "Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. Journal of Counseling Psychology, 53(1), 80-93.",
+      "doi_or_url": "https://doi.org/10.1037/0022-0167.53.1.80",
+      "quote": "a 10-item measure of the presence of, and the search for, meaning in life",
+      "locator": "abstract, as quoted in WebSearch results (publisher abstract not opened; bibliographic data confirmed via Crossref)",
+      "status": "secondary",
+      "note": "The original validation used US university student samples (a WEIRD sample). The MLQ is self-report. Items are freely available from the author for research, but check terms before showing items on screen."
+    },
+    {
+      "text": "A three-level meta-analysis of 148 MLQ studies (726 effect sizes, N = 92,169) found that presence of meaning has a near-medium positive association with subjective well-being, while searching for meaning has a small negative one, which turned positive in more collectivist countries.",
+      "citation": "Li, J.-B., & Dou, K. (2019). The relationship between presence of meaning, search for meaning, and subjective well-being: A three-level meta-analysis based on the Meaning in Life Questionnaire. PsyArXiv preprint.",
+      "doi_or_url": "https://doi.org/10.31234/osf.io/2xjh7",
+      "quote": "This study shows a robust link between presence of life meaning and greater SWB, and that while searching for life meaning may be adverse to SWB, the effect is small and conditional.",
+      "locator": "abstract (Europe PMC preprint record PPR329678)",
+      "status": "verified",
+      "note": "This is a preprint record; check whether and where it was published in a peer-reviewed journal (later versions may differ). Effects are correlational and mostly cross-sectional, so they show no causation."
+    },
+    {
+      "text": "The IKEA effect: across four studies, people valued products they had built themselves (IKEA boxes, origami, Lego) more highly, but only when they completed them. When participants built and then destroyed their creations, or failed to finish, the effect dissipated.",
+      "citation": "Norton, M. I., Mochon, D., & Ariely, D. (2012). The IKEA effect: When labor leads to love. Journal of Consumer Psychology, 22(3), 453-460.",
+      "doi_or_url": "https://doi.org/10.1016/j.jcps.2011.08.002",
+      "quote": "We show that labor leads to love only when labor results in successful completion of tasks; when participants built and then destroyed their creations, or failed to complete them, the IKEA effect dissipated.",
+      "locator": "abstract (Crossref record for 10.1016/j.jcps.2011.08.002)",
+      "status": "verified",
+      "note": "This is the key Sisyphus twist: effort produces love only with completion, and Sisyphus never completes. Small lab samples. Co-author Dan Ariely was linked to a retracted 2012 PNAS paper whose field data were found to be fabricated (2021). This paper is not implicated, but name the lead author (Norton), and consider citing an independent replication (next claim)."
+    },
+    {
+      "text": "An independent cross-cultural study found the IKEA effect in 128 British and Indian 5-6-year-olds: children valued toys they had assembled over identical copies, whether they had built them alone or together.",
+      "citation": "Marsh, L. E., Gil, J., & Kanngiesser, P. (2022). The influence of collaboration and culture on the IKEA effect: Does cocreation alter perceptions of value in British and Indian children? Developmental Psychology, 58(4), 662-670.",
+      "doi_or_url": "https://doi.org/10.1037/dev0001321 (PubMed 35343714)",
+      "quote": "In both societies, children demonstrated an IKEA effect (η2p = .19), valuing their own creation over an identical copy.",
+      "locator": "abstract (Europe PMC / PubMed 35343714)",
+      "status": "verified",
+      "note": "Middle-class samples in both countries. Volume, issue and pages confirmed via Crossref."
+    },
+    {
+      "text": "In Ariely, Kamenica & Prelec's 'Legos' study, perceived meaning affected how much labour people would supply. In less meaningful conditions (including one where finished models were taken apart in front of participants, a 'Sisyphean' condition), people required higher pay and built fewer models.",
+      "citation": "Ariely, D., Kamenica, E., & Prelec, D. (2008). Man's search for meaning: The case of Legos. Journal of Economic Behavior & Organization, 67(3-4), 671-677.",
+      "doi_or_url": "https://doi.org/10.1016/j.jebo.2008.01.004",
+      "quote": "Man's search for meaning: The case of Legos",
+      "locator": "title / metadata only (Crossref). The abstract excerpt ('We investigate how perceived meaning influences labor supply') and the 'reservation wages' result come from WebSearch snippets of Duke-hosted copies, not opened",
+      "status": "secondary",
+      "note": "This is the most on-the-nose study for the film, but it is unverified here. The 'Sisyphean condition' label and the Bionicle detail are from memory and must be checked in the full text. Ariely is a co-author (see the risk on the IKEA claim). Small samples; no large replication known."
+    },
+    {
+      "text": "Graeber argued that a large and rising share of workers do 'bullshit jobs' they themselves see as pointless. Using representative EU working-conditions data, Soffia, Wood & Burchell found that the share of employees who see their work as useless is low and declining, contradicting Graeber's main propositions, though feeling one's work is useless is strongly linked to poor wellbeing.",
+      "citation": "Soffia, M., Wood, A. J., & Burchell, B. (2022). Alienation is not 'bullshit': An empirical critique of Graeber's theory of BS jobs. Work, Employment and Society, 36(5), 816-840 (online 2021).",
+      "doi_or_url": "https://doi.org/10.1177/09500170211015067",
+      "quote": "Although we find that the perception of doing useless work is strongly associated with poor wellbeing, our findings contradict the main propositions of Graeber’s theory. The proportion of employees describing their jobs as useless is low and declining and bears little relationship to Graeber’s predictions.",
+      "locator": "abstract (Crossref record for 10.1177/09500170211015067)",
+      "status": "verified",
+      "note": "Uses European Working Conditions Survey data. The authors propose poor management and toxic workplaces (alienation) as the better explanation. Graeber's original argument: 'On the Phenomenon of Bullshit Jobs' (Strike! magazine, 2013) and 'Bullshit Jobs: A Theory' (2018, Simon & Schuster); neither was opened, and both are copyrighted. Graeber died in 2020."
+    },
+    {
+      "text": "Using representative data on about 100,000 workers in 47 countries, Dur & van Lent found that about 8% of workers perceive their job as socially useless and another 17% are doubtful, with no trend over time. Workers who see their job as useless suffer for it.",
+      "citation": "Dur, R., & van Lent, M. (2019). Socially useless jobs. Industrial Relations: A Journal of Economy and Society, 58(1), 3-16.",
+      "doi_or_url": "https://doi.org/10.1111/irel.12227",
+      "quote": "We find that approximately 8 percent of workers perceive their job as socially useless, while another 17 percent are doubtful about the usefulness of their job. There are sizeable differences among countries, sectors, occupations, and age groups, but no trend over time.",
+      "locator": "abstract (Crossref record for 10.1111/irel.12227)",
+      "status": "verified",
+      "note": "International Social Survey Programme data. Compare with the YouGov poll Graeber cited (37% in the UK said their job made no meaningful contribution; not verified here). Survey wording drives the numbers."
+    },
+    {
+      "text": "Public-domain paintings of Sisyphus on Wikimedia Commons: Titian's Sisyphus (1548-49, Museo del Prado, P000426) and Franz von Stuck's Sisyphus (1920).",
+      "citation": "Wikimedia Commons. File:Titian - Sisyphus - Madrid - Prado.jpg; File:Sisyphus by von Stuck.jpg.",
+      "doi_or_url": "https://commons.wikimedia.org/wiki/File:Titian_-_Sisyphus_-_Madrid_-_Prado.jpg ; https://commons.wikimedia.org/wiki/File:Sisyphus_by_von_Stuck.jpg",
+      "quote": "Inventory number P000426 Author Titian (Tiziano Vecellio) Title Sisyphus Date 1548 - 1549 Technique Oil Support Canvas Dimension Height: 237 cm.; Width: 216 (licence: Public domain) / Franz von Stuck, 1920 (licence: Public domain)",
+      "locator": "Commons file descriptions (via Commons API imageinfo/extmetadata)",
+      "status": "verified",
+      "note": "Titian: 1658 × 1920 px. Stuck: 1552 × 1793 px; Stuck died in 1928, so the work is PD (author dead 70+ years). Both fit rights_basis in studio/licensing.py. The Stuck painting shows a nude male figure; check platform norms and frame accordingly. Other options include the Persephone-painter amphora (c. 530 BC, Munich), which would need a Commons licence check for the specific photo."
+    }
+  ],
+  "replication_and_controversy": "(1) The IKEA effect is fairly robust and has an independent cross-cultural replication in children (Marsh et al. 2022), but the original co-author Dan Ariely has a retraction tied to fabricated data (PNAS 2012, retracted 2021). The IKEA and Legos papers themselves are not implicated, but avoid building the film on Ariely-only evidence. (2) The 'Legos' Sisyphean condition is small and unreplicated, so present it as one experiment. (3) Graeber's 'bullshit jobs' thesis (large and rising share of pointless jobs) is contradicted by two large representative datasets (Dur & van Lent 2019: ~8% useless, no trend; Soffia et al. 2022: low and declining). What survives is that believing one's work is useless is strongly linked to poor wellbeing. (4) Meaning-in-life research is mostly correlational self-report; presence of meaning correlates with well-being, but causation is not established. (5) Effort justification and cognitive dissonance (Aronson & Mills 1959 initiation study) are classics, but dissonance research has replication concerns (e.g. induced-compliance paradigm replication debates); cite them carefully or not at all. Do NOT claim: that Camus said Sisyphus IS happy (he says one must IMAGINE him happy); that 'X% of jobs are bullshit' from Graeber's poll as fact; or that Homer explains Sisyphus's crime (later sources do).",
+  "story_beats": [
+    "Hook: a boulder at the top of a hill, at the moment it begins to roll back. 'This happens to him forever. And a philosopher said we should imagine him happy.'",
+    "The myth: Homer's Odyssey 11, Odysseus in the underworld, read in a public-domain translation over Titian's painting.",
+    "Camus, 1942, writing in occupied France: the absurd, the gap between our hunger for meaning and a silent universe. 'One must imagine Sisyphus happy.' (brief, attributed quote)",
+    "The question for science: does meaning come from the outcome or from the effort? Turn to the lab.",
+    "The IKEA effect: we love what we build. But the effect dissipates when the creation is destroyed or never finished. Sisyphus never finishes. Bad news for Camus?",
+    "The Lego experiment (flagged as small): watching your work dismantled makes people quit sooner. Meaning, not money, kept people building.",
+    "Modern Sisyphus: Graeber's 'bullshit jobs'. Then the twist: large surveys find far fewer useless jobs than he claimed, and no rising trend. But those who do feel useless suffer.",
+    "What actually predicts meaning: presence of meaning correlates with well-being; endlessly searching, less so. Soffia et al. point to bad management and alienation, not the task itself.",
+    "Payoff: Camus's move was not that the boulder becomes meaningful but that Sisyphus owns his response. Psychology partly agrees: meaning is perceived, social and shaped by how work is managed. Paraphrase Camus here rather than quoting more (copyright).",
+    "Closing: the scarf character walks down the hill beside Sisyphus, the moment Camus found most interesting. The boulder waits; the light turns amber."
+  ],
+  "visual_ideas": [
+    "Titian's Sisyphus (Prado, PD) as the opening establishing image, with slow Ken Burns moves on the strained shoulders.",
+    "Franz von Stuck's 1920 Sisyphus (PD) for the modern, Camus-era section.",
+    "Painted original: the descent. Sisyphus walking down the hill, seen from behind with the scarf character. This is the moment Camus focuses on.",
+    "IKEA-effect animation: a hand-built origami crane valued like an expert's, then crumpled, and the value bar collapses.",
+    "Survey bar chart: 8% useless / 17% doubtful (Dur & van Lent 2019) beside Graeber's poll claim, labelled 'poll, not representative' if used.",
+    "Meaning-in-life two-axis graphic: presence vs search, with a well-being glow.",
+    "An office worker as a modern Sisyphus pushing a paper boulder; generic, no trademarks or identifiable people.",
+    "Greek black-figure-style animation of the boulder (an original drawing inspired by vase painting; do not reuse museum photos without a licence check)."
+  ],
+  "youtube": {
+    "queries": [
+      "youtube \"one must imagine Sisyphus happy\" Camus video views",
+      "youtube \"Myth of Sisyphus\" Camus explained video Academy of Ideas OR \"Pursuit of Wonder\" OR \"School of Life\" views",
+      "youtube \"bullshit jobs\" Graeber video views"
+    ],
+    "videos": [
+      {
+        "title": "Life is Absurd. How to Live it? | ALBERT CAMUS",
+        "channel": "Einzelgänger",
+        "views": "about 1.7M (aggregator snapshot)",
+        "published": "unknown",
+        "url": "https://rosetta.to/u/einzelganger/life-is-absurd-how-to-live-it-albert-camus",
+        "angle": "Philosophy explainer of the absurd and Sisyphus."
+      },
+      {
+        "title": "Why We're Fated To Feel Lost - The Philosophy Of Albert Camus",
+        "channel": "Pursuit of Wonder",
+        "views": "about 855K (aggregator snapshot)",
+        "published": "unknown",
+        "url": "https://rosetta.to/u/pursuitofwonder/why-we-re-fated-to-feel-lost-the-philosophy-of-albert-camus",
+        "angle": "Cinematic narrated philosophy; the closest stylistic competitor."
+      },
+      {
+        "title": "If Life Has No Meaning, Why Live? | Albert Camus & The Absurd Man",
+        "channel": "Einzelgänger",
+        "views": "about 500K (aggregator snapshot)",
+        "published": "unknown",
+        "url": "https://rosetta.to/u/einzelganger/if-life-has-no-meaning-why-live-albert-camus-the-absurd-man",
+        "angle": "Philosophy explainer."
+      },
+      {
+        "title": "Introduction to Camus: The Absurd, Revolt, and Rebellion",
+        "channel": "Academy of Ideas",
+        "views": "about 332K (aggregator snapshot)",
+        "published": "unknown",
+        "url": "https://rosetta.to/u/academyofideas/introduction-to-camus-the-absurd-revolt-and-rebellion",
+        "angle": "Lecture-style philosophy."
+      },
+      {
+        "title": "One Must Imagine Sisyphus Happy",
+        "channel": "vlogbrothers",
+        "views": "about 310K (third-party tracker socialcounts.org)",
+        "published": "2026-07-21 (per tracker)",
+        "url": "https://socialcounts.org/youtube-video-analytics/--3Qi0Z0ASU",
+        "angle": "Personal vlog-essay; same title as our working title."
+      },
+      {
+        "title": "The Myth of Sisyphus is Overrated - Alex O'Connor & Joe Folley",
+        "channel": "Chris Williamson (Modern Wisdom)",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://recapio.com/digest/the-myth-of-sisyphus-is-overrated-alex-oconnor-joe-folley-by-chris-williamson",
+        "angle": "Podcast debate critiquing Camus."
+      }
+    ],
+    "saturation": "high",
+    "gap": "Camus/Sisyphus philosophy explainers are saturated, with several videos of 0.3-1.7M views. The searches found none that test the myth against data: the IKEA effect's completion condition, the Lego 'dismantled work' experiment, and the empirical demolition of the 'bullshit jobs' growth claim. The film should be positioned as 'Sisyphus meets the lab and the labour survey', not another Camus explainer, and should avoid the identical working title used by vlogbrothers in 2026."
+  },
+  "risks": [
+    "Legal: Camus's essay and the O'Brien translation are under copyright. Quote only the single closing line (and at most one other short line) with attribution. No long readings, and no unauthorised archive.org PDFs.",
+    "Legal: Graeber's book and essay are copyrighted; paraphrase. Modern revised Homer translations (Power & Nagy) may be copyrighted; use the 1900 Butler or 1879 Butcher & Lang text verbatim from a PD printing.",
+    "Scientific: Ariely co-authorship (retraction in a separate paper). Rely on Norton (lead author) and the independent Marsh et al. 2022 replication; flag the Lego study as small.",
+    "Scientific: do not present 'bullshit jobs' prevalence claims as fact; the survey evidence contradicts them.",
+    "Competition: the working title duplicates a 2026 vlogbrothers video and the saturated Camus niche. Consider a retitle such as 'The Boulder Experiment' or 'Why Pointless Work Hurts'.",
+    "Sensitivity: discussions of meaninglessness can touch on suicide (Camus opens the essay with it). Handle with care and consider a resource card.",
+    "Image: Stuck's Sisyphus shows nudity; check YouTube thumbnail and advertiser policies."
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "concept_id": "c09-understand-ancestors",
+  "working_title": "Could You Understand Your Ancestors?",
+  "logline": "Travel back through a thousand years of English, from the King James Bible to Chaucer to Ælfric, and find the exact point where your own language turns foreign, and why the everyday words held on longest.",
+  "core_question": "How far back could a modern English speaker go and still understand the people around them, and what changed along the way?",
+  "claims": [
+    {
+      "text": "Across 200 basic meanings in 87 Indo-European languages, words that are used more frequently are replaced more slowly over thousands of years. Usage frequency accounts for about half the variation in rates of lexical replacement.",
+      "citation": "Pagel, M., Atkinson, Q. D., & Meade, A. (2007). Frequency of word-use predicts rates of lexical evolution throughout Indo-European history. Nature, 449(7163), 717-720.",
+      "doi_or_url": "https://doi.org/10.1038/nature06176 (PubMed 17928860)",
+      "quote": "Across all 200 meanings, frequently used words evolve at slower rates and infrequently used words evolve more rapidly. This relationship holds separately and identically across parts of speech for each of the four language corpora, and accounts for approximately 50% of the variation in historical rates of lexical replacement.",
+      "locator": "abstract (Europe PMC / PubMed 17928860)",
+      "status": "verified",
+      "note": "This explains why Old English is a 'familiar alien': core words such as 'and', 'he', 'water', 'two' and 'mother' survive, while rarer words were replaced. The analysis is across Indo-European, not English-specific. Phylogenetic methods carry model assumptions."
+    },
+    {
+      "text": "Of 177 Old English irregular verbs, 145 were still irregular in Middle English and 98 remain irregular today. An irregular verb's 'half-life' scales with the square root of its usage frequency.",
+      "citation": "Lieberman, E., Michel, J.-B., Jackson, J., Tang, T., & Nowak, M. A. (2007). Quantifying the evolutionary dynamics of language. Nature, 449(7163), 713-716.",
+      "doi_or_url": "https://doi.org/10.1038/nature06137 (PubMed 17928859)",
+      "quote": "We have generated a data set of verbs whose conjugations have been evolving for more than a millennium, tracking inflectional changes to 177 Old-English irregular verbs. Of these irregular verbs, 145 remained irregular in Middle English and 98 are still irregular today. ... a verb that is 100 times less frequent regularizes 10 times as fast.",
+      "locator": "abstract (Europe PMC / PubMed 17928859)",
+      "status": "verified",
+      "note": "This makes a strong on-screen statistic (177 → 145 → 98). The verb set was drawn from grammars, so it is not exhaustive."
+    },
+    {
+      "text": "The Great Vowel Shift is often described as one seamless chain shift of the Middle English long vowels. Dialect evidence suggests it may have been two partly independent chains that started in different regions.",
+      "citation": "Johnston, P. A. (1992). English vowel shifting. Diachronica, 9(2), 189-226.",
+      "doi_or_url": "https://doi.org/10.1075/dia.9.2.03joh",
+      "quote": "When dealing with more northerly varieties, or Southern ones with a gap in the system, the notion of a seamless chain breaks down ... Postulating that the movement of the top two heights and the bottom two were independent in origin can explain all types of GVS shifts",
+      "locator": "abstract (Crossref record for 10.1075/dia.9.2.03joh)",
+      "status": "verified",
+      "note": "Title as given by Crossref ('English Vowel Shifting'). The point for the film: the 'GVS' is a scholarly label for a set of changes, roughly c. 1400-1700, with debated order and mechanism. Do not present it as a single event with a precise date."
+    },
+    {
+      "text": "Analysis of Survey of English Dialects data has been used to argue for a 'push-chain' ordering of the Great Vowel Shift (high-mid vowels raising before the high vowels diphthongized), showing that the order of the shift is still actively debated.",
+      "citation": "Prichard, H. (2014). Northern dialect evidence for the chronology of the Great Vowel Shift. Journal of Linguistic Geography, 2(2), 87-102.",
+      "doi_or_url": "https://doi.org/10.1017/jlg.2014.9",
+      "quote": "A geographic examination of Survey of English Dialects data provides evidence in favor of a push-chain analysis of the Great Vowel Shift, in which the Middle English high-mid long vowels raised before the high long vowels were diphthongized.",
+      "locator": "abstract (Crossref record for 10.1017/jlg.2014.9)",
+      "status": "verified",
+      "note": "Pair this with Johnston 1992 to show live scholarly debate. On-screen vowel charts should be labelled 'approximate'."
+    },
+    {
+      "text": "A large web-based study measured mutual intelligibility between 16 closely related spoken Germanic, Slavic and Romance languages in Europe, using young educated listeners (a selection of 1,833 is reported).",
+      "citation": "Gooskens, C., van Heuven, V. J., Golubović, J., Schüppert, A., Swarte, F., & Voigt, S. (2018). Mutual intelligibility between closely related languages in Europe. International Journal of Multilingualism, 15(2), 169-193.",
+      "doi_or_url": "https://doi.org/10.1080/14790718.2017.1350185",
+      "quote": "By means of a large-scale web-based investigation, we established the degree of mutual intelligibility of 16 closely related spoken languages within the Germanic, Slavic and Romance language families in Europe.",
+      "locator": "abstract excerpt as shown in WebSearch snippets (publisher page not opened); bibliographic data confirmed via Crossref",
+      "status": "secondary",
+      "note": "No peer-reviewed study was found that tests modern English speakers' comprehension of Old or Middle English directly. The mutual-intelligibility literature (Gooskens et al.) offers the methodology (cloze tests, lexical distance) and the analogy (e.g. Danish-Swedish), but any 'X% understandable' figure for Chaucer or Ælfric would be invented. An original mini-test would need to be clearly framed as informal, not science."
+    },
+    {
+      "text": "The first folio of Beowulf (Cotton MS Vitellius A XV, British Library, c. 975-1025) is available on Wikimedia Commons as a public-domain high-resolution scan (4098 × 6868 px).",
+      "citation": "Wikimedia Commons. File:Beowulf Cotton MS Vitellius A XV f. 132r.jpg.",
+      "doi_or_url": "https://commons.wikimedia.org/wiki/File:Beowulf_Cotton_MS_Vitellius_A_XV_f._132r.jpg",
+      "quote": "The first folio of the heroic epic poem Beowulf, written primarily in the West Saxon dialect of Old English. Part of the Cotton MS Vitellius A XV manuscript",
+      "locator": "Commons file description (via Commons API imageinfo/extmetadata); licence field: Public domain",
+      "status": "verified",
+      "note": "Good establishing shot for 'c. 1000' Old English, though Beowulf is poetry, not Ælfric. Register in assets.json with rights_basis: creation date > 120 years (medieval manuscript; a faithful 2D reproduction adds no new copyright in the US, and the UK position after THJ v Sheridan is also generally favourable)."
+    },
+    {
+      "text": "Ælfric of Eynsham (c. 1000) material on Commons includes three lines of the Life of St Edmund from Skeat's 1881-1900 edition (public domain), and a manuscript extract from Ælfric's Grammar held by St John's College, Oxford (licensed CC BY-SA 4.0, not PD).",
+      "citation": "Wikimedia Commons. File:Eadmund-skeat.jpg; File:Barred Þ & Tironian et - Ælfric-2r-extract.jpg; Category:Ælfric of Eynsham.",
+      "doi_or_url": "https://commons.wikimedia.org/wiki/File:Eadmund-skeat.jpg ; https://commons.wikimedia.org/wiki/File:Barred_%C3%9E_%26_Tironian_et_-_%C3%86lfric-2r-extract.jpg ; https://commons.wikimedia.org/wiki/Category:%C3%86lfric_of_Eynsham",
+      "quote": "Three lines from the Life of St. Edmund | Skeat's \"Ælfric's Lives of Saints\", available at the Internet Archive (licence: Public domain). / Barred Þ & Tironian et highlighted in Ælfric's Grammaticus | Library of St John's College, Oxford (licence: CC BY-SA 4.0)",
+      "locator": "Commons file descriptions (via Commons API imageinfo/extmetadata)",
+      "status": "verified",
+      "note": "The Skeat image is printed type, not a manuscript, so it is fine for text cards. The St John's extract is CC BY-SA 4.0, which is NOT in the PD category; check studio/licensing.py before use (share-alike may not be accepted). The category also holds Skeat's full 'Aelfric's Lives of Saints' (Internet Archive djvu scans, PD) and an Old English reading of Ælfric (File:Davids feats(Old English,slowly).ogg, CC BY-SA 4.0, by a pseudonymous Commons contributor). That recording could be a reference for pronunciation, not for broadcast unless the licence is accepted."
+    },
+    {
+      "text": "Chaucer's Canterbury Tales (c. 1390s; Ellesmere MS early 15th century, Huntington Library MS EL 26 C 9): Commons hosts a public-domain scan of the General Prologue opening folio (f. 1r, 2419 × 3000 px), many other Ellesmere folios, the Ellesmere pilgrim portrait of Chaucer (PD), and a CC0 page from the 1911 facsimile.",
+      "citation": "Wikimedia Commons. File:Ellesmere Chaucer f. 1r (General Prologue).jpg; File:ChaucerPortraitEllesmereMs.jpg; File:Page of The Ellesmere Chaucer 1.jpg; Category:Ellesmere Chaucer.",
+      "doi_or_url": "https://commons.wikimedia.org/wiki/File:Ellesmere_Chaucer_f._1r_(General_Prologue).jpg ; https://commons.wikimedia.org/wiki/File:ChaucerPortraitEllesmereMs.jpg ; https://commons.wikimedia.org/wiki/File:Page_of_The_Ellesmere_Chaucer_1.jpg ; https://commons.wikimedia.org/wiki/Category:Ellesmere_Chaucer",
+      "quote": "Ellesmere Chaucer | early 15th century | Credit: https://www.huntington.org/ellesmere-chaucer (licence: Public domain) / Portrait of Chaucer as a Canterbury pilgrim, Ellesmere manuscript of The Canterbury Tales. Appears to be a scan of a 1911 reproduction. (licence: Public domain)",
+      "locator": "Commons file description (via Commons API imageinfo/extmetadata)",
+      "status": "verified",
+      "note": "f. 1r is the 'Whan that Aprill' opening and is the key visual (2419 × 3000 px, adequate for 1080p and for Ken Burns moves). The source is the Huntington's digital facsimile; check that the Huntington imposes no extra reuse terms (in the US, faithful 2D reproductions of PD works are PD under Bridgeman v. Corel). 'Chaucer ellesmere.jpg' is also PD but has no description. The 1911 facsimile page is CC0 but small (466 × 604)."
+    },
+    {
+      "text": "The 1611 King James Bible first-edition title page is on Commons as a public-domain scan (1667 × 2607 px). Commons notes that some KJV images are restricted in the UK by Crown letters patent.",
+      "citation": "Wikimedia Commons. File:KJV-King-James-Version-Bible-first-edition-title-page-1611.jpg.",
+      "doi_or_url": "https://commons.wikimedia.org/wiki/File:KJV-King-James-Version-Bible-first-edition-title-page-1611.jpg",
+      "quote": "Frontispiece to the King James' Bible, 1611, shows the Twelve Apostles at the top. Moses and Aaron flank the central text.",
+      "locator": "Commons file description (via Commons API imageinfo/extmetadata); licence: Public domain",
+      "status": "verified",
+      "note": "Crown copyright: in the UK the KJV text is subject to perpetual Crown letters patent (Commons category notes and search snippets mention 'until 2039' for some files). This needs legal care for UK distribution; quoting short passages is generally accepted, but check. The First Folio Hamlet page (File:First-page-first-folio-Hamlet.jpg, 1623) on Commons is licensed CC BY-SA 4.0 (the photograph), not PD, so prefer other First Folio scans (e.g. the 'First Folio, Shakespeare - NNNN.jpg' series) after checking each licence."
+    },
+    {
+      "text": "Copyright note: Chaucer's text and Ælfric's text are themselves public domain. Modern critical editions (e.g. the Riverside Chaucer) and modern translations are copyrighted, so use pre-1900 editions (Skeat) or our own transcription from the manuscript.",
+      "citation": "Skeat, W. W. (ed.) (1881-1900). Ælfric's Lives of Saints. Early English Text Society (scans on Internet Archive / Commons).",
+      "doi_or_url": "https://commons.wikimedia.org/wiki/File:Aelfric%27s_Lives_of_Saints_Vol_1.djvu",
+      "quote": "File:Aelfric's Lives of Saints Vol 1.djvu",
+      "locator": "listing in Commons Category:Ælfric of Eynsham (via Commons API categorymembers)",
+      "status": "secondary",
+      "note": "Only the file's existence in the category was confirmed; its licence and dates were not opened. The rights basis (editor died 1912; published before 1929) is standard but should be confirmed on the file page."
+    }
+  ],
+  "replication_and_controversy": "Not a replication topic, but there are real scholarly uncertainties. (1) Pronunciation of Old and Middle English is reconstructed from spelling, rhyme, metre, orthoepists (from the 16th century) and comparative evidence; it is not recorded. Present reconstructions as 'best estimates'. (2) The Great Vowel Shift's start, order (push versus pull chain) and unity are debated (Johnston 1992; Prichard 2014). Avoid precise dates like 'it happened in 1450'; say 'roughly 1400-1700'. (3) No study was found that measures how much modern speakers understand Old or Middle English. Any percentage would be invented. The popular 'you'd understand back to about 1700, struggle at Chaucer, be lost at Ælfric' framing is a reasonable informal consensus, not a measured result. (4) 'Shakespeare's original pronunciation' (OP) productions are reconstructions; do not claim they sound 'exactly' as in 1600. (5) Do not repeat the myth that the King James Bible or Shakespeare 'is Old English'. Both are Early Modern English.",
+  "story_beats": [
+    "Hook: the scarf character steps through a door into 1611 London. A church reading is strange but followable. 'So far, so good.'",
+    "1600: Shakespeare and the KJV. Words you know, odd grammar ('thou', '-eth'), and vowels already mostly shifted. Most viewers pass this stage.",
+    "Interlude: the Great Vowel Shift explained with a painted vowel 'ladder'. Bite, meet, mate, out, boot, boat each climbing a rung. Scholars still argue about the order (push vs pull chain).",
+    "1390: Chaucer. 'Whan that Aprill with his shoures soote...' On paper half of it looks familiar; aloud, with unshifted vowels and pronounced final -e, it sounds Dutch-like. Comprehension drops sharply.",
+    "The twist on why anything survives: the most frequent words change slowest (Pagel et al. 2007). Irregular verbs 177 → 145 → 98 (Lieberman et al. 2007). The core of the language is the oldest part.",
+    "1000: Ælfric of Eynsham, a teacher who wrote clear, plain prose for ordinary readers. On the page: þ, ð, æ, and words you almost recognise. Aloud: a foreign language with familiar islands.",
+    "Why: the Norman Conquest's French vocabulary, the loss of case endings, and the shift from Old English word order. The language rebuilt itself in about 300 years.",
+    "The honest limit: nobody has measured exactly where comprehension breaks, and our pronunciations are reconstructions. The film invites viewers to test themselves (informally), comparing it to Danish-Swedish mutual intelligibility research.",
+    "Payoff: your ancestors a thousand years ago would recognise your 'water', 'mother', 'and' and 'two', the words that refuse to die. Language change is continuous; there is no moment where English 'became' English.",
+    "Closing: the camera pulls back over a manuscript page as each century's voice overlaps into a modern sentence."
+  ],
+  "visual_ideas": [
+    "Time-door device: the scarf character opens doors labelled 1611, 1390, 1000. Each room is painted in period style (amber candlelight, slate stone).",
+    "Manuscript inserts from Commons: Beowulf f.132r (PD, high-res) for Old English script texture; Skeat's printed Ælfric lines for readable text; Ellesmere f. 1r General Prologue (PD, Huntington scan) plus the pilgrim portrait of Chaucer for Chaucer; KJV 1611 title page (PD).",
+    "Animated vowel-ladder chart of the Great Vowel Shift, with word examples moving up rungs. Label it 'approximate'.",
+    "Word-survival tree: 200 meanings as leaves, with frequency mapped to how long a leaf stays green (inspired by Pagel et al.; redraw, don't copy).",
+    "Irregular-verb funnel: 177 → 145 → 98, with verbs such as 'help/holp' falling out.",
+    "Interactive-style on-screen test: show a line, pause, reveal a modern gloss. Make clear it is informal.",
+    "Letterforms: þ (thorn), ð (eth), æ (ash), ƿ (wynn) and the Tironian et ⁊ as animated glyph intros.",
+    "Old-English-letter-to-'ye' gag: explain that 'Ye Olde' 'Ye' is thorn written like a y."
+  ],
+  "youtube": {
+    "queries": [
+      "youtube could you understand Old English Middle English time travel video views",
+      "youtube Simon Roper \"how far back in time could you understand English\" OR \"Old English\" views",
+      "Simon Roper \"An Anglo-Saxon and a Norseman\" OR \"Comprehensible Old English\" youtube views million",
+      "youtube \"Great Vowel Shift\" video views Ian Hart OR \"Langfocus\" OR \"RobWords\"",
+      "youtube Chaucer Middle English pronunciation reading \"Canterbury Tales\" original pronunciation video views",
+      "openculture December 2025 \"How Far Back in History Can You Start to Understand English\" video channel"
+    ],
+    "videos": [
+      {
+        "title": "How Far Back in Time Could You Go and Still Understand English?",
+        "channel": "YesterVid",
+        "views": "unknown (widely covered by Mental Floss, Gizmodo, IFLScience, Open Culture)",
+        "published": "unknown; press coverage from 2016 onward and again 2025",
+        "url": "https://yestervid.com/how-far-back-in-time-could-you-go-and-still-understand-english/",
+        "angle": "Exactly our premise: a narrated walk backwards through English. This is the main direct competitor."
+      },
+      {
+        "title": "An Anglo-Saxon and a Norseman (conversation in reconstructed Old English and Old Norse)",
+        "channel": "Simon Roper",
+        "views": "nearly 4 million (as reported by New Statesman, Oct 2021)",
+        "published": "before 2021",
+        "url": "https://newstatesman.com/the-culture-interview/2021/10/simon-roper-the-23-year-old-reconstructing-the-past-for-millions-of-online-viewers",
+        "angle": "Performed reconstructions; Roper's channel also has a video shifting from Old English to modern English in one monologue."
+      },
+      {
+        "title": "The English Great Vowel Shift in action!",
+        "channel": "Dr Geoff Lindsey",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://lemmy.cadence.moe/lemmy.blahaj.zone/p/36094454",
+        "angle": "Phonetician's animated GVS explainer (link is a discussion thread referencing it)."
+      },
+      {
+        "title": "Middle English video by Kent MEMS students",
+        "channel": "University of Kent MEMS (reported)",
+        "views": "over 1.07 million (reported on a Kent blog page; not verified)",
+        "published": "unknown",
+        "url": "https://blogs.kent.ac.uk/memsnews/wp-json/wp/v2/posts/1606",
+        "angle": "Student performance in Middle English."
+      },
+      {
+        "title": "Canterbury Tales General Prologue readings (e.g. J.B. Bessinger Jr.; full 45-minute reading)",
+        "channel": "various",
+        "views": "unknown",
+        "published": "various",
+        "url": "https://www.medievalists.net/2016/01/chaucers-the-canterbury-tales-in-middle-english/",
+        "angle": "Straight readings, no narrative."
+      }
+    ],
+    "saturation": "high",
+    "gap": "The 'how far back could you understand' premise is well covered by YesterVid and Simon Roper, and readings of Chaucer and Beowulf abound. Our angle must differ. We could combine the 'why the common words survive' science (Pagel 2007, Lieberman 2007), honesty about reconstruction and the lack of measured intelligibility data, and cinematic manuscript visuals. We could also frame it through a real person in each era (Ælfric the teacher, Chaucer the customs official, the KJV translators) rather than as a voice-actor demo."
+  },
+  "risks": [
+    "Production (major): our TTS voice cannot pronounce Old or Middle English credibly. Options: (a) hire or license a human reader with historical-phonology training; (b) use CC-licensed recordings (e.g. Commons OE audio, CC BY-SA, licence must be accepted by studio/licensing.py); (c) keep Old and Middle English on screen as text and only narrate in modern English. Never let TTS 'guess' Old English aloud; it will sound wrong and invite ridicule. Do not fall back to a preview voice (AGENTS.md).",
+    "Scientific: reconstructions of pronunciation are uncertain; always label them.",
+    "Competition: high saturation for the basic premise; the film needs the science-of-change angle to stand out.",
+    "Legal: modern critical editions and translations of Chaucer and Beowulf are copyrighted; use PD editions or our own transcriptions. KJV text has UK Crown letters-patent restrictions. Some Commons scans are CC BY-SA (St John's Ælfric extract; First Folio Hamlet photo), not PD, so check against studio/licensing.py.",
+    "Accuracy: avoid the 'Shakespeare is Old English' error, and avoid presenting the Great Vowel Shift as a single dated event."
+  ]
+}

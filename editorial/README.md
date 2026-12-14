@@ -17,6 +17,9 @@ independently from primary and peer-reviewed sources, and the scenarios are our 
 | `CONCEPTS.md` | Ten original documentary concepts with independent research and key sources |
 | `RANKING.md` | Scoring matrix across six criteria, with the weights used |
 | `RECOMMENDATIONS.md` | The three strongest candidates for 8–12 minute documentaries |
+| `research/*.json` | Independent research per concept: verified quotes, caveats, story beats, YouTube searches |
+
+Regenerate the reports: `python tools/editorial_signals.py` and `python tools/editorial_report.py`.
 
 ## Method
 
