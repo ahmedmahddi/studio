@@ -1,0 +1,195 @@
+{
+  "assets": [
+    {
+      "path": "assets/music/pad.wav",
+      "type": "music",
+      "source": "generated",
+      "generator": "studio.sample.make_music (procedural numpy synthesis)",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T11:43:40+00:00",
+      "sha256": "c88bde24126924b3db1d6594ca71cd37b89ec5b528f78d582c5e03a43c0bde97",
+      "attribution_required": false,
+      "title": "Ambient pad (original)"
+    },
+    {
+      "path": "assets/visuals/s3_loc-96518671.jpg",
+      "type": "image",
+      "source": "Library of Congress",
+      "source_id": "loc:96518671",
+      "title": "[Crowd of street-railroad strikers, Bayonne, New Jersey]",
+      "source_url": "https://www.loc.gov/pictures/item/96518671/",
+      "file_url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c17000/3c17000/3c17096v.jpg",
+      "license": "No known restrictions on publication",
+      "license_evidence": "No known restrictions on publication.",
+      "license_url": null,
+      "author": "Unknown",
+      "attribution_required": false,
+      "attribution": "Library of Congress, Prints & Photographs Division (LC-USZ62-117096 (b&w film copy neg.))",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T11:47:13+00:00",
+      "sha256": "e9aa1f5bfda16253abd6f28f2fb4ee2f9c922e64b862bd782df7ea29d02824cb",
+      "download": {
+        "downloaded_bytes": 122225,
+        "original_sha256": "fb1e18c5550471068c5539c559604a9bc6932304773a96ef4c33ce6093096cee",
+        "original_size": [
+          1024,
+          810
+        ],
+        "size": [
+          1024,
+          810
+        ]
+      },
+      "provenance_file": "assets/provenance/s3.json"
+    },
+    {
+      "path": "assets/visuals/s6_loc-2014680263.jpg",
+      "type": "image",
+      "source": "Library of Congress",
+      "source_id": "loc:2014680263",
+      "title": "[Assembly line] Vicker Sons & Maxim Gun Factory",
+      "source_url": "https://www.loc.gov/pictures/item/2014680263/",
+      "file_url": "https://tile.loc.gov/storage-services/service/pnp/ggbain/00200/00265v.jpg",
+      "license": "No known restrictions on publication",
+      "license_evidence": "No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html",
+      "license_url": null,
+      "author": "Bain News Service",
+      "attribution_required": false,
+      "attribution": "Library of Congress, Prints & Photographs Division (LC-DIG-ggbain-00265 (digital file from original neg.))",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T12:12:39+00:00",
+      "sha256": "ec9b3c0b14238bd944982dd8b695b5dd1bac208d042511ac16de11fd5900c1a7",
+      "download": {
+        "downloaded_bytes": 159875,
+        "original_sha256": "f57f4bae4b34e9951359f4e91039f65d38b4a5024d42f9f4128d30148effb1fd",
+        "original_size": [
+          1024,
+          751
+        ],
+        "size": [
+          1024,
+          751
+        ]
+      },
+      "provenance_file": "assets/provenance/s6.json"
+    },
+    {
+      "path": "assets/visuals/s6_layer1_loc-2025667132.jpg",
+      "type": "image",
+      "source": "Library of Congress",
+      "source_id": "loc:2025667132",
+      "title": "Bathing beach, Monument Beach, Mass.",
+      "source_url": "https://www.loc.gov/pictures/item/2025667132/",
+      "file_url": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a00000/1a05000/1a05400/1a05411v.jpg",
+      "license": "No known restrictions on publication",
+      "license_evidence": "No known restrictions on publication.",
+      "license_url": null,
+      "author": "Unknown",
+      "attribution_required": false,
+      "attribution": "Library of Congress, Prints & Photographs Division (LC-DIG-pcrd-1a05411 (digital file from original, front)\nLC-DIG-pcrd-2a05411 (digital file from original, back))",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T12:13:42+00:00",
+      "sha256": "f47b5466a0dc467df18c2a03b14ef63d0405a8f84560f8e570b2a20572e35174",
+      "download": {
+        "downloaded_bytes": 466052,
+        "original_sha256": "c5adbf59ad163b0b58b5fd5158564b1111c2bb9535a4cb65cb8defd70ad71576",
+        "original_size": [
+          1024,
+          679
+        ],
+        "size": [
+          1024,
+          679
+        ]
+      },
+      "provenance_file": "assets/provenance/s6_layer1.json"
+    },
+    {
+      "path": "assets/visuals/s1_loc-2016851546.jpg",
+      "type": "image",
+      "source": "Library of Congress",
+      "source_id": "loc:2016851546",
+      "title": "Old clock, U.S. Supreme Court, [Washington, D.C.]",
+      "source_url": "https://www.loc.gov/pictures/item/2016851546/",
+      "file_url": "https://cdn.loc.gov/service/pnp/npcc/28700/28720v.jpg",
+      "license": "No known restrictions on publication",
+      "license_evidence": "No known restrictions on publication. For more information, see National Photo Company Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/275_npco.html",
+      "license_url": null,
+      "author": "Unknown",
+      "attribution_required": false,
+      "attribution": "Library of Congress, Prints & Photographs Division (LC-DIG-npcc-28720 (digital file from original))",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T12:26:10+00:00",
+      "sha256": "1097cd10e0094c1cc2380c7ff1ca94bf947e13cbbf2c36d0cd4a665d21b25269",
+      "download": {
+        "downloaded_bytes": 137042,
+        "original_sha256": "e42ab7c2969f82b46aea3345670036579ebd21e0a8574cbcc1d6ae6c3f95e377",
+        "original_size": [
+          795,
+          1024
+        ],
+        "size": [
+          795,
+          1024
+        ]
+      },
+      "provenance_file": "assets/provenance/s1.json"
+    },
+    {
+      "path": "assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg",
+      "type": "image",
+      "source": "Wikimedia Commons",
+      "source_id": "commons:File:Houghton 2002M-44 - James by Notman, 1880.jpg",
+      "title": "Houghton 2002M-44 - James by Notman, 1880",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Houghton_2002M-44_-_James_by_Notman,_1880.jpg",
+      "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Houghton_2002M-44_-_James_by_Notman%2C_1880.jpg/1280px-Houghton_2002M-44_-_James_by_Notman%2C_1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "Public domain",
+      "license_evidence": "Public domain",
+      "license_url": null,
+      "author": "J. Notman, Boston (photographer)",
+      "attribution_required": false,
+      "attribution": "J. Notman, Boston (photographer) / Wikimedia Commons / Public domain",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T12:43:00+00:00",
+      "sha256": "4c8d0e3d132cf104de8f02b9a91fe32e847038d118c241fd8f32a8080cd1e486",
+      "download": {
+        "downloaded_bytes": 361742,
+        "original_sha256": "978f448eb7464de470607042432f6422b69bacebb9d54713d11607eaadd291f5",
+        "original_size": [
+          1280,
+          1945
+        ],
+        "size": [
+          1280,
+          1945
+        ]
+      },
+      "provenance_file": "assets/provenance/s5.json"
+    },
+    {
+      "path": "assets/visuals/s7_nasa-nhq-2020-1221-earth-views.mp4",
+      "type": "video",
+      "source": "NASA Image and Video Library",
+      "source_id": "nasa:NHQ_2020_1221_Earth Views",
+      "title": "Earth Views from the ISS - No Music",
+      "source_url": "https://images.nasa.gov/details/NHQ_2020_1221_Earth%20Views",
+      "file_url": "https://images-assets.nasa.gov/video/NHQ_2020_1221_Earth Views/NHQ_2020_1221_Earth Views~large.mp4",
+      "license": "US Government work (public domain)",
+      "license_evidence": "NASA media usage guidelines: NASA material is generally not subject to US copyright; no third-party credit found in metadata",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "author": "HQ",
+      "attribution_required": false,
+      "attribution": "NASA (HQ)",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T12:43:11+00:00",
+      "sha256": "575fc160feb4e2fc8a91286369ac19aed2730c128b74c851429f80f6d11e6358",
+      "download": {
+        "downloaded_bytes": 12048119,
+        "original_sha256": null,
+        "derivative": "segment 1200.0s + 20.0s, stream copy (no re-encode); only this segment was fetched, so the full original was not hashed"
+      },
+      "provenance_file": "assets/provenance/s7.json"
+    }
+  ]
+}
