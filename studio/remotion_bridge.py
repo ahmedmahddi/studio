@@ -293,7 +293,8 @@ def render(project, plan_name: str, voice_mode: str = "preview", until: float | 
     silent = build / "picture.mp4"
     cmd = [_npx(), "remotion", "render", "src/index.ts", "Documentary", str(silent),
            f"--props={props_path}", f"--public-dir={public}", "--codec=h264", f"--crf={crf}",
-           "--image-format=jpeg", "--jpeg-quality=92", "--log=warn", "--muted"]
+           "--image-format=jpeg", "--jpeg-quality=92", "--color-space=bt709",  # TV-range BT.709 (yuv420p), not full-range JPEG colour
+           "--log=warn", "--muted"]
     if scale != 1.0:
         cmd.append(f"--scale={scale}")
     if concurrency:

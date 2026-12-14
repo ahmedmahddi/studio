@@ -32,9 +32,31 @@ def _scene_usage(script: dict) -> dict[str, list[str]]:
     return use
 
 
+def _plan_usage(project: Project, script: dict, plan_name: str) -> dict[str, list[str]]:
+    """Files used by a Remotion edit plan, per shot (as the render resolved them)."""
+    from .remotion_bridge import _resolve_src
+    plan = read_json(project.path(plan_name))
+    mpath = project.dir / "image_manifest.json"
+    manifest = read_json(mpath) if mpath.exists() else None
+    use: dict[str, list[str]] = {}
+    for shot in plan["shots"]:
+        refs = [shot.get("src")] + [layer["src"] for layer in shot.get("layers", [])]
+        for ref in filter(None, refs):
+            use.setdefault(_resolve_src(project, ref, manifest), []).append(shot["id"])
+    if script.get("music"):
+        use.setdefault(script["music"]["file"], []).append("music bed")
+    return use
+
+
+def _render_meta(project: Project, kind: str) -> dict:
+    path = project.output_dir / f"render_{kind}.json"
+    return read_json(path) if path.exists() else {}
+
+
 def licensing(project: Project, script: dict, kind: str) -> list[Path]:
     reg = {a["path"]: a for a in read_json(project.assets_path).get("assets", [])}
-    use = _scene_usage(script)
+    meta = _render_meta(project, kind)
+    use = _plan_usage(project, script, meta["plan"]) if meta.get("engine") == "remotion" else _scene_usage(script)
     rows, credits = [], []
     for path, scenes in use.items():
         a = reg.get(path, {})
@@ -63,7 +85,8 @@ def licensing(project: Project, script: dict, kind: str) -> list[Path]:
     out = project.output_dir
     write_json(out / "licensing_report.json", data)
     lines = [f"# Licensing report: {script['title']}", "", f"Generated {data['generated_at']} for the {kind} render.",
-             "", "| File | Scenes | Source | Licence | Attribution | SHA-256 ok |", "|---|---|---|---|---|---|"]
+             "", f"| File | {'Shots' if meta.get('engine') == 'remotion' else 'Scenes'} | Source | Licence | Attribution | SHA-256 ok |",
+             "|---|---|---|---|---|---|"]
     for r in rows:
         src = f"[{r['source']}]({r['source_url']})" if r.get("source_url") else str(r["source"])
         lines.append(f"| `{Path(r['path']).name}` | {', '.join(r['scenes'])} | {src} | "
@@ -81,7 +104,9 @@ def licensing(project: Project, script: dict, kind: str) -> list[Path]:
               f"preview provider: `{voice.get('preview_provider', 'flite')}` (CMU Flite, permissive licence, "
               "draft use only).", "", "## Paste into the video description", "", "```",
               "Narration: AI-generated voice.", "Visual credits:"] + \
-             [c[2:] for c in credits] + ["Charts and graphics: original.", "```", ""]
+             [c[2:] for c in credits] + ["Charts and graphics: original."] + \
+             (["Illustrations: original, created for this channel with AI image generation (ChatGPT)."]
+              if any(r.get("source") == "chatgpt" for r in rows) else []) + ["```", ""]
     (out / "licensing_report.md").write_text("\n".join(lines), encoding="utf-8")
     return [out / "licensing_report.md", out / "licensing_report.json"]
 
@@ -148,7 +173,12 @@ def production(project: Project, script: dict, kind: str) -> list[Path]:
               f"Video length: {meta.get('duration', 0):.1f}s", "", "## Cost", "",
               "- Cash spent: **$0.00**", f"- Narration: `{provider}`, {chars} characters; "
               f"{cost['free_allowance_consumed']}", f"- {cost['archives']}",
-              "- Rendering: local CPU (FFmpeg); no paid services, no billing accounts.", ""]
+              ("- Rendering: local CPU, Remotion " + str(meta.get("remotion")) + " (free licence for an individual; "
+               "no licence key, telemetry off) plus FFmpeg for the audio; no paid services, no billing accounts."
+               if meta.get("engine") == "remotion" else
+               "- Rendering: local CPU (FFmpeg); no paid services, no billing accounts."),
+              "- Images: original illustrations made in the owner's existing ChatGPT subscription (no extra cost)."
+              if meta.get("engine") == "remotion" else "", ""]
     (project.output_dir / "production_report.md").write_text("\n".join(lines), encoding="utf-8")
     return [project.output_dir / "production_report.md", project.output_dir / "production_report.json"]
 

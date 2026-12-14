@@ -1,0 +1,331 @@
+{
+  "project": "why-life-feels-shorter",
+  "generated_at": "2026-12-14T17:17:15+00:00",
+  "render_kind": "final",
+  "assets": [
+    {
+      "path": "assets/generated/wl01_summer_shore_bg.jpg",
+      "scenes": [
+        "01-endless-summer"
+      ],
+      "source": "chatgpt",
+      "title": "WL-01: Hook: the felt memory of an endless childhood summer.",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:45+00:00",
+      "sha256": "cf4e26b8c78559dd3a3512befe1aa28181fb575940d8a29eae835ea8dd15146e",
+      "sha256_verified": true,
+      "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+    },
+    {
+      "path": "assets/generated/wl02_child_fg.png",
+      "scenes": [
+        "01-endless-summer"
+      ],
+      "source": "chatgpt",
+      "title": "WL-02: Foreground layer for parallax over WL-01.",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:46+00:00",
+      "sha256": "e6be7655fb476868686a5a640f2d18492ac7c324f7e30b88b497184f525af1be",
+      "sha256_verified": true,
+      "derivative": "re-saved as optimised RGBA PNG (lossless)"
+    },
+    {
+      "path": "assets/generated/wl03_years_vanish.jpg",
+      "scenes": [
+        "02-years-vanish"
+      ],
+      "source": "chatgpt",
+      "title": "WL-03: 'Now whole years seem to vanish.'",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:46+00:00",
+      "sha256": "969fa41402deb27619b5b14b8be259f6fe70419ae97967f39c4740d45195a050",
+      "sha256_verified": true,
+      "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+    },
+    {
+      "path": "assets/generated/wl04_watch_in_sand.jpg",
+      "scenes": [
+        "03-title"
+      ],
+      "source": "chatgpt",
+      "title": "WL-04: 'Time speeds up as we age': background for the title card.",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:46+00:00",
+      "sha256": "15acb1d29d5f2ac981888acfe3fb094ba4ba13059a9417e59cd7d7af488fa65c",
+      "sha256_verified": true,
+      "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+    },
+    {
+      "path": "assets/generated/wl05_study_1877_bg.jpg",
+      "scenes": [
+        "04-janet-study"
+      ],
+      "source": "chatgpt",
+      "title": "WL-05: Paul Janet, 1877: the 'proportion' idea.",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:46+00:00",
+      "sha256": "22a3ee6fe71c1c245c92bb4cb7a0dacfcc2a990e8db1fbc46bd2fb66bb3c9f70",
+      "sha256_verified": true,
+      "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing); retouched: removed an Eiffel-Tower-like landmark from the window view (anachronistic for 1877); replaced with mirrored neighbouring rain-on-glass and rooftops"
+    },
+    {
+      "path": "assets/generated/wl06_study_fg.png",
+      "scenes": [
+        "04-janet-study"
+      ],
+      "source": "chatgpt",
+      "title": "WL-06: Foreground parallax layer for WL-05.",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:50+00:00",
+      "sha256": "ed0f0f4675238a97215b28279084b0148a960e360ae25c29b981e04471e39b7d",
+      "sha256_verified": true,
+      "derivative": "re-saved as optimised RGBA PNG (lossless)"
+    },
+    {
+      "path": "assets/generated/wl07_lantern_field.jpg",
+      "scenes": [
+        "06-survey"
+      ],
+      "source": "chatgpt",
+      "title": "WL-07: Atmospheric backdrop for the animated survey chart (1,865 adults).",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:50+00:00",
+      "sha256": "3a49afd5fac41b9d506d897bad44b26b7017d8dbf048416e1f9691eda2768f9c",
+      "sha256_verified": true,
+      "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+    },
+    {
+      "path": "assets/generated/wl08_rushed_crowd.jpg",
+      "scenes": [
+        "07-rushed",
+        "07b-rushed-bars"
+      ],
+      "source": "chatgpt",
+      "title": "WL-08: 'Feeling busy and rushed.'",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:50+00:00",
+      "sha256": "863ebae05b0dce9ab53af83a546083703e182d80867590a980bb45e9fecf987f",
+      "sha256_verified": true,
+      "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+    },
+    {
+      "path": "assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg",
+      "scenes": [
+        "08-james"
+      ],
+      "source": "Wikimedia Commons",
+      "title": "Houghton 2002M-44 - James by Notman, 1880",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Houghton_2002M-44_-_James_by_Notman,_1880.jpg",
+      "license": "Public domain",
+      "license_evidence": "Public domain",
+      "author": "J. Notman, Boston (photographer)",
+      "rights_basis": "created 1880: more than 120 years ago",
+      "attribution_required": false,
+      "attribution": "J. Notman, Boston (photographer) / Wikimedia Commons / Public domain",
+      "retrieved_at": "2026-12-14T14:22:01+00:00",
+      "sha256": "4c8d0e3d132cf104de8f02b9a91fe32e847038d118c241fd8f32a8080cd1e486",
+      "sha256_verified": true,
+      "derivative": null
+    },
+    {
+      "path": "assets/generated/wl09_hollow_years.jpg",
+      "scenes": [
+        "09-hollow-years"
+      ],
+      "source": "chatgpt",
+      "title": "WL-09: William James: routine makes the years 'grow hollow and collapse'.",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:50+00:00",
+      "sha256": "9492a3c0078272a047d299645405f3b5473ca166c8eadf0f7e5d3c4fefb88cc8",
+      "sha256_verified": true,
+      "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+    },
+    {
+      "path": "assets/generated/wl10_routine_days.jpg",
+      "scenes": [
+        "10-routine"
+      ],
+      "source": "chatgpt",
+      "title": "WL-10: 'Routine tasks are remembered as shorter.'",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:50+00:00",
+      "sha256": "6aec34cefac51411df234a5a281a8fc1a20e492d0780adb2334e6f8fa5e0b4cd",
+      "sha256_verified": true,
+      "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+    },
+    {
+      "path": "assets/generated/wl11_novel_holiday.jpg",
+      "scenes": [
+        "11-novelty"
+      ],
+      "source": "chatgpt",
+      "title": "WL-11: 'A holiday that flies by feels long in hindsight.'",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:50+00:00",
+      "sha256": "fdba57c0773db6525896e3c8b1e915f8c39df1c56d412fac0064d03bd170b617",
+      "sha256_verified": true,
+      "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+    },
+    {
+      "path": "assets/generated/wl12_fewer_images.jpg",
+      "scenes": [
+        "12-fewer-images"
+      ],
+      "source": "chatgpt",
+      "title": "WL-12: Bejan's proposal: ageing minds take in fewer new images each day.",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:50+00:00",
+      "sha256": "f9dd48147e5092d49224502254a2629a0c7de21468eb1fbaadafac93a6846a93",
+      "sha256_verified": true,
+      "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+    },
+    {
+      "path": "assets/generated/wl13_shore_return_bg.jpg",
+      "scenes": [
+        "13-shore-return"
+      ],
+      "source": "chatgpt",
+      "title": "WL-13: Bookend and takeaway: 'Fill your years with firsts.'",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:50+00:00",
+      "sha256": "28332ad2d7237048d6d387627e4dad0a618d8a83d485160f148130d4f08917fc",
+      "sha256_verified": true,
+      "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+    },
+    {
+      "path": "assets/generated/wl14_adult_fg.png",
+      "scenes": [
+        "13-shore-return"
+      ],
+      "source": "chatgpt",
+      "title": "WL-14: Foreground layer for WL-13 (bookend of WL-02).",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "author": "Generated with ChatGPT for this channel",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "attribution_required": false,
+      "attribution": "",
+      "retrieved_at": "2026-12-14T16:44:54+00:00",
+      "sha256": "919da98a2b50454b38b8b7d46c8bdaabdc2cdf3d74860c1bf5a156d546b9c998",
+      "sha256_verified": true,
+      "derivative": "re-saved as optimised RGBA PNG (lossless)"
+    },
+    {
+      "path": "assets/music/pad.wav",
+      "scenes": [
+        "music bed"
+      ],
+      "source": "generated",
+      "title": "Ambient pad (original)",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": null,
+      "author": null,
+      "rights_basis": null,
+      "attribution_required": false,
+      "attribution": null,
+      "retrieved_at": "2026-12-14T11:43:40+00:00",
+      "sha256": "c88bde24126924b3db1d6594ca71cd37b89ec5b528f78d582c5e03a43c0bde97",
+      "sha256_verified": true,
+      "derivative": null
+    }
+  ],
+  "generated": [
+    {
+      "item": "Charts, text cards, gradients, transitions",
+      "license": "Owned (generated in-house by studio)"
+    },
+    {
+      "item": "Inter typeface (bundled)",
+      "license": "SIL Open Font License 1.1",
+      "note": "see fonts/LICENSE.txt; OFL places no restriction on documents/videos made with it"
+    }
+  ],
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-pluto-en",
+    "preview_provider": "flite",
+    "preview_voice": "slt",
+    "tempo": 1.0
+  },
+  "disclosure": "Narration is AI-generated (synthetic voice). Required by Deepgram ToS s.3.5 and appropriate under YouTube's altered/synthetic content policy."
+}

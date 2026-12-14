@@ -7,5 +7,5 @@ On a fresh machine they must be re-recorded from the owner's words below; they a
 |---|---|---|---|---|
 | 2026-12-14 | narrator choice | owner (chat) | "3 c and its just me remotion" | Aura-2 `aura-2-pluto-en`; Remotion under the free licence for individuals |
 | 2026-12-14 | script, sources, assets | owner (chat) | "I approve the script, sources and assets, go ahead" | `approve <stage> --by owner`, note quoting the message |
-| pending | narration | owner | n/a | Needed before the clean final render |
+| 2026-12-14 | narration | owner (chat) | "I approve the narration, render the final" | `approve narration --by owner`, note quoting the message |
 | pending | final | owner | n/a | Needed after QC passes, before publishing |

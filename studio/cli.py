@@ -348,8 +348,10 @@ def cmd_remotion(a):
             # A review copy (watermarked, for judging the recorded narration) needs the content gates;
             # the clean, publishable render needs the narration approval too, like `render`.
             check_gates(conn, p, "draft" if a.review else "render", p.load_script())
+    t = time.time()
     meta = rrender(p, a.plan, "preview" if a.preview_voice else "production",
                    until=a.until, out_name=a.out, concurrency=a.concurrency, scale=a.scale, review=a.review)
+    log_stage(p, f"remotion_render_{meta['kind']}", t, {"plan": a.plan, "output": meta["output"]})
     print(f"Done: {meta['output']} ({meta['duration']:.1f}s, Remotion {meta['remotion']})")
 
 
