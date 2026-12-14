@@ -1,0 +1,171 @@
+{
+  "concept_id": "c01-person-you-become",
+  "working_title": "The Person You'll Become",
+  "logline": "Almost everyone believes they have finished changing, yet decades of longitudinal data say the self keeps drifting, sometimes so far that a 14-year-old and the 77-year-old they became barely resemble each other on paper.",
+  "core_question": "If we can see how much we have changed in the past, why are we so sure we will stay the same, and what does the long-term data actually say about how much a person changes?",
+  "claims": [
+    {
+      "text": "In a study of more than 19,000 people aged 18 to 68, people of all ages reported large past change but predicted relatively little future change: the 'end of history illusion'.",
+      "citation": "Quoidbach, J., Gilbert, D. T., & Wilson, T. D. (2013). The end of history illusion. Science, 339(6115), 96-98.",
+      "doi_or_url": "https://doi.org/10.1126/science.1229294 (PubMed 23288539)",
+      "quote": "Young people, middle-aged people, and older people all believed they had changed a lot in the past but would change relatively little in the future.",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "N > 19,000 across several online studies (personality, values, preferences). Mostly cross-sectional: predictions of one age group were compared with recollections of an older group, not with measured change in the same people. Effect sizes not quoted here; check the paper's figures before narrating numbers."
+    },
+    {
+      "text": "The same paper reports a practical consequence: people overpaid for future opportunities to indulge their current preferences.",
+      "citation": "Quoidbach, J., Gilbert, D. T., & Wilson, T. D. (2013). The end of history illusion. Science.",
+      "doi_or_url": "https://doi.org/10.1126/science.1229294",
+      "quote": "This \"end of history illusion\" had practical consequences, leading people to overpay for future opportunities to indulge their current preferences.",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "The specific dollar figures (often retold as a favourite-band concert ten years from now) were NOT verified from the paper here; do not narrate exact amounts without checking the full text."
+    },
+    {
+      "text": "A meta-analysis of 92 longitudinal samples found that personality traits change on average across the life course: social dominance, conscientiousness and emotional stability rise especially between 20 and 40, and change continues into middle and old age.",
+      "citation": "Roberts, B. W., Walton, K. E., & Viechtbauer, W. (2006). Patterns of mean-level change in personality traits across the life course: a meta-analysis of longitudinal studies. Psychological Bulletin, 132(1), 1-25.",
+      "doi_or_url": "https://doi.org/10.1037/0033-2909.132.1.1 (PubMed 16435954)",
+      "quote": "Results showed that people increase in measures of social dominance (a facet of extraversion), conscientiousness, and emotional stability, especially in young adulthood (age 20 to 40).",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "92 samples. Mean-level (population average) change, not proof that every individual changes. Abstract also: 'Of the 6 trait categories, 4 demonstrated significant change in middle and old age.' Broadly replicated in later work, though effect sizes are moderate."
+    },
+    {
+      "text": "Rank-order consistency of traits rises with age, from about .31 in childhood to .54 in college, .64 at 30, and plateaus near .74 between 50 and 70 (over a fixed ~6.7-year interval); longer intervals mean lower consistency.",
+      "citation": "Roberts, B. W., & DelVecchio, W. F. (2000). The rank-order consistency of personality traits from childhood to old age: a quantitative review of longitudinal studies. Psychological Bulletin, 126(1), 3-25.",
+      "doi_or_url": "https://doi.org/10.1037/0033-2909.126.1.3 (PubMed 10668348)",
+      "quote": "trait consistency increased from .31 in childhood to .54 during the college years, to .64 at age 30, and then reached a plateau around .74 between ages 50 and 70 when time interval was held constant at 6.7 years.",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "152 longitudinal studies, 3,217 test-retest correlations. Important nuance for the film: people become MORE stable with age, but never perfectly stable, and stability decays over longer intervals."
+    },
+    {
+      "text": "In the Scottish Mental Survey 1947 '6-Day Sample', teacher ratings at about age 14 showed no significant stability with self- and other-ratings at age 77 in simple correlations; a rater-controlled model found significant 63-year stability only for Stability of Moods and near-significant for Conscientiousness.",
+      "citation": "Harris, M. A., Brett, C. E., Johnson, W., & Deary, I. J. (2016). Personality stability from age 14 to age 77 years. Psychology and Aging.",
+      "doi_or_url": "https://doi.org/10.1037/pag0000133 (PubMed 27929341)",
+      "quote": "correlations suggested no significant stability of any of the 6 characteristics or their underlying factor, dependability, over the 63-year interval. However, a more complex model, controlling rater effects, indicated significant 63-year stability of 1 personality characteristic, Stability of Moods, and near-significant stability of another, Conscientiousness.",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "Original sample N = 1,208; only N = 174 took part at 77 (heavy attrition, possible selection bias). Different raters (teachers at 14 vs self/close other at 77) and only 6 single-item-style characteristics. Do NOT say 'personality completely changes' or 'you become a different person'; the authors conclude stability is 'generally quite low, but that some aspects of personality in older age may relate to personality in childhood.'"
+    },
+    {
+      "text": "The end-of-history pattern has been found in children aged 4 to 11, but not when children judge other people.",
+      "citation": "Sacchi, A., Sah, J., Finlay, M., & Starmans, C. (2024). Forever young: The end of history illusion in children. Cognition, 105867.",
+      "doi_or_url": "https://doi.org/10.1016/j.cognition.2024.105867 (PubMed 38954903)",
+      "quote": "Two studies with 4- to 11-year-olds (N = 256) suggest that they do, even in a within-subject design where the same child is asked questions about the past and the future. A third study (N = 83) finds that this illusion does not persist when children are asked about other people.",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "Conceptual extension, still based on self-report of perceived change."
+    },
+    {
+      "text": "The size of the illusion varies across cultures: larger in U.S. than Japanese participants, partly linked to self-esteem and self-concept clarity.",
+      "citation": "Haas, B. W., & Omura, K. (2022). Cultural differences in susceptibility to the end of history illusion. Personality and Social Psychology Bulletin.",
+      "doi_or_url": "https://doi.org/10.1177/01461672211036873 (PubMed 34384297)",
+      "quote": "the difference between reported past and predicted future change was greater for U.S. Americans than Japanese",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "Shows the effect is not a fixed universal constant; Western samples may overstate it."
+    },
+    {
+      "text": "A longitudinal test of the illusion for life satisfaction (three waves, U.S. adults) challenged the original claim, and the original authors published a reanalysis disputing that conclusion, followed by a reply.",
+      "citation": "Harris, M. A., & Busseri, M. A. (2019). Is there an 'end of history illusion' for life satisfaction? Evidence from a three-wave longitudinal study. Journal of Research in Personality, 83, 103869; reply: Busseri, M. A., & Harris, M. A. (2020). Life satisfaction and the 'end of history illusion': A reply to Quoidbach, Gilbert, and Wilson (2020). JRP, 88, 104013.",
+      "doi_or_url": "https://doi.org/10.1016/j.jrp.2019.103869 ; https://doi.org/10.1016/j.jrp.2020.104013",
+      "quote": "",
+      "locator": "Crossref metadata only (no abstract available)",
+      "status": "secondary",
+      "note": "Titles, DOIs and journal confirmed via Crossref. The substance (most people accurate or over-predicting change in life satisfaction, per a WebSearch summary) was NOT read in the papers; check before use. Key point: the illusion is best supported for personality/values/preferences, contested for life satisfaction."
+    },
+    {
+      "text": "Self-continuity research finds people feel less connected to more distant past and future selves, with patterns varying by age, direction and context.",
+      "citation": "Lu, Y., Gerstorf, D., & Löckenhoff, C. E. (2023). Age differences in self-continuity in Germany and the United States. Journals of Gerontology: Series B.",
+      "doi_or_url": "https://doi.org/10.1093/geronb/gbad002 (PubMed 36617791)",
+      "quote": "In both data sets, self-continuity was higher in older ages and decreased with distance from the present, especially for the past.",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "German SOEP n = 1,656; U.S. n = 230; preregistered. Useful counterpoint: older people feel more continuous, consistent with rising trait stability."
+    }
+  ],
+  "replication_and_controversy": "Solid: average personality change across adulthood (Roberts et al. 2006 meta-analysis; rising but imperfect rank-order stability, Roberts & DelVecchio 2000). Reasonably robust as a phenomenon: people predict less future change than they report for the past (replicated in children, across cultures, in a developmental amnesic case). Contested: whether this is an 'illusion' in the sense of a measured prediction error. Quoidbach et al. 2013 compared predictions of younger people with recollections of older people; recollected change may itself be inflated (autobiographical memory bias), so the comparison is not against actual measured change. For life satisfaction, Harris & Busseri (2019) argued against the illusion using longitudinal data; Quoidbach et al. reanalysed and disagreed; this exchange is unresolved. Harris et al. 2016 (age 14 to 77) is a single study with N = 174 at follow-up out of 1,208, different raters at each wave, and teacher ratings of 6 characteristics: it must NOT be described as proof that 'you become a completely different person'. Do not claim exact concert-ticket dollar figures without reading the paper. Do not claim personality change is unlimited or fully chosen; much change is normative and gradual.",
+  "story_beats": [
+    "Hook: a painted classroom in 1950 Scotland; a teacher fills in a rating card for a 14-year-old. Cut to the same card, yellowed, beside a questionnaire filled out 63 years later. Question: is it the same person?",
+    "The confident present: the scarf character looks at a row of past selves in shop-window reflections, all different, then at an empty window for the future, which shows the same reflection. Introduce the asymmetry.",
+    "The 2013 Science study: 19,000+ people, ages 18-68, all say 'I changed a lot, I will change little.' Animated bar chart: remembered change vs predicted change.",
+    "Turn 1: is it really an illusion? The study compared different people's memories with others' predictions. Memory is a storyteller. Introduce the life-satisfaction dispute as an honest open question.",
+    "What longitudinal data actually shows: Roberts et al. meta-analysis of 92 samples. Traits drift on average: more conscientious and emotionally stable in the 20s-30s; openness falls in old age.",
+    "Turn 2: stability rises too. Rank-order consistency from .31 in childhood to about .74 at 50-70. You become more yourself, yet never frozen; and over long spans, consistency decays.",
+    "The 63-year test: the Scottish 6-Day Sample, 1,208 teenagers rated in 1947-50, 174 traced in 2012. Simple correlations: almost nothing. With rater effects controlled: mood stability survives, conscientiousness nearly. Spell out the caveats on screen.",
+    "Why we freeze the future: it is easy to remember change and hard to imagine it; children already do it; culture modulates it.",
+    "Payoff: decisions made for a 'finished' self (tattoos, careers, grudges, permanent bets). Practical frame: treat today's preferences as provisional, leave room for the stranger you will become.",
+    "Closing image: the scarf character walks into a fog where future reflections are blurred, not blank; voice-over returns to the 1947 rating card."
+  ],
+  "visual_ideas": [
+    "Painted 1940s-50s Scottish classroom with a teacher's rating card (fictional reconstruction, no real names or forms reproduced).",
+    "Mirror/shop-window series: past selves in amber, future self in flat slate grey.",
+    "Info-graphic: two bars per age group (remembered vs predicted change) drawn as paint strokes; label as schematic unless exact values are taken from the paper.",
+    "Roberts & DelVecchio stability curve (.31, .54, .64, .74) as a rising horizon line across a painted landscape of life stages.",
+    "Mean-level change: trait 'rivers' widening and narrowing across ages (schematic, labelled as averages).",
+    "Two portraits facing each other across a 63-year gap, with a thin, frayed thread between them for the weak correlation and one solid strand for mood stability.",
+    "Archival: public-domain material on the Scottish Mental Surveys was not verified in this pass; any image must be checked on Wikimedia Commons with a documented rights basis before use."
+  ],
+  "youtube": {
+    "queries": [
+      "end of history illusion youtube video",
+      "end of history illusion you will change (site: youtube.com)",
+      "youtube \"you will change more than you think\" personality change video Dan Gilbert \"psychology of your future self\" views",
+      "\"How much will you change in the future? More than you think\" TED-Ed views"
+    ],
+    "videos": [
+      {
+        "title": "The psychology of your future self (Dan Gilbert)",
+        "channel": "TED",
+        "views": "885K on YouTube per a third-party aggregator (date unknown); not confirmed on YouTube",
+        "published": "2014 (filmed March 2014)",
+        "url": "https://www.youtube.com/watch?v=XNbaR54Gpj4",
+        "angle": "One of the study's authors presents the end of history illusion in ~7 minutes; 'works in progress that mistakenly think they're finished'."
+      },
+      {
+        "title": "How much will you change in the future? More than you think - Bence Nanay",
+        "channel": "TED-Ed",
+        "views": "385,948 views on the TED-Ed lesson page; 563,734 plays on TED.com (YouTube count unknown)",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=kfDvdYj0_fA",
+        "angle": "Short animated philosophy lesson on the illusion; little on longitudinal data or critiques."
+      },
+      {
+        "title": "The End of History Illusion: Why You Underestimate How Much You Will Change",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=L2_EBYoyK-g",
+        "angle": "Explainer of the 2013 finding."
+      },
+      {
+        "title": "Is the 'end of history' illusion affecting your development?",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=SOdbCwDofCg",
+        "angle": "Self-development framing."
+      },
+      {
+        "title": "The Psychological Illusion We All Fall For",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=luU_saDf8TM",
+        "angle": "Appears to cover the same illusion (title only seen)."
+      }
+    ],
+    "saturation": "medium",
+    "gap": "Existing videos retell the 2013 Science result as settled and stop there. None found that pairs it with what longitudinal data actually shows (Roberts meta-analyses, rising-but-imperfect stability), the 63-year Scottish study and its caveats, or the open dispute over whether it is a true prediction error. A cinematic, honest 'what really changes and what stays' film is open."
+  },
+  "risks": [
+    "Overclaiming Harris et al. 2016 ('you are a different person at 77'): small follow-up N, different raters, heavy attrition.",
+    "Presenting the end of history illusion as a measured prediction error when the core evidence compares recollection with prediction across different people.",
+    "Retelling concert-ticket dollar figures from memory without checking the paper.",
+    "Personality change messaging can drift into self-help promises; keep it descriptive.",
+    "Scottish Mental Survey participants are real, possibly living private individuals: no names, faces or identifiable records; use only fictional reconstructions.",
+    "TED talk material is copyrighted; refer to, do not excerpt."
+  ]
+}

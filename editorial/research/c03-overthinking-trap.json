@@ -1,0 +1,196 @@
+{
+  "concept_id": "c03-overthinking-trap",
+  "working_title": "The Overthinking Trap",
+  "logline": "Thinking hard about yourself feels like the road to self-knowledge, but psychology shows that how you look inward, not how much, decides whether you find insight or sink into a loop.",
+  "core_question": "Why does more self-reflection sometimes make us more confused and distressed rather than wiser, and what kinds of self-reflection actually help?",
+  "claims": [
+    {
+      "text": "Private self-consciousness confounds two distinct dispositions, rumination and reflection, which may explain the 'self-absorption paradox': higher self-attention is linked to both more self-knowledge and more distress.",
+      "citation": "Trapnell, P. D., & Campbell, J. D. (1999). Private self-consciousness and the five-factor model of personality: distinguishing rumination from reflection. Journal of Personality and Social Psychology.",
+      "doi_or_url": "https://doi.org/10.1037/0022-3514.76.2.284 (PubMed 10074710)",
+      "quote": "Results suggest that the PrSC scale confounds two unrelated, motivationally distinct dispositions--rumination and reflection--and that this confounding may account for the \"self-absorption paradox\" implicit in PrSC research findings: Higher PrSC scores are associated with more accurate and extensive self-knowledge yet higher levels of psychological distress.",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "Correlational, questionnaire-based (4 studies). The rumination/reflection distinction is widely used and has held up psychometrically."
+    },
+    {
+      "text": "Self-reflection and insight are separable: in the SRIS, the Self-Reflection factor correlated positively with anxiety and stress, while the Insight factor correlated negatively with depression, anxiety and stress.",
+      "citation": "Grant, A. M., Franklin, J., & Langford, P. (2002). The Self-Reflection and Insight Scale: a new measure of private self-consciousness. Social Behavior and Personality, 30(8), 821-835.",
+      "doi_or_url": "https://doi.org/10.2224/sbp.2002.30.8.821",
+      "quote": "The SRIS-SR correlated positively with anxiety and stress, but not with depression and alexithymia. The SRIS-IN was negatively correlated with depression, anxiety, stress and alexithymia, and positively correlated with cognitive flexibility and self-regulation. Individuals who had kept diaries had higher SRIS-SR scores but lower SRISIN scores than did those who had not kept diaries.",
+      "locator": "abstract (via Crossref API)",
+      "status": "verified",
+      "note": "Correlational scale-validation study; the diary finding is cross-sectional and must NOT be presented as 'journaling makes you less insightful'. Later validations (e.g. Banner et al. 2024; Hanke et al. 2026) support the two-factor split with some item-level issues."
+    },
+    {
+      "text": "The widely used Ruminative Responses Scale was re-analysed into 'brooding' and 'reflection' components, with brooding the more maladaptive one.",
+      "citation": "Treynor, W., Gonzalez, R., & Nolen-Hoeksema, S. (2003). Rumination reconsidered: A psychometric analysis. Cognitive Therapy and Research, 27, 247-259.",
+      "doi_or_url": "https://doi.org/10.1023/A:1023910315561",
+      "quote": "",
+      "locator": "Crossref metadata only (no abstract available)",
+      "status": "secondary",
+      "note": "Bibliographic details confirmed via Crossref (vol 27, pp 247-259, June 2003). Content (brooding vs reflection; reflection related to more depression concurrently but less over time) is from secondary knowledge; read the paper before narrating specifics."
+    },
+    {
+      "text": "Repetitive thought is not inherently harmful: it can be constructive or unconstructive depending on valence, context and whether processing is abstract or concrete.",
+      "citation": "Watkins, E. R. (2008). Constructive and unconstructive repetitive thought. Psychological Bulletin.",
+      "doi_or_url": "https://doi.org/10.1037/0033-2909.134.2.163 (PubMed 18298268)",
+      "quote": "Several potential principles accounting for these distinct consequences of RT are identified within this review: (a) the valence of thought content, (b) the intrapersonal and situational context in which RT occurs, and (c) the level of construal (abstract vs. concrete processing) adopted during RT.",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "Narrative review; key nuance against a simple 'thinking is bad' message."
+    },
+    {
+      "text": "Rumination prospectively predicts increases in depressive symptoms (response styles theory), here in 722 young adolescents over seven months.",
+      "citation": "Hilt, L. M., McLaughlin, K. A., & Nolen-Hoeksema, S. (2010). Examination of the response styles theory in a community sample of young adolescents. Journal of Abnormal Child Psychology.",
+      "doi_or_url": "https://doi.org/10.1007/s10802-009-9384-3 (PubMed 20084450)",
+      "quote": "Higher levels of rumination and lower levels of problem-solving and distraction were associated with increases in depressive symptoms over time.",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "N = 722 6th-8th graders, 7 months; observational. The rumination-depression link is one of the most robust findings in this area across many studies."
+    },
+    {
+      "text": "Referring to yourself with non-first-person pronouns or your own name during introspection (distanced self-talk) improved performance and reduced distress in social-stress tasks across seven studies.",
+      "citation": "Kross, E., Bruehlman-Senecal, E., Park, J., Burson, A., Dougherty, A., Shablack, H., Bremner, R., Moser, J., & Ayduk, O. (2014). Self-talk as a regulatory mechanism: how you do it matters. Journal of Personality and Social Psychology.",
+      "doi_or_url": "https://doi.org/10.1037/a0035173 (PubMed 24467424)",
+      "quote": "using non-first-person pronouns and one's own name (rather than first-person pronouns) during introspection enhances self-distancing.",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "Seven studies, total N = 585. Abstract also: the non-first-person group 'performed better according to objective raters' and 'displayed less distress'. Lab tasks (first impressions, public speaking), short-term effects."
+    },
+    {
+      "text": "A direct replication found distanced self-talk reduced an electrophysiological marker of emotional arousal (late positive potential) without extra anticipatory effort.",
+      "citation": "Webster, C. T., Berg, M. K., Kross, E., & Moser, J. S. (2022). An event-related potential investigation of distanced self-talk: Replication and comparison to detached reappraisal. International Journal of Psychophysiology.",
+      "doi_or_url": "https://doi.org/10.1016/j.ijpsycho.2022.05.003 (PubMed 35568270)",
+      "quote": "Directly replicating past findings, distanced self-talk led to a reduction in an affective arousal ERP, the late positive potential (LPP), without increasing stimulus preceding negativity (SPN)",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "N = 67; same research group (Kross, Moser), so not independent. The comparison strategy (detached reappraisal) failed to replicate in the same study."
+    },
+    {
+      "text": "Self-distancing from future stressors predicted and (experimentally) produced lower anxiety, mediated by less vivid imagery.",
+      "citation": "White, R. E., Kuehn, M. M., Duckworth, A. L., Kross, E., & Ayduk, Ö. (2019). Focusing on the future from afar: Self-distancing from future stressors facilitates adaptive coping. Emotion.",
+      "doi_or_url": "https://doi.org/10.1037/emo0000491 (PubMed 30221949)",
+      "quote": "Adopting a self-distanced (vs. self-immersed) perspective when reflecting on a future stressor led to lower levels of anxiety as well as lower imagery vividness.",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "Total N = 2,344 across three studies (adults and adolescents); Studies 1-2 correlational, Study 3 experimental."
+    },
+    {
+      "text": "People often cannot accurately report the causes of their own behaviour and instead give plausible but inaccurate explanations (limits of introspection).",
+      "citation": "Nisbett, R. E., & Wilson, T. D. (1977). Telling more than we can know: Verbal reports on mental processes. Psychological Review, 84(3), 231-259.",
+      "doi_or_url": "https://doi.org/10.1037/0033-295X.84.3.231",
+      "quote": "",
+      "locator": "Crossref metadata only (no abstract available)",
+      "status": "secondary",
+      "note": "Bibliographic details confirmed via Crossref; content summarised from secondary knowledge. A classic, heavily debated paper: some of its demonstrations (e.g. position effect with stockings) are small and old; later critics argued people are sometimes accurate. Frame as 'introspection is unreliable about causes', not 'introspection is useless'."
+    },
+    {
+      "text": "Choice-blindness experiments: participants fail to notice that the option they are shown is not the one they chose, yet give introspective reasons for it; manipulated and non-manipulated reasons look very similar.",
+      "citation": "Johansson, P., Hall, L., Sikström, S., Tärning, B., & Lind, A. (2006). How something can be said about telling more than we can know: on choice blindness and introspection. Consciousness and Cognition.",
+      "doi_or_url": "https://doi.org/10.1016/j.concog.2006.09.004 (PubMed 17049881)",
+      "quote": "participants fail to notice mismatches between their intended choice and the outcome they are presented with, while nevertheless offering introspectively derived reasons for why they chose the way they did.",
+      "locator": "abstract",
+      "status": "verified",
+      "note": "Builds directly on Nisbett & Wilson. Choice blindness has been replicated in several domains, but detection rates vary by task."
+    }
+  ],
+  "replication_and_controversy": "Robust: rumination (especially brooding) prospectively predicts depressive symptoms across many samples; the rumination vs reflection distinction (Trapnell & Campbell 1999) and the self-reflection vs insight distinction (Grant et al. 2002) are psychometrically supported, though correlational. Moderately robust: distanced self-talk and self-distancing effects, many studies and one direct ERP replication, but mostly from the Kross/Ayduk/Moser network, short-term lab outcomes, and no large independent preregistered multi-site replication found in this pass; a 2020 dissertation reported null effects on self-esteem. Contested/nuanced: Nisbett & Wilson 1977 is a landmark but debated; do not say 'we never know why we do things'. Must NOT claim: that journaling or self-reflection harms people (the SRIS diary finding is cross-sectional), that talking to yourself in the third person cures anxiety or depression, or that 'reflection' as measured by the RRS is purely healthy (its relationship to depression is mixed). This is a mental-health-adjacent topic: avoid clinical advice and include a pointer to professional help.",
+  "story_beats": [
+    "Hook: 2 a.m. The scarf character sits at a window, replaying a sentence from a meeting. Painted thought-loops spiral out of the lamp like smoke. 'Surely if I think about it long enough, I'll understand.'",
+    "The paradox: people who pay the most attention to themselves know themselves better and are also more distressed. Trapnell & Campbell's split: two motives wearing the same coat, curiosity (reflection) and threat (rumination).",
+    "Turn 1: self-reflection is not insight. Grant et al.'s scale: thinking about yourself a lot tracks anxiety and stress; feeling clear about yourself tracks the opposite. Reflection is the effort; insight is the result, and they can diverge.",
+    "The cost of the loop: rumination predicts later depressive symptoms (722 adolescents, 7 months), and brooding is the harmful flavour.",
+    "Turn 2: maybe introspection itself is less reliable than it feels. Nisbett & Wilson 1977; choice blindness: people defend choices they never made, with fluent reasons.",
+    "Not all repetitive thought is bad: Watkins' review; concrete, solution-oriented thinking vs abstract 'why me' thinking.",
+    "The distancing move: Kross et al. 2014. Speaking to yourself by name before a speech; less distress, better performance by objective raters; replicated in a brain-signal study.",
+    "Honesty beat: what is robust, what is promising, and what is only lab-tested. Not therapy; if loops are persistent, seek help.",
+    "Payoff: the scarf character steps outside the window frame and sees themselves at the desk from across the street, as a friend would; the thought-smoke thins into a single line of text.",
+    "Close: the goal is not to think less, but to think from further away and more concretely."
+  ],
+  "visual_ideas": [
+    "Thought-loops as amber smoke spirals that tighten (brooding) vs open into a branching path (reflection).",
+    "Two figures sharing one coat to show the confounded scale splitting into two (Trapnell & Campbell).",
+    "Diagram: 'self-reflection' and 'insight' as two separate dials that do not move together (schematic; no fabricated correlation values).",
+    "Choice-blindness reconstruction: two painted faces on cards, a sleight-of-hand swap, the character explaining a choice they never made.",
+    "Camera pull-back in painted space for self-distancing: first-person close-up to third-person wide shot; caption the pronoun shift ('I' to the character's own name, using a fictional name).",
+    "Timeline graphic of the rumination-depression link (7-month study), labelled as observational.",
+    "No archival material verified in this pass; any historical portraits (e.g., of early introspection psychologists) must be checked on Wikimedia Commons with a rights basis."
+  ],
+  "youtube": {
+    "queries": [
+      "overthinking psychology documentary youtube rumination",
+      "overthinking rumination psychology (site: youtube.com)",
+      "youtube \"why you overthink everything\" video channel views",
+      "youtube \"talk to yourself in third person\" self-distancing Ethan Kross Chatter video",
+      "\"4 Types of Overthinking and How to Stop Them\" Therapy in a Nutshell views"
+    ],
+    "videos": [
+      {
+        "title": "4 Types of Overthinking and How to Stop Them - Worry, Intrusive Thoughts, Rumination, Over-Analyzing",
+        "channel": "Therapy in a Nutshell",
+        "views": "unknown",
+        "published": "2026 (episode listing dated April 24, 2026; YouTube date not confirmed)",
+        "url": "https://www.youtube.com/watch?v=28BkdLXQA-c",
+        "angle": "Therapist-led skills video; practical, not research-narrative."
+      },
+      {
+        "title": "6 Therapy Skills to Stop Overthinking Everything",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=tK2LaefZcy8",
+        "angle": "Coping-skills list."
+      },
+      {
+        "title": "Breaking the Habit of Overthinking: Rumination and the Insight Trap",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=KEoW6Rvtzwc",
+        "angle": "Closest to our angle: argues insight alone rarely stops rumination."
+      },
+      {
+        "title": "Psychology of Overthinkers: Why Your Brain Won't Let You Rest",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=tHfcnRfeE-s",
+        "angle": "General explainer."
+      },
+      {
+        "title": "The Psychology of People Who Overthink Everything",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=exzohX_pzkA",
+        "angle": "Personality-trait listicle style."
+      },
+      {
+        "title": "Overthinking: Rumination is PSYCHOLOGICAL TORTURE",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=lhjMOOreQtA",
+        "angle": "Emotive framing."
+      },
+      {
+        "title": "The Overthinking Trap: How to Stop and Escape",
+        "channel": "unknown (a web result attributes it to Psych2Go; unconfirmed)",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://alugha.com/videos/454722b0-eb34-11ed-a31f-0531b9cec17c?lang=eng",
+        "angle": "Animated self-help; SAME title as our working title."
+      }
+    ],
+    "saturation": "high",
+    "gap": "Overthinking is saturated with therapist tips and listicles, and our working title already exists. What is missing: a cinematic, evidence-graded film on the paradox that self-reflection and insight are different things (Trapnell & Campbell; Grant et al.), the limits of introspection (Nisbett & Wilson; choice blindness), and distancing as a tested technique with honest caveats. Retitle around 'self-reflection is not insight' or 'the self-absorption paradox' to stand apart."
+  },
+  "risks": [
+    "Mental health sensitivity: viewers with depression or anxiety; avoid treatment claims and add a help-resources card.",
+    "Over-generalising correlational findings (e.g., 'journaling makes you less insightful').",
+    "Distanced self-talk evidence comes mostly from one research network; present as promising, not proven at scale.",
+    "Working title duplicates an existing video title.",
+    "Nisbett & Wilson and Treynor et al. were not read in full in this pass (secondary); verify before scripting specifics."
+  ]
+}
