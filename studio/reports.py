@@ -1,0 +1,151 @@
+"""Owner/reviewer reports written to output/:
+
+  licensing_report.md/.json  every asset: source, licence, evidence, attribution,
+                             SHA-256; plus a ready-to-paste credits block
+  research_report.md         each claim -> scenes -> quoted evidence -> source
+  production_report.md/.json wall-clock time per stage, machine, and cost
+"""
+from __future__ import annotations
+
+import platform
+from pathlib import Path
+
+from .project import Project
+from .util import FONTS_DIR, now_iso, read_json, sha256_file, write_json
+
+RATES = {   # list prices, used only to show free-credit consumption (nothing is billed)
+    "deepgram": ("Deepgram Aura-2 free credit", 0.030 / 1000, "USD of one-time $200 free credit"),
+    "cloudflare": ("Cloudflare Workers AI free daily allocation", 1363.64 / 1000, "neurons of 10,000/day"),
+}
+
+
+def _scene_usage(script: dict) -> dict[str, list[str]]:
+    use: dict[str, list[str]] = {}
+    for sc in script["scenes"]:
+        bg = sc["background"]
+        if bg.get("src"):
+            use.setdefault(bg["src"], []).append(sc["id"])
+        for layer in sc.get("layers", []):
+            if layer["type"] == "image":
+                use.setdefault(layer["src"], []).append(sc["id"])
+    if script.get("music"):
+        use.setdefault(script["music"]["file"], []).append("music bed")
+    return use
+
+
+def licensing(project: Project, script: dict, kind: str) -> list[Path]:
+    reg = {a["path"]: a for a in read_json(project.assets_path).get("assets", [])}
+    use = _scene_usage(script)
+    rows, credits = [], []
+    for path, scenes in use.items():
+        a = reg.get(path, {})
+        p = project.path(path)
+        ok_hash = p.exists() and a.get("sha256") == sha256_file(p)
+        rows.append({"path": path, "scenes": scenes, "source": a.get("source"), "title": a.get("title"),
+                     "source_url": a.get("source_url"), "license": a.get("license"),
+                     "license_evidence": a.get("license_evidence"), "author": a.get("author"),
+                     "attribution_required": a.get("attribution_required"), "attribution": a.get("attribution"),
+                     "retrieved_at": a.get("retrieved_at"), "sha256": a.get("sha256"), "sha256_verified": ok_hash})
+        if a.get("attribution"):
+            credits.append(f"- {a.get('title') or Path(path).name}: {a['attribution']}. Source: {a.get('source_url')}")
+    voice = script.get("voice") or {}
+    generated = [
+        {"item": "Charts, text cards, gradients, transitions", "license": "Owned (generated in-house by studio)"},
+        {"item": "Inter typeface (bundled)", "license": "SIL Open Font License 1.1",
+         "note": f"see {FONTS_DIR.name}/LICENSE.txt; OFL places no restriction on documents/videos made with it"},
+    ]
+    data = {"project": project.id, "generated_at": now_iso(), "render_kind": kind, "assets": rows,
+            "generated": generated, "voice": voice,
+            "disclosure": "Narration is AI-generated (synthetic voice). Required by Deepgram ToS s.3.5 and "
+                          "appropriate under YouTube's altered/synthetic content policy."}
+    out = project.output_dir
+    write_json(out / "licensing_report.json", data)
+    lines = [f"# Licensing report: {script['title']}", "", f"Generated {data['generated_at']} for the {kind} render.",
+             "", "| File | Scenes | Source | Licence | Attribution | SHA-256 ok |", "|---|---|---|---|---|---|"]
+    for r in rows:
+        lines.append(f"| `{Path(r['path']).name}` | {', '.join(r['scenes'])} | [{r['source']}]({r['source_url']}) | "
+                     f"{r['license']} | {'required' if r['attribution_required'] else 'not required'} | "
+                     f"{'yes' if r['sha256_verified'] else '**NO**'} |")
+    lines += ["", "## Licence evidence", ""]
+    for r in rows:
+        lines.append(f"- `{Path(r['path']).name}`: {r['license_evidence']} (retrieved {r['retrieved_at']}; "
+                     f"author: {r['author']})")
+    lines += ["", "## Generated and bundled material", ""]
+    lines += [f"- {g['item']}: {g['license']}" + (f" ({g['note']})" if g.get("note") else "") for g in generated]
+    lines += ["", "## Voice", "",
+              f"- Production provider: `{voice.get('provider')}` voice `{voice.get('voice')}`; "
+              f"preview provider: `{voice.get('preview_provider', 'flite')}` (CMU Flite, permissive licence, "
+              "draft use only).", "", "## Paste into the video description", "", "```",
+              "Narration: AI-generated voice.", "Image credits:"] + \
+             [c[2:] for c in credits] + ["Charts and graphics: original.", "```", ""]
+    (out / "licensing_report.md").write_text("\n".join(lines), encoding="utf-8")
+    return [out / "licensing_report.md", out / "licensing_report.json"]
+
+
+def research(project: Project, script: dict) -> Path:
+    data = project.sources()
+    src = {s["id"]: s for s in data.get("sources", [])}
+    scenes_by_claim: dict[str, list[str]] = {}
+    for sc in script["scenes"]:
+        for c in sc.get("claims", []):
+            scenes_by_claim.setdefault(c, []).append(sc["id"])
+    lines = [f"# Research and fact-check: {script['title']}", ""]
+    for c in data.get("claims", []):
+        lines += [f"## {c['id']}: {c['text']}", "",
+                  f"Status: **{c.get('status')}** (by {c.get('verified_by', '?')}, {c.get('verified_at', '?')}). "
+                  f"Scenes: {', '.join(scenes_by_claim.get(c['id'], [])) or 'none'}.", ""]
+        if c.get("caveat"):
+            lines += [f"Caveat: {c['caveat']}", ""]
+        for ev in c.get("evidence", []):
+            s = src.get(ev["source"], {})
+            link = s.get("url") or (f"https://doi.org/{s['doi']}" if s.get("doi") else "")
+            lines.append(f"- \"{ev['quote']}\" ({ev.get('locator', 'abstract')}). {s.get('citation', ev['source'])} "
+                         f"{link}")
+        lines.append("")
+    lines += ["## Sources", ""] + [f"- **{s['id']}**: {s.get('citation', s.get('title'))} "
+                                    f"{s.get('url') or ('https://doi.org/' + s['doi'] if s.get('doi') else '')}"
+                                    for s in data.get("sources", [])]
+    out = project.output_dir / "research_report.md"
+    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return out
+
+
+def production(project: Project, script: dict, kind: str) -> list[Path]:
+    log_path = project.output_dir / "production_log.json"
+    entries = read_json(log_path)["entries"] if log_path.exists() else []
+    by_stage: dict[str, float] = {}
+    for e in entries:
+        by_stage[e["stage"]] = by_stage.get(e["stage"], 0) + e["seconds"]
+    render_meta = project.output_dir / f"render_{kind}.json"
+    meta = read_json(render_meta) if render_meta.exists() else {}
+    voice = script.get("voice") or {}
+    chars = sum(len(sc.get("narration", "")) for sc in script["scenes"])
+    provider = voice.get("provider") if meta.get("voice_mode") == "production" else voice.get("preview_provider", "flite")
+    cost = {"cash_spent_usd": 0.0, "subscriptions_used": "none beyond existing ChatGPT Plus / Claude",
+            "narration_provider": provider, "narration_characters": chars}
+    if provider in RATES:
+        label, rate, unit = RATES[provider]
+        cost["free_allowance_consumed"] = f"{chars * rate:.4f} {unit} ({label})"
+    else:
+        cost["free_allowance_consumed"] = "none (local preview voice)"
+    cost["archives"] = "Library of Congress, Wikimedia Commons, NASA: free public APIs, no keys"
+    data = {"project": project.id, "generated_at": now_iso(), "render_kind": kind,
+            "machine": platform.platform(), "stage_seconds": by_stage,
+            "total_machine_seconds": round(sum(by_stage.values()), 1), "video_seconds": meta.get("duration"),
+            "cost": cost, "log": entries}
+    write_json(project.output_dir / "production_report.json", data)
+    lines = [f"# Production report: {script['title']}", "", f"Machine: {data['machine']}", "",
+             "| Stage | Machine time (s) |", "|---|---|"]
+    lines += [f"| {k} | {v:.1f} |" for k, v in by_stage.items()]
+    lines += [f"| **total** | **{data['total_machine_seconds']:.1f}** |", "",
+              f"Video length: {meta.get('duration', 0):.1f}s", "", "## Cost", "",
+              "- Cash spent: **$0.00**", f"- Narration: `{provider}`, {chars} characters; "
+              f"{cost['free_allowance_consumed']}", f"- {cost['archives']}",
+              "- Rendering: local CPU (FFmpeg); no paid services, no billing accounts.", ""]
+    (project.output_dir / "production_report.md").write_text("\n".join(lines), encoding="utf-8")
+    return [project.output_dir / "production_report.md", project.output_dir / "production_report.json"]
+
+
+def write_reports(project: Project, kind: str = "final") -> list[Path]:
+    script = project.load_script()
+    return licensing(project, script, kind) + [research(project, script)] + production(project, script, kind)

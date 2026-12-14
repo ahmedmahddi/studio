@@ -1,33 +1,35 @@
 """Command-line entry point:  python -m studio <command> ...
 
-Typical flow for one project (others can run at the same time in other terminals):
-  new  ->  (write script/sources/assets)  ->  approve script, sources, assets
-       ->  narrate  ->  approve narration  ->  render  ->  qc  ->  approve final
+Exit codes: 0 ok, 1 error, 2 QC failed, 3 waiting for a human approval.
 """
 from __future__ import annotations
 
 import argparse
+import json
+import os
 import sys
+import time
 
 from . import db
-from .project import Project, licence_problems
-from .util import StudioError
+from .project import Project
+from .util import FileLock, GateError, StudioError, now_iso, read_json, write_json
 
 GATES = {
     "narrate": ["script"],
+    "draft": ["script", "sources", "assets"],
     "render": ["script", "sources", "assets", "narration"],
 }
 
 
-def _check_gates(conn, project: Project, step: str) -> None:
-    """Refuse to proceed unless each required checkpoint is approved AND the
-    approved content is unchanged since approval."""
+def check_gates(conn, project: Project, step: str, script: dict | None = None) -> None:
+    """Refuse unless each required checkpoint is approved AND the approved
+    content is byte-for-byte unchanged since approval."""
     have = db.approvals(conn, project.id)
     missing, stale = [], []
     for stage in GATES[step]:
         if stage not in have:
             missing.append(stage)
-        elif have[stage]["content_hash"] != project.stage_hash(stage):
+        elif have[stage]["content_hash"] != project.stage_hash(stage, script):
             stale.append(stage)
     if missing or stale:
         msg = []
@@ -35,10 +37,20 @@ def _check_gates(conn, project: Project, step: str) -> None:
             msg.append("not approved: " + ", ".join(missing))
         if stale:
             msg.append("changed since approval: " + ", ".join(stale))
-        raise StudioError(f"Cannot {step} '{project.id}' ({'; '.join(msg)}).\n"
-                          f"Review, then: python -m studio approve {project.id} <stage>")
+        raise GateError(f"Cannot {step} '{project.id}' ({'; '.join(msg)}). "
+                        f"Review, then: python -m studio approve {project.id} <stage>")
 
 
+def log_stage(project: Project, stage: str, started: float, extra: dict | None = None) -> None:
+    """Append to output/production_log.json (feeds the time & cost report)."""
+    path = project.output_dir / "production_log.json"
+    data = read_json(path) if path.exists() else {"entries": []}
+    data["entries"].append({"stage": stage, "finished_at": now_iso(), "seconds": round(time.time() - started, 2),
+                            "job_id": os.environ.get("STUDIO_JOB_ID"), **(extra or {})})
+    write_json(path, data)
+
+
+# ------------------------------------------------------------------ cmds ----
 def cmd_new(a):
     p = Project(a.project)
     with db.connect() as conn:
@@ -53,9 +65,9 @@ def cmd_list(a):
         for r in rows:
             ok = db.approvals(conn, r["id"])
             marks = " ".join(("[x]" if s in ok else "[ ]") + s for s in db.STAGES)
-            print(f"{r['series_id']:<16} {r['id']:<28} {r['kind']:<5} {r['status']:<12} {marks}")
+            print(f"{r['series_id']:<16} {r['id']:<30} {r['kind']:<5} {r['status']:<16} {marks}")
         if not rows:
-            print("No projects yet. Try: python -m studio sample")
+            print("No projects yet.")
 
 
 def cmd_status(a):
@@ -66,34 +78,59 @@ def cmd_status(a):
         print(f"{row['title']}  [{row['kind']}]  status={row['status']}  series={row['series_id']}")
         for s in db.STAGES:
             if s in ok:
-                fresh = ok[s]["content_hash"] == p.stage_hash(s)
+                try:
+                    fresh = ok[s]["content_hash"] == p.stage_hash(s)
+                except (StudioError, OSError):
+                    fresh = False
                 print(f"  {s:<10} approved by {ok[s]['approved_by']} at {ok[s]['approved_at']}"
                       + ("" if fresh else "  ** CHANGED SINCE APPROVAL **"))
             else:
                 print(f"  {s:<10} pending")
-        renders = conn.execute("SELECT * FROM renders WHERE project_id=? ORDER BY id DESC LIMIT 3",
-                               (a.project,)).fetchall()
-        for r in renders:
-            print(f"  render #{r['id']} {r['mode']} {r['status']} {r['duration'] or ''} {r['error'] or ''}")
+        for j in conn.execute("SELECT * FROM jobs WHERE project_id=? ORDER BY id DESC LIMIT 6", (a.project,)):
+            print(f"  job #{j['id']} {j['kind']:<8} {j['status']:<9} attempts {j['attempts']}/{j['max_attempts']}"
+                  f" {j['checkpoint'] or ''} {(j['error'] or '')[:80]}")
 
 
 def cmd_approve(a):
     p = Project(a.project)
+    script = p.load_script()
     with db.connect() as conn:
         db.get_project(conn, a.project)
-        if a.stage == "final":
-            import json
-            qc = p.output_dir / "qc.json"
-            if not qc.exists() or not json.loads(qc.read_text())["passed"]:
-                raise StudioError("Final approval requires a passing QC report (python -m studio qc).")
         if a.stage == "assets":
-            problems = licence_problems(p, p.load_script())
+            from .project import licence_problems
+            problems = licence_problems(p, script)
             if problems:
                 raise StudioError("Licence register incomplete:\n  - " + "\n  - ".join(problems))
-        db.approve(conn, a.project, a.stage, a.by, a.note, p.stage_hash(a.stage))
+        if a.stage == "sources":
+            from .project import claim_problems
+            problems = claim_problems(p, script)
+            if problems:
+                raise StudioError("Claims/evidence incomplete:\n  - " + "\n  - ".join(problems))
+        if a.stage == "narration":
+            from .tts import load_timings
+            load_timings(p, script, "production")       # must be production voice, in sync with script
+        if a.stage == "final":
+            _check_final(conn, p, script)
+        db.approve(conn, a.project, a.stage, a.by, a.note, p.stage_hash(a.stage, script))
         if a.stage == "final":
             db.set_status(conn, a.project, "ready_to_publish")
     print(f"Approved {a.stage} for {a.project}")
+
+
+def _check_final(conn, p: Project, script: dict) -> None:
+    """Final approval re-verifies everything instead of trusting earlier state."""
+    from .util import sha256_file
+    qc_path = p.output_dir / "qc_final.json"
+    if not qc_path.exists():
+        raise StudioError("No QC report for the final render (python -m studio qc <project>).")
+    qc = read_json(qc_path)
+    if not qc.get("passed"):
+        raise StudioError("QC did not pass; final approval refused.")
+    if not p.output_mp4.exists() or sha256_file(p.output_mp4) != qc.get("output_sha256"):
+        raise StudioError("The MP4 differs from the one QC examined (sha256 mismatch). Re-run QC.")
+    if p.input_manifest(script)["digest"] != qc.get("inputs_digest"):
+        raise StudioError("Production inputs changed after QC (manifest digest mismatch). Re-render and re-run QC.")
+    check_gates(conn, p, "render", script)               # upstream approvals still current
 
 
 def cmd_revoke(a):
@@ -102,113 +139,165 @@ def cmd_revoke(a):
     print(f"Revoked {a.stage} for {a.project}")
 
 
+def cmd_acquire(a):
+    from .acquire import acquire_project
+    p = Project(a.project)
+    t = time.time()
+    n = acquire_project(p, force=a.force)
+    p.load_script()                                        # validate result
+    log_stage(p, "acquire", t, {"scenes_acquired": n})
+    print(f"Acquired {n} visual(s). Review assets/ and assets.json, then approve 'assets'.")
+
+
 def cmd_narrate(a):
     from .tts import narrate
     p = Project(a.project)
     script = p.load_script()
+    mode = "preview" if a.preview_voice else "production"
     with db.connect() as conn:
         db.get_project(conn, a.project)
-        _check_gates(conn, p, "narrate")
-    durs = narrate(p, script, force=a.force)
-    total = sum(durs.values())
-    print(f"Narration ready: {len(durs)} scenes, {total:.1f}s of speech. "
-          f"Listen in {p.narration_dir}, then approve 'narration'.")
-    with db.connect() as conn:
-        db.set_status(conn, a.project, "narrated")
+        if mode == "production":
+            check_gates(conn, p, "narrate", script)
+    t = time.time()
+    res = narrate(p, script, mode=mode, force=a.force)
+    chars = sum(len(sc.get("narration", "")) for sc in script["scenes"])
+    log_stage(p, f"narrate_{mode}", t, {"provider": (script.get("voice") or {}).get(
+        "provider" if mode == "production" else "preview_provider"), "characters": chars})
+    print(f"Narration ({mode}) ready: {len(res)} scenes, {sum(m['duration'] for m in res.values()):.1f}s of speech.")
 
 
 def cmd_render(a):
-    from .render import acquire_lock, render
-    from .tts import narrate
+    from .render import render
+    from .tts import load_timings, narrate
     p = Project(a.project)
     script = p.load_script()
+    kind = "preview" if a.preview else ("draft" if a.draft else "final")
     with db.connect() as conn:
         db.get_project(conn, a.project)
-        if not a.preview:
-            _check_gates(conn, p, "render")
-        rid = db.start_render(conn, a.project, "preview" if a.preview else "final")
-    lock = acquire_lock(p)
-    try:
-        # Previews may synthesise narration on the fly; final renders use exactly what was approved.
-        durs = narrate(p, script) if a.preview else _approved_durations(p, script)
-        meta = render(p, script, durs, preview=a.preview)
-    except Exception as exc:
+        if kind == "final":
+            check_gates(conn, p, "render", script)
+        elif kind == "draft":
+            check_gates(conn, p, "draft", script)
+    with FileLock(p.build_dir / ".render.lock"):
         with db.connect() as conn:
-            db.finish_render(conn, rid, "failed", error=str(exc)[:500])
-        raise
-    finally:
-        lock.unlink(missing_ok=True)
+            rid = db.start_render(conn, a.project, kind, os.getpid())
+        t = time.time()
+        try:
+            if kind == "final":
+                timings, voice_mode = load_timings(p, script, "production"), "production"
+            else:
+                try:
+                    timings, voice_mode = load_timings(p, script, "production"), "production"
+                except StudioError:
+                    print("  NOTE: no current production narration; using the PREVIEW voice "
+                          "(output is watermarked and cannot be approved for publishing).")
+                    narrate(p, script, mode="preview")
+                    timings, voice_mode = load_timings(p, script, "preview"), "preview"
+            meta = render(p, script, timings, kind, voice_mode)
+        except BaseException as exc:
+            with db.connect() as conn:
+                db.finish_render(conn, rid, "failed", error=str(exc)[:500])
+            raise
     with db.connect() as conn:
         db.finish_render(conn, rid, "ok", meta["output"], meta["duration"])
-        if not a.preview:
+        if kind == "final":
             db.set_status(conn, a.project, "rendered")
+    log_stage(p, f"render_{kind}", t, {"duration": meta["duration"], "resolution": f"{meta['width']}x{meta['height']}"})
     print(f"Done: {p.output_dir / meta['output']} ({meta['duration']:.1f}s)")
-
-
-def _approved_durations(p: Project, script: dict) -> dict:
-    from .util import media_duration
-    out = {}
-    for sc in script["scenes"]:
-        wav = p.narration_dir / f"{sc['id']}.wav"
-        if sc.get("narration", "").strip():
-            if not wav.exists():
-                raise StudioError(f"Missing narration {wav}; run narrate first.")
-            out[sc["id"]] = media_duration(wav)
-    return out
 
 
 def cmd_qc(a):
     from .qc import run_qc
     p = Project(a.project)
-    report = run_qc(p, p.load_script())
+    t = time.time()
+    kind = "draft" if a.draft else "final"
+    report = run_qc(p, p.load_script(), kind)
     for c in report["checks"]:
         print(f"  [{'PASS' if c['ok'] else 'FAIL'}] {c['check']}  {c['detail']}")
     print("QC PASSED" if report["passed"] else "QC FAILED")
+    log_stage(p, f"qc_{kind}", t, {"passed": report["passed"]})
     with db.connect() as conn:
-        db.set_status(conn, a.project, "qc_passed" if report["passed"] else "qc_failed")
+        db.set_status(conn, a.project, f"qc_{'passed' if report['passed'] else 'failed'}_{kind}")
     if not report["passed"]:
         sys.exit(2)
 
 
+def cmd_report(a):
+    from .reports import write_reports
+    paths = write_reports(Project(a.project), "draft" if a.draft else "final")
+    for p in paths:
+        print(f"  wrote {p}")
+
+
+def cmd_enqueue(a):
+    from .jobs import enqueue, enqueue_pipeline
+    with db.connect() as conn:
+        if a.kind == "pipeline":
+            ids = enqueue_pipeline(conn, a.project, "preview" if a.preview_voice else "production")
+        else:
+            ids = [enqueue(conn, a.project, a.kind, a.args or [], max_attempts=a.max_attempts)]
+    print(f"Queued job(s) {ids} for {a.project}")
+
+
+def cmd_jobs(a):
+    with db.connect() as conn:
+        q = "SELECT * FROM jobs" + (" WHERE project_id=?" if a.project else "") + " ORDER BY id"
+        for j in conn.execute(q, (a.project,) if a.project else ()):
+            print(f"#{j['id']:<4} {j['project_id']:<28} {j['kind']:<8} {j['status']:<9} "
+                  f"try {j['attempts']}/{j['max_attempts']} deps {json.loads(j['depends_on'])} "
+                  f"{j['checkpoint'] or ''} {(j['error'] or '')[:70]}")
+
+
+def cmd_worker(a):
+    from .jobs import Worker
+    Worker(a.concurrency, a.max_heavy, a.max_cpu, a.min_free_gb).run(until_idle=a.until_idle,
+                                                                     max_seconds=a.max_seconds)
+
+
+def cmd_retry(a):
+    with db.connect() as conn:
+        conn.execute("UPDATE jobs SET status='queued', attempts=0, error=NULL, next_run_at=? WHERE id=?",
+                     (now_iso(), a.job))
+        if a.cascade:                                   # revive dependants cancelled by the failure
+            frontier = {a.job}
+            while frontier:
+                nxt = set()
+                for j in conn.execute("SELECT id, depends_on FROM jobs WHERE status='cancelled'").fetchall():
+                    if frontier & set(json.loads(j["depends_on"])):
+                        conn.execute("UPDATE jobs SET status='queued', error=NULL WHERE id=?", (j["id"],))
+                        nxt.add(j["id"])
+                frontier = nxt
+    print(f"Re-queued job #{a.job}")
+
+
+def cmd_cancel(a):
+    with db.connect() as conn:
+        conn.execute("UPDATE jobs SET status='cancelled', error='cancelled by owner' WHERE id=? AND "
+                     "status IN ('queued','waiting')", (a.job,))
+    print(f"Cancelled job #{a.job} (running jobs finish first)")
+
+
+def cmd_recover(a):
+    from .jobs import recover
+    from .util import PROJECTS_DIR
+    with db.connect() as conn:
+        n = recover(conn)
+    locks = 0
+    for lock in PROJECTS_DIR.glob("*/build/.render.lock"):
+        fl = FileLock(lock)
+        reason = fl._stale()
+        if reason:
+            lock.unlink(missing_ok=True)
+            locks += 1
+            print(f"  removed stale lock {lock} ({reason})")
+    for tmp in PROJECTS_DIR.glob("*/*/_tmp_*"):
+        tmp.unlink(missing_ok=True)
+    print(f"Recovered {n} job(s)/render(s), {locks} stale lock(s).")
+
+
 def cmd_doctor(a):
-    """Inspect this machine: tools, FFmpeg capabilities, voices, resources."""
-    import os, platform, shutil, subprocess
-    ok = True
-
-    def line(good, name, detail=""):
-        nonlocal ok
-        ok = ok and good is not False
-        tag = {True: "OK  ", False: "FAIL", None: "INFO"}[good]
-        print(f"  [{tag}] {name}  {detail}")
-
-    line(sys.version_info >= (3, 10), "Python >= 3.10", platform.python_version())
-    line(None, "OS", platform.platform())
-    line(None, "CPU cores", str(os.cpu_count()))
-    free = shutil.disk_usage(".").free / 1e9
-    line(free > 10, "free disk > 10 GB", f"{free:.0f} GB")
-    ff = shutil.which(os.environ.get("FFMPEG", "ffmpeg"))
-    line(bool(ff), "ffmpeg on PATH", ff or "install: winget install Gyan.FFmpeg")
-    line(bool(shutil.which(os.environ.get("FFPROBE", "ffprobe"))), "ffprobe on PATH")
-    if ff:
-        filters = subprocess.run([ff, "-hide_banner", "-filters"], capture_output=True, text=True).stdout
-        encoders = subprocess.run([ff, "-hide_banner", "-encoders"], capture_output=True, text=True).stdout
-        for name in ["xfade", "zoompan", "subtitles", "sidechaincompress", "loudnorm"]:
-            line(f" {name} " in filters, f"ffmpeg filter '{name}'")
-        line(" libx264 " in encoders, "ffmpeg encoder libx264")
-        line(None if " flite " not in filters else True, "flite voice (optional)",
-             "available" if " flite " in filters else "missing: use voice provider 'sapi' or 'file'")
-    ps = shutil.which("powershell")
-    if ps:
-        voices = subprocess.run([ps, "-NoProfile", "-Command",
-            "Add-Type -AssemblyName System.Speech;(New-Object System.Speech.Synthesis.SpeechSynthesizer)"
-            ".GetInstalledVoices()|%{$_.VoiceInfo.Name}"], capture_output=True, text=True).stdout.split("\n")
-        line(None, "Windows SAPI voices", ", ".join(v.strip() for v in voices if v.strip()) or "none")
-    for mod in ("PIL", "numpy"):
-        try:
-            __import__(mod); line(True, f"python module {mod} (sample only)")
-        except ImportError:
-            line(None, f"python module {mod} (sample only)", "pip install -r requirements.txt")
-    print("Environment OK" if ok else "Fix the FAIL items above.")
+    from .doctor import doctor
+    sys.exit(0 if doctor() else 1)
 
 
 def cmd_sample(a):
@@ -226,24 +315,52 @@ def main(argv=None):
     s.set_defaults(fn=cmd_new)
     sub.add_parser("list", help="list projects and approvals").set_defaults(fn=cmd_list)
     sub.add_parser("doctor", help="check this machine's tools").set_defaults(fn=cmd_doctor)
-    for name, fn in [("status", cmd_status), ("qc", cmd_qc)]:
-        s = sub.add_parser(name); s.add_argument("project"); s.set_defaults(fn=fn)
+    sub.add_parser("recover", help="recover stale locks, interrupted jobs/renders").set_defaults(fn=cmd_recover)
+    s = sub.add_parser("status"); s.add_argument("project"); s.set_defaults(fn=cmd_status)
     s = sub.add_parser("approve", help="record a human approval checkpoint")
     s.add_argument("project"); s.add_argument("stage", choices=db.STAGES)
     s.add_argument("--by", default="owner"); s.add_argument("--note")
     s.set_defaults(fn=cmd_approve)
     s = sub.add_parser("revoke"); s.add_argument("project"); s.add_argument("stage", choices=db.STAGES)
     s.set_defaults(fn=cmd_revoke)
-    s = sub.add_parser("narrate", help="generate narration WAVs")
-    s.add_argument("project"); s.add_argument("--force", action="store_true"); s.set_defaults(fn=cmd_narrate)
-    s = sub.add_parser("render", help="render MP4 (--preview: fast low-res, no approvals needed)")
-    s.add_argument("project"); s.add_argument("--preview", action="store_true"); s.set_defaults(fn=cmd_render)
-    s = sub.add_parser("sample", help="create the 60-second proof-of-concept project")
+    s = sub.add_parser("acquire", help="find and download licence-clean visuals")
+    s.add_argument("project"); s.add_argument("--force", action="store_true"); s.set_defaults(fn=cmd_acquire)
+    s = sub.add_parser("narrate", help="generate narration")
+    s.add_argument("project"); s.add_argument("--force", action="store_true")
+    s.add_argument("--preview-voice", action="store_true", help="robotic preview voice (never for publishing)")
+    s.set_defaults(fn=cmd_narrate)
+    s = sub.add_parser("render", help="final render; --draft: full-res with preview voice; --preview: low-res")
+    s.add_argument("project")
+    g = s.add_mutually_exclusive_group()
+    g.add_argument("--preview", action="store_true"); g.add_argument("--draft", action="store_true")
+    s.set_defaults(fn=cmd_render)
+    s = sub.add_parser("qc"); s.add_argument("project"); s.add_argument("--draft", action="store_true")
+    s.set_defaults(fn=cmd_qc)
+    s = sub.add_parser("report", help="licensing + production time/cost reports")
+    s.add_argument("project"); s.add_argument("--draft", action="store_true"); s.set_defaults(fn=cmd_report)
+    s = sub.add_parser("enqueue", help="queue a job, or the whole pipeline")
+    s.add_argument("project"); s.add_argument("kind", nargs="?", default="pipeline")
+    s.add_argument("args", nargs="*"); s.add_argument("--preview-voice", action="store_true")
+    s.add_argument("--max-attempts", type=int, default=3)
+    s.set_defaults(fn=cmd_enqueue)
+    s = sub.add_parser("jobs", help="list jobs"); s.add_argument("project", nargs="?"); s.set_defaults(fn=cmd_jobs)
+    s = sub.add_parser("worker", help="run queued jobs")
+    s.add_argument("--concurrency", type=int, default=2); s.add_argument("--max-heavy", type=int, default=1)
+    s.add_argument("--max-cpu", type=float, default=85); s.add_argument("--min-free-gb", type=float, default=5)
+    s.add_argument("--until-idle", action="store_true"); s.add_argument("--max-seconds", type=float)
+    s.set_defaults(fn=cmd_worker)
+    s = sub.add_parser("retry"); s.add_argument("job", type=int); s.add_argument("--cascade", action="store_true")
+    s.set_defaults(fn=cmd_retry)
+    s = sub.add_parser("cancel"); s.add_argument("job", type=int); s.set_defaults(fn=cmd_cancel)
+    s = sub.add_parser("sample", help="create the Milestone-1 sample project")
     s.add_argument("--project", default="voyager-golden-record"); s.set_defaults(fn=cmd_sample)
 
     a = ap.parse_args(argv)
     try:
         a.fn(a)
+    except GateError as exc:
+        print(f"WAITING: {exc}", file=sys.stderr)
+        sys.exit(3)
     except StudioError as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         sys.exit(1)
