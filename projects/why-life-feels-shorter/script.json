@@ -10,7 +10,7 @@
   },
   "voice": {
     "provider": "deepgram",
-    "voice": "aura-2-orion-en",
+    "voice": "aura-2-pluto-en",
     "preview_provider": "flite",
     "preview_voice": "slt",
     "tempo": 1.0
