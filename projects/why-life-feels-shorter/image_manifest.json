@@ -236,7 +236,25 @@
         "out": "the notebook circle becomes the animated diagram (mask reveal)"
       },
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A 19th-century philosopher's study at night in Paris, 1870s: a heavy wooden desk by a tall window with rain, stacks of leather books, an inkwell and quill, an open notebook showing a hand-drawn circle divided into slices (no writing), a brass desk lamp casting a pool of warm light. No people.\nCOMPOSITION: Desk across the lower half, the open notebook at centre; the right third is a dark, softly lit wall left calm for an animated diagram.\nCAMERA: Slightly elevated three-quarter view, 35 mm feel.\nLIGHTING: Single warm lamp, deep ink shadows, cool blue rain light from the window.\nDEPTH: foreground: nothing (supplied by WL-06); midground: desk, notebook, books; background: window with rain, bookshelves.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
-      "intended_time": 9.7
+      "intended_time": 9.7,
+      "retouch": [
+        {
+          "op": "clone",
+          "box": [
+            222,
+            90,
+            318,
+            282
+          ],
+          "from": [
+            -92,
+            0
+          ],
+          "mirror": true,
+          "feather": 6,
+          "note": "removed an Eiffel-Tower-like landmark from the window view (anachronistic for 1877); replaced with mirrored neighbouring rain-on-glass and rooftops"
+        }
+      ]
     },
     {
       "code": "WL-06",

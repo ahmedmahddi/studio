@@ -6,7 +6,19 @@ export type Keyframe = {
   y?: number; // pan, in % of frame height
 };
 
-export type Layer = {src: string; depth: number; opacity?: number};
+export type Layer = {
+  src: string;
+  depth: number;
+  opacity?: number;
+  // Placement of the cut-out inside the frame (applied before parallax), used to match
+  // a generated layer to its plate: x/y offsets in % of the frame, scale about `origin`.
+  x?: number;
+  y?: number;
+  scale?: number;
+  origin?: string; // CSS transform-origin, default "50% 100%" (feet stay planted)
+  drift?: [number, number]; // slow movement in % of frame per second (e.g. a walking figure)
+  shadow?: number; // 0..1 soft contact shadow under the figure
+};
 
 export type TextStyle = 'title' | 'kicker' | 'label' | 'quote' | 'source' | 'stat';
 
@@ -28,6 +40,7 @@ export type Atmosphere = {
   vignette?: number; // 0..1
   leak?: number; // 0..1 light-leak strength
   dust?: number; // number of foreground dust motes
+  pages?: number; // number of tumbling calendar pages flying past
 };
 
 export type Ribbon = {
@@ -79,6 +92,7 @@ export type Shot = {
   blur?: number; // px blur of the plate (e.g. a title card over a defocused plate)
   dim?: number; // 0..1 darkening of the plate
   grade?: Grade;
+  tint?: {color: string; strength: number}; // colour wash over the plate (mix-blend: color)
   colors?: [string, string];
   diagram?: Diagram;
   texts?: TextItem[];

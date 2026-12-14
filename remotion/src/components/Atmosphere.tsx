@@ -83,10 +83,58 @@ const Dust: React.FC<{count: number; camera?: Keyframe[]}> = ({count, camera}) =
   );
 };
 
+/**
+ * Calendar pages torn away by the passing years: paper cards tumbling in 3D across the frame,
+ * faster ones nearer and more blurred (cheap DOM; no shader).
+ */
+const Pages: React.FC<{count: number; clearLeft?: number}> = ({count, clearLeft = 0.5}) => {
+  const frame = useCurrentFrame();
+  const {fps, width, height} = useVideoConfig();
+  const t = frame / fps;
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none', perspective: 1200}}>
+      {new Array(count).fill(0).map((_, i) => {
+        const near = random(`pn${i}`); // 0 far .. 1 near
+        const w = 22 + near * 46;
+        const speed = (0.35 + near * 0.6) * width; // px per second, right to left
+        const start = random(`ps${i}`) * 1.6 - 0.5; // staggered launch (s)
+        const p = t - start;
+        if (p < 0) return null;
+        const x = width * (0.85 + random(`px${i}`) * 0.3) - p * speed;
+        if (x < -w * 2) return null;
+        const y = height * (0.08 + random(`py${i}`) * 0.6) - p * (40 + random(`pv${i}`) * 90) + Math.sin(p * 3 + i) * 18;
+        const spin = random(`pr${i}`) * 360 + p * (120 + near * 260);
+        const blur = 1.2 + near * 3.5;
+        // pages live in the background streak and dissolve before reaching the subject
+        const fade = interpolate(x / width, [clearLeft, clearLeft + 0.14], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+        return (
+          <div
+            key={i}
+            style={{
+              position: 'absolute',
+              left: x,
+              top: y,
+              width: w,
+              height: w * 1.15,
+              transform: `rotateX(${spin * 0.7}deg) rotateY(${spin}deg) rotateZ(${spin * 0.3}deg)`,
+              background: 'linear-gradient(#B5532E 0 16%, #F2E6CF 16% 100%)',
+              boxShadow: '0 4px 14px rgba(0,0,0,0.35)',
+              borderRadius: 3,
+              opacity: (0.45 + near * 0.35) * fade,
+              filter: `blur(${blur}px) brightness(0.85)`,
+            }}
+          />
+        );
+      })}
+    </AbsoluteFill>
+  );
+};
+
 export const Atmosphere: React.FC<{a?: A; camera?: Keyframe[]; seed: string}> = ({a, camera, seed}) => {
   if (!a) return null;
   return (
     <>
+      {a.pages ? <Pages count={a.pages} /> : null}
       {a.dust ? <Dust count={a.dust} camera={camera} /> : null}
       {a.leak ? <LightLeak strength={a.leak} seed={seed} /> : null}
       {a.vignette ? <Vignette strength={a.vignette} /> : null}

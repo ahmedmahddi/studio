@@ -30,7 +30,15 @@
       "layers": [
         {
           "src": "WL-02",
-          "depth": 2.4
+          "depth": 2.4,
+          "origin": "38% 67%",
+          "scale": 1.1,
+          "y": 4,
+          "drift": [
+            0.45,
+            -0.1
+          ],
+          "shadow": 0.4
         }
       ],
       "camera": [
@@ -85,7 +93,12 @@
       ],
       "atmosphere": {
         "grain": 0.3,
-        "vignette": 0.85
+        "vignette": 0.85,
+        "pages": 22
+      },
+      "tint": {
+        "color": "#4A5F7A",
+        "strength": 0.22
       }
     },
     {
@@ -632,7 +645,7 @@
             "sentence": 1,
             "offset": -0.5
           },
-          "x": 0.08,
+          "x": 0.56,
           "y": 0.1,
           "align": "left"
         }
@@ -655,7 +668,12 @@
       "layers": [
         {
           "src": "WL-14",
-          "depth": 2.4
+          "depth": 2.4,
+          "origin": "27.5% 95%",
+          "scale": 0.56,
+          "x": 10.5,
+          "y": -11,
+          "shadow": 0.35
         }
       ],
       "grade": "warm",
@@ -689,7 +707,7 @@
             "offset": 1.2
           },
           "x": 0.5,
-          "y": 0.3
+          "y": 0.2
         }
       ]
     }

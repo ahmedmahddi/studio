@@ -233,6 +233,31 @@ def _fits(shot: dict, im, alpha: float) -> list[str]:
     return problems
 
 
+def _retouch(im, ops: list[dict]):
+    """Apply the manifest's documented retouches (e.g. removing an anachronism) to an image.
+
+    op "clone": cover `box` [x0, y0, x1, y1] (pixels of the original) with the area shifted by
+    `from` [dx, dy], optionally mirrored, blended through a feathered mask.
+    """
+    from PIL import Image, ImageDraw, ImageFilter
+    for op in ops:
+        if op.get("op") != "clone":
+            raise StudioError(f"unknown retouch op {op.get('op')!r}")
+        x0, y0, x1, y1 = op["box"]
+        dx, dy = op.get("from", [0, 0])
+        if not (0 <= x0 + dx and x1 + dx <= im.width and 0 <= y0 + dy and y1 + dy <= im.height):
+            raise StudioError(f"retouch source outside the image: {op}")
+        patch = im.crop((x0 + dx, y0 + dy, x1 + dx, y1 + dy))
+        if op.get("mirror"):
+            patch = patch.transpose(Image.FLIP_LEFT_RIGHT)
+        f = int(op.get("feather", 6))
+        mask = Image.new("L", patch.size, 0)
+        ImageDraw.Draw(mask).rectangle((f + 4, f + 4, patch.width - f - 4, patch.height - f - 4), fill=255)
+        im = im.copy()
+        im.paste(patch, (x0, y0), mask.filter(ImageFilter.GaussianBlur(f)))
+    return im
+
+
 def import_zip(project, zip_path: Path, dry_run: bool = False) -> dict:
     m = load(project)
     shots = m["shots"]
@@ -288,6 +313,8 @@ def import_zip(project, zip_path: Path, dry_run: bool = False) -> dict:
             gen_dir.mkdir(parents=True, exist_ok=True)
             prov_dir.mkdir(parents=True, exist_ok=True)
             stem = Path(s["file"]).stem
+            if s.get("retouch"):
+                im = _retouch(im, s["retouch"])
             if s.get("transparent"):
                 out = gen_dir / f"{stem}.png"
                 im.convert("RGBA").save(out, optimize=True)
@@ -296,6 +323,8 @@ def import_zip(project, zip_path: Path, dry_run: bool = False) -> dict:
                 out = gen_dir / f"{stem}.jpg"
                 im.convert("RGB").save(out, quality=93, subsampling=0, optimize=True, progressive=True)
                 deriv = "converted to RGB JPEG q93 4:4:4 (no resizing)"
+            if s.get("retouch"):
+                deriv += "; retouched: " + "; ".join(o.get("note", o["op"]) for o in s["retouch"])
             rel = out.relative_to(project.dir).as_posix()
             prov_rel = f"assets/provenance/{stem}.json"
             write_json(project.dir / prov_rel, {
@@ -303,7 +332,8 @@ def import_zip(project, zip_path: Path, dry_run: bool = False) -> dict:
                 "prompt": s["prompt"], "prompt_sha256": hashlib.sha256(s["prompt"].encode()).hexdigest(),
                 "zip": zip_path.name, "zip_sha256": zip_sha, "member": info.filename,
                 "member_sha256": hashlib.sha256(data).hexdigest(), "matched_by": how,
-                "original_size": list(im.size), "derivative": deriv, "imported_at": now_iso()})
+                "original_size": list(im.size), "derivative": deriv,
+                "retouch": s.get("retouch", []), "imported_at": now_iso()})
             from .acquire import register_asset
             register_asset(project, {
                 "path": rel, "type": "image", "source": "chatgpt", "source_id": s["code"],

@@ -55,7 +55,16 @@ Time is measured by the memories we keep.
 - Cue sounds (a soft whoosh on the zoom-throughs, a page flutter on shot 9) can be added from a
   CC0 library. That is not done yet: see `docs/REMOTION.md`, "Next".
 
+## Image QC notes and how each was handled (images imported 2026-12-14)
+
+| Note (README_ASSET_NOTES.md) | Handling |
+|---|---|
+| WL-03 is 1672x941, warmer than specified, no flying calendar pages | Cover-fit to 16:9 (it already is about 16:9). A cool slate colour wash (`tint`, 0.22) keeps the mustard scarf readable. Procedural tumbling calendar pages (`atmosphere.pages`) fly through the train streak, soft and motion-blurred, and dissolve before they reach the adult |
+| WL-02 is a small figure | It is in the intended place (38% from the left, feet on the lower-third line). It is scaled 1.1x about the feet and set slightly lower on the wet sand, with a soft contact shadow and a slow walking drift |
+| WL-14 is much larger, feet lower than intended | Scaled 0.56x about the feet and moved to the child's mark (38% from the left), so the closing shot rhymes with the opening. The closing title is raised to clear the head |
+| WL-06 and WL-14 have soft glow around the subjects | Kept: it reads as candle and sunset bloom over the warm plates |
+| WL-05 shows an Eiffel-Tower-like landmark (wrong for 1877) | Removed with a documented, reproducible retouch in `image_manifest.json` (`retouch`: mirrored clone of the neighbouring rain-on-glass and rooftops). It is re-applied on every import and recorded in the image's provenance file |
+
 ## What still needs a decision or an input
 
-- **The images:** generate WL-01…WL-14 in ChatGPT with the brief, then pass the ZIP to Claude.
-- **Approvals:** script, sources and assets, then the narrator choice.
+- **Approvals:** script, sources and assets. The narrator is chosen: C, Aura-2 Pluto. Natural narration and the final render wait for these approvals.

@@ -1,0 +1,217 @@
+{
+  "zip": "Lantern_of_Memory_Parts_1-2.zip",
+  "zip_sha256": "a136d836b47e30c298ea614ce0fbe962354e0c6dd5f65cb884ab853b524c3879",
+  "imported_at": "2026-12-14T16:44:55+00:00",
+  "dry_run": false,
+  "results": [
+    {
+      "code": "WL-01",
+      "source_file": "wl01_summer_shore_bg.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.0,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl01_summer_shore_bg.jpg"
+    },
+    {
+      "code": "WL-02",
+      "source_file": "wl02_child_fg.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.991,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl02_child_fg.png"
+    },
+    {
+      "code": "WL-03",
+      "source_file": "wl03_years_vanish.png",
+      "matched_by": "code in filename",
+      "size": [
+        1672,
+        941
+      ],
+      "transparent_fraction": 0.0,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl03_years_vanish.jpg"
+    },
+    {
+      "code": "WL-04",
+      "source_file": "wl04_watch_in_sand.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.0,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl04_watch_in_sand.jpg"
+    },
+    {
+      "code": "WL-05",
+      "source_file": "wl05_study_1877_bg.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.0,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl05_study_1877_bg.jpg"
+    },
+    {
+      "code": "WL-06",
+      "source_file": "wl06_study_fg.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.824,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl06_study_fg.png"
+    },
+    {
+      "code": "WL-07",
+      "source_file": "wl07_lantern_field.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.0,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl07_lantern_field.jpg"
+    },
+    {
+      "code": "WL-08",
+      "source_file": "wl08_rushed_crowd.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.0,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl08_rushed_crowd.jpg"
+    },
+    {
+      "code": "WL-09",
+      "source_file": "wl09_hollow_years.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.0,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl09_hollow_years.jpg"
+    },
+    {
+      "code": "WL-10",
+      "source_file": "wl10_routine_days.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.0,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl10_routine_days.jpg"
+    },
+    {
+      "code": "WL-11",
+      "source_file": "wl11_novel_holiday.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.0,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl11_novel_holiday.jpg"
+    },
+    {
+      "code": "WL-12",
+      "source_file": "wl12_fewer_images.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.0,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl12_fewer_images.jpg"
+    },
+    {
+      "code": "WL-13",
+      "source_file": "wl13_shore_return_bg.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.0,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl13_shore_return_bg.jpg"
+    },
+    {
+      "code": "WL-14",
+      "source_file": "wl14_adult_fg.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.861,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wl14_adult_fg.png"
+    },
+    {
+      "code": "WL-T1",
+      "source_file": "wlt1_thumbnail_ages.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.0,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wlt1_thumbnail_ages.jpg"
+    },
+    {
+      "code": "WL-T2",
+      "source_file": "wlt2_thumbnail_calendar_sand.png",
+      "matched_by": "code in filename",
+      "size": [
+        1536,
+        1024
+      ],
+      "transparent_fraction": 0.0,
+      "problems": [],
+      "status": "ok",
+      "path": "assets/generated/wlt2_thumbnail_calendar_sand.jpg"
+    }
+  ],
+  "unmatched_files": []
+}

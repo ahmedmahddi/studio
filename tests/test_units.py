@@ -329,6 +329,17 @@ class ImageImportTest(unittest.TestCase):
         self.proj = _FakeProject(root)
         self.proj.output_dir = root / "output"
 
+    def test_retouch_clone_covers_box_and_rejects_out_of_bounds(self):
+        from PIL import Image
+        from studio.imagebrief import _retouch
+        im = Image.new("RGB", (200, 100), (0, 0, 255))
+        im.paste((255, 0, 0), (120, 20, 180, 80))          # the "anachronism"
+        out = _retouch(im, [{"op": "clone", "box": [110, 10, 190, 90], "from": [-100, 0], "feather": 2}])
+        self.assertEqual(out.getpixel((150, 50)), (0, 0, 255))
+        self.assertEqual(im.getpixel((150, 50)), (255, 0, 0))   # original untouched
+        with self.assertRaises(StudioError):
+            _retouch(im, [{"op": "clone", "box": [110, 10, 190, 90], "from": [-150, 0]}])
+
     def _png(self, w=1536, h=1024, transparent=False):
         import io
         from PIL import Image

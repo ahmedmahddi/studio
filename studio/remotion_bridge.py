@@ -114,7 +114,7 @@ def build_props(project, plan: dict, voice_mode: str, until: float | None, water
         t1 = min(starts[i + 1] + overlap, total) if nxt is not None and starts[i + 1] < total else total
         shot = {"id": spec["id"], "scene": spec["scene"], "duration": round(t1 - t0, 3),
                 "kind": spec.get("kind", "plate")}
-        for k in ("camera", "grade", "blur", "dim", "colors", "atmosphere", "diagram"):
+        for k in ("camera", "grade", "tint", "blur", "dim", "colors", "atmosphere", "diagram"):
             if k in spec:
                 shot[k] = spec[k]
         if spec.get("src"):

@@ -8,7 +8,7 @@ const STYLE: Record<TextItem['style'], React.CSSProperties> = {
   kicker: {fontFamily: fonts.text, fontWeight: 600, fontSize: 30, letterSpacing: 7, textTransform: 'uppercase', color: palette.amber},
   label: {fontFamily: fonts.text, fontWeight: 600, fontSize: 36, letterSpacing: 3, textTransform: 'uppercase', color: palette.parchment},
   quote: {fontFamily: fonts.display, fontWeight: 700, fontSize: 64, lineHeight: 1.15, color: palette.parchment, fontStyle: 'normal'},
-  source: {fontFamily: fonts.text, fontWeight: 600, fontSize: 24, letterSpacing: 1, color: 'rgba(242,230,207,0.75)'},
+  source: {fontFamily: fonts.text, fontWeight: 600, fontSize: 24, letterSpacing: 1, color: 'rgba(242,230,207,0.85)', textShadow: '0 1px 2px rgba(0,0,0,0.9), 0 0 18px rgba(0,0,0,0.75)'},
   stat: {fontFamily: fonts.display, fontWeight: 700, fontSize: 88, color: palette.amber},
 };
 

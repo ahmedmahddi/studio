@@ -37,9 +37,10 @@ export const CameraPlate: React.FC<{
   camera?: Keyframe[];
   layers?: Layer[];
   grade?: Grade;
+  tint?: {color: string; strength: number};
   blur?: number;
   dim?: number;
-}> = ({src, camera, layers, grade = 'none', blur = 0, dim = 0}) => {
+}> = ({src, camera, layers, grade = 'none', tint, blur = 0, dim = 0}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const c = cameraAt(camera, frame / fps);
@@ -57,11 +58,26 @@ export const CameraPlate: React.FC<{
       <AbsoluteFill style={{transform: transformFor(1), filter}}>
         <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       </AbsoluteFill>
-      {(layers ?? []).map((l) => (
-        <AbsoluteFill key={l.src} style={{transform: transformFor(l.depth), opacity: l.opacity ?? 1, filter: GRADES[grade]}}>
-          <Img src={staticFile(l.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
-        </AbsoluteFill>
-      ))}
+      {tint ? <AbsoluteFill style={{backgroundColor: tint.color, opacity: tint.strength, mixBlendMode: 'color'}} /> : null}
+      {(layers ?? []).map((l) => {
+        const t = frame / fps;
+        const dx = (l.x ?? 0) + (l.drift?.[0] ?? 0) * t;
+        const dy = (l.y ?? 0) + (l.drift?.[1] ?? 0) * t;
+        const shadow = l.shadow ? `drop-shadow(0 ${18 * l.shadow}px ${26 * l.shadow}px rgba(0,0,0,${0.55 * l.shadow}))` : '';
+        return (
+          <AbsoluteFill key={l.src} style={{transform: transformFor(l.depth), opacity: l.opacity ?? 1}}>
+            <AbsoluteFill
+              style={{
+                transform: `translate(${dx}%, ${dy}%) scale(${l.scale ?? 1})`,
+                transformOrigin: l.origin ?? '50% 100%',
+                filter: [GRADES[grade], shadow].filter(Boolean).join(' ') || undefined,
+              }}
+            >
+              <Img src={staticFile(l.src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+            </AbsoluteFill>
+          </AbsoluteFill>
+        );
+      })}
     </AbsoluteFill>
   );
 };

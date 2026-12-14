@@ -31,3 +31,18 @@ Purely AI-generated images may have limited copyright protection of their own. T
 restrict our use, but others could reuse them.
 
 The `assets` approval gate still applies: the owner reviews the contact sheet before approving.
+
+## Fixing a generated image without regenerating it
+
+- **Retouch (removing a detail):** add a `retouch` list to the shot in `image_manifest.json`.
+  The `clone` op covers a pixel box with a nearby area, optionally mirrored, through a feathered mask.
+  It is applied on every import, so the original ZIP stays the source of truth.
+  It is also recorded in the image's provenance file and asset-register entry.
+  Example: WL-05's anachronistic landmark.
+- **Placement (cut-out layer):** a layer in the edit plan (`cinematic.json`) can carry `x`, `y` (% of the frame),
+  `scale` (about `origin`, by default the bottom centre, so feet stay planted), `drift` (% per second) and `shadow`.
+  Use these when ChatGPT painted a figure at the wrong size or position (WL-02, WL-14).
+- **Colour and missing elements:**
+  - `tint` (a colour wash) corrects a plate's colour cast.
+  - `atmosphere.pages` adds procedural calendar pages (WL-03).
+  - Review the result with `python tools/remotion_stills.py <project>` (a contact sheet with one frame per shot).
