@@ -1,0 +1,4 @@
+# The core pipeline uses only the Python standard library + FFmpeg.
+# These two are needed only by `python -m studio sample` (procedural visuals/music).
+pillow>=10
+numpy>=1.26

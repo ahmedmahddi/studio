@@ -1,0 +1,60 @@
+{
+  "sources": [
+    {
+      "id": "nasa-golden-record",
+      "title": "Voyager - The Golden Record",
+      "publisher": "NASA Jet Propulsion Laboratory",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-golden-record/"
+    },
+    {
+      "id": "nasa-voyager",
+      "title": "Voyager mission overview",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/mission/voyager/"
+    },
+    {
+      "id": "nasa-interstellar",
+      "title": "NASA's Voyager 2 Probe Enters Interstellar Space (2018)",
+      "publisher": "NASA JPL",
+      "url": "https://www.jpl.nasa.gov/news/nasas-voyager-2-probe-enters-interstellar-space"
+    }
+  ],
+  "claims": [
+    {
+      "scene": "s02",
+      "claim": "Voyager 2 launched Aug 1977; Voyager 1 launched Sep 1977",
+      "source": "nasa-voyager",
+      "verified": true,
+      "verified_by": "orchestrator pre-check"
+    },
+    {
+      "scene": "s03",
+      "claim": "Record is gold-plated copper, 12 inches",
+      "source": "nasa-golden-record",
+      "verified": true,
+      "verified_by": "orchestrator pre-check"
+    },
+    {
+      "scene": "s04",
+      "claim": "Greetings in 55 languages; 115 images; sounds; music",
+      "source": "nasa-golden-record",
+      "verified": true,
+      "verified_by": "orchestrator pre-check"
+    },
+    {
+      "scene": "s05",
+      "claim": "Cover shows playing instructions and a pulsar map locating the Sun",
+      "source": "nasa-golden-record",
+      "verified": true,
+      "verified_by": "orchestrator pre-check"
+    },
+    {
+      "scene": "s06",
+      "claim": "Both probes reached interstellar space (V1 2012, V2 2018), first human-made objects to do so",
+      "source": "nasa-interstellar",
+      "verified": true,
+      "verified_by": "orchestrator pre-check"
+    }
+  ],
+  "notes": "Owner must re-check every claim against the source before approving 'sources'."
+}

@@ -1,0 +1,73 @@
+{
+  "id": "voyager-golden-record",
+  "title": "The Golden Record",
+  "kind": "long",
+  "series": "space-stories",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "voice": {
+    "provider": "flite",
+    "voice": "slt",
+    "tempo": 0.98
+  },
+  "music": {
+    "file": "assets/music/ambient_pad.wav",
+    "volume": 0.35
+  },
+  "transition": {
+    "type": "fade",
+    "duration": 0.8
+  },
+  "subtitles": {
+    "burn": true,
+    "font": "DejaVu Sans"
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "visual": "assets/visuals/s01.png",
+      "motion": "zoom_in",
+      "narration": "In nineteen seventy-seven, two spacecraft left Earth carrying something unusual: a message for anyone, or anything, that might one day find it."
+    },
+    {
+      "id": "s02",
+      "visual": "assets/visuals/s02.png",
+      "motion": "pan_right",
+      "narration": "Voyager 2 launched in August. Voyager 1 followed in September. Their mission was to explore the giant outer planets."
+    },
+    {
+      "id": "s03",
+      "visual": "assets/visuals/s03.png",
+      "motion": "zoom_in",
+      "narration": "Fixed to each probe is a gold-plated copper record, twelve inches across, built to survive for an extraordinarily long time."
+    },
+    {
+      "id": "s04",
+      "visual": "assets/visuals/s04.png",
+      "motion": "pan_left",
+      "narration": "It holds spoken greetings in fifty-five languages, the sounds of our planet, music from many cultures, and more than one hundred images."
+    },
+    {
+      "id": "s05",
+      "visual": "assets/visuals/s05.png",
+      "motion": "zoom_out",
+      "narration": "Diagrams engraved on its cover explain how to play it, and where in the galaxy it came from."
+    },
+    {
+      "id": "s06",
+      "visual": "assets/visuals/s06.png",
+      "motion": "pan_right",
+      "narration": "Decades later, both spacecraft crossed into interstellar space: the first human-made objects known to do so."
+    },
+    {
+      "id": "s07",
+      "visual": "assets/visuals/s07.png",
+      "motion": "zoom_in",
+      "narration": "They will drift among the stars long after us. The record is a portrait of who we were, sent out into the dark.",
+      "transition": "fadeblack"
+    }
+  ]
+}

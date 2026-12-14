@@ -1,0 +1,60 @@
+{
+  "assets": [
+    {
+      "path": "assets/visuals/s01.png",
+      "type": "image",
+      "source": "generated: studio/sample.py",
+      "license": "Owned (procedurally generated in-house)",
+      "commercial_use": true
+    },
+    {
+      "path": "assets/visuals/s02.png",
+      "type": "image",
+      "source": "generated: studio/sample.py",
+      "license": "Owned (procedurally generated in-house)",
+      "commercial_use": true
+    },
+    {
+      "path": "assets/visuals/s03.png",
+      "type": "image",
+      "source": "generated: studio/sample.py",
+      "license": "Owned (procedurally generated in-house)",
+      "commercial_use": true
+    },
+    {
+      "path": "assets/visuals/s04.png",
+      "type": "image",
+      "source": "generated: studio/sample.py",
+      "license": "Owned (procedurally generated in-house)",
+      "commercial_use": true
+    },
+    {
+      "path": "assets/visuals/s05.png",
+      "type": "image",
+      "source": "generated: studio/sample.py",
+      "license": "Owned (procedurally generated in-house)",
+      "commercial_use": true
+    },
+    {
+      "path": "assets/visuals/s06.png",
+      "type": "image",
+      "source": "generated: studio/sample.py",
+      "license": "Owned (procedurally generated in-house)",
+      "commercial_use": true
+    },
+    {
+      "path": "assets/visuals/s07.png",
+      "type": "image",
+      "source": "generated: studio/sample.py",
+      "license": "Owned (procedurally generated in-house)",
+      "commercial_use": true
+    },
+    {
+      "path": "assets/music/ambient_pad.wav",
+      "type": "music",
+      "source": "generated: studio/sample.py",
+      "license": "Owned (procedurally generated in-house)",
+      "commercial_use": true
+    }
+  ]
+}

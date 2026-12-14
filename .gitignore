@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+studio.db*
+# Media is large and reproducible; keep it out of git (back it up separately).
+projects/*/build/
+projects/*/output/
+projects/*/narration/
+projects/*/assets/
+library/
