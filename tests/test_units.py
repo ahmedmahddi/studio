@@ -13,7 +13,8 @@ from studio.util import StudioError, check_project_id, check_scene_id, safe_path
 class LicensingTest(unittest.TestCase):
     def test_canonical(self):
         ok = {"Public domain": "Public domain", "PD-US": "Public domain", "CC0": "CC0", "CC BY 4.0": "CC BY 4.0",
-              "cc-by-2.0": "CC BY 2.0", "No known restrictions on publication.": "No known restrictions on publication"}
+              "cc-by-2.0": "CC BY 2.0", "No known restrictions on publication.": "No known restrictions on publication",
+              "No known restriction on publication.": "No known restrictions on publication"}
         for raw, want in ok.items():
             self.assertEqual(canonical(raw), want, raw)
         for bad in ("CC BY-SA 4.0", "CC BY-NC 2.0", "CC BY-ND 3.0", "GFDL", "All rights reserved", "Fair use", "", None,
@@ -122,6 +123,70 @@ class ProviderAdapterTest(unittest.TestCase):
             CloudflareProvider().synth("Hi.", {"voice": "orion"}, raw, raw.parent)
         self.assertEqual(raw.read_bytes(), b"ID3audio")
         self.assertIn("/ai/run/@cf/deepgram/aura-1", m.call_args[0][0])
+
+
+class _FakeProject:
+    def __init__(self, root: Path):
+        self.dir = root
+        self.assets_path = root / "assets.json"
+
+    def path(self, rel):
+        return safe_path(self.dir, rel)
+
+
+class AcquisitionTest(unittest.TestCase):
+    def setUp(self):
+        import tempfile
+        self.proj = _FakeProject(Path(tempfile.mkdtemp()))
+
+    def _cand(self, cid, source="Library of Congress"):
+        from studio.acquire import Candidate
+        return Candidate(id=cid, source=source, title=cid, file_url=f"https://x.test/{cid}", source_url="https://x.test",
+                         width=2000, height=1200, media="image", license="Public domain", attribution="x", meta={})
+
+    def test_url_normalisation_encodes_only_unsafe(self):
+        from studio.http import normalise_url
+        self.assertEqual(normalise_url("https://a.b/v/Earth Views/x~large.mp4"), "https://a.b/v/Earth%20Views/x~large.mp4")
+        same = "https://u.b/a/X_%281185%29.jpg?utm_source=x&b=1"
+        self.assertEqual(normalise_url(same), same)
+
+    def test_falls_through_to_next_source_when_downloads_fail(self):
+        from studio import acquire
+        searchers = {"loc": lambda q, m: ([self._cand("loc:1")], []), "commons": lambda q, m: ([self._cand("commons:1")], [])}
+
+        def fake_download(c, dest, clip=None):
+            if c["id"].startswith("loc"):
+                raise StudioError("blocked")
+            out = dest.with_suffix(".jpg"); out.write_bytes(b"img")
+            return out, {"size": [2000, 1200]}
+        scene = {"id": "s1", "background": {"type": "image", "acquire": {"query": "q", "sources": ["loc", "commons"]}}}
+        with mock.patch.dict(acquire.SEARCHERS, searchers), mock.patch.object(acquire, "_download", fake_download):
+            acquire.acquire_scene(self.proj, scene, 16 / 9)
+        self.assertIn("commons", scene["background"]["src"])
+        log = json.loads((self.proj.dir / "assets/provenance/s1_search.json").read_text())
+        self.assertTrue(any(r["id"] == "loc:1" and "download failed" in r["reason"] for r in log["rejected"]))
+
+    def test_reacquire_retires_previous_file_for_same_slot(self):
+        from studio.acquire import register_asset
+        old = self.proj.dir / "assets/visuals/s1_old.jpg"; old.parent.mkdir(parents=True); old.write_bytes(b"a")
+        other = self.proj.dir / "assets/visuals/s2.jpg"; other.write_bytes(b"b")
+        register_asset(self.proj, {"path": "assets/visuals/s1_old.jpg", "provenance_file": "assets/provenance/s1.json"})
+        register_asset(self.proj, {"path": "assets/visuals/s2.jpg", "provenance_file": "assets/provenance/s2.json"})
+        register_asset(self.proj, {"path": "assets/visuals/s1_new.jpg", "provenance_file": "assets/provenance/s1.json"})
+        paths = [a["path"] for a in json.loads(self.proj.assets_path.read_text())["assets"]]
+        self.assertEqual(paths, ["assets/visuals/s2.jpg", "assets/visuals/s1_new.jpg"])
+        self.assertFalse(old.exists())
+        self.assertTrue(other.exists())
+
+    def test_commons_small_original_uses_standard_thumbnail_width(self):
+        from studio import acquire
+        c = self._cand("commons:File:A.jpg", source="Wikimedia Commons")
+        c["width"], c["meta"] = 1317, {"title": "File:A.jpg"}
+        reply = {"query": {"pages": {"1": {"imageinfo": [{"thumburl": "https://thumb.test/1280px-A.jpg"}]}}}}
+        with mock.patch.object(acquire.http, "get_json", return_value=reply) as m:
+            acquire._commons_standard_thumb(c)
+        self.assertEqual(m.call_args[0][1]["iiurlwidth"], 1280)
+        self.assertEqual(c["file_url"], "https://thumb.test/1280px-A.jpg")
 
 
 if __name__ == "__main__":

@@ -36,7 +36,7 @@ def canonical(raw: str | None) -> str | None:
     m = re.fullmatch(r"cc[ -]by[ -]?(\d\.\d)(?:[ -]?\w+)?", s)
     if m and f"CC BY {m.group(1)}" in ACCEPTED:
         return f"CC BY {m.group(1)}"
-    if s.startswith("no known restrictions"):
+    if s.startswith("no known restriction"):
         return "No known restrictions on publication"
     if s.startswith("us government work"):
         return "US Government work (public domain)"

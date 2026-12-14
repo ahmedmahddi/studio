@@ -39,12 +39,24 @@ class HTTPError(StudioError):
         self.status = status
 
 
+def normalise_url(url: str) -> str:
+    """Percent-encode only unsafe characters (some archives, e.g. NASA, return raw spaces)."""
+    parts = urllib.parse.urlsplit(url)
+    return parts._replace(path=urllib.parse.quote(parts.path, safe="/%~@:+!$&'()*,;=-._"),
+                          query=urllib.parse.quote(parts.query, safe="=&%/:+,;@!$'()*-._~")).geturl()
+
+
+class TooLarge(StudioError):
+    pass
+
+
 def request(url: str, *, method: str = "GET", headers: dict | None = None, data: bytes | None = None,
             timeout: float = 60, retries: int = 4, max_bytes: int = 200 << 20,
             min_interval: float | None = None) -> tuple[bytes, dict]:
-    host = urllib.parse.urlsplit(url).hostname or ""
     if not url.startswith("https://"):
         raise StudioError(f"Refusing non-HTTPS URL: {url}")
+    url = normalise_url(url)
+    host = urllib.parse.urlsplit(url).hostname or ""
     hdrs = {"User-Agent": USER_AGENT, "Accept-Encoding": "identity", **(headers or {})}
     delay = 2.0
     for attempt in range(retries + 1):
@@ -54,16 +66,16 @@ def request(url: str, *, method: str = "GET", headers: dict | None = None, data:
             with urllib.request.urlopen(req, timeout=timeout, context=_context()) as resp:
                 length = int(resp.headers.get("Content-Length") or 0)
                 if length > max_bytes:
-                    raise StudioError(f"Response too large ({length} bytes): {url}")
+                    raise TooLarge(f"Response too large ({length} bytes): {url}")
                 body = resp.read(max_bytes + 1)
                 if len(body) > max_bytes:
-                    raise StudioError(f"Response exceeded {max_bytes} bytes: {url}")
+                    raise TooLarge(f"Response exceeded {max_bytes} bytes: {url}")
                 return body, dict(resp.headers)
         except urllib.error.HTTPError as exc:
             detail = exc.read(2000).decode("utf-8", "replace")
             if exc.code in (429, 500, 502, 503, 504) and attempt < retries:
                 retry_after = exc.headers.get("Retry-After")
-                time.sleep(float(retry_after) if retry_after and retry_after.isdigit() else delay)
+                time.sleep(min(60.0, float(retry_after)) if retry_after and retry_after.isdigit() else delay)
                 delay *= 2
                 continue
             raise HTTPError(exc.code, f"{url}\n{detail[:500]}") from None

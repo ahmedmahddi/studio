@@ -223,7 +223,10 @@ def validate_script(s: dict, project: Project) -> None:
             elif layer["type"] == "text" and not str(layer.get("text", "")).strip():
                 errors.append(f"{ltag}: empty text")
             elif layer["type"] == "image":
-                check_src(ltag, layer.get("src", ""))
+                if layer.get("src"):
+                    check_src(ltag, layer["src"])
+                else:
+                    errors.append(f"{ltag}: image layer needs 'src'" + (" (run acquire)" if layer.get("acquire") else ""))
             elif layer["type"] == "chart" and layer.get("chart", {}).get("kind") not in CHARTS:
                 errors.append(f"{ltag}: chart.kind must be one of {sorted(CHARTS)}")
             if layer.get("animate", "fade") not in TEXT_ANIM:

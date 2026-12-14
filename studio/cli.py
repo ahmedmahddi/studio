@@ -210,7 +210,7 @@ def cmd_qc(a):
     from .qc import run_qc
     p = Project(a.project)
     t = time.time()
-    kind = "draft" if a.draft else "final"
+    kind = "preview" if a.preview else ("draft" if a.draft else "final")
     report = run_qc(p, p.load_script(), kind)
     for c in report["checks"]:
         print(f"  [{'PASS' if c['ok'] else 'FAIL'}] {c['check']}  {c['detail']}")
@@ -224,7 +224,7 @@ def cmd_qc(a):
 
 def cmd_report(a):
     from .reports import write_reports
-    paths = write_reports(Project(a.project), "draft" if a.draft else "final")
+    paths = write_reports(Project(a.project), "preview" if a.preview else ("draft" if a.draft else "final"))
     for p in paths:
         print(f"  wrote {p}")
 
@@ -235,7 +235,8 @@ def cmd_enqueue(a):
         if a.kind == "pipeline":
             ids = enqueue_pipeline(conn, a.project, "preview" if a.preview_voice else "production")
         else:
-            ids = [enqueue(conn, a.project, a.kind, a.args or [], max_attempts=a.max_attempts)]
+            ids = [enqueue(conn, a.project, a.kind, a.args or [], depends_on=a.after or [],
+                           max_attempts=a.max_attempts)]
     print(f"Queued job(s) {ids} for {a.project}")
 
 
@@ -334,14 +335,20 @@ def main(argv=None):
     g = s.add_mutually_exclusive_group()
     g.add_argument("--preview", action="store_true"); g.add_argument("--draft", action="store_true")
     s.set_defaults(fn=cmd_render)
-    s = sub.add_parser("qc"); s.add_argument("project"); s.add_argument("--draft", action="store_true")
+    s = sub.add_parser("qc"); s.add_argument("project")
+    g = s.add_mutually_exclusive_group()
+    g.add_argument("--draft", action="store_true"); g.add_argument("--preview", action="store_true")
     s.set_defaults(fn=cmd_qc)
     s = sub.add_parser("report", help="licensing + production time/cost reports")
-    s.add_argument("project"); s.add_argument("--draft", action="store_true"); s.set_defaults(fn=cmd_report)
+    s.add_argument("project")
+    g = s.add_mutually_exclusive_group()
+    g.add_argument("--draft", action="store_true"); g.add_argument("--preview", action="store_true")
+    s.set_defaults(fn=cmd_report)
     s = sub.add_parser("enqueue", help="queue a job, or the whole pipeline")
     s.add_argument("project"); s.add_argument("kind", nargs="?", default="pipeline")
     s.add_argument("args", nargs="*"); s.add_argument("--preview-voice", action="store_true")
     s.add_argument("--max-attempts", type=int, default=3)
+    s.add_argument("--after", type=int, action="append", help="job id this job depends on (repeatable)")
     s.set_defaults(fn=cmd_enqueue)
     s = sub.add_parser("jobs", help="list jobs"); s.add_argument("project", nargs="?"); s.set_defaults(fn=cmd_jobs)
     s = sub.add_parser("worker", help="run queued jobs")
