@@ -51,3 +51,18 @@ Consistency: scarf, coat and hair match Batch 1.
 | SY-28 | ok | Corridor of filing cabinets, open drawers of cards. |
 | SY-29 | ok | Braided river delta; calm sand at centre for the chapter title. |
 | SY-30 | ok | One oak in four seasons. |
+
+## Batch 4 (SY-31 to SY-40): imported 2026-12-14, all 10 matched by code, all technical checks passed
+
+| Code | Verdict | Notes |
+|---|---|---|
+| SY-31 | ok | Adult climbing from cluttered to tidy steps; sky free for the three labels. |
+| SY-32 | ok | Older woman painting the sea, from behind. |
+| SY-33 | ok | Young pair on the bench, elders in the pond (a stylised, not literal, reflection); from behind. |
+| SY-34 | ok | Runners from behind, blank bibs; the scarf is tied at a runner's waist. |
+| SY-35 | ok | Gorge opening into a calm lake, one boat. |
+| SY-36 | ok | Plaster figure on the turntable; faceless; wall space for the James quote. |
+| SY-37 | ok | Same figure close up with the glowing crack; the match cut works. |
+| SY-38 | ok | Two boats diverging from the jetty, lighthouse and fog. |
+| SY-39 | ok | Stone schoolhouse in mist; a tiny pupil with the scarf on the road. |
+| SY-40 | ok | 1947 test hall from behind; papers blank. |
