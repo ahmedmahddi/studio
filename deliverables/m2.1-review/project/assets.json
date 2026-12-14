@@ -1,0 +1,137 @@
+{
+  "assets": [
+    {
+      "path": "assets/music/pad.wav",
+      "type": "music",
+      "source": "generated",
+      "generator": "studio.sample.make_music (procedural numpy synthesis)",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T11:43:40+00:00",
+      "sha256": "c88bde24126924b3db1d6594ca71cd37b89ec5b528f78d582c5e03a43c0bde97",
+      "attribution_required": false,
+      "title": "Ambient pad (original)"
+    },
+    {
+      "path": "assets/visuals/s6_layer1_loc-2025667132.jpg",
+      "type": "image",
+      "source": "Library of Congress",
+      "source_id": "loc:2025667132",
+      "title": "Bathing beach, Monument Beach, Mass.",
+      "source_url": "https://www.loc.gov/pictures/item/2025667132/",
+      "file_url": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a00000/1a05000/1a05400/1a05411v.jpg",
+      "license": "Public domain",
+      "license_evidence": "LoC: No known restrictions on publication. Date: 1905. (basis derived on 2026-12-14 from the LoC item record saved at retrieval, assets/provenance/s6_layer1.json)",
+      "license_url": null,
+      "author": "Unknown",
+      "attribution_required": false,
+      "attribution": "Library of Congress, Prints & Photographs Division (LC-DIG-pcrd-1a05411 (digital file from original, front)\nLC-DIG-pcrd-2a05411 (digital file from original, back))",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T12:13:42+00:00",
+      "sha256": "f47b5466a0dc467df18c2a03b14ef63d0405a8f84560f8e570b2a20572e35174",
+      "download": {
+        "downloaded_bytes": 466052,
+        "original_sha256": "c5adbf59ad163b0b58b5fd5158564b1111c2bb9535a4cb65cb8defd70ad71576",
+        "original_size": [
+          1024,
+          679
+        ],
+        "size": [
+          1024,
+          679
+        ]
+      },
+      "provenance_file": "assets/provenance/s6_layer1.json",
+      "rights_basis": "created 1905: more than 120 years ago"
+    },
+    {
+      "path": "assets/visuals/s1_loc-2016805490.jpg",
+      "type": "image",
+      "source": "Library of Congress",
+      "source_id": "loc:2016805490",
+      "title": "Children's bathing beach, Lincoln Park, Chicago, Ill.",
+      "source_url": "https://www.loc.gov/pictures/item/2016805490/",
+      "file_url": "https://cdn.loc.gov/service/pnp/det/4a10000/4a12000/4a12800/4a12887v.jpg",
+      "license": "Public domain",
+      "license_evidence": "LoC: No known restrictions on publication. Date: c1905.",
+      "license_url": null,
+      "author": "Unknown",
+      "rights_basis": "created 1905: more than 120 years ago",
+      "attribution_required": false,
+      "attribution": "Library of Congress, Prints & Photographs Division (LC-DIG-det-4a12887 (digital file from original))",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T13:37:21+00:00",
+      "sha256": "1520fc3507d297d9c6e43c02ec8f63c2e16b599e23cd3cd80da095e2dd4b4495",
+      "download": {
+        "downloaded_bytes": 120869,
+        "original_sha256": "2446d44854f4a2cd73440d7a8eec033a81ae29733b5d193d491b409e2d5d8685",
+        "original_size": [
+          1024,
+          804
+        ],
+        "size": [
+          1024,
+          804
+        ]
+      },
+      "provenance_file": "assets/provenance/s1.json"
+    },
+    {
+      "path": "assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg",
+      "type": "image",
+      "source": "Wikimedia Commons",
+      "source_id": "commons:File:Houghton 2002M-44 - James by Notman, 1880.jpg",
+      "title": "Houghton 2002M-44 - James by Notman, 1880",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Houghton_2002M-44_-_James_by_Notman,_1880.jpg",
+      "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Houghton_2002M-44_-_James_by_Notman%2C_1880.jpg/1280px-Houghton_2002M-44_-_James_by_Notman%2C_1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "Public domain",
+      "license_evidence": "Public domain",
+      "license_url": null,
+      "author": "J. Notman, Boston (photographer)",
+      "rights_basis": "created 1880: more than 120 years ago",
+      "attribution_required": false,
+      "attribution": "J. Notman, Boston (photographer) / Wikimedia Commons / Public domain",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T14:22:01+00:00",
+      "sha256": "4c8d0e3d132cf104de8f02b9a91fe32e847038d118c241fd8f32a8080cd1e486",
+      "download": {
+        "downloaded_bytes": 361742,
+        "original_sha256": "978f448eb7464de470607042432f6422b69bacebb9d54713d11607eaadd291f5",
+        "original_size": [
+          1280,
+          1945
+        ],
+        "size": [
+          1280,
+          1945
+        ]
+      },
+      "provenance_file": "assets/provenance/s5.json"
+    },
+    {
+      "path": "assets/visuals/s7_nasa-nhq-2020-1221-earth-views.mp4",
+      "type": "video",
+      "source": "NASA Image and Video Library",
+      "source_id": "nasa:NHQ_2020_1221_Earth Views",
+      "title": "Earth Views from the ISS - No Music",
+      "source_url": "https://images.nasa.gov/details/NHQ_2020_1221_Earth%20Views",
+      "file_url": "https://images-assets.nasa.gov/video/NHQ_2020_1221_Earth Views/NHQ_2020_1221_Earth Views~large.mp4",
+      "license": "US Government work (public domain)",
+      "license_evidence": "NASA media usage guidelines: NASA material is generally not subject to US copyright; no third-party credit found in metadata",
+      "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "author": "HQ",
+      "rights_basis": "work of NASA, a US federal agency: no US copyright (17 U.S.C. 105); no third-party credit in metadata; NASA insignia not used",
+      "attribution_required": false,
+      "attribution": "NASA (HQ)",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T14:22:13+00:00",
+      "sha256": "575fc160feb4e2fc8a91286369ac19aed2730c128b74c851429f80f6d11e6358",
+      "download": {
+        "downloaded_bytes": 12048119,
+        "original_sha256": null,
+        "derivative": "segment 1200.0s + 20.0s, stream copy (no re-encode); only this segment was fetched, so the full original was not hashed"
+      },
+      "provenance_file": "assets/provenance/s7.json"
+    }
+  ]
+}

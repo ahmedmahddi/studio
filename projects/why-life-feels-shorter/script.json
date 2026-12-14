@@ -45,7 +45,8 @@
           ],
           "id": "loc:2016805490",
           "min_width": 1000
-        }
+        },
+        "src": "assets/visuals/s1_loc-2016805490.jpg"
       },
       "look": {
         "grade": "warm",
@@ -117,9 +118,12 @@
           "type": "text",
           "text": "Paul Janet, 1877",
           "style": "label",
-          "position": "upper_left",
+          "position": {
+            "x": 0.5,
+            "y": 0.78
+          },
           "start": 0.6,
-          "animate": "slide_left"
+          "animate": "fade"
         },
         {
           "type": "text",
@@ -254,7 +258,7 @@
         },
         {
           "type": "text",
-          "text": "“the years grow hollow and collapse”",
+          "text": "the years grow hollow and collapse",
           "style": "quote",
           "position": {
             "x": 0.5,
@@ -272,32 +276,27 @@
       ],
       "transition": "circleopen",
       "narration": "Experiments agree: routine tasks are remembered as shorter than varied ones, and a holiday that flies by feels long in hindsight.",
-      "direction": "ROUTINE VS NOVELTY. Rows of identical desks in a typing room, 1902 (mono), then a sunny beach postcard, 1905, slides in as a contrast window.",
+      "direction": "ROUTINE VS NOVELTY. Split frame: on the left a plain grey field with 'Routine: remembered as shorter' (deliberately empty, like a routine week in memory); at 5 s a sunny 1905 beach postcard slides in on the right, labelled 'Novelty: long in hindsight'. The planned 1902 typing-room photo was dropped because the Library of Congress API was unavailable.",
       "background": {
-        "type": "image",
-        "motion": "pan_left",
-        "fit": "auto",
-        "acquire": {
-          "query": "typewriting",
-          "sources": [
-            "loc"
-          ],
-          "id": "loc:2016795719",
-          "min_width": 1000
-        }
+        "type": "color",
+        "color": "#16181c",
+        "color2": "#2b2b30",
+        "motion": "static"
       },
       "look": {
-        "grade": "mono",
-        "grain": 0.2
+        "grain": 0.2,
+        "vignette": true
       },
       "layers": [
         {
           "type": "text",
-          "text": "Routine: remembered as shorter",
+          "text": "Routine:\nremembered as shorter",
           "style": "label",
-          "position": "upper_left",
-          "start": 0.6,
-          "end": 5.6
+          "position": {
+            "x": 0.25,
+            "y": 0.42
+          },
+          "start": 0.6
         },
         {
           "type": "image",
@@ -316,7 +315,8 @@
             "id": "loc:2025667132",
             "min_width": 900,
             "min_short_edge": 500
-          }
+          },
+          "src": "assets/visuals/s6_layer1_loc-2025667132.jpg"
         },
         {
           "type": "text",
@@ -380,7 +380,8 @@
           "text": "Fill your years with firsts",
           "style": "title",
           "start": 8.0,
-          "animate": "slide_up"
+          "animate": "slide_up",
+          "panel": true
         }
       ]
     }

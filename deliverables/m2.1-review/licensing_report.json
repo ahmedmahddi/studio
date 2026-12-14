@@ -1,0 +1,121 @@
+{
+  "project": "why-life-feels-shorter",
+  "generated_at": "2026-12-14T14:37:31+00:00",
+  "render_kind": "preview",
+  "assets": [
+    {
+      "path": "assets/visuals/s1_loc-2016805490.jpg",
+      "scenes": [
+        "s1"
+      ],
+      "source": "Library of Congress",
+      "title": "Children's bathing beach, Lincoln Park, Chicago, Ill.",
+      "source_url": "https://www.loc.gov/pictures/item/2016805490/",
+      "license": "Public domain",
+      "license_evidence": "LoC: No known restrictions on publication. Date: c1905.",
+      "author": "Unknown",
+      "rights_basis": "created 1905: more than 120 years ago",
+      "attribution_required": false,
+      "attribution": "Library of Congress, Prints & Photographs Division (LC-DIG-det-4a12887 (digital file from original))",
+      "retrieved_at": "2026-12-14T13:37:21+00:00",
+      "sha256": "1520fc3507d297d9c6e43c02ec8f63c2e16b599e23cd3cd80da095e2dd4b4495",
+      "sha256_verified": true,
+      "derivative": null
+    },
+    {
+      "path": "assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg",
+      "scenes": [
+        "s5"
+      ],
+      "source": "Wikimedia Commons",
+      "title": "Houghton 2002M-44 - James by Notman, 1880",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Houghton_2002M-44_-_James_by_Notman,_1880.jpg",
+      "license": "Public domain",
+      "license_evidence": "Public domain",
+      "author": "J. Notman, Boston (photographer)",
+      "rights_basis": "created 1880: more than 120 years ago",
+      "attribution_required": false,
+      "attribution": "J. Notman, Boston (photographer) / Wikimedia Commons / Public domain",
+      "retrieved_at": "2026-12-14T14:22:01+00:00",
+      "sha256": "4c8d0e3d132cf104de8f02b9a91fe32e847038d118c241fd8f32a8080cd1e486",
+      "sha256_verified": true,
+      "derivative": null
+    },
+    {
+      "path": "assets/visuals/s6_layer1_loc-2025667132.jpg",
+      "scenes": [
+        "s6"
+      ],
+      "source": "Library of Congress",
+      "title": "Bathing beach, Monument Beach, Mass.",
+      "source_url": "https://www.loc.gov/pictures/item/2025667132/",
+      "license": "Public domain",
+      "license_evidence": "LoC: No known restrictions on publication. Date: 1905. (basis derived on 2026-12-14 from the LoC item record saved at retrieval, assets/provenance/s6_layer1.json)",
+      "author": "Unknown",
+      "rights_basis": "created 1905: more than 120 years ago",
+      "attribution_required": false,
+      "attribution": "Library of Congress, Prints & Photographs Division (LC-DIG-pcrd-1a05411 (digital file from original, front)\nLC-DIG-pcrd-2a05411 (digital file from original, back))",
+      "retrieved_at": "2026-12-14T12:13:42+00:00",
+      "sha256": "f47b5466a0dc467df18c2a03b14ef63d0405a8f84560f8e570b2a20572e35174",
+      "sha256_verified": true,
+      "derivative": null
+    },
+    {
+      "path": "assets/visuals/s7_nasa-nhq-2020-1221-earth-views.mp4",
+      "scenes": [
+        "s7"
+      ],
+      "source": "NASA Image and Video Library",
+      "title": "Earth Views from the ISS - No Music",
+      "source_url": "https://images.nasa.gov/details/NHQ_2020_1221_Earth%20Views",
+      "license": "US Government work (public domain)",
+      "license_evidence": "NASA media usage guidelines: NASA material is generally not subject to US copyright; no third-party credit found in metadata",
+      "author": "HQ",
+      "rights_basis": "work of NASA, a US federal agency: no US copyright (17 U.S.C. 105); no third-party credit in metadata; NASA insignia not used",
+      "attribution_required": false,
+      "attribution": "NASA (HQ)",
+      "retrieved_at": "2026-12-14T14:22:13+00:00",
+      "sha256": "575fc160feb4e2fc8a91286369ac19aed2730c128b74c851429f80f6d11e6358",
+      "sha256_verified": true,
+      "derivative": "segment 1200.0s + 20.0s, stream copy (no re-encode); only this segment was fetched, so the full original was not hashed"
+    },
+    {
+      "path": "assets/music/pad.wav",
+      "scenes": [
+        "music bed"
+      ],
+      "source": "generated",
+      "title": "Ambient pad (original)",
+      "source_url": null,
+      "license": "Owned (generated in-house)",
+      "license_evidence": null,
+      "author": null,
+      "rights_basis": null,
+      "attribution_required": false,
+      "attribution": null,
+      "retrieved_at": "2026-12-14T11:43:40+00:00",
+      "sha256": "c88bde24126924b3db1d6594ca71cd37b89ec5b528f78d582c5e03a43c0bde97",
+      "sha256_verified": true,
+      "derivative": null
+    }
+  ],
+  "generated": [
+    {
+      "item": "Charts, text cards, gradients, transitions",
+      "license": "Owned (generated in-house by studio)"
+    },
+    {
+      "item": "Inter typeface (bundled)",
+      "license": "SIL Open Font License 1.1",
+      "note": "see fonts/LICENSE.txt; OFL places no restriction on documents/videos made with it"
+    }
+  ],
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-orion-en",
+    "preview_provider": "flite",
+    "preview_voice": "slt",
+    "tempo": 1.0
+  },
+  "disclosure": "Narration is AI-generated (synthetic voice). Required by Deepgram ToS s.3.5 and appropriate under YouTube's altered/synthetic content policy."
+}

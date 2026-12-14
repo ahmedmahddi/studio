@@ -1,0 +1,117 @@
+{
+  "kind": "preview",
+  "output": "why-life-feels-shorter_preview.mp4",
+  "generated_at": "2026-12-14T14:37:35+00:00",
+  "output_sha256": "bf8e00ff141db5407729428f2930bc72214f6c4ba298bccc9316f81f168f432f",
+  "render_json_sha256": "fdf90c04a6ebeee6a9e0d127418396e03f2537fb772eb5b70d8e988dfd1b6ca7",
+  "inputs_digest": "9b1eddfccbaef721d127c92dcbda94635cec64914141baaad3732ab90dd18a0e",
+  "checks": [
+    {
+      "check": "output unchanged since render (sha256)",
+      "ok": true,
+      "detail": "bf8e00ff141db540"
+    },
+    {
+      "check": "video stream h264",
+      "ok": true,
+      "detail": "h264"
+    },
+    {
+      "check": "resolution",
+      "ok": true,
+      "detail": "640x360"
+    },
+    {
+      "check": "pixel format yuv420p",
+      "ok": true,
+      "detail": "yuv420p"
+    },
+    {
+      "check": "audio stream aac 48k",
+      "ok": true,
+      "detail": "aac 48000"
+    },
+    {
+      "check": "duration matches timeline",
+      "ok": true,
+      "detail": "66.63s vs 66.63s"
+    },
+    {
+      "check": "integrated loudness -14 LUFS (+/-2)",
+      "ok": true,
+      "detail": "-14.2 LUFS"
+    },
+    {
+      "check": "true peak <= -1 dBTP",
+      "ok": true,
+      "detail": "-3.7 dBTP"
+    },
+    {
+      "check": "no dead air > 3s",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no black segments > 1s",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "subtitles unchanged since render (sha256)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "subtitles generated",
+      "ok": true,
+      "detail": "26 cues"
+    },
+    {
+      "check": "subtitle cues ordered, non-overlapping",
+      "ok": true,
+      "detail": "0 overlaps"
+    },
+    {
+      "check": "subtitles within video duration",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "subtitle line length <= 50 chars",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "subtitle timing source",
+      "ok": true,
+      "detail": "sentences"
+    },
+    {
+      "check": "all assets licensed for commercial use",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "claims backed by quoted, verified evidence",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "production (natural) voice",
+      "ok": false,
+      "detail": "voice mode: preview (deepgram)"
+    },
+    {
+      "check": "visual variety (no 3 identical moves in a row, >=3 distinct treatments)",
+      "ok": true,
+      "detail": "6 distinct, longest run 1"
+    },
+    {
+      "check": "upstream approvals present and current",
+      "ok": false,
+      "detail": "script, sources, assets, narration"
+    }
+  ],
+  "passed": false,
+  "report_digest": "6cc448ddb8b973ed70caf6ae4d8786751f7ff0649d2c1b871177cfa58462d183"
+}

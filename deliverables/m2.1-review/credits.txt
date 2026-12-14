@@ -1,0 +1,6 @@
+deepgram:
+  spent $0.0341 of $200.00 free credit (reserve $20.00 never used); today $0.0341 of $5.00; per project cap $2.00
+    _connectivity-test: $0.0013
+    why-life-feels-shorter: $0.0328
+cloudflare:
+  today 0 of 9000 neurons

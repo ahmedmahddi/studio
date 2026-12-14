@@ -1,0 +1,389 @@
+{
+  "id": "why-life-feels-shorter",
+  "title": "Why Life Feels Shorter as You Get Older",
+  "kind": "long",
+  "series": "mind-and-time",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-orion-en",
+    "preview_provider": "flite",
+    "preview_voice": "slt",
+    "tempo": 1.0
+  },
+  "music": {
+    "file": "assets/music/pad.wav",
+    "volume": 0.3
+  },
+  "transition": {
+    "type": "fade",
+    "duration": 0.6
+  },
+  "subtitles": {
+    "burn": true
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "claims": [
+        "c-common"
+      ],
+      "narration": "A childhood summer could feel endless. Now whole years seem to vanish. Ask almost anyone: time speeds up as we age.",
+      "direction": "HOOK. Open cold on children at a summer beach, 1905: the felt memory of endless time. Slow push-in, warm grade. Title arrives only after the hook line lands.",
+      "background": {
+        "type": "image",
+        "motion": "zoom_in",
+        "fit": "auto",
+        "acquire": {
+          "query": "children beach",
+          "sources": [
+            "loc"
+          ],
+          "id": "loc:2016805490",
+          "min_width": 1000
+        },
+        "src": "assets/visuals/s1_loc-2016805490.jpg"
+      },
+      "look": {
+        "grade": "warm",
+        "grain": 0.25,
+        "vignette": true
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "A short documentary",
+          "style": "kicker",
+          "panel": true,
+          "position": {
+            "x": 0.5,
+            "y": 0.3
+          },
+          "start": 5.0,
+          "animate": "fade"
+        },
+        {
+          "type": "text",
+          "text": "Why Life Feels Shorter",
+          "style": "title",
+          "panel": true,
+          "start": 5.2,
+          "animate": "slide_up"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "claims": [
+        "c-janet"
+      ],
+      "transition": "smoothleft",
+      "narration": "In 1877, the philosopher Paul Janet offered a simple answer. At ten, a year is a tenth of your life. At fifty, just a fiftieth.",
+      "direction": "THE CLASSIC ANSWER. Clean animated graphic: two pie charts fill to 1/10 and 1/50 in sync with the narration.",
+      "background": {
+        "type": "chart",
+        "color": "#0d1220",
+        "color2": "#2b1d3a",
+        "start": 0.2,
+        "box": {
+          "x": 0.12,
+          "y": 0.08,
+          "w": 0.76,
+          "h": 0.74
+        },
+        "chart": {
+          "kind": "fraction",
+          "title": "One year as a share of a whole life",
+          "duration": 3.2,
+          "items": [
+            {
+              "label": "Age 10",
+              "fraction": 0.1,
+              "caption": "1/10"
+            },
+            {
+              "label": "Age 50",
+              "fraction": 0.02,
+              "caption": "1/50"
+            }
+          ]
+        }
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "Paul Janet, 1877",
+          "style": "label",
+          "position": {
+            "x": 0.5,
+            "y": 0.78
+          },
+          "start": 0.6,
+          "animate": "fade"
+        },
+        {
+          "type": "text",
+          "text": "Janet (1877), as described by William James (1890)",
+          "style": "source",
+          "position": {
+            "x": 0.5,
+            "y": 0.86
+          },
+          "start": 1.0
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "claims": [
+        "c-surveys"
+      ],
+      "transition": "fadeblack",
+      "narration": "But when researchers asked 1,865 adults, age barely changed how fast time felt, except when they looked back over the last decade.",
+      "direction": "THE TWIST. One dot per person: 1,865 adults fill the frame as the counter runs, then the finding lands as a caption. Owned procedural graphic (no identifiable people).",
+      "background": {
+        "type": "chart",
+        "color": "#0d1a1f",
+        "color2": "#1d2a3a",
+        "start": 0.2,
+        "box": {
+          "x": 0.08,
+          "y": 0.07,
+          "w": 0.84,
+          "h": 0.66
+        },
+        "chart": {
+          "kind": "dots",
+          "total": 1865,
+          "label": "adults surveyed",
+          "title": "Friedman & Janssen (2010)",
+          "note": "Aged 16 to 80, from two countries",
+          "duration": 3.0
+        }
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "Age effect: very small, except for the last 10 years",
+          "style": "caption",
+          "position": {
+            "x": 0.5,
+            "y": 0.8
+          },
+          "start": 6.0,
+          "animate": "slide_up"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "claims": [
+        "c-pressure"
+      ],
+      "transition": "wipeleft",
+      "narration": "So what did predict it? Feeling busy and rushed.",
+      "direction": "THE REAL CULPRIT. Animated bars: feeling rushed (10%) outgrows age (4%); the two are labelled as different survey questions, per the source caveat.",
+      "background": {
+        "type": "chart",
+        "color": "#0f1a1c",
+        "color2": "#2a1d2c",
+        "start": 0.3,
+        "box": {
+          "x": 0.1,
+          "y": 0.07,
+          "w": 0.8,
+          "h": 0.74
+        },
+        "chart": {
+          "kind": "bar",
+          "title": "Share of variance explained",
+          "duration": 2.6,
+          "highlight": 1,
+          "unit": "%",
+          "max": 12,
+          "labels": [
+            "Age: speed of the last 10 years",
+            "Feeling rushed: speed of time"
+          ],
+          "values": [
+            4,
+            10
+          ],
+          "note": "Friedman & Janssen (2010), reported by BPS Research Digest"
+        }
+      },
+      "layers": [],
+      "min_duration": 7.0
+    },
+    {
+      "id": "s5",
+      "claims": [
+        "c-james"
+      ],
+      "transition": "fade",
+      "narration": "Memory may explain the rest. In 1890, William James wrote that routine makes the years \"grow hollow and collapse\" when we look back.",
+      "direction": "THE MECHANISM. Portrait of William James (Notman, 1880). Slow push-in; his words appear as a pull quote.",
+      "background": {
+        "type": "image",
+        "motion": "zoom_in",
+        "fit": "contain_blur",
+        "acquire": {
+          "query": "William James",
+          "sources": [
+            "commons"
+          ],
+          "commons_category": "Portraits of William James",
+          "id": "commons:File:Houghton 2002M-44 - James by Notman, 1880.jpg",
+          "min_width": 600,
+          "min_short_edge": 500
+        },
+        "src": "assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg"
+      },
+      "look": {
+        "grade": "faded",
+        "vignette": true
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "William James, 1890",
+          "style": "label",
+          "position": "upper_left",
+          "start": 0.6,
+          "animate": "slide_left"
+        },
+        {
+          "type": "text",
+          "text": "the years grow hollow and collapse",
+          "style": "quote",
+          "position": {
+            "x": 0.5,
+            "y": 0.74
+          },
+          "start": 5.2,
+          "animate": "slide_up"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "claims": [
+        "c-routine"
+      ],
+      "transition": "circleopen",
+      "narration": "Experiments agree: routine tasks are remembered as shorter than varied ones, and a holiday that flies by feels long in hindsight.",
+      "direction": "ROUTINE VS NOVELTY. Split frame: on the left a plain grey field with 'Routine: remembered as shorter' (deliberately empty, like a routine week in memory); at 5 s a sunny 1905 beach postcard slides in on the right, labelled 'Novelty: long in hindsight'. The planned 1902 typing-room photo was dropped because the Library of Congress API was unavailable.",
+      "background": {
+        "type": "color",
+        "color": "#16181c",
+        "color2": "#2b2b30",
+        "motion": "static"
+      },
+      "look": {
+        "grain": 0.2,
+        "vignette": true
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "Routine:\nremembered as shorter",
+          "style": "label",
+          "position": {
+            "x": 0.25,
+            "y": 0.42
+          },
+          "start": 0.6
+        },
+        {
+          "type": "image",
+          "position": {
+            "x": 0.72,
+            "y": 0.42
+          },
+          "width": 0.4,
+          "start": 5.0,
+          "animate": "slide_left",
+          "acquire": {
+            "query": "bathing beach",
+            "sources": [
+              "loc"
+            ],
+            "id": "loc:2025667132",
+            "min_width": 900,
+            "min_short_edge": 500
+          },
+          "src": "assets/visuals/s6_layer1_loc-2025667132.jpg"
+        },
+        {
+          "type": "text",
+          "text": "Novelty: long in hindsight",
+          "style": "label",
+          "position": {
+            "x": 0.72,
+            "y": 0.74
+          },
+          "start": 5.4,
+          "animate": "fade"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "claims": [
+        "c-bejan",
+        "c-routine"
+      ],
+      "transition": "fade",
+      "narration": "One physicist even proposes that ageing minds take in fewer new images each day. Either way: fill your years with firsts, and they may stretch out behind you.",
+      "direction": "PAYOFF. Earth from orbit (NASA, ISS): the widest possible view of a lifetime. The proposal is flagged on screen as unproven; the takeaway lands as the closing line.",
+      "background": {
+        "type": "video",
+        "motion": "zoom_in",
+        "fit": "cover",
+        "speed": 0.8,
+        "acquire": {
+          "query": "earth views",
+          "sources": [
+            "nasa"
+          ],
+          "id": "nasa:NHQ_2020_1221_Earth Views",
+          "min_width": 0,
+          "clip": {
+            "start": 1200,
+            "duration": 20
+          }
+        },
+        "src": "assets/visuals/s7_nasa-nhq-2020-1221-earth-views.mp4"
+      },
+      "look": {
+        "grade": "none",
+        "vignette": true
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "Bejan (2019): a proposal, not a proven fact",
+          "style": "source",
+          "position": {
+            "x": 0.5,
+            "y": 0.08
+          },
+          "start": 0.8,
+          "end": 5.0
+        },
+        {
+          "type": "text",
+          "text": "Fill your years with firsts",
+          "style": "title",
+          "start": 8.0,
+          "animate": "slide_up",
+          "panel": true
+        }
+      ]
+    }
+  ]
+}

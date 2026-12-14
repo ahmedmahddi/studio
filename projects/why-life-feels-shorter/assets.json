@@ -13,68 +13,6 @@
       "title": "Ambient pad (original)"
     },
     {
-      "path": "assets/visuals/s3_loc-96518671.jpg",
-      "type": "image",
-      "source": "Library of Congress",
-      "source_id": "loc:96518671",
-      "title": "[Crowd of street-railroad strikers, Bayonne, New Jersey]",
-      "source_url": "https://www.loc.gov/pictures/item/96518671/",
-      "file_url": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c17000/3c17000/3c17096v.jpg",
-      "license": "No known restrictions on publication",
-      "license_evidence": "No known restrictions on publication.",
-      "license_url": null,
-      "author": "Unknown",
-      "attribution_required": false,
-      "attribution": "Library of Congress, Prints & Photographs Division (LC-USZ62-117096 (b&w film copy neg.))",
-      "commercial_use": true,
-      "retrieved_at": "2026-12-14T11:47:13+00:00",
-      "sha256": "e9aa1f5bfda16253abd6f28f2fb4ee2f9c922e64b862bd782df7ea29d02824cb",
-      "download": {
-        "downloaded_bytes": 122225,
-        "original_sha256": "fb1e18c5550471068c5539c559604a9bc6932304773a96ef4c33ce6093096cee",
-        "original_size": [
-          1024,
-          810
-        ],
-        "size": [
-          1024,
-          810
-        ]
-      },
-      "provenance_file": "assets/provenance/s3.json"
-    },
-    {
-      "path": "assets/visuals/s6_loc-2014680263.jpg",
-      "type": "image",
-      "source": "Library of Congress",
-      "source_id": "loc:2014680263",
-      "title": "[Assembly line] Vicker Sons & Maxim Gun Factory",
-      "source_url": "https://www.loc.gov/pictures/item/2014680263/",
-      "file_url": "https://tile.loc.gov/storage-services/service/pnp/ggbain/00200/00265v.jpg",
-      "license": "No known restrictions on publication",
-      "license_evidence": "No known restrictions on publication. For more information, see George Grantham Bain Collection - Rights and Restrictions Information https://www.loc.gov/rr/print/res/274_bain.html",
-      "license_url": null,
-      "author": "Bain News Service",
-      "attribution_required": false,
-      "attribution": "Library of Congress, Prints & Photographs Division (LC-DIG-ggbain-00265 (digital file from original neg.))",
-      "commercial_use": true,
-      "retrieved_at": "2026-12-14T12:12:39+00:00",
-      "sha256": "ec9b3c0b14238bd944982dd8b695b5dd1bac208d042511ac16de11fd5900c1a7",
-      "download": {
-        "downloaded_bytes": 159875,
-        "original_sha256": "f57f4bae4b34e9951359f4e91039f65d38b4a5024d42f9f4128d30148effb1fd",
-        "original_size": [
-          1024,
-          751
-        ],
-        "size": [
-          1024,
-          751
-        ]
-      },
-      "provenance_file": "assets/provenance/s6.json"
-    },
-    {
       "path": "assets/visuals/s6_layer1_loc-2025667132.jpg",
       "type": "image",
       "source": "Library of Congress",
@@ -82,8 +20,8 @@
       "title": "Bathing beach, Monument Beach, Mass.",
       "source_url": "https://www.loc.gov/pictures/item/2025667132/",
       "file_url": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a00000/1a05000/1a05400/1a05411v.jpg",
-      "license": "No known restrictions on publication",
-      "license_evidence": "No known restrictions on publication.",
+      "license": "Public domain",
+      "license_evidence": "LoC: No known restrictions on publication. Date: 1905. (basis derived on 2026-12-14 from the LoC item record saved at retrieval, assets/provenance/s6_layer1.json)",
       "license_url": null,
       "author": "Unknown",
       "attribution_required": false,
@@ -103,7 +41,8 @@
           679
         ]
       },
-      "provenance_file": "assets/provenance/s6_layer1.json"
+      "provenance_file": "assets/provenance/s6_layer1.json",
+      "rights_basis": "created 1905: more than 120 years ago"
     },
     {
       "path": "assets/visuals/s1_loc-2016805490.jpg",
