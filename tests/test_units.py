@@ -29,6 +29,20 @@ class LicensingTest(unittest.TestCase):
         self.assertEqual(check_entry(e), [])
         self.assertTrue(check_entry(dict(e, license="CC BY-SA 4.0")))
 
+    def test_public_domain_needs_documented_basis(self):
+        from studio.licensing import pd_basis
+        e = {"license": "Public domain", "commercial_use": True, "source": "Library of Congress",
+             "retrieved_at": "2026-01-01", "source_url": "https://x"}
+        self.assertIn("public-domain claim has no documented 'rights_basis'", check_entry(e))
+        self.assertTrue(check_entry(dict(e, license="No known restrictions on publication", rights_basis="x")))
+        self.assertEqual(check_entry(dict(e, rights_basis="created 1890: more than 120 years ago")), [])
+        self.assertIsNotNone(pd_basis("c1905.", today=2026))
+        self.assertIsNone(pd_basis("[between 1900 and 1910]", today=2026))   # latest year counts
+        self.assertIsNone(pd_basis("[1919 or 1920]", today=2026))
+        self.assertIsNone(pd_basis("no date recorded on caption card", today=2026))
+        self.assertIsNotNone(pd_basis(None, author_death=1891, today=2026))
+        self.assertIsNone(pd_basis(None, author_death=1960, today=2026))
+
 
 class PathSafetyTest(unittest.TestCase):
     def test_rejects_traversal(self):
@@ -81,7 +95,19 @@ class SubtitleTimingTest(unittest.TestCase):
         self.assertTrue(all(c2[0] >= c1[1] - 1e-9 for c1, c2 in zip(cues, cues[1:])))
 
 
-class ProviderAdapterTest(unittest.TestCase):
+class TempStudioDB(unittest.TestCase):
+    """Point studio.db and budget.json at a throwaway directory (never the real ledger)."""
+
+    def setUp(self):
+        import tempfile
+        self.tmp = Path(tempfile.mkdtemp())
+        for target, value in (("studio.db.DB_PATH", self.tmp / "studio.db"), ("studio.credits.ROOT", self.tmp)):
+            p = mock.patch(target, value)
+            p.start()
+            self.addCleanup(p.stop)
+
+
+class ProviderAdapterTest(TempStudioDB):
     """Adapters exercised against mocked HTTP responses."""
 
     def test_deepgram_request_and_alignment(self):
@@ -123,6 +149,50 @@ class ProviderAdapterTest(unittest.TestCase):
             CloudflareProvider().synth("Hi.", {"voice": "orion"}, raw, raw.parent)
         self.assertEqual(raw.read_bytes(), b"ID3audio")
         self.assertIn("/ai/run/@cf/deepgram/aura-1", m.call_args[0][0])
+
+
+class CreditSafeguardTest(TempStudioDB):
+    def test_caps_refuse_before_sending(self):
+        from studio import credits
+        credits.record("deepgram", "tts", 60_000, "p1")                    # $1.80
+        credits.guard("deepgram", "tts", 5_000, "p1")                      # $0.15 -> $1.95 ok
+        with self.assertRaisesRegex(credits.BudgetError, "project 'p1'"):
+            credits.guard("deepgram", "tts", 10_000, "p1")                 # $0.30 -> $2.10 > $2.00
+        credits.guard("deepgram", "tts", 10_000, "p2")                     # other project fine
+        with self.assertRaisesRegex(credits.BudgetError, "per-request cap"):
+            credits.guard("deepgram", "tts", 2500, "p2", chars=2500)
+        (self.tmp / "budget.json").write_text(json.dumps({"deepgram": {"per_day_usd": 1.0}}))
+        with self.assertRaisesRegex(credits.BudgetError, "today"):
+            credits.guard("deepgram", "tts", 100, "p3")
+
+    def test_lifetime_reserve_and_halt(self):
+        from studio import credits
+        (self.tmp / "budget.json").write_text(json.dumps({"deepgram": {
+            "credit_usd": 1.0, "reserve_usd": 0.5, "per_project_usd": 99, "per_day_usd": 99}}))
+        credits.record("deepgram", "tts", 15_000, "p1")                    # $0.45
+        with self.assertRaisesRegex(credits.BudgetError, "lifetime"):
+            credits.guard("deepgram", "tts", 3_000, "p2")                  # $0.54 > $0.50 ceiling
+        credits.halt("deepgram", "HTTP 402: free credit exhausted")
+        with self.assertRaisesRegex(credits.BudgetError, "halted"):
+            credits.guard("deepgram", "tts", 1, "p2")
+        self.assertEqual(credits.clear_halt("deepgram"), 1)
+        self.assertAlmostEqual(credits.summary()["deepgram"]["estimated_credit_remaining_usd"], 0.55)
+
+    def test_402_halts_and_is_not_retried(self):
+        from studio import credits, http
+        from studio.util import NoRetryError
+        err = http.HTTPError(402, "insufficient credits")
+        with mock.patch.dict("os.environ", {"DEEPGRAM_API_KEY": "k"}), \
+                mock.patch("studio.tts_cloud.http.request", side_effect=err) as m:
+            import tempfile
+            raw = Path(tempfile.mkdtemp()) / "a.wav"
+            with self.assertRaises(NoRetryError):
+                DeepgramProvider().synth("Hello.", {"_project": "p"}, raw, raw.parent)
+            self.assertEqual(m.call_count, 1)
+            with self.assertRaisesRegex(credits.BudgetError, "halted"):   # refused locally, nothing sent
+                DeepgramProvider().synth("Hello.", {"_project": "p"}, raw, raw.parent)
+            self.assertEqual(m.call_count, 1)
+        self.assertEqual(credits.summary()["deepgram"]["lifetime"]["requests"], 0)
 
 
 class _FakeProject:

@@ -7,6 +7,7 @@ unsettled, so it counts as "uncertain commercial permission".
 """
 from __future__ import annotations
 
+import datetime
 import re
 
 # canonical licence -> attribution required?
@@ -14,7 +15,6 @@ ACCEPTED = {
     "Public domain": False,
     "CC0": False,
     "US Government work (public domain)": False,
-    "No known restrictions on publication": False,
     "Owned (generated in-house)": False,
     "CC BY 1.0": True, "CC BY 2.0": True, "CC BY 2.5": True,
     "CC BY 3.0": True, "CC BY 4.0": True,
@@ -45,6 +45,41 @@ def canonical(raw: str | None) -> str | None:
     return None
 
 
+# Licences that are not a grant from a rights holder but a claim that no rights remain:
+# these need a documented basis (date, author death, government authorship).
+NEEDS_BASIS = {"Public domain", "US Government work (public domain)"}
+
+# Library of Congress "No known restrictions on publication" is NOT accepted on its own:
+# it means the Library is unaware of restrictions, not that the work is free. An item
+# qualifies only with a dated public-domain basis (see pd_basis).
+LOC_NO_KNOWN = "No known restrictions on publication"
+
+CREATED_YEARS = 120      # US term for anonymous / corporate / unpublished works (17 U.S.C. 302(c))
+DEATH_YEARS = 70         # life+70: the longest common term worldwide
+
+
+def latest_year(text) -> int | None:
+    """Most conservative (latest) four-digit year in a free-text date, e.g. '[between 1900 and 1910]' -> 1910."""
+    years = [int(y) for y in re.findall(r"(?<!\d)(1[4-9]\d\d|20\d\d)(?!\d)", str(text or ""))]
+    return max(years) if years else None
+
+
+def pd_basis(date_text=None, author_death: int | None = None, today: int | None = None) -> str | None:
+    """A documented public-domain basis, or None when it cannot be established.
+
+    - created more than 120 years ago: past the US term for anonymous, corporate and unpublished
+      works, and past life+70 / anonymous+70 terms for any plausible author;
+    - or the named author died more than 70 years ago (life+70 expired).
+    """
+    year_now = today or datetime.date.today().year
+    if author_death and author_death < year_now - DEATH_YEARS:
+        return f"author died {author_death}: life+{DEATH_YEARS} term expired"
+    year = latest_year(date_text)
+    if year and year < year_now - CREATED_YEARS:
+        return f"created {year}: more than {CREATED_YEARS} years ago"
+    return None
+
+
 def attribution_required(lic: str) -> bool:
     return ACCEPTED.get(lic, True)
 
@@ -62,6 +97,8 @@ def check_entry(entry: dict) -> list[str]:
             problems.append(f"missing '{field}'")
     if lic in ACCEPTED and ACCEPTED[lic] and not entry.get("attribution"):
         problems.append("attribution required but none recorded")
+    if lic in NEEDS_BASIS and not entry.get("rights_basis"):
+        problems.append("public-domain claim has no documented 'rights_basis'")
     if entry.get("source") not in ("generated", None) and not entry.get("source_url"):
         problems.append("missing 'source_url' (provenance)")
     return problems

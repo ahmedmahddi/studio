@@ -12,7 +12,7 @@ import time
 
 from . import db
 from .project import Project
-from .util import FileLock, GateError, StudioError, now_iso, read_json, write_json
+from .util import FileLock, GateError, NoRetryError, StudioError, now_iso, read_json, write_json
 
 GATES = {
     "narrate": ["script"],
@@ -306,6 +306,29 @@ def cmd_sample(a):
     make_sample(a.project)
 
 
+def cmd_credits(a):
+    from . import credits
+    if a.clear_halt is not None:
+        n = credits.clear_halt(a.clear_halt or None)
+        print(f"Cleared {n} halt(s). Check the provider console before producing again.")
+        return
+    data = credits.summary()
+    if a.json:
+        print(json.dumps(data, indent=2))
+        return
+    for prov, d in data.items():
+        lim = d["limits"]
+        print(f"{prov}:" + (f"  HALTED: {d['halted']}" if d["halted"] else ""))
+        if "credit_usd" in lim:
+            print(f"  spent ${d['lifetime']['usd']:.4f} of ${lim['credit_usd']:.2f} free credit "
+                  f"(reserve ${lim['reserve_usd']:.2f} never used); today ${d['today']['usd']:.4f} "
+                  f"of ${lim['per_day_usd']:.2f}; per project cap ${lim['per_project_usd']:.2f}")
+        if "per_day_neurons" in lim:
+            print(f"  today {d['today']['neurons']:.0f} of {lim['per_day_neurons']} neurons")
+        for proj, usd in sorted(d["by_project"].items()):
+            print(f"    {proj}: ${usd:.4f}")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="studio", description="Documentary production pipeline")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -350,6 +373,11 @@ def main(argv=None):
     s.add_argument("--max-attempts", type=int, default=3)
     s.add_argument("--after", type=int, action="append", help="job id this job depends on (repeatable)")
     s.set_defaults(fn=cmd_enqueue)
+    s = sub.add_parser("credits", help="free-credit ledger, caps and halts")
+    s.add_argument("--json", action="store_true")
+    s.add_argument("--clear-halt", nargs="?", const="", metavar="PROVIDER",
+                   help="owner only: clear a halt after checking the provider console")
+    s.set_defaults(fn=cmd_credits)
     s = sub.add_parser("jobs", help="list jobs"); s.add_argument("project", nargs="?"); s.set_defaults(fn=cmd_jobs)
     s = sub.add_parser("worker", help="run queued jobs")
     s.add_argument("--concurrency", type=int, default=2); s.add_argument("--max-heavy", type=int, default=1)
@@ -368,6 +396,9 @@ def main(argv=None):
     except GateError as exc:
         print(f"WAITING: {exc}", file=sys.stderr)
         sys.exit(3)
+    except NoRetryError as exc:
+        print(f"HALTED: {exc}", file=sys.stderr)
+        sys.exit(4)
     except StudioError as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         sys.exit(1)

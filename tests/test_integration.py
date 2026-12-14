@@ -210,6 +210,22 @@ class JobQueueTest(unittest.TestCase):
         self.assertEqual(self.jobs("bad")["narrate"]["status"], "done")
         self.assertEqual(self.jobs("bad")["render"]["status"], "waiting")
 
+    def test_credit_cap_refuses_before_any_request_and_never_retries(self):
+        s = self.s
+        s.make_project("cap", voice="deepgram")
+        s.approve_inputs("cap")
+        (s.root / "budget.json").write_text(json.dumps({"deepgram": {"per_project_usd": 0.0001}}))
+        s.env["DEEPGRAM_API_KEY"] = "dummy-never-sent"
+        s.env["HTTPS_PROXY"] = s.env["https_proxy"] = "http://127.0.0.1:9"     # any network use would fail loudly
+        r = s.cli("narrate", "cap")
+        self.assertEqual(r.returncode, 4, r.stdout + r.stderr)
+        self.assertIn("over the cap", r.stderr)
+        s.cli("enqueue", "cap", "narrate", check=0)
+        s.cli("worker", "--min-free-gb", "0.1", "--until-idle", "--max-seconds", "60", check=0)
+        j = self.jobs("cap")["narrate"]
+        self.assertEqual((j["status"], j["attempts"]), ("failed", 1))
+        self.assertIn("deepgram", s.cli("credits", check=0).stdout)
+
     def test_interrupted_job_is_recovered_and_resumed(self):
         s = self.s
         s.make_project("crash")

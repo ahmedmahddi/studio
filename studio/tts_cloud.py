@@ -27,9 +27,9 @@ import re
 import urllib.parse
 from pathlib import Path
 
-from . import http
+from . import credits, http
 from .tts import Provider, register
-from .util import StudioError
+from .util import NoRetryError, StudioError
 
 DEEPGRAM = "https://api.deepgram.com"
 CLOUDFLARE = "https://api.cloudflare.com/client/v4"
@@ -41,6 +41,22 @@ def _env(name: str) -> str:
         raise StudioError(f"{name} is not set. Production narration needs a key for this provider "
                           f"(see docs/TTS.md). Refusing to fall back to a preview voice.")
     return val
+
+
+def _call(provider: str, url: str, **kw):
+    """HTTP call that turns account-level refusals into a halt (no retries, no further spending)."""
+    try:
+        return http.request(url, **kw)
+    except http.HTTPError as exc:
+        if exc.status == 402:
+            credits.halt(provider, "HTTP 402: free credit exhausted")
+            raise credits.BudgetError(f"{provider}: free credit exhausted (HTTP 402). All further requests are "
+                                      "halted. Do NOT add a payment method; see docs/TTS.md.") from None
+        if exc.status in (401, 403):
+            credits.halt(provider, f"HTTP {exc.status}: credentials rejected")
+            raise NoRetryError(f"{provider}: credentials rejected (HTTP {exc.status}). Halted; check the key.") \
+                from None
+        raise
 
 
 def _norm(tok: str) -> str:
@@ -89,32 +105,42 @@ class DeepgramProvider(Provider):
     production = True
     min_interval = 0.2
 
+    metered = True
+
     def synth(self, text, voice, raw: Path, workdir):
         key = _env("DEEPGRAM_API_KEY")
-        params = {"model": voice.get("voice", "aura-2-thalia-en"), "encoding": "linear16",
+        project = voice.get("_project", "_unassigned")
+        model = voice.get("voice", "aura-2-thalia-en")
+        credits.guard("deepgram", "tts", len(text), project, chars=len(text))
+        params = {"model": model, "encoding": "linear16",
                   "container": "wav", "sample_rate": 48000}
         if voice.get("speed"):
             params["speed"] = voice["speed"]
         if voice.get("mip_opt_out", True):
             params["mip_opt_out"] = "true"
-        body, headers = http.request(f"{DEEPGRAM}/v1/speak?{urllib.parse.urlencode(params)}", method="POST",
+        body, headers = _call("deepgram", f"{DEEPGRAM}/v1/speak?{urllib.parse.urlencode(params)}", method="POST",
                                      headers={"Authorization": f"Token {key}", "Content-Type": "application/json"},
                                      data=json.dumps({"text": text}).encode(), min_interval=self.min_interval)
         if not body[:4] == b"RIFF":
             raise StudioError(f"Deepgram returned non-WAV audio ({headers.get('Content-Type')})")
         raw.write_bytes(body)
+        credits.record("deepgram", "tts", len(text), project, model)
         if not voice.get("align", True):
             return None
         return align_words(text, self.transcribe(raw, key, voice))
 
     @staticmethod
     def transcribe(wav: Path, key: str, voice: dict) -> list[dict]:
+        project = voice.get("_project", "_unassigned")
+        seconds = max(0.0, (wav.stat().st_size - 44) / (48000 * 2))     # linear16 mono 48 kHz
+        credits.guard("deepgram", "stt", seconds, project)
         params = {"model": voice.get("align_model", "nova-3"), "language": "en", "punctuate": "true"}
         if voice.get("mip_opt_out", True):
             params["mip_opt_out"] = "true"
-        body, _ = http.request(f"{DEEPGRAM}/v1/listen?{urllib.parse.urlencode(params)}", method="POST",
-                               headers={"Authorization": f"Token {key}", "Content-Type": "audio/wav"},
-                               data=wav.read_bytes())
+        body, _ = _call("deepgram", f"{DEEPGRAM}/v1/listen?{urllib.parse.urlencode(params)}", method="POST",
+                        headers={"Authorization": f"Token {key}", "Content-Type": "audio/wav"},
+                        data=wav.read_bytes())
+        credits.record("deepgram", "stt", round(seconds, 2), project, params["model"])
         data = json.loads(body)
         try:
             return data["results"]["channels"][0]["alternatives"][0]["words"]
@@ -128,16 +154,19 @@ class CloudflareProvider(Provider):
     raw_ext = ".mp3"
     min_interval = 0.5
 
+    metered = True
+
     def synth(self, text, voice, raw: Path, workdir):
         account, token = _env("CLOUDFLARE_ACCOUNT_ID"), _env("CLOUDFLARE_API_TOKEN")
+        project = voice.get("_project", "_unassigned")
+        credits.guard("cloudflare", "tts", len(text), project, chars=len(text))
         if not re.fullmatch(r"[0-9a-f]{32}", account):
             raise StudioError("CLOUDFLARE_ACCOUNT_ID should be a 32-character hex id")
         model = voice.get("model", "@cf/deepgram/aura-1")
         payload = {"text": text, "speaker": voice.get("voice", "orion"), "encoding": "mp3"}
-        body, headers = http.request(f"{CLOUDFLARE}/accounts/{account}/ai/run/{model}", method="POST",
-                                     headers={"Authorization": f"Bearer {token}",
-                                              "Content-Type": "application/json"},
-                                     data=json.dumps(payload).encode(), min_interval=self.min_interval)
+        body, headers = _call("cloudflare", f"{CLOUDFLARE}/accounts/{account}/ai/run/{model}", method="POST",
+                              headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+                              data=json.dumps(payload).encode(), min_interval=self.min_interval)
         if "json" in (headers.get("Content-Type") or ""):
             data = json.loads(body)
             if not data.get("success", True):
@@ -147,6 +176,7 @@ class CloudflareProvider(Provider):
                 raise StudioError("Cloudflare Workers AI returned no audio")
             body = base64.b64decode(audio)
         raw.write_bytes(body)          # MP3; the engine's FFmpeg step decodes it
+        credits.record("cloudflare", "tts", len(text), project, model)
         return None                    # sentence-level timings (exact) are used
 
 

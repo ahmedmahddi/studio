@@ -10,13 +10,10 @@ from __future__ import annotations
 import platform
 from pathlib import Path
 
+from . import db
 from .project import Project
 from .util import FONTS_DIR, now_iso, read_json, sha256_file, write_json
 
-RATES = {   # list prices, used only to show free-credit consumption (nothing is billed)
-    "deepgram": ("Deepgram Aura-2 free credit", 0.030 / 1000, "USD of one-time $200 free credit"),
-    "cloudflare": ("Cloudflare Workers AI free daily allocation", 1363.64 / 1000, "neurons of 10,000/day"),
-}
 
 
 def _scene_usage(script: dict) -> dict[str, list[str]]:
@@ -44,6 +41,7 @@ def licensing(project: Project, script: dict, kind: str) -> list[Path]:
         rows.append({"path": path, "scenes": scenes, "source": a.get("source"), "title": a.get("title"),
                      "source_url": a.get("source_url"), "license": a.get("license"),
                      "license_evidence": a.get("license_evidence"), "author": a.get("author"),
+                     "rights_basis": a.get("rights_basis"),
                      "attribution_required": a.get("attribution_required"), "attribution": a.get("attribution"),
                      "retrieved_at": a.get("retrieved_at"), "sha256": a.get("sha256"), "sha256_verified": ok_hash})
         rows[-1]["derivative"] = (a.get("download") or {}).get("derivative")
@@ -71,7 +69,7 @@ def licensing(project: Project, script: dict, kind: str) -> list[Path]:
                      f"{'yes' if r['sha256_verified'] else '**NO**'} |")
     lines += ["", "## Licence evidence", ""]
     for r in rows:
-        extra = [f"retrieved {r['retrieved_at']}"] + [f"author: {r['author']}"] * bool(r.get("author")) + \
+        extra = [f"basis: {r['rights_basis']}"] * bool(r.get("rights_basis")) + [f"retrieved {r['retrieved_at']}"] + [f"author: {r['author']}"] * bool(r.get("author")) + \
                 [f"derivative: {r['derivative']}"] * bool(r.get("derivative"))
         lines.append(f"- `{Path(r['path']).name}`: {r['license_evidence'] or r['license']} ({'; '.join(extra)})")
     lines += ["", "## Generated and bundled material", ""]
@@ -127,11 +125,14 @@ def production(project: Project, script: dict, kind: str) -> list[Path]:
     provider = voice.get("provider") if meta.get("voice_mode") == "production" else voice.get("preview_provider", "flite")
     cost = {"cash_spent_usd": 0.0, "subscriptions_used": "none beyond existing ChatGPT Plus / Claude",
             "narration_provider": provider, "narration_characters": chars}
-    if provider in RATES:
-        label, rate, unit = RATES[provider]
-        cost["free_allowance_consumed"] = f"{chars * rate:.4f} {unit} ({label})"
-    else:
-        cost["free_allowance_consumed"] = "none (local preview voice)"
+    from . import credits
+    with db.connect() as conn:
+        ledger = {prov: credits.totals(conn, prov, project.id)["project"] for prov in credits.limits()}
+    used = {prov: t for prov, t in ledger.items() if t["requests"]}
+    cost["free_allowance_ledger"] = used          # actual metered requests for this project (credits.py)
+    cost["free_allowance_consumed"] = "; ".join(
+        f"{prov}: ${t['usd']:.4f} of free credit" + (f", {t['neurons']:.0f} neurons" if t["neurons"] else "")
+        + f" over {t['requests']} requests" for prov, t in used.items()) or "none (no metered requests)"
     cost["archives"] = "Library of Congress, Wikimedia Commons, NASA: free public APIs, no keys"
     data = {"project": project.id, "generated_at": now_iso(), "render_kind": kind,
             "machine": platform.platform(), "stage_seconds": by_stage,

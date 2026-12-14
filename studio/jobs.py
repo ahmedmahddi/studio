@@ -32,7 +32,7 @@ from .util import PROJECTS_DIR, ROOT, cpu_percent, free_disk_gb, pid_alive
 HEAVY_KINDS = {"render"}
 LEASE_S = 120
 WAIT_RECHECK_S = 60
-EXIT_QC_FAILED, EXIT_GATE = 2, 3
+EXIT_QC_FAILED, EXIT_GATE, EXIT_NO_RETRY = 2, 3, 4
 
 
 def _ts(dt: datetime) -> str:
@@ -189,7 +189,7 @@ class Worker:
                              f" {base} WHERE id=?", (tail, _ts(_now() + timedelta(seconds=WAIT_RECHECK_S)),
                                                      db.now(), jid))
                 self.log(f"waiting #{jid}: needs approval ({tail})")
-            elif code == EXIT_QC_FAILED or j["attempts"] >= j["max_attempts"]:
+            elif code in (EXIT_QC_FAILED, EXIT_NO_RETRY) or j["attempts"] >= j["max_attempts"]:
                 conn.execute(f"UPDATE jobs SET status='failed', error=?, {base} WHERE id=?", (tail, db.now(), jid))
                 self.log(f"FAILED #{jid} {j['kind']} {j['project_id']}: {tail}")
             else:

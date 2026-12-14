@@ -26,6 +26,10 @@ class StudioError(Exception):
     """A user-facing pipeline error (bad input, failed tool)."""
 
 
+class NoRetryError(StudioError):
+    """Retrying cannot help (credit safeguard, rejected credentials). Jobs fail at once (exit 4)."""
+
+
 class GateError(StudioError):
     """A required human approval is missing or stale. Jobs wait; they don't retry."""
 

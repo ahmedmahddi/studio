@@ -30,7 +30,7 @@ import urllib.parse
 from pathlib import Path
 
 from . import http
-from .licensing import attribution_required, canonical
+from .licensing import LOC_NO_KNOWN, attribution_required, canonical, pd_basis
 from .util import (USER_AGENT, StudioError, media_duration, now_iso, read_json, run_ffmpeg,
                    sha256_file, write_json)
 
@@ -67,10 +67,15 @@ def search_loc(query: str, media: str, limit: int = 20):
             continue
         it = item.get("item", {})
         rights = (it.get("rights_information") or "").strip()
-        lic = canonical(rights) if rights.lower().startswith("no known restriction") else None
-        if not lic:
+        if canonical(rights) != LOC_NO_KNOWN:
             rejected.append({"id": f"loc:{pk}", "reason": f"rights: {rights[:120] or 'none stated'}"})
             continue
+        date = it.get("created_published_date") or ""
+        basis = pd_basis(date)
+        if not basis:                       # "no known restrictions" alone is not a licence
+            rejected.append({"id": f"loc:{pk}", "reason": f"no documented public-domain basis (date: {date or 'unknown'})"})
+            continue
+        lic = "Public domain"
         res = (item.get("resources") or [{}])[0]
         url = None
         for k in ("largest", "larger", "large", "medium"):
@@ -85,7 +90,8 @@ def search_loc(query: str, media: str, limit: int = 20):
         found.append(Candidate(
             id=f"loc:{pk}", source="Library of Congress", title=it.get("title", ""), file_url=url,
             source_url=f"https://www.loc.gov/pictures/item/{pk}/", width=None, height=None, media="image",
-            license=lic, license_evidence=rights, author=creators or "Unknown",
+            license=lic, license_evidence=f"LoC: {rights} Date: {date}", rights_basis=basis,
+            author=creators or "Unknown",
             attribution=f"Library of Congress, Prints & Photographs Division ({it.get('reproduction_number') or pk})",
             meta={"item": {k: it.get(k) for k in ("title", "rights_information", "creators", "created_published_date",
                                                   "reproduction_number", "medium", "call_number")},
@@ -134,6 +140,17 @@ def search_commons(query: str, media: str, limit: int = 20, category: str | None
         if restrictions:
             rejected.append({"id": cid, "reason": f"restrictions: {restrictions}"})
             continue
+        if lic == "Public domain":
+            cats = [c.strip().lower() for c in (em.get("Categories") or "").split("|")]
+            date = _strip_html(em.get("DateTimeOriginal"))
+            basis = pd_basis(date)
+            if not basis and any(c.startswith(("pd old", "pd-old")) for c in cats):
+                basis = f"Commons PD-old tag (author died 70+ years ago); dated {date or 'unknown'}"
+            if not basis:              # e.g. PD-US only: public domain in the US but not established worldwide
+                rejected.append({"id": cid, "reason": f"public-domain basis not established worldwide (date: {date or 'unknown'})"})
+                continue
+        else:
+            basis = f"explicit licence from the rights holder: {lic}"
         mime = info.get("mime", "")
         if media == "image" and mime not in ("image/jpeg", "image/png"):
             rejected.append({"id": cid, "reason": f"unsupported type {mime}"})
@@ -149,6 +166,7 @@ def search_commons(query: str, media: str, limit: int = 20, category: str | None
             id=cid, source="Wikimedia Commons", title=_strip_html(em.get("ObjectName")) or title,
             file_url=url, source_url=info.get("descriptionurl"), width=info.get("width"), height=info.get("height"),
             media=media, license=lic, license_evidence=raw_lic, license_url=em.get("LicenseUrl"), author=author,
+            rights_basis=basis,
             attribution=f"{author} / Wikimedia Commons / {lic}" + (f" ({em.get('LicenseUrl')})" if em.get("LicenseUrl") else ""),
             meta={"title": title, "extmetadata": em, "mime": mime, "sha1": info.get("sha1")}))
     return found, rejected
@@ -196,6 +214,8 @@ def search_nasa(query: str, media: str, limit: int = 20):
             license_evidence="NASA media usage guidelines: NASA material is generally not subject to US copyright; "
                              "no third-party credit found in metadata",
             license_url="https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            rights_basis="work of NASA, a US federal agency: no US copyright (17 U.S.C. 105); "
+                         "no third-party credit in metadata; NASA insignia not used",
             author=d.get("photographer") or d.get("center"), attribution=f"NASA ({d.get('center')})",
             meta={"data": d}))
     return found, rejected
@@ -387,7 +407,8 @@ def acquire_scene(project, scene: dict, frame_aspect: float, force: bool = False
         "path": rel, "type": media, "source": c["source"], "source_id": c["id"], "title": c["title"],
         "source_url": c["source_url"], "file_url": c["file_url"], "license": c["license"],
         "license_evidence": c.get("license_evidence"), "license_url": c.get("license_url"),
-        "author": c.get("author"), "attribution_required": attribution_required(c["license"]),
+        "author": c.get("author"), "rights_basis": c.get("rights_basis"),
+        "attribution_required": attribution_required(c["license"]),
         "attribution": c["attribution"], "commercial_use": True, "retrieved_at": now_iso(),
         "sha256": sha256_file(path), "download": dl, "provenance_file": f"assets/provenance/{tag}.json",
     }

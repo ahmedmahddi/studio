@@ -37,6 +37,7 @@ class Provider:
     name = "base"
     production = False
     raw_ext = ".wav"          # container the provider writes; FFmpeg picks its muxer from this
+    metered = False           # spends a free credit/allowance: guarded by credits.py
     min_interval = 0.0          # seconds between API calls (free-tier rate limits)
 
     def synth(self, text: str, voice: dict, raw: Path, workdir: Path) -> list[dict] | None:
@@ -161,6 +162,32 @@ def _master(path: Path, tempo: float) -> None:
 
 
 # ----------------------------------------------------------------- engine ----
+def _cache_key(name, voice, text, tempo, mode) -> str:
+    settings = {k: v for k, v in voice.items() if k != "preview_provider" and not k.startswith("_")}
+    return sha1(ENGINE_VERSION, name, settings, text, tempo, mode)
+
+
+def _preflight(project, script, voice, name, outdir, mode, tempo, force, only) -> None:
+    """Estimate the whole run's credit use (uncached scenes only) and refuse before sending anything."""
+    from . import credits
+    chars = 0
+    for sc in script["scenes"]:
+        text = sc.get("narration", "").strip()
+        if not text or (only and sc["id"] not in only):
+            continue
+        key = _cache_key(name, voice, text, tempo, mode)
+        meta_path = outdir / f"{sc['id']}.json"
+        if not force and meta_path.exists() and (outdir / f"{sc['id']}.wav").exists() \
+                and read_json(meta_path).get("cache_key") == key:
+            continue
+        chars += len(text)
+    if chars:
+        est = credits.preflight(name, project.id, chars, speech_seconds=chars / 14.0,
+                                align=voice.get("align", True) and name == "deepgram")
+        print(f"Credit pre-flight OK: {chars} characters, estimated ${est['usd']:.4f}"
+              + (f" / {est['neurons']:.0f} neurons" if est["neurons"] else "") + " of free allowance.")
+
+
 def narrate(project, script: dict, mode: str = "production", force: bool = False,
             only: list[str] | None = None) -> dict:
     """Produce narration for every scene; return {scene_id: timing dict}."""
@@ -182,6 +209,9 @@ def narrate(project, script: dict, mode: str = "production", force: bool = False
     work.mkdir(parents=True, exist_ok=True)
     tempo = float(voice.get("tempo", 1.0)) if not provider.production else 1.0
     results = {}
+    voice["_project"] = project.id                     # for the credit ledger; not part of cache keys
+    if provider.metered:
+        _preflight(project, script, voice, name, outdir, mode, tempo, force, only)
 
     for sc in script["scenes"]:
         if only and sc["id"] not in only:
@@ -190,8 +220,7 @@ def narrate(project, script: dict, mode: str = "production", force: bool = False
         wav, meta_path = outdir / f"{sc['id']}.wav", outdir / f"{sc['id']}.json"
         if not text:
             continue
-        key = sha1(ENGINE_VERSION, name, {k: v for k, v in voice.items() if k != "preview_provider"},
-                   text, tempo, mode)
+        key = _cache_key(name, voice, text, tempo, mode)
         if not force and wav.exists() and meta_path.exists():
             meta = read_json(meta_path)
             if meta.get("cache_key") == key:

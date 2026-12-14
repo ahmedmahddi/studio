@@ -43,6 +43,13 @@ CREATE TABLE IF NOT EXISTS jobs (
     checkpoint TEXT, error TEXT, log TEXT,
     created_at TEXT NOT NULL, updated_at TEXT NOT NULL);
 CREATE INDEX IF NOT EXISTS jobs_status ON jobs(status, next_run_at);
+CREATE TABLE IF NOT EXISTS usage (            -- metered free-credit consumption (see credits.py)
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    at TEXT NOT NULL, day TEXT NOT NULL, provider TEXT NOT NULL, kind TEXT NOT NULL, model TEXT,
+    project_id TEXT NOT NULL, units REAL NOT NULL, usd REAL NOT NULL DEFAULT 0,
+    neurons REAL NOT NULL DEFAULT 0, note TEXT);
+CREATE INDEX IF NOT EXISTS usage_provider ON usage(provider, day);
+CREATE TABLE IF NOT EXISTS credit_halts (provider TEXT PRIMARY KEY, reason TEXT NOT NULL, at TEXT NOT NULL);
 """
 
 
