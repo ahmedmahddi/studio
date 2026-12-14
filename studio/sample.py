@@ -9,7 +9,6 @@ Requires: pip install pillow numpy
 from __future__ import annotations
 
 import math
-import os
 import random
 import wave
 from pathlib import Path
@@ -45,29 +44,30 @@ SCENES = [
 
 SOURCES = {
     "sources": [
-        {"id": "nasa-golden-record", "title": "Voyager - The Golden Record",
-         "publisher": "NASA Jet Propulsion Laboratory",
+        {"id": "nasa-golden-record", "citation": "NASA Science, 'Voyager Golden Record'",
          "url": "https://science.nasa.gov/mission/voyager/voyager-golden-record/"},
-        {"id": "nasa-voyager", "title": "Voyager mission overview",
-         "publisher": "NASA", "url": "https://science.nasa.gov/mission/voyager/"},
-        {"id": "nasa-interstellar", "title": "NASA's Voyager 2 Probe Enters Interstellar Space (2018)",
-         "publisher": "NASA JPL",
+        {"id": "nasa-voyager", "citation": "NASA Science, 'Voyager' mission overview",
+         "url": "https://science.nasa.gov/mission/voyager/"},
+        {"id": "nasa-interstellar", "citation": "NASA JPL (2018), 'NASA's Voyager 2 Probe Enters Interstellar Space'",
          "url": "https://www.jpl.nasa.gov/news/nasas-voyager-2-probe-enters-interstellar-space"},
     ],
     "claims": [
-        {"scene": "s02", "claim": "Voyager 2 launched Aug 1977; Voyager 1 launched Sep 1977",
-         "source": "nasa-voyager", "verified": True, "verified_by": "orchestrator pre-check"},
-        {"scene": "s03", "claim": "Record is gold-plated copper, 12 inches",
-         "source": "nasa-golden-record", "verified": True, "verified_by": "orchestrator pre-check"},
-        {"scene": "s04", "claim": "Greetings in 55 languages; 115 images; sounds; music",
-         "source": "nasa-golden-record", "verified": True, "verified_by": "orchestrator pre-check"},
-        {"scene": "s05", "claim": "Cover shows playing instructions and a pulsar map locating the Sun",
-         "source": "nasa-golden-record", "verified": True, "verified_by": "orchestrator pre-check"},
-        {"scene": "s06", "claim": "Both probes reached interstellar space (V1 2012, V2 2018), first human-made objects to do so",
-         "source": "nasa-interstellar", "verified": True, "verified_by": "orchestrator pre-check"},
+        {"id": "c-launch", "text": "Voyager 2 launched in August 1977; Voyager 1 in September 1977",
+         "evidence": [{"source": "nasa-voyager", "quote": "Voyager 2 launched on Aug. 20, 1977 ... Voyager 1 "
+                       "launched on Sept. 5, 1977", "locator": "mission overview"}]},
+        {"id": "c-record", "text": "Each probe carries a 12-inch gold-plated copper record",
+         "evidence": [{"source": "nasa-golden-record", "quote": "12-inch gold-plated copper disks",
+                       "locator": "page text"}]},
+        {"id": "c-contents", "text": "Greetings in 55 languages, sounds, music and 115 images",
+         "evidence": [{"source": "nasa-golden-record", "quote": "spoken greetings in 55 languages ... "
+                       "115 images", "locator": "page text"}]},
+        {"id": "c-interstellar", "text": "Both probes reached interstellar space (2012, 2018)",
+         "evidence": [{"source": "nasa-interstellar", "quote": "Voyager 2 ... has exited the heliosphere",
+                       "locator": "press release"}]},
     ],
-    "notes": "Owner must re-check every claim against the source before approving 'sources'.",
+    "notes": "Milestone-1 sample. Quotes are summarised; the owner must re-verify before setting status to 'verified'.",
 }
+SCENE_CLAIMS = {"s02": ["c-launch"], "s03": ["c-record"], "s04": ["c-contents"], "s06": ["c-interstellar"]}
 
 
 # ---------------------------------------------------------------- visuals ----
@@ -287,6 +287,13 @@ def make_music(path: Path, seconds: float = 75.0, sr: int = 44100) -> None:
 
 
 # ----------------------------------------------------------------- driver ----
+def _owned(p: Project, rel: str, kind: str) -> dict:
+    from .util import now_iso, sha256_file
+    return {"path": rel, "type": kind, "source": "generated", "generator": "studio/sample.py",
+            "license": "Owned (generated in-house)", "commercial_use": True, "retrieved_at": now_iso(),
+            "sha256": sha256_file(p.dir / rel), "attribution_required": False}
+
+
 def make_sample(pid: str) -> None:
     _need("PIL"); np = _need("numpy")
     p = Project(pid)
@@ -301,23 +308,25 @@ def make_sample(pid: str) -> None:
         rel = f"assets/visuals/{sid}.png"
         print(f"  drawing {rel} ({kind})")
         draw(kind, rng).save(p.dir / rel, optimize=True)
-        assets.append({"path": rel, "type": "image", "source": "generated: studio/sample.py",
-                       "license": "Owned (procedurally generated in-house)", "commercial_use": True})
+        assets.append(_owned(p, rel, "image"))
     music_rel = "assets/music/ambient_pad.wav"
     print(f"  synthesising {music_rel}")
     make_music(p.dir / music_rel)
-    assets.append({"path": music_rel, "type": "music", "source": "generated: studio/sample.py",
-                   "license": "Owned (procedurally generated in-house)", "commercial_use": True})
+    assets.append(_owned(p, music_rel, "music"))
     write_json(p.assets_path, {"assets": assets})
     write_json(p.sources_path, SOURCES)
+    for c in SOURCES["claims"]:
+        c.setdefault("status", "unverified")
     write_json(p.script_path, {
         "id": pid, "title": "The Golden Record", "kind": "long", "series": "space-stories",
         "format": FORMATS["long"],
-        "voice": {"provider": "flite", "voice": "slt", "tempo": 0.98},
+        "voice": {"provider": "deepgram", "voice": "aura-2-orion-en", "preview_provider": "flite",
+                  "tempo": 0.98},
         "music": {"file": music_rel, "volume": 0.35},
         "transition": {"type": "fade", "duration": 0.8},
-        "subtitles": {"burn": True, "font": "Arial" if os.name == "nt" else "DejaVu Sans"},
+        "subtitles": {"burn": True},
         "scenes": [{"id": sid, "visual": f"assets/visuals/{sid}.png", "motion": motion,
+                    "claims": SCENE_CLAIMS.get(sid, []),
                     "narration": text, **({"transition": "fadeblack"} if sid == "s07" else {})}
                    for sid, kind, motion, text in SCENES],
     })
