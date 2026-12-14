@@ -140,22 +140,23 @@ def main() -> None:
     L += ["## Limitations, conflicting findings and counterarguments (as handled on screen)", "",
           "1. **Design of the 2013 study** (s03·2–4): cross-sectional comparison of predictions with other people's "
           "recollections; memory may exaggerate past change. Narrated explicitly.",
-          "2. **Life-satisfaction challenge** (s03·5–6): a three-wave longitudinal study questioned the illusion for "
-          "life satisfaction; the original authors replied; narrated as unresolved.",
+          "2. **Life-satisfaction challenge** (s03·5–6): a study that surveyed the same people three times questioned the "
+          "illusion for life satisfaction; the original authors replied; narrated as unresolved, and partly a question "
+          "of measurement (the 2013 study counted the amount of change in any direction, not its direction).",
           "3. **Generality** (s03·8–9): present in children but not for judgements of others; varies by culture.",
           "4. **Average vs individual** (s04·5–6): mean-level change is an average; rank-order is addressed separately.",
-          "5. **Plateau** (s04·9): consistency levels off around .74, so 'we set' is half true.",
+          "5. **Plateau** (s04·10): consistency levels off around .74, so 'we set' is half true.",
           "6. **Scottish study** (s05·12–15): attrition (174 of 1,208), different raters at 14 and 77, and the "
           "authors' own hedged conclusion; the film refuses the 'complete strangers' headline.",
           "7. **Neuroimaging** (s06·3): described as individual differences predicting a later choice, not as proof "
           "that the brain 'sees a stranger'.",
           "8. **Close** (s07·1): 'more than you expect, though perhaps less dramatically than the boldest headlines suggest'.",
           "", "## Items for the reviewer to check before narration", "",
-          "- `c-eohi-design`: confirm in the 2013 paper's Methods that predictions were compared with older "
-          "participants' reports (cross-sectional).",
-          "- `c-parfit`: confirm the one-sentence paraphrase of Parfit (1971).",
-          "- `c-eohi-dispute`: only titles and DOIs were confirmed; the script says no more than that the "
-          "conclusion was challenged and disputed.",
+          "- All 17 claims are now `verified` with a verbatim supporting quote for every evidence item; the "
+          "studio's own claim check (`claim_problems`) reports no problems.",
+          "- `c-eohi-dispute`: the 2019–2020 exchange itself is paywalled; its titles and the 2013 method are "
+          "verified, and the narration says only 'partly' about measurement.",
+          "- `c-parfit`: Parfit's words come from verbatim quotations in two peer-reviewed articles, not the books.",
           "- The cold open's 'around 1950' is inferred (born 1936, rated at about 14).",
           "- Researcher names spoken aloud: Quoidbach, Gilbert, Wilson; Brent Roberts; Wendy DelVecchio; "
           "William James; Hal Ersner-Hershfield; Derek Parfit. Pronunciation check during narration review.",
@@ -179,7 +180,13 @@ def main() -> None:
          f"- Longer than 12 s: {sum(d > 12 for d in durs)}; each is either an intentional hold listed below or "
          "carried by camera movement plus a timed label or caption within the shot.", "",
          "| Est. start | Item | What | Holds for | Why longer than 12 s |", "|---|---|---|---|---|"]
-    why = {D.renum_text(k): v for k, v in {"SY-13": "the signature beat: the 'Predicted change' label lands mid-shot",
+    why = {D.renum_text(k): v for k, v in {
+                        "SY-06": "slow forward dolly into the fog under the softened line",
+                        "SY-21": "pages pass between the two desks as the challenge and the reply are described",
+                        "SY-27": "three labels land in turn on the spoken traits",
+                        "SY-28": "slow push on the late-life painter, carrying 'still shifting in middle and old age'",
+                        "SY-51": "slow pan along the thinning lanterns, matched to one long sentence",
+                        "SY-13": "the signature beat: the 'Predicted change' label lands mid-shot",
                         "SY-14": "lateral truck across three figures, landing on 'young, middle-aged and older'",
                         "G-07": "animated build: each bar lands on its spoken number",
                         "SY-47": "chapter opener: card, then a slow parallax push toward the elder",
@@ -307,10 +314,13 @@ def main() -> None:
     # ------------------------------------------------------------------ TITLES_THUMBNAILS.md
     w("TITLES_THUMBNAILS.md", """# Titles and thumbnails
 
+**Selected by the owner: package A, "The Stranger You Will Become"** (B and C are kept as test
+alternatives). Thumbnail SY-T1 is the primary; SY-T2 is the second option for YouTube's free "Test & compare".
+
 Three packages; each title is accurate to the evidence (no "you will become a different person"). Thumbnail
 text is 2–5 words in the reserved dark space, clear of figures (style guide §12).
 
-## A (recommended): The Stranger You Will Become
+## A (selected): The Stranger You Will Become
 
 - **Title:** The Stranger You Will Become
 - **Alt title for testing:** Why You Can't Imagine Who You'll Be in 10 Years
@@ -348,18 +358,26 @@ first (keeping title A), then title B. YouTube's built-in "Test & compare" for t
         txt = " ".join(sents[a:b + 1])
         return txt, len(txt.split()) / WPM * 60
     shorts = [
-        ("1 · You think you're done changing", "s02", 1, 7, "You think you're done changing. You're probably wrong.",
+        ("1 · You think you're done changing", "s02", 1, 7, "Most of us think we're done changing. Are we?",
          "SY-11 → SY-12 → SY-13 (signature flip) → SY-14 → SY-15 (name card)", "Ends on the name of the illusion; end card: 'Full film on the channel'."),
         ("2 · Found 63 years later", "s05", 3, 10, "In 1950 a teacher rated them at 14. In 2012 scientists found them.",
          "SY-35 → SY-36 → SY-37 (hold) → SY-38 → G-11 (174 dots) → SY-40 → SY-39 → SY-41 → SY-42 → SY-43", "Ends on the golden thread; the attrition caveat is in the pinned comment and on screen as a caption: '174 of 1,208 took part'."),
         ("3 · Set like plaster?", "s04", 7, 13, "A famous psychologist said your character sets by 30. Was he right?",
-         "G-06 (152 dots) → G-07 (bars) → SY-29b → James portrait → SY-30 → SY-31 → SY-32", "Bars diagram in its vertical layout; ends on 'more room for change'."),
+         "G-06 (152 dots) → SY-29a → G-07 (bars) → SY-29b → James portrait → SY-30 → SY-31 → SY-32", "Bars diagram in its vertical layout; ends on 'more room for change'."),
         ("4 · Meet your future self", "s06", 2, 6, "Why future-you can feel like someone else.",
          "SY-48 → SY-48b → SY-49 → SY-50", "Hook text softened from the narration's careful wording; the caption must say 'in some people' and cite both studies."),
     ]
-    L = ["# Four Shorts (9:16, from the same edit plan)", "",
-         "Each Short is a trimmed span of the final narration (no new narration), rendered with "
-         "`remotion-render --vertical` and checked with `qc --shorts`. Target 45–60 s.", ""]
+    L = ["# Four Shorts (9:16, each rendered as its own composition)", "",
+         "**Production method (owner's direction):** no full-length vertical documentary is rendered. Each Short is "
+         "its own small studio project (`the-stranger-you-will-become-short1` … `short4`) whose script holds only "
+         "its span of sentences, and whose 9:16 edit plan reuses the main film's plates, graphics and typography "
+         "for that span. Each renders with the existing, unchanged engine (`remotion-render --vertical`) and "
+         "passes `qc --shorts` on its own. Target 45–60 s each.", "",
+         "- **Narration:** each Short's span is narrated by the same Pluto voice for its own project "
+         "(about 1,000 characters, a few cents of free credit each), only after the owner authorises narration.",
+         "- **Approvals:** each Short project has its own gates; the owner can approve all four in one message.",
+         f"- **Machine time:** about {4 * 55 * 7.7 / 60:.0f} min for all four, against about {total * 7.7 / 60:.0f} "
+         "min for a full vertical master.", ""]
     for name, sid, a, b, hook, shots_, note in D.renum_text([list(x) for x in shorts]):
         txt, sec = span(sid, a, b)
         L += [f"## {name}", "", f"- **Span:** `[{sid}·{a}]` to `[{sid}·{b}]` ≈ {sec:.0f} s of narration",
@@ -382,7 +400,7 @@ free Remotion individual licence, and local CPU.
 | Edit plan (`cinematic.json`) | about {len(items)} visual events cued to sentences and words; built from this storyboard | none |
 | Stills check (16:9 and 9:16) | about 15 min | none |
 | Final render 16:9 | about {total * 7.7 / 60:.0f} min CPU (measured 7.7× real time on the previous film) | none |
-| Shorts render (full 9:16 master) + four clips | about {total * 7.7 / 60:.0f} min CPU, then FFmpeg trims | none |
+| Shorts: four individual 9:16 compositions | about {4 * 55 * 7.7 / 60:.0f} min CPU in total (no full vertical master) | a few cents of free credit for their narration, after authorisation |
 | QC, reports, upload pack | about 20 min | none |
 | Archival | 1 image, reused (William James, PD, already licensed) | none |
 | Music | owned pad already in the project | none |
@@ -400,14 +418,32 @@ free Remotion individual licence, and local CPU.
   prompt, batches of 10 in one conversation, and retouch or regenerate notes for outliers.
 - Runtime: {mmss(total)} estimated; if the real narration runs short of 10 minutes, the holds and chapter
   cards stretch first (no padding of the script).
-- Scientific nuance: the review items in SOURCES_AND_VERIFICATION.md must be cleared before narration.
+- Scientific nuance: all claims verified; the two notes in SOURCES_AND_VERIFICATION.md say where wording rests on quotations rather than full texts.
 """)
 
     # ------------------------------------------------------------------ README.md
     w("README.md", f"""# Documentary 01 review package: The Stranger You Will Become
 
-Concept c01 (editorial ranking 8.60). Status: **script and sources awaiting owner approval** (after ChatGPT's
-independent review). No narration has been generated and no gate has been approved.
+Concept c01 (editorial ranking 8.60). Status: **revision 2, script and sources awaiting owner approval.**
+No narration has been generated and no gate has been approved. Title package A is selected.
+
+## Revision 2 (after ChatGPT's independent review of b922bf6)
+
+1. **Opening softened** (s01·8): "Research suggests that this guess may be less reliable than it feels, though,
+   as we will see, the evidence is more complicated than it first appears."
+2. **Life-satisfaction dispute** (s03·5–6): now says the argument is unresolved "partly because it turns on how
+   change is measured: the 2013 study counted how much people changed, in any direction, not which way their
+   lives were heading."
+3. **Future-self experiments** (s06·5–6): "four studies … through immersive virtual reality and interactive
+   decision aids", matching the abstract word for word.
+4. **Secondary claims resolved:** the 2013 design, the dispute and Parfit are all now `verified` with verbatim
+   quotes (new sources: Foad et al. 2021, O'Brien 2026, the 2020 comment and reply, and Parfit's own words as
+   quoted in Heilmann 2017 and Wagner & Northoff 2014). The studio's claim check reports no problems.
+5. **Chapter 3 rewritten in plain language:** traits named in everyday words (technical terms on screen), the
+   correlation explained as a 0-to-1 "keeping your place" score, and a new plate (runners keeping or losing
+   their place in a race) before the chart.
+6. **Shorts:** four individual 9:16 compositions, no full vertical render (see SHORTS.md).
+7. **Storyboard re-synchronised:** Chapter 3 cues moved, one plate added ({len(illus)} plates + 3 thumbnails).
 
 | File | What |
 |---|---|
@@ -419,7 +455,8 @@ independent review). No narration has been generated and no gate has been approv
 | `IMAGE_PRODUCTION_BRIEF.md` | the ChatGPT brief with every prompt (paste after approval) |
 | `image_manifest.json` | machine-readable manifest used by the importer |
 | `TITLES_THUMBNAILS.md` | three title and thumbnail packages |
-| `SHORTS.md` | four Shorts |
+| `SHORTS.md` | four Shorts, each its own composition |
+| `BATCH_01_PROMPTS.md` | the first 10 ChatGPT image prompts, ready to paste |
 | `RESOURCES.md` | time, credit and machine estimates; gates; risks |
 | `script.json`, `sources.json`, `storyboard.json` | the project files the pipeline uses |
 
@@ -434,13 +471,37 @@ independent review). No narration has been generated and no gate has been approv
 
 ## Decisions for the owner
 
-1. Approve the script and sources (or send ChatGPT's review notes for a revision).
-2. Choose the title package (A recommended).
-3. Then start image BATCH 1 in ChatGPT.
+1. Approve the script and sources (revision 2).
+2. Start image BATCH 1 in ChatGPT with `BATCH_01_PROMPTS.md` (its shots are in the cold open, which this
+   revision changed only in wording, not in pictures).
 """)
 
+    brief = (P / "IMAGE_PRODUCTION_BRIEF.md").read_text(encoding="utf-8")
+    b1 = brief[brief.index("## BATCH 1 of"):brief.index("## BATCH 2 of")].rstrip()
+    b1_codes = [s["code"] for s in D.SHOTS if s["batch"] == 1]
+    w("BATCH_01_PROMPTS.md", f"""# BATCH 1 of {NB}: ChatGPT image prompts ({b1_codes[0]} to {b1_codes[-1]})
+
+The Stranger You Will Become · cold open and the Chapter 1 plate. Each prompt below is complete on its own
+(style, palette, character sheet and rules are repeated inside it).
+
+**How:** open one new ChatGPT conversation (keep using the same one for later batches) and send:
+
+> Please generate the following {len(b1_codes)} images one at a time, in order, following each prompt exactly.
+> Do not add any text to the images. After each image, continue with the next one without waiting for me.
+
+Then paste everything below the line. Download the {len(b1_codes)} images and zip them; no renaming needed.
+If one comes out wrong, reply **redo SY-0n**. Check each image for: no faces, no readable text, the mustard
+scarf on the right character, and nothing important in the top or bottom 80 px.
+
+---
+
+{b1}
+""")
     for f in ("script.json", "sources.json", "storyboard.json", "image_manifest.json", "IMAGE_PRODUCTION_BRIEF.md"):
         shutil.copy2(P / f, OUT / f)
+    from studio.project import Project, claim_problems
+    probs = claim_problems(Project(P.name), json.loads((P / "script.json").read_text()))
+    print("claim problems:", probs or "none")
     sums = []
     for f in sorted(OUT.iterdir()):
         if f.name != "SHA256SUMS":

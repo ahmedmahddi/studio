@@ -8,7 +8,7 @@
     },
     {
       "id": "harrisbusseri2019",
-      "citation": "Harris, M. A., & Busseri, M. A. (2019). Is there an 'end of history illusion' for life satisfaction? Evidence from a three-wave longitudinal study. Journal of Research in Personality, 83, 103869; reply to Quoidbach, Gilbert & Wilson: Busseri & Harris (2020), JRP, 88, 104013.",
+      "citation": "Harris, M. A., & Busseri, M. A. (2019). Is there an 'end of history illusion' for life satisfaction? Evidence from a three-wave longitudinal study. Journal of Research in Personality, 83, 103869.",
       "doi": "10.1016/j.jrp.2019.103869",
       "url": "https://doi.org/10.1016/j.jrp.2019.103869"
     },
@@ -72,6 +72,42 @@
       "url": "https://doi.org/10.2307/2184309"
     },
     {
+      "id": "parfit1984",
+      "citation": "Parfit, D. (1984). Reasons and Persons. Oxford University Press. Quoted verbatim in Heilmann, C. (2017). Values in time discounting. Science and Engineering Ethics, 23(5), 1333-1349.",
+      "doi": "10.1007/s11948-017-9950-y",
+      "url": "https://europepmc.org/article/PMC/PMC5636865"
+    },
+    {
+      "id": "parfit2007",
+      "citation": "Parfit, D. (2007). Quoted verbatim in Wagner, N. F., & Northoff, G. (2014). Habits: bridging the gap between personhood and personal identity. Frontiers in Human Neuroscience, 8, 330.",
+      "doi": "10.3389/fnhum.2014.00330",
+      "url": "https://europepmc.org/article/PMC/PMC4033202"
+    },
+    {
+      "id": "foad2021",
+      "citation": "Foad, C. M. G., Maio, G. R., & Hanel, P. H. P. (2021). Perceptions of values over time and why they matter. Journal of Personality, 89(4), 689-705.",
+      "doi": "10.1111/jopy.12608",
+      "url": "https://europepmc.org/article/PMC/PMC8518993"
+    },
+    {
+      "id": "obrien2026",
+      "citation": "O'Brien, E. (2026). One's actions 'aging poorly': An integrative egocentric framework for understanding impression management errors and the challenge of temporal impression management. Personality and Social Psychology Review, 30(2), 216-246.",
+      "doi": "10.1177/10888683251362280",
+      "url": "https://europepmc.org/article/PMC/PMC13018263"
+    },
+    {
+      "id": "quoidbach2020",
+      "citation": "Quoidbach, J., Gilbert, D. T., & Wilson, T. D. (2020). Your life satisfaction will change more than you think: A comment on Harris and Busseri (2019). Journal of Research in Personality.",
+      "doi": "10.1016/j.jrp.2020.103937",
+      "url": "https://doi.org/10.1016/j.jrp.2020.103937"
+    },
+    {
+      "id": "busseriharris2020",
+      "citation": "Busseri, M. A., & Harris, M. A. (2020). Life satisfaction and the 'end of history illusion': A reply to Quoidbach, Gilbert, and Wilson (2020). Journal of Research in Personality, 88, 104013.",
+      "doi": "10.1016/j.jrp.2020.104013",
+      "url": "https://doi.org/10.1016/j.jrp.2020.104013"
+    },
+    {
       "id": "lu2023",
       "citation": "Lu, Y., Gerstorf, D., & Löckenhoff, C. E. (2023). Age differences in self-continuity in Germany and the United States. Journals of Gerontology: Series B.",
       "doi": "10.1093/geronb/gbad002",
@@ -92,7 +128,7 @@
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
       "caveat": "Narrate as reported/predicted change; no effect sizes are narrated.",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-eohi-cost",
@@ -107,37 +143,62 @@
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
       "caveat": "The often-retold concert-ticket dollar amounts were NOT verified and are not narrated.",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-eohi-design",
-      "text": "The 2013 study compared one group's predictions with an older group's recollections rather than following the same people over ten years.",
+      "text": "The 2013 study asked people either to report past change or to predict future change (no one did both across past, present and future) and compared predicted change with the change recalled by people who had already reached that point.",
       "evidence": [
         {
           "source": "quoidbach2013",
-          "quote": "Young people, middle-aged people, and older people all believed they had changed a lot in the past but would change relatively little in the future.",
+          "quote": "asked them to report how much they had changed in the past decade and/or to predict how much they would change in the next decade.",
           "locator": "abstract"
+        },
+        {
+          "source": "foad2021",
+          "quote": "(no participants assessed past, present, and future simultaneously)",
+          "locator": "section 1.2, describing Quoidbach et al. (2013)"
+        },
+        {
+          "source": "obrien2026",
+          "quote": "people underestimate how much more their personalities could still change over time, relative to how much they recall their personalities having changed to the same point.",
+          "locator": "section on actors over-assuming present-future similarity"
         }
       ],
-      "status": "secondary",
-      "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
-      "caveat": "The design point comes from the research notes on the paper's method (mostly cross-sectional), not from a quoted sentence; check against the paper's Methods before narration is generated.",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "status": "verified",
+      "verified_by": "orchestrator (Claude) matched each sentence in the Europe PMC abstract or open-access full text",
+      "caveat": "Narrated as 'did not follow the same people for ten years' and 'compared one group's predictions with another group's memories'.",
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-eohi-dispute",
-      "text": "A longitudinal study of life satisfaction challenged the end-of-history conclusion; the original authors reanalysed and disagreed; the exchange is unresolved.",
+      "text": "A three-wave longitudinal study of life satisfaction asked whether there is an end-of-history illusion for life satisfaction; the original authors replied that life satisfaction will change more than people think; the first authors replied again. The 2013 analyses used absolute (direction-free) change.",
       "evidence": [
         {
           "source": "harrisbusseri2019",
-          "quote": "",
-          "locator": "Crossref metadata: titles of the 2019 article and the 2020 reply"
+          "quote": "Is there an 'end of history illusion' for life satisfaction? Evidence from a three-wave longitudinal study",
+          "locator": "article title (Crossref)"
+        },
+        {
+          "source": "quoidbach2020",
+          "quote": "Your life satisfaction will change more than you think: A comment on Harris and Busseri (2019)",
+          "locator": "article title (Crossref)"
+        },
+        {
+          "source": "busseriharris2020",
+          "quote": "Life satisfaction and the 'end of history illusion': A reply to Quoidbach, Gilbert, and Wilson (2020)",
+          "locator": "article title (Crossref)"
+        },
+        {
+          "source": "foad2021",
+          "quote": "because only absolute changes between past-present or present-future were analyzed, this research offers an interesting overview of how people view aspects of their selves as temporally fluid, but it does not provide detail on how those values interact over time, the direction of change",
+          "locator": "section 1.2"
         }
       ],
-      "status": "secondary",
-      "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
-      "caveat": "Only titles and DOIs were confirmed. The script says only that the conclusion was challenged and disputed, which the titles establish.",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "status": "verified",
+      "verified_by": "orchestrator (Claude): titles from Crossref; the method sentence matched in the open-access full text of Foad, Maio & Hanel (2021)",
+      "caveat": "The full text of the 2019-2020 exchange is paywalled and was not read. The narration therefore says only that the argument is unresolved and 'partly' turns on measurement, which the exchange's framing (magnitude of change) and the 2013 method (absolute change only) support; it does not summarise either side's statistics.",
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-eohi-children",
@@ -151,7 +212,7 @@
       ],
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-eohi-culture",
@@ -165,7 +226,7 @@
       ],
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-meanlevel",
@@ -184,8 +245,8 @@
       ],
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
-      "caveat": "Average (mean-level) change, not every individual.",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "caveat": "Average (mean-level) change, not every individual. Plain-language mapping used in narration: social dominance = more self-assured with other people; conscientiousness = more organised and dependable; emotional stability = less easily shaken. The technical terms appear on screen.",
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-rankorder",
@@ -199,8 +260,8 @@
       ],
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
-      "caveat": "Narration rounds to 0.3, 0.5, 0.6 and roughly 0.7; the on-screen chart shows the exact values.",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "caveat": "Narration rounds to 0.3, 0.5, 0.6 and roughly 0.7; the on-screen chart shows the exact values. The zero-to-one description is a plain-language gloss of a rank-order correlation (0 = no relation between earlier and later rank order; 1 = identical order).",
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-james",
@@ -214,7 +275,7 @@
       ],
       "status": "verified",
       "verified_by": "orchestrator (Claude) fetched the page and matched the sentence",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-sms1947",
@@ -228,7 +289,7 @@
       ],
       "status": "verified",
       "verified_by": "orchestrator (Claude) matched the sentence in the Europe PMC abstract",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-sixday",
@@ -243,7 +304,7 @@
       "status": "verified",
       "verified_by": "orchestrator (Claude) re-read the Europe PMC abstract",
       "caveat": "'Around 1950' in the cold open is inferred: born 1936, rated at about 14.",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-harris2016",
@@ -262,7 +323,7 @@
       ],
       "status": "verified",
       "verified_by": "orchestrator (Claude) re-read the Europe PMC abstract",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-harris-limits",
@@ -276,7 +337,7 @@
       ],
       "status": "verified",
       "verified_by": "orchestrator (Claude) re-read the Europe PMC abstract",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-fmri2009",
@@ -296,12 +357,17 @@
       "status": "verified",
       "verified_by": "orchestrator (Claude) matched both sentences in the Europe PMC abstract",
       "caveat": "Small neuroimaging study; narrated as 'in some people', with no claim that the future self 'is' a stranger to the brain.",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-vr2011",
-      "text": "In four studies, people who interacted with age-progressed renderings of their future selves were more likely to accept later monetary rewards over immediate ones.",
+      "text": "In four studies, participants interacted with realistic age-progressed renderings of their future selves using immersive virtual reality hardware and interactive decision aids; in all cases they became more likely to accept later monetary rewards over immediate ones.",
       "evidence": [
+        {
+          "source": "hershfield2011",
+          "quote": "In four studies, participants interacted with realistic computer renderings of their future selves using immersive virtual reality hardware and interactive decision aids.",
+          "locator": "abstract"
+        },
         {
           "source": "hershfield2011",
           "quote": "In all cases, those who interacted with virtual future selves exhibited an increased tendency to accept later monetary rewards over immediate ones.",
@@ -309,17 +375,22 @@
         }
       ],
       "status": "verified",
-      "verified_by": "orchestrator (Claude) matched the sentence in the Europe PMC abstract",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "verified_by": "orchestrator (Claude) matched both sentences in the Europe PMC abstract",
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-parfit",
-      "text": "Derek Parfit (1971) argued that what matters in survival is psychological connectedness and continuity, which can hold to different degrees.",
+      "text": "Derek Parfit argued that psychological connectedness is a matter of degree and is nearly always weaker over long periods; he developed the view from 'Personal Identity' (1971) to 'Reasons and Persons' (1984).",
       "evidence": [
         {
-          "source": "parfit1971",
-          "quote": "",
-          "locator": "Crossref metadata (title, journal, year); argument paraphrased"
+          "source": "parfit1984",
+          "quote": "My concern for my future may correspond to the degree of connectedness between me now and myself in the future ... since connectedness is nearly always weaker over long periods, I can rationally care less about my further future.",
+          "locator": "Reasons and Persons (1984), quoted verbatim in Heilmann (2017), Science and Engineering Ethics"
+        },
+        {
+          "source": "parfit2007",
+          "quote": "These relations together constitute what I call psychological connectedness, which is a matter of degree.",
+          "locator": "Parfit (2007, p. 6), quoted verbatim in Wagner & Northoff (2014), Frontiers in Human Neuroscience"
         },
         {
           "source": "hershfield2011",
@@ -327,10 +398,10 @@
           "locator": "abstract"
         }
       ],
-      "status": "secondary",
-      "verified_by": "orchestrator (Claude): citation confirmed via Crossref; the paraphrase follows the standard reading of the paper and Hershfield et al.'s summary",
-      "caveat": "Paraphrase only, no quotation; check wording against the paper before narration.",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "status": "verified",
+      "verified_by": "orchestrator (Claude) matched Parfit's own words as quoted in two open-access peer-reviewed articles (Europe PMC full text)",
+      "caveat": "Parfit's words are taken from verbatim quotations in peer-reviewed articles, not from the books themselves. The narration paraphrases them closely ('a matter of degree', 'nearly always weaker over long periods').",
+      "verified_at": "2026-12-14T22:07:09+00:00"
     },
     {
       "id": "c-continuity",
@@ -344,7 +415,7 @@
       ],
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
-      "verified_at": "2026-12-14T21:47:46+00:00"
+      "verified_at": "2026-12-14T22:07:09+00:00"
     }
   ]
 }

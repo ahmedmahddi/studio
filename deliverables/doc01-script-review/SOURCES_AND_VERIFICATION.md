@@ -6,8 +6,8 @@ Every factual sentence in the script is tied to a claim id; each claim cites a s
 |---|---|---|---|
 | `c-eohi` | verified | s02 | quoidbach2013 |
 | `c-eohi-cost` | verified | s02 | quoidbach2013 |
-| `c-eohi-design` | secondary | s03 | quoidbach2013 |
-| `c-eohi-dispute` | secondary | s03 | harrisbusseri2019 |
+| `c-eohi-design` | verified | s03 | foad2021, obrien2026, quoidbach2013 |
+| `c-eohi-dispute` | verified | s03 | busseriharris2020, foad2021, harrisbusseri2019, quoidbach2020 |
 | `c-eohi-children` | verified | s03 | sacchi2024 |
 | `c-eohi-culture` | verified | s03 | haas2022 |
 | `c-meanlevel` | verified | s04, s07 | roberts2006 |
@@ -19,7 +19,7 @@ Every factual sentence in the script is tied to a claim id; each claim cites a s
 | `c-harris-limits` | verified | s05 | harris2016 |
 | `c-fmri2009` | verified | s06 | hershfield2009 |
 | `c-vr2011` | verified | s06 | hershfield2011 |
-| `c-parfit` | secondary | s06 | hershfield2011, parfit1971 |
+| `c-parfit` | verified | s06 | hershfield2011, parfit1984, parfit2007 |
 | `c-continuity` | verified | s06 | lu2023 |
 
 ### `c-eohi` (verified)
@@ -44,27 +44,42 @@ The same paper reports that people overpaid for future opportunities to indulge 
 
 *Checked by:* research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)
 
-### `c-eohi-design` (secondary)
+### `c-eohi-design` (verified)
 
-The 2013 study compared one group's predictions with an older group's recollections rather than following the same people over ten years.
+The 2013 study asked people either to report past change or to predict future change (no one did both across past, present and future) and compared predicted change with the change recalled by people who had already reached that point.
 
-> "Young people, middle-aged people, and older people all believed they had changed a lot in the past but would change relatively little in the future."
+> "asked them to report how much they had changed in the past decade and/or to predict how much they would change in the next decade."
 > *Quoidbach, J., Gilbert, D. T., & Wilson, T. D. (2013). The end of history illusion. Science, 339(6115), 96-98.* · abstract
 
-**Caveat:** The design point comes from the research notes on the paper's method (mostly cross-sectional), not from a quoted sentence; check against the paper's Methods before narration is generated.
+> "(no participants assessed past, present, and future simultaneously)"
+> *Foad, C. M. G., Maio, G. R., & Hanel, P. H. P. (2021). Perceptions of values over time and why they matter. Journal of Personality, 89(4), 689-705.* · section 1.2, describing Quoidbach et al. (2013)
 
-*Checked by:* research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)
+> "people underestimate how much more their personalities could still change over time, relative to how much they recall their personalities having changed to the same point."
+> *O'Brien, E. (2026). One's actions 'aging poorly': An integrative egocentric framework for understanding impression management errors and the challenge of temporal impression management. Personality and Social Psychology Review, 30(2), 216-246.* · section on actors over-assuming present-future similarity
 
-### `c-eohi-dispute` (secondary)
+**Caveat:** Narrated as 'did not follow the same people for ten years' and 'compared one group's predictions with another group's memories'.
 
-A longitudinal study of life satisfaction challenged the end-of-history conclusion; the original authors reanalysed and disagreed; the exchange is unresolved.
+*Checked by:* orchestrator (Claude) matched each sentence in the Europe PMC abstract or open-access full text
 
-> (no quotation: see locator)
-> *Harris, M. A., & Busseri, M. A. (2019). Is there an 'end of history illusion' for life satisfaction? Evidence from a three-wave longitudinal study. Journal of Research in Personality, 83, 103869; reply to Quoidbach, Gilbert & Wilson: Busseri & Harris (2020), JRP, 88, 104013.* · Crossref metadata: titles of the 2019 article and the 2020 reply
+### `c-eohi-dispute` (verified)
 
-**Caveat:** Only titles and DOIs were confirmed. The script says only that the conclusion was challenged and disputed, which the titles establish.
+A three-wave longitudinal study of life satisfaction asked whether there is an end-of-history illusion for life satisfaction; the original authors replied that life satisfaction will change more than people think; the first authors replied again. The 2013 analyses used absolute (direction-free) change.
 
-*Checked by:* research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)
+> "Is there an 'end of history illusion' for life satisfaction? Evidence from a three-wave longitudinal study"
+> *Harris, M. A., & Busseri, M. A. (2019). Is there an 'end of history illusion' for life satisfaction? Evidence from a three-wave longitudinal study. Journal of Research in Personality, 83, 103869.* · article title (Crossref)
+
+> "Your life satisfaction will change more than you think: A comment on Harris and Busseri (2019)"
+> *Quoidbach, J., Gilbert, D. T., & Wilson, T. D. (2020). Your life satisfaction will change more than you think: A comment on Harris and Busseri (2019). Journal of Research in Personality.* · article title (Crossref)
+
+> "Life satisfaction and the 'end of history illusion': A reply to Quoidbach, Gilbert, and Wilson (2020)"
+> *Busseri, M. A., & Harris, M. A. (2020). Life satisfaction and the 'end of history illusion': A reply to Quoidbach, Gilbert, and Wilson (2020). Journal of Research in Personality, 88, 104013.* · article title (Crossref)
+
+> "because only absolute changes between past-present or present-future were analyzed, this research offers an interesting overview of how people view aspects of their selves as temporally fluid, but it does not provide detail on how those values interact over time, the direction of change"
+> *Foad, C. M. G., Maio, G. R., & Hanel, P. H. P. (2021). Perceptions of values over time and why they matter. Journal of Personality, 89(4), 689-705.* · section 1.2
+
+**Caveat:** The full text of the 2019-2020 exchange is paywalled and was not read. The narration therefore says only that the argument is unresolved and 'partly' turns on measurement, which the exchange's framing (magnitude of change) and the 2013 method (absolute change only) support; it does not summarise either side's statistics.
+
+*Checked by:* orchestrator (Claude): titles from Crossref; the method sentence matched in the open-access full text of Foad, Maio & Hanel (2021)
 
 ### `c-eohi-children` (verified)
 
@@ -94,7 +109,7 @@ A meta-analysis of 92 longitudinal samples found people on average become more s
 > "Of the 6 trait categories, 4 demonstrated significant change in middle and old age."
 > *Roberts, B. W., Walton, K. E., & Viechtbauer, W. (2006). Patterns of mean-level change in personality traits across the life course: a meta-analysis of longitudinal studies. Psychological Bulletin, 132(1), 1-25.* · abstract
 
-**Caveat:** Average (mean-level) change, not every individual.
+**Caveat:** Average (mean-level) change, not every individual. Plain-language mapping used in narration: social dominance = more self-assured with other people; conscientiousness = more organised and dependable; emotional stability = less easily shaken. The technical terms appear on screen.
 
 *Checked by:* research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)
 
@@ -105,7 +120,7 @@ Across 152 longitudinal studies, rank-order consistency of traits rose from .31 
 > "trait consistency increased from .31 in childhood to .54 during the college years, to .64 at age 30, and then reached a plateau around .74 between ages 50 and 70 when time interval was held constant at 6.7 years."
 > *Roberts, B. W., & DelVecchio, W. F. (2000). The rank-order consistency of personality traits from childhood to old age: a quantitative review of longitudinal studies. Psychological Bulletin, 126(1), 3-25.* · abstract
 
-**Caveat:** Narration rounds to 0.3, 0.5, 0.6 and roughly 0.7; the on-screen chart shows the exact values.
+**Caveat:** Narration rounds to 0.3, 0.5, 0.6 and roughly 0.7; the on-screen chart shows the exact values. The zero-to-one description is a plain-language gloss of a rank-order correlation (0 = no relation between earlier and later rank order; 1 = identical order).
 
 *Checked by:* research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)
 
@@ -175,26 +190,32 @@ In an fMRI study, individual differences in rostral anterior cingulate activatio
 
 ### `c-vr2011` (verified)
 
-In four studies, people who interacted with age-progressed renderings of their future selves were more likely to accept later monetary rewards over immediate ones.
+In four studies, participants interacted with realistic age-progressed renderings of their future selves using immersive virtual reality hardware and interactive decision aids; in all cases they became more likely to accept later monetary rewards over immediate ones.
+
+> "In four studies, participants interacted with realistic computer renderings of their future selves using immersive virtual reality hardware and interactive decision aids."
+> *Hershfield, H. E., Goldstein, D. G., Sharpe, W. F., Fox, J., Yeykelis, L., Carstensen, L. L., & Bailenson, J. N. (2011). Increasing saving behavior through age-progressed renderings of the future self. Journal of Marketing Research, 48(SPL), S23-S37.* · abstract
 
 > "In all cases, those who interacted with virtual future selves exhibited an increased tendency to accept later monetary rewards over immediate ones."
 > *Hershfield, H. E., Goldstein, D. G., Sharpe, W. F., Fox, J., Yeykelis, L., Carstensen, L. L., & Bailenson, J. N. (2011). Increasing saving behavior through age-progressed renderings of the future self. Journal of Marketing Research, 48(SPL), S23-S37.* · abstract
 
-*Checked by:* orchestrator (Claude) matched the sentence in the Europe PMC abstract
+*Checked by:* orchestrator (Claude) matched both sentences in the Europe PMC abstract
 
-### `c-parfit` (secondary)
+### `c-parfit` (verified)
 
-Derek Parfit (1971) argued that what matters in survival is psychological connectedness and continuity, which can hold to different degrees.
+Derek Parfit argued that psychological connectedness is a matter of degree and is nearly always weaker over long periods; he developed the view from 'Personal Identity' (1971) to 'Reasons and Persons' (1984).
 
-> (no quotation: see locator)
-> *Parfit, D. (1971). Personal Identity. The Philosophical Review, 80(1), 3-27.* · Crossref metadata (title, journal, year); argument paraphrased
+> "My concern for my future may correspond to the degree of connectedness between me now and myself in the future ... since connectedness is nearly always weaker over long periods, I can rationally care less about my further future."
+> *Parfit, D. (1984). Reasons and Persons. Oxford University Press. Quoted verbatim in Heilmann, C. (2017). Values in time discounting. Science and Engineering Ethics, 23(5), 1333-1349.* · Reasons and Persons (1984), quoted verbatim in Heilmann (2017), Science and Engineering Ethics
+
+> "These relations together constitute what I call psychological connectedness, which is a matter of degree."
+> *Parfit, D. (2007). Quoted verbatim in Wagner, N. F., & Northoff, G. (2014). Habits: bridging the gap between personhood and personal identity. Frontiers in Human Neuroscience, 8, 330.* · Parfit (2007, p. 6), quoted verbatim in Wagner & Northoff (2014), Frontiers in Human Neuroscience
 
 > "In line with thinkers who have suggested that people may fail, through a lack of belief or imagination, to identify with their future selves (Parfit 1971; Schelling 1984)"
 > *Hershfield, H. E., Goldstein, D. G., Sharpe, W. F., Fox, J., Yeykelis, L., Carstensen, L. L., & Bailenson, J. N. (2011). Increasing saving behavior through age-progressed renderings of the future self. Journal of Marketing Research, 48(SPL), S23-S37.* · abstract
 
-**Caveat:** Paraphrase only, no quotation; check wording against the paper before narration.
+**Caveat:** Parfit's words are taken from verbatim quotations in peer-reviewed articles, not from the books themselves. The narration paraphrases them closely ('a matter of degree', 'nearly always weaker over long periods').
 
-*Checked by:* orchestrator (Claude): citation confirmed via Crossref; the paraphrase follows the standard reading of the paper and Hershfield et al.'s summary
+*Checked by:* orchestrator (Claude) matched Parfit's own words as quoted in two open-access peer-reviewed articles (Europe PMC full text)
 
 ### `c-continuity` (verified)
 
@@ -208,26 +229,26 @@ Self-continuity is higher in older age and decreases with distance from the pres
 ## Limitations, conflicting findings and counterarguments (as handled on screen)
 
 1. **Design of the 2013 study** (s03·2–4): cross-sectional comparison of predictions with other people's recollections; memory may exaggerate past change. Narrated explicitly.
-2. **Life-satisfaction challenge** (s03·5–6): a three-wave longitudinal study questioned the illusion for life satisfaction; the original authors replied; narrated as unresolved.
+2. **Life-satisfaction challenge** (s03·5–6): a study that surveyed the same people three times questioned the illusion for life satisfaction; the original authors replied; narrated as unresolved, and partly a question of measurement (the 2013 study counted the amount of change in any direction, not its direction).
 3. **Generality** (s03·8–9): present in children but not for judgements of others; varies by culture.
 4. **Average vs individual** (s04·5–6): mean-level change is an average; rank-order is addressed separately.
-5. **Plateau** (s04·9): consistency levels off around .74, so 'we set' is half true.
+5. **Plateau** (s04·10): consistency levels off around .74, so 'we set' is half true.
 6. **Scottish study** (s05·12–15): attrition (174 of 1,208), different raters at 14 and 77, and the authors' own hedged conclusion; the film refuses the 'complete strangers' headline.
 7. **Neuroimaging** (s06·3): described as individual differences predicting a later choice, not as proof that the brain 'sees a stranger'.
 8. **Close** (s07·1): 'more than you expect, though perhaps less dramatically than the boldest headlines suggest'.
 
 ## Items for the reviewer to check before narration
 
-- `c-eohi-design`: confirm in the 2013 paper's Methods that predictions were compared with older participants' reports (cross-sectional).
-- `c-parfit`: confirm the one-sentence paraphrase of Parfit (1971).
-- `c-eohi-dispute`: only titles and DOIs were confirmed; the script says no more than that the conclusion was challenged and disputed.
+- All 17 claims are now `verified` with a verbatim supporting quote for every evidence item; the studio's own claim check (`claim_problems`) reports no problems.
+- `c-eohi-dispute`: the 2019–2020 exchange itself is paywalled; its titles and the 2013 method are verified, and the narration says only 'partly' about measurement.
+- `c-parfit`: Parfit's words come from verbatim quotations in two peer-reviewed articles, not the books.
 - The cold open's 'around 1950' is inferred (born 1936, rated at about 14).
 - Researcher names spoken aloud: Quoidbach, Gilbert, Wilson; Brent Roberts; Wendy DelVecchio; William James; Hal Ersner-Hershfield; Derek Parfit. Pronunciation check during narration review.
 
 ## Source list
 
 - **quoidbach2013**: Quoidbach, J., Gilbert, D. T., & Wilson, T. D. (2013). The end of history illusion. Science, 339(6115), 96-98. doi:10.1126/science.1229294 <https://pubmed.ncbi.nlm.nih.gov/23288539/>
-- **harrisbusseri2019**: Harris, M. A., & Busseri, M. A. (2019). Is there an 'end of history illusion' for life satisfaction? Evidence from a three-wave longitudinal study. Journal of Research in Personality, 83, 103869; reply to Quoidbach, Gilbert & Wilson: Busseri & Harris (2020), JRP, 88, 104013. doi:10.1016/j.jrp.2019.103869 <https://doi.org/10.1016/j.jrp.2019.103869>
+- **harrisbusseri2019**: Harris, M. A., & Busseri, M. A. (2019). Is there an 'end of history illusion' for life satisfaction? Evidence from a three-wave longitudinal study. Journal of Research in Personality, 83, 103869. doi:10.1016/j.jrp.2019.103869 <https://doi.org/10.1016/j.jrp.2019.103869>
 - **sacchi2024**: Sacchi, A., Sah, J., Finlay, M., & Starmans, C. (2024). Forever young: The end of history illusion in children. Cognition, 105867. doi:10.1016/j.cognition.2024.105867 <https://pubmed.ncbi.nlm.nih.gov/38954903/>
 - **haas2022**: Haas, B. W., & Omura, K. (2022). Cultural differences in susceptibility to the end of history illusion. Personality and Social Psychology Bulletin. doi:10.1177/01461672211036873 <https://pubmed.ncbi.nlm.nih.gov/34384297/>
 - **roberts2006**: Roberts, B. W., Walton, K. E., & Viechtbauer, W. (2006). Patterns of mean-level change in personality traits across the life course: a meta-analysis of longitudinal studies. Psychological Bulletin, 132(1), 1-25. doi:10.1037/0033-2909.132.1.1 <https://pubmed.ncbi.nlm.nih.gov/16435954/>
@@ -238,4 +259,10 @@ Self-continuity is higher in older age and decreases with distance from the pres
 - **hershfield2009**: Ersner-Hershfield, H., Wimmer, G. E., & Knutson, B. (2009). Saving for the future self: neural measures of future self-continuity predict temporal discounting. Social Cognitive and Affective Neuroscience, 4(1), 85-92. doi:10.1093/scan/nsn042 <https://doi.org/10.1093/scan/nsn042>
 - **hershfield2011**: Hershfield, H. E., Goldstein, D. G., Sharpe, W. F., Fox, J., Yeykelis, L., Carstensen, L. L., & Bailenson, J. N. (2011). Increasing saving behavior through age-progressed renderings of the future self. Journal of Marketing Research, 48(SPL), S23-S37. doi:10.1509/jmkr.48.spl.s23 <https://doi.org/10.1509/jmkr.48.spl.s23>
 - **parfit1971**: Parfit, D. (1971). Personal Identity. The Philosophical Review, 80(1), 3-27. doi:10.2307/2184309 <https://doi.org/10.2307/2184309>
+- **parfit1984**: Parfit, D. (1984). Reasons and Persons. Oxford University Press. Quoted verbatim in Heilmann, C. (2017). Values in time discounting. Science and Engineering Ethics, 23(5), 1333-1349. doi:10.1007/s11948-017-9950-y <https://europepmc.org/article/PMC/PMC5636865>
+- **parfit2007**: Parfit, D. (2007). Quoted verbatim in Wagner, N. F., & Northoff, G. (2014). Habits: bridging the gap between personhood and personal identity. Frontiers in Human Neuroscience, 8, 330. doi:10.3389/fnhum.2014.00330 <https://europepmc.org/article/PMC/PMC4033202>
+- **foad2021**: Foad, C. M. G., Maio, G. R., & Hanel, P. H. P. (2021). Perceptions of values over time and why they matter. Journal of Personality, 89(4), 689-705. doi:10.1111/jopy.12608 <https://europepmc.org/article/PMC/PMC8518993>
+- **obrien2026**: O'Brien, E. (2026). One's actions 'aging poorly': An integrative egocentric framework for understanding impression management errors and the challenge of temporal impression management. Personality and Social Psychology Review, 30(2), 216-246. doi:10.1177/10888683251362280 <https://europepmc.org/article/PMC/PMC13018263>
+- **quoidbach2020**: Quoidbach, J., Gilbert, D. T., & Wilson, T. D. (2020). Your life satisfaction will change more than you think: A comment on Harris and Busseri (2019). Journal of Research in Personality. doi:10.1016/j.jrp.2020.103937 <https://doi.org/10.1016/j.jrp.2020.103937>
+- **busseriharris2020**: Busseri, M. A., & Harris, M. A. (2020). Life satisfaction and the 'end of history illusion': A reply to Quoidbach, Gilbert, and Wilson (2020). Journal of Research in Personality, 88, 104013. doi:10.1016/j.jrp.2020.104013 <https://doi.org/10.1016/j.jrp.2020.104013>
 - **lu2023**: Lu, Y., Gerstorf, D., & Löckenhoff, C. E. (2023). Age differences in self-continuity in Germany and the United States. Journals of Gerontology: Series B. doi:10.1093/geronb/gbad002 <https://pubmed.ncbi.nlm.nih.gov/36617791/>

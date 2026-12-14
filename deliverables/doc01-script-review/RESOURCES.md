@@ -5,13 +5,13 @@ free Remotion individual licence, and local CPU.
 
 | Item | Estimate | Spend |
 |---|---|---|
-| Illustrations | 70 plates + 3 thumbnails in 8 ChatGPT batches; owner time about 2–3 h (mostly waiting), possibly spread over 2 days if ChatGPT's image limits apply | existing subscription |
+| Illustrations | 72 plates + 3 thumbnails in 8 ChatGPT batches; owner time about 2–3 h (mostly waiting), possibly spread over 2 days if ChatGPT's image limits apply | existing subscription |
 | Image QC, retouch notes, placement | about 1–2 h machine time; contact sheet for owner review | none |
-| Narration | 8,698 characters ≈ $0.26 of the free Deepgram credit at $0.030 per 1k characters; one regeneration of a few sentences adds cents | free credit (only after script approval) |
-| Edit plan (`cinematic.json`) | about 77 visual events cued to sentences and words; built from this storyboard | none |
+| Narration | 9,108 characters ≈ $0.27 of the free Deepgram credit at $0.030 per 1k characters; one regeneration of a few sentences adds cents | free credit (only after script approval) |
+| Edit plan (`cinematic.json`) | about 80 visual events cued to sentences and words; built from this storyboard | none |
 | Stills check (16:9 and 9:16) | about 15 min | none |
-| Final render 16:9 | about 84 min CPU (measured 7.7× real time on the previous film) | none |
-| Shorts render (full 9:16 master) + four clips | about 84 min CPU, then FFmpeg trims | none |
+| Final render 16:9 | about 87 min CPU (measured 7.7× real time on the previous film) | none |
+| Shorts: four individual 9:16 compositions | about 28 min CPU in total (no full vertical master) | a few cents of free credit for their narration, after authorisation |
 | QC, reports, upload pack | about 20 min | none |
 | Archival | 1 image, reused (William James, PD, already licensed) | none |
 | Music | owned pad already in the project | none |
@@ -25,8 +25,8 @@ free Remotion individual licence, and local CPU.
 
 ## Risks
 
-- Image consistency across 70 plates (the scarf and the elder): mitigated by the character sheet in every
+- Image consistency across 72 plates (the scarf and the elder): mitigated by the character sheet in every
   prompt, batches of 10 in one conversation, and retouch or regenerate notes for outliers.
-- Runtime: 10:51 estimated; if the real narration runs short of 10 minutes, the holds and chapter
+- Runtime: 11:19 estimated; if the real narration runs short of 10 minutes, the holds and chapter
   cards stretch first (no padding of the script).
-- Scientific nuance: the review items in SOURCES_AND_VERIFICATION.md must be cleared before narration.
+- Scientific nuance: all claims verified; the two notes in SOURCES_AND_VERIFICATION.md say where wording rests on quotations rather than full texts.

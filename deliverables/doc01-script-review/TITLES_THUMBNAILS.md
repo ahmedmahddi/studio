@@ -1,9 +1,12 @@
 # Titles and thumbnails
 
+**Selected by the owner: package A, "The Stranger You Will Become"** (B and C are kept as test
+alternatives). Thumbnail SY-T1 is the primary; SY-T2 is the second option for YouTube's free "Test & compare".
+
 Three packages; each title is accurate to the evidence (no "you will become a different person"). Thumbnail
 text is 2–5 words in the reserved dark space, clear of figures (style guide §12).
 
-## A (recommended): The Stranger You Will Become
+## A (selected): The Stranger You Will Become
 
 - **Title:** The Stranger You Will Become
 - **Alt title for testing:** Why You Can't Imagine Who You'll Be in 10 Years

@@ -97,7 +97,7 @@
         "in": "first frame, music present from frame one",
         "out": "push into the photograph: zoom-through to SY-02"
       },
-      "match_cut": "SY-67 repeats this exact framing in morning light",
+      "match_cut": "SY-69 repeats this exact framing in morning light",
       "batch": 1,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.\nSCENE: Close-up of THE ADULT's hands, seen over the shoulder, holding a slightly creased photograph at a wooden table. The photograph shows THE ADULT ten years younger, from behind, laughing with friends at a summer evening gathering strung with warm lights. A cup of tea and reading glasses beside it.\nCOMPOSITION: The photograph fills the centre third; the hands enter from lower left and lower right; the table edge along the bottom.\nCAMERA: Close-up, 85 mm macro feel, shallow depth of field.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: hands and photograph; midground: table, cup, glasses; background: dark room.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
@@ -793,7 +793,40 @@
     },
     {
       "code": "SY-23",
-      "file": "sy23_the_pattern_keeps_reappearin.png",
+      "file": "sy23_how_change_is_measured.png",
+      "scene": "s03",
+      "cue": {
+        "sentence": 6,
+        "offset": 5.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "How change is measured",
+      "scene_prompt": "Still life on an old map spread across a wooden desk under lamplight: a cloth tailor's tape measure uncoiled across the map beside an antique brass compass, the needle swinging; a pencil and a pair of spectacles nearby. No numbers or writing legible anywhere (tape markings are blank ticks only).",
+      "composition": "The tape runs diagonally across the left half; the compass sits right of centre; calm dark space top right.",
+      "camera_angle": "High angle looking down, 35 mm lens feel.",
+      "lighting": "A single warm lamp; deep ember shadows; dust in the light.",
+      "layers": {
+        "foreground": "pencil",
+        "midground": "tape measure and compass",
+        "background": "map and desk"
+      },
+      "camera_move": "Slow push from the tape to the compass.",
+      "transition": {
+        "in": "film dissolve",
+        "out": "film dissolve to SY-24"
+      },
+      "text_space": "Top right holds two labels in turn: 'how much we change' and 'which way we change'.",
+      "batch": 3,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Still life on an old map spread across a wooden desk under lamplight: a cloth tailor's tape measure uncoiled across the map beside an antique brass compass, the needle swinging; a pencil and a pair of spectacles nearby. No numbers or writing legible anywhere (tape markings are blank ticks only).\nCOMPOSITION: The tape runs diagonally across the left half; the compass sits right of centre; calm dark space top right.\nCAMERA: High angle looking down, 35 mm lens feel.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: pencil; midground: tape measure and compass; background: map and desk.\nNEGATIVE SPACE: Top right holds two labels in turn: 'how much we change' and 'which way we change'. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-24",
+      "file": "sy24_the_pattern_keeps_reappearin.png",
       "scene": "s03",
       "cue": {
         "sentence": 7,
@@ -817,15 +850,15 @@
       "camera_move": "Slow lateral truck along the lines.",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-24"
+        "out": "film dissolve to SY-25"
       },
       "batch": 3,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: An old print workshop: on long drying lines hang dozens of identical fresh prints of the same small painted scene (a figure on a hilltop looking back over a long lantern-lit road), repeating into the distance; the press in the foreground still wet with amber ink. No text.\nCOMPOSITION: Drying lines recede diagonally from upper left; the press lower right.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: the press; midground: rows of identical prints; background: workshop depth.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-24",
-      "file": "sy24_children_see_it_too.png",
+      "code": "SY-25",
+      "file": "sy25_children_see_it_too.png",
       "scene": "s03",
       "cue": {
         "sentence": 8,
@@ -849,15 +882,15 @@
       "camera_move": "Slow truck left along the wall.",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-25"
+        "out": "film dissolve to SY-26"
       },
       "batch": 3,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE CHILD: the same person at about nine, seen only from behind or far away, wearing a faded yellow sun hat (#E8A33D) and a white summer shirt. Face never visible.\nSCENE: THE CHILD and three other children aged about four to eleven, seen from behind, drawing in coloured chalk on a long garden wall: behind each child the chalk drawings of their earlier selves grow larger and more detailed; ahead of each, the wall is almost blank.\nCOMPOSITION: Children spaced along the wall from left to right; the drawings stretch left.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: chalk box on the ground; midground: children; background: the long wall.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-25",
-      "file": "sy25_across_cultures.png",
+      "code": "SY-26",
+      "file": "sy26_across_cultures.png",
       "scene": "s03",
       "cue": {
         "sentence": 9,
@@ -881,15 +914,15 @@
       "camera_move": "Slow crane up (1.00 to 1.08).",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-26"
+        "out": "film dissolve to SY-27"
       },
       "batch": 3,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A twilight split by a river: on the near bank a small American main street with a lit diner and parked cars, on the far bank a quiet Japanese residential street with paper lanterns and a small shrine gate. A footbridge joins them. No signs with text, no people close up.\nCOMPOSITION: River diagonal from lower left to upper right; bridge centre.\nCAMERA: High angle looking down, 35 mm lens feel.\nLIGHTING: Cool blue-slate dusk from the window with one small warm practical light; the scarf is the only strong yellow.\nDEPTH: foreground: near bank street; midground: river and bridge; background: far bank street.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-26",
-      "file": "sy26_how_wrong_is_it.png",
+      "code": "SY-27",
+      "file": "sy27_how_wrong_is_it.png",
       "scene": "s03",
       "cue": {
         "sentence": 10,
@@ -913,15 +946,15 @@
       "camera_move": "Very slow push-in (1.00 to 1.05).",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-27"
+        "out": "film dissolve to SY-28"
       },
       "batch": 3,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Old brass balance scales on a desk in an empty study at dusk: one pan holds a single small lit lantern, the other an empty folded map; the beam is caught mid-swing, not yet settled.\nCOMPOSITION: Scales centre; dusk window behind; calm space above.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: Cool blue-slate dusk from the window with one small warm practical light; the scarf is the only strong yellow.\nDEPTH: foreground: desk edge; midground: the scales; background: window.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-27",
-      "file": "sy27_people_actually_followed.png",
+      "code": "SY-28",
+      "file": "sy28_people_actually_followed.png",
       "scene": "s03",
       "cue": {
         "sentence": 12,
@@ -952,8 +985,8 @@
       "intended_time": null
     },
     {
-      "code": "SY-28",
-      "file": "sy28_chapter_3_plate.png",
+      "code": "SY-29",
+      "file": "sy29_chapter_3_plate.png",
       "scene": "s04",
       "cue": {
         "sentence": 0,
@@ -985,8 +1018,8 @@
       "intended_time": null
     },
     {
-      "code": "SY-29",
-      "file": "sy29_a_consistent_direction.png",
+      "code": "SY-30",
+      "file": "sy30_a_consistent_direction.png",
       "scene": "s04",
       "cue": {
         "sentence": 2,
@@ -1010,15 +1043,15 @@
       "camera_move": "Slow pan left to right across the seasons.",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-30"
+        "out": "film dissolve to SY-31"
       },
       "batch": 3,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: One old oak tree on a gentle hill painted as a single panorama that moves through four seasons from left to right (bare winter, spring blossom, full summer, golden autumn) in one continuous landscape.\nCOMPOSITION: The tree repeated four times across the width, seasons blending into each other.\nCAMERA: Wide, eye level, 24 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: grass; midground: four trees; background: sky shifting colour.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-30",
-      "file": "sy30_twenty_to_forty.png",
+      "code": "SY-31",
+      "file": "sy31_twenty_to_forty.png",
       "scene": "s04",
       "cue": {
         "sentence": 3,
@@ -1042,16 +1075,16 @@
       "camera_move": "Slow tilt up the staircase.",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-31"
+        "out": "film dissolve to SY-32"
       },
       "text_space": "The sky upper left holds three labels: more assertive · more conscientious · more emotionally stable.",
-      "batch": 3,
+      "batch": 4,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.\nSCENE: THE ADULT climbing a long outdoor stone staircase on a hillside, seen from behind: the lower steps are scattered with clutter (a broken umbrella, loose papers, an overturned crate), the upper steps are clean, swept and lined with neat potted plants and warm lamps.\nCOMPOSITION: Staircase rises from lower left to upper right; the adult two-thirds up.\nCAMERA: Low angle looking up, 28 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: clutter on lower steps; midground: the adult; background: tidy upper steps and sky.\nNEGATIVE SPACE: The sky upper left holds three labels: more assertive · more conscientious · more emotionally stable. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-31",
-      "file": "sy31_change_after_forty.png",
+      "code": "SY-32",
+      "file": "sy32_change_after_forty.png",
       "scene": "s04",
       "cue": {
         "sentence": 4,
@@ -1075,15 +1108,15 @@
       "camera_move": "Slow push-in (1.00 to 1.06).",
       "transition": {
         "in": "film dissolve",
-        "out": "cut to SY-32"
+        "out": "cut to SY-33"
       },
       "batch": 4,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A woman in her sixties seen from behind at an easel by a large window, learning to paint, a half-finished watercolour of the sea in front of her, art books open on a stool.\nCOMPOSITION: The woman right of centre; window and sea light on the left.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: paint jars; midground: woman and easel; background: window light.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-32",
-      "file": "sy32_will_you_still_rank_the_same.png",
+      "code": "SY-33",
+      "file": "sy33_will_you_still_rank_the_same.png",
       "scene": "s04",
       "cue": {
         "sentence": 6,
@@ -1114,11 +1147,43 @@
       "intended_time": null
     },
     {
-      "code": "SY-33",
-      "file": "sy33_levelling_off.png",
+      "code": "SY-34",
+      "file": "sy34_keeping_your_place_in_the_cr.png",
       "scene": "s04",
       "cue": {
-        "sentence": 9,
+        "sentence": 8,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Keeping your place in the crowd",
+      "scene_prompt": "A long-distance running race seen from high above on a winding country road at golden hour: a strung-out pack of small runners; a few, including one with a mustard-yellow scarf tied at the wrist, hold their positions, while others are clearly moving up or dropping back through the pack. No numbers or text on bibs.",
+      "composition": "The road curves from lower left to upper right; the pack fills the middle band.",
+      "camera_angle": "High angle looking down, 35 mm lens feel.",
+      "lighting": "Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.",
+      "layers": {
+        "foreground": "roadside grass",
+        "midground": "the pack of runners",
+        "background": "hills"
+      },
+      "camera_move": "Slow lateral drift following the pack.",
+      "transition": {
+        "in": "film dissolve",
+        "out": "maskWipe into the bars"
+      },
+      "batch": 4,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A long-distance running race seen from high above on a winding country road at golden hour: a strung-out pack of small runners; a few, including one with a mustard-yellow scarf tied at the wrist, hold their positions, while others are clearly moving up or dropping back through the pack. No numbers or text on bibs.\nCOMPOSITION: The road curves from lower left to upper right; the pack fills the middle band.\nCAMERA: High angle looking down, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: roadside grass; midground: the pack of runners; background: hills.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-35",
+      "file": "sy35_levelling_off.png",
+      "scene": "s04",
+      "cue": {
+        "sentence": 10,
         "offset": 0.0
       },
       "role": "plate",
@@ -1146,11 +1211,11 @@
       "intended_time": null
     },
     {
-      "code": "SY-34",
-      "file": "sy34_set_like_plaster.png",
+      "code": "SY-36",
+      "file": "sy36_set_like_plaster.png",
       "scene": "s04",
       "cue": {
-        "sentence": 10,
+        "sentence": 11,
         "offset": 4.0
       },
       "role": "plate",
@@ -1171,7 +1236,7 @@
       "camera_move": "Very slow push-in (1.00 to 1.05).",
       "transition": {
         "in": "cut after the James portrait",
-        "out": "cut to SY-35"
+        "out": "cut to SY-37"
       },
       "text_space": "Upper right holds the James quotation.",
       "batch": 4,
@@ -1179,8 +1244,8 @@
       "intended_time": null
     },
     {
-      "code": "SY-35",
-      "file": "sy35_but_never_completely.png",
+      "code": "SY-37",
+      "file": "sy37_but_never_completely.png",
       "scene": "s04",
       "cue": {
         "sentence": 12,
@@ -1204,16 +1269,16 @@
       "camera_move": "Slow push into the crack.",
       "transition": {
         "in": "cut",
-        "out": "film dissolve to SY-36"
+        "out": "film dissolve to SY-38"
       },
-      "match_cut": "SY-34 (same figure, closer)",
+      "match_cut": "SY-36 (same figure, closer)",
       "batch": 4,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Close-up of the same plaster figure's shoulder: a fine crack runs across it and warm amber light glows through the crack from inside.\nCOMPOSITION: Crack runs diagonally through centre.\nCAMERA: Close-up, 85 mm macro feel, shallow depth of field.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: plaster surface; midground: the glowing crack; background: dark background.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-36",
-      "file": "sy36_the_longer_the_gap.png",
+      "code": "SY-38",
+      "file": "sy38_the_longer_the_gap.png",
       "scene": "s04",
       "cue": {
         "sentence": 13,
@@ -1244,8 +1309,8 @@
       "intended_time": null
     },
     {
-      "code": "SY-37",
-      "file": "sy37_chapter_4_plate.png",
+      "code": "SY-39",
+      "file": "sy39_chapter_4_plate.png",
       "scene": "s05",
       "cue": {
         "sentence": 0,
@@ -1269,7 +1334,7 @@
       "camera_move": "Slow push-in (1.00 to 1.08).",
       "transition": {
         "in": "fade up from black",
-        "out": "film dissolve to SY-38"
+        "out": "film dissolve to SY-40"
       },
       "text_space": "The misty glen on the left holds the chapter title.",
       "batch": 4,
@@ -1277,8 +1342,8 @@
       "intended_time": null
     },
     {
-      "code": "SY-38",
-      "file": "sy38_1947.png",
+      "code": "SY-40",
+      "file": "sy40_1947.png",
       "scene": "s05",
       "cue": {
         "sentence": 1,
@@ -1310,8 +1375,8 @@
       "intended_time": null
     },
     {
-      "code": "SY-39",
-      "file": "sy39_the_pupil.png",
+      "code": "SY-41",
+      "file": "sy41_the_pupil.png",
       "scene": "s05",
       "cue": {
         "sentence": 3,
@@ -1335,15 +1400,15 @@
       "camera_move": "Slow push-in (1.00 to 1.06).",
       "transition": {
         "in": "film dissolve",
-        "out": "cut to SY-40"
+        "out": "cut to SY-42"
       },
-      "batch": 4,
+      "batch": 5,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE PUPIL: a fictional Scottish fourteen-year-old in about 1950, seen only from behind or as a small figure; grey wool school blazer, short hair, and a hand-knitted mustard-yellow scarf (#E8A33D). A dramatised stand-in, not any real person. Face never visible.\nSCENE: THE PUPIL at about fourteen standing at a classroom window in about 1950, seen from behind, looking out at rain on a slate-roofed town; in the soft background a teacher sits writing at a desk.\nCOMPOSITION: The pupil in the left third, window centre; teacher blurred on the right.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: Pale northern daylight through tall windows; chalk dust in the air; muted slate and parchment tones.\nDEPTH: foreground: window frame; midground: the pupil; background: town in rain.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-40",
-      "file": "sy40_six_columns.png",
+      "code": "SY-42",
+      "file": "sy42_six_columns.png",
       "scene": "s05",
       "cue": {
         "sentence": 3,
@@ -1367,15 +1432,15 @@
       "camera_move": "Slow pan across the six columns.",
       "transition": {
         "in": "cut",
-        "out": "film dissolve to SY-41"
+        "out": "film dissolve to SY-43"
       },
-      "batch": 4,
+      "batch": 5,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Macro of a ledger page: six ruled columns of small hand-made ink marks (dots, short strokes, ticks) beside blank lines, a fountain pen resting across the page, wet ink catching the light. No legible writing.\nCOMPOSITION: Columns run vertically; the pen diagonally across the lower third.\nCAMERA: Close-up, 85 mm macro feel, shallow depth of field.\nLIGHTING: Pale northern daylight through tall windows; chalk dust in the air; muted slate and parchment tones.\nDEPTH: foreground: pen; midground: ink marks; background: page edge.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-41",
-      "file": "sy41_then_the_records_waited.png",
+      "code": "SY-43",
+      "file": "sy43_then_the_records_waited.png",
       "scene": "s05",
       "cue": {
         "sentence": 4,
@@ -1399,7 +1464,7 @@
       "camera_move": "Locked: an intentional 6 s hold.",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-42"
+        "out": "film dissolve to SY-44"
       },
       "hold": "6 s silent hold",
       "batch": 5,
@@ -1407,8 +1472,8 @@
       "intended_time": null
     },
     {
-      "code": "SY-42",
-      "file": "sy42_2012.png",
+      "code": "SY-44",
+      "file": "sy44_2012.png",
       "scene": "s05",
       "cue": {
         "sentence": 5,
@@ -1432,15 +1497,15 @@
       "camera_move": "Slow push-in on the envelopes.",
       "transition": {
         "in": "film dissolve",
-        "out": "cut to SY-43"
+        "out": "cut to SY-45"
       },
       "batch": 5,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A present-day university office at night: a desk with stacks of old record cards, a closed laptop, a phone, and a row of addressed envelopes (no legible text); a desk lamp; rain on the window.\nCOMPOSITION: Desk fills the lower half; envelopes in a neat row centre.\nCAMERA: High angle looking down, 35 mm lens feel.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: envelopes; midground: desk and cards; background: rainy window.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-43",
-      "file": "sy43_seventy_seven.png",
+      "code": "SY-45",
+      "file": "sy45_seventy_seven.png",
       "scene": "s05",
       "cue": {
         "sentence": 7,
@@ -1464,15 +1529,15 @@
       "camera_move": "Slow lateral truck right.",
       "transition": {
         "in": "film dissolve",
-        "out": "cut to SY-44"
+        "out": "cut to SY-46"
       },
       "batch": 5,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: An elderly person of about seventy-seven, seen from behind at a kitchen table by a window, filling in a printed booklet with blank pages; a companion's hand rests on the table nearby, pointing to a page; teacups, morning light.\nCOMPOSITION: Elderly person left third; booklet centre; companion's hand right.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: teacups; midground: booklet and hands; background: window.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-44",
-      "file": "sy44_sending_the_booklet_back.png",
+      "code": "SY-46",
+      "file": "sy46_sending_the_booklet_back.png",
       "scene": "s05",
       "cue": {
         "sentence": 7,
@@ -1496,15 +1561,15 @@
       "camera_move": "Slow push-in (1.00 to 1.05).",
       "transition": {
         "in": "film dissolve",
-        "out": "cut to SY-45"
+        "out": "cut to SY-47"
       },
       "batch": 5,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A red Scottish village post box on a quiet street at morning; an elderly hand in a knitted cuff posts a thick blank envelope; cottages and hills beyond.\nCOMPOSITION: Post box right of centre, hand entering from the left.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: the hand and envelope; midground: post box; background: village street.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-45",
-      "file": "sy45_two_portraits_side_by_side.png",
+      "code": "SY-47",
+      "file": "sy47_two_portraits_side_by_side.png",
       "scene": "s05",
       "cue": {
         "sentence": 8,
@@ -1528,7 +1593,7 @@
       "camera_move": "Slow push-in to the gap between the frames.",
       "transition": {
         "in": "film dissolve",
-        "out": "cut to SY-46"
+        "out": "cut to SY-48"
       },
       "text_space": "Above each frame: 'age 14 · teacher' and 'age 77 · self and someone close'.",
       "batch": 5,
@@ -1536,8 +1601,8 @@
       "intended_time": null
     },
     {
-      "code": "SY-46",
-      "file": "sy46_frayed_threads.png",
+      "code": "SY-48",
+      "file": "sy48_frayed_threads.png",
       "scene": "s05",
       "cue": {
         "sentence": 9,
@@ -1561,16 +1626,16 @@
       "camera_move": "Slow drift right along the threads.",
       "transition": {
         "in": "cut",
-        "out": "cut to SY-47"
+        "out": "cut to SY-49"
       },
-      "match_cut": "SY-45 (same wall)",
+      "match_cut": "SY-47 (same wall)",
       "batch": 5,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: The same two frames, closer: dozens of fine grey threads run from one frame to the other across the gap, but almost all of them are slack, frayed or broken, drifting loosely.\nCOMPOSITION: Frames at the left and right edges; the threads fill the centre.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: loose threads; midground: frames; background: wall.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-47",
-      "file": "sy47_one_golden_thread.png",
+      "code": "SY-49",
+      "file": "sy49_one_golden_thread.png",
       "scene": "s05",
       "cue": {
         "sentence": 10,
@@ -1594,16 +1659,16 @@
       "camera_move": "Slow push along the golden thread.",
       "transition": {
         "in": "cut",
-        "out": "film dissolve to SY-48"
+        "out": "film dissolve to SY-50"
       },
-      "match_cut": "SY-46 (closer)",
+      "match_cut": "SY-48 (closer)",
       "batch": 5,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Close-up of the gap between the two frames: among the frayed grey threads, a single golden-amber thread runs taut and bright from one frame to the other, and a second, thinner thread beside it is almost taut.\nCOMPOSITION: The golden thread crosses the frame horizontally at the centre line.\nCAMERA: Close-up, 85 mm macro feel, shallow depth of field.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: frayed threads; midground: the golden thread; background: dark wall.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-48",
-      "file": "sy48_strangers_to_their_younger_s.png",
+      "code": "SY-50",
+      "file": "sy50_strangers_to_their_younger_s.png",
       "scene": "s05",
       "cue": {
         "sentence": 11,
@@ -1627,15 +1692,15 @@
       "camera_move": "Locked with a slow drift as the train passes.",
       "transition": {
         "in": "cut",
-        "out": "cut to SY-49"
+        "out": "cut to SY-51"
       },
       "batch": 5,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ELDER: the same person at about seventy-five, seen only from behind or as a soft silhouette in mist; slightly stooped, silver hair, long grey coat, and the same mustard-yellow scarf, now faded towards #C9A25A. Face never visible.\nCHARACTER: THE PUPIL: a fictional Scottish fourteen-year-old in about 1950, seen only from behind or as a small figure; grey wool school blazer, short hair, and a hand-knitted mustard-yellow scarf (#E8A33D). A dramatised stand-in, not any real person. Face never visible.\nSCENE: A small country railway station in fog: THE PUPIL stands on one platform and THE ELDER on the opposite platform, both seen from the side as small silhouettes, a slow steam-era train passing between them, half hiding each from the other.\nCOMPOSITION: Platforms left and right; the train across the centre.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.\nDEPTH: foreground: platform edge; midground: the train; background: the far platform.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-49",
-      "file": "sy49_most_could_not_be_found.png",
+      "code": "SY-51",
+      "file": "sy51_most_could_not_be_found.png",
       "scene": "s05",
       "cue": {
         "sentence": 13,
@@ -1647,8 +1712,8 @@
       "size": "1536x1024",
       "required": true,
       "purpose": "Most could not be found",
-      "scene_prompt": "A 1940s school hall from SY-38 now almost empty: rows of small desks in pale light, only a handful still occupied by distant elderly figures seen from behind; dust in the air.",
-      "composition": "Same composition as SY-38.",
+      "scene_prompt": "A 1940s school hall from SY-40 now almost empty: rows of small desks in pale light, only a handful still occupied by distant elderly figures seen from behind; dust in the air.",
+      "composition": "Same composition as SY-40.",
       "camera_angle": "High angle looking down, 35 mm lens feel.",
       "lighting": "Pale northern daylight through tall windows; chalk dust in the air; muted slate and parchment tones.",
       "layers": {
@@ -1656,19 +1721,19 @@
         "midground": "rows of mostly empty desks",
         "background": "windows"
       },
-      "camera_move": "Locked, matching SY-38; 6 s hold.",
+      "camera_move": "Locked, matching SY-40; 6 s hold.",
       "transition": {
-        "in": "match cut from SY-38 composition",
-        "out": "cut to SY-50"
+        "in": "match cut from SY-40 composition",
+        "out": "cut to SY-52"
       },
-      "match_cut": "SY-38",
-      "batch": 5,
-      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A 1940s school hall from SY-38 now almost empty: rows of small desks in pale light, only a handful still occupied by distant elderly figures seen from behind; dust in the air.\nCOMPOSITION: Same composition as SY-38.\nCAMERA: High angle looking down, 35 mm lens feel.\nLIGHTING: Pale northern daylight through tall windows; chalk dust in the air; muted slate and parchment tones.\nDEPTH: foreground: nearest empty desks; midground: rows of mostly empty desks; background: windows.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "match_cut": "SY-40",
+      "batch": 6,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A 1940s school hall from SY-40 now almost empty: rows of small desks in pale light, only a handful still occupied by distant elderly figures seen from behind; dust in the air.\nCOMPOSITION: Same composition as SY-40.\nCAMERA: High angle looking down, 35 mm lens feel.\nLIGHTING: Pale northern daylight through tall windows; chalk dust in the air; muted slate and parchment tones.\nDEPTH: foreground: nearest empty desks; midground: rows of mostly empty desks; background: windows.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-50",
-      "file": "sy50_different_instruments.png",
+      "code": "SY-52",
+      "file": "sy52_different_instruments.png",
       "scene": "s05",
       "cue": {
         "sentence": 14,
@@ -1692,15 +1757,15 @@
       "camera_move": "Slow pan left to right.",
       "transition": {
         "in": "cut",
-        "out": "film dissolve to SY-51"
+        "out": "film dissolve to SY-53"
       },
-      "batch": 5,
+      "batch": 6,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Still life on a wooden table: a pair of 1950s teacher's horn-rimmed spectacles resting on a closed school ledger on the left, and a pair of modern reading glasses resting on a booklet on the right; the two pairs face each other.\nCOMPOSITION: Two pairs of glasses mirror each other left and right of centre.\nCAMERA: Close-up, 85 mm macro feel, shallow depth of field.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: left glasses and ledger; midground: right glasses and booklet; background: table.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-51",
-      "file": "sy51_a_careful_conclusion.png",
+      "code": "SY-53",
+      "file": "sy53_a_careful_conclusion.png",
       "scene": "s05",
       "cue": {
         "sentence": 15,
@@ -1724,15 +1789,15 @@
       "camera_move": "Slow push-in (1.00 to 1.06).",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-52"
+        "out": "film dissolve to SY-54"
       },
       "batch": 6,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A quiet university study at night: an open scientific journal under a green-shaded lamp, a pencil laid across the page, small careful marginal marks (illegible), a cup of cold tea; rain on the window.\nCOMPOSITION: Journal centre; lamp upper left; window right.\nCAMERA: High angle looking down, 35 mm lens feel.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: pencil; midground: journal; background: window.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-52",
-      "file": "sy52_a_distant_relative.png",
+      "code": "SY-54",
+      "file": "sy54_a_distant_relative.png",
       "scene": "s05",
       "cue": {
         "sentence": 15,
@@ -1763,8 +1828,8 @@
       "intended_time": null
     },
     {
-      "code": "SY-53",
-      "file": "sy53_chapter_5_plate.png",
+      "code": "SY-55",
+      "file": "sy55_chapter_5_plate.png",
       "scene": "s06",
       "cue": {
         "sentence": 0,
@@ -1788,7 +1853,7 @@
       "camera_move": "Slow push-in towards the elder.",
       "transition": {
         "in": "fade up from black",
-        "out": "cut to SY-54"
+        "out": "cut to SY-56"
       },
       "text_space": "The haze above the elder holds the chapter title.",
       "parallax": {
@@ -1801,8 +1866,8 @@
       "intended_time": null
     },
     {
-      "code": "SY-54",
-      "file": "sy54_inside_the_scanner.png",
+      "code": "SY-56",
+      "file": "sy56_inside_the_scanner.png",
       "scene": "s06",
       "cue": {
         "sentence": 2,
@@ -1826,7 +1891,7 @@
       "camera_move": "Slow push into the scanner bore.",
       "transition": {
         "in": "cut",
-        "out": "film dissolve to SY-55"
+        "out": "film dissolve to SY-57"
       },
       "text_space": "Left wall holds the labels 'present self' and 'future self'.",
       "batch": 6,
@@ -1834,8 +1899,8 @@
       "intended_time": null
     },
     {
-      "code": "SY-55",
-      "file": "sy55_self_and_other.png",
+      "code": "SY-57",
+      "file": "sy57_self_and_other.png",
       "scene": "s06",
       "cue": {
         "sentence": 3,
@@ -1859,15 +1924,15 @@
       "camera_move": "Slow lateral drift right (1%).",
       "transition": {
         "in": "maskWipe",
-        "out": "film dissolve to SY-56"
+        "out": "film dissolve to SY-58"
       },
       "batch": 6,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Two translucent painted figures standing side by side against deep night ink: the near one glowing warm amber (the present self), the far one in cool slate, partly dissolving into fog at the edges (the future self); the same scarf on both, the far one faded. Abstract, dreamlike, no faces.\nCOMPOSITION: The amber figure left of centre, the slate figure right of centre, a gap between them.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.\nDEPTH: foreground: drifting mist; midground: the two figures; background: night ink.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-56",
-      "file": "sy56_smaller_now_or_larger_later.png",
+      "code": "SY-58",
+      "file": "sy58_smaller_now_or_larger_later.png",
       "scene": "s06",
       "cue": {
         "sentence": 4,
@@ -1891,15 +1956,15 @@
       "camera_move": "Rack focus from near dish to far dish (simulate with a slow push).",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-57"
+        "out": "film dissolve to SY-59"
       },
       "batch": 6,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Two dishes on a dark table: a single coin in a small dish lit warmly near the camera, and a tall stack of coins in a dish further away, partly in shadow; a hand hovers between them.\nCOMPOSITION: Near dish lower left, far dish upper right; the hand at the centre.\nCAMERA: Close-up, 85 mm macro feel, shallow depth of field.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: near dish; midground: the hand; background: far dish.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-57",
-      "file": "sy57_meeting_an_aged_self.png",
+      "code": "SY-59",
+      "file": "sy59_meeting_an_aged_self.png",
       "scene": "s06",
       "cue": {
         "sentence": 5,
@@ -1923,15 +1988,15 @@
       "camera_move": "Slow push towards the doorway.",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-58"
+        "out": "film dissolve to SY-60"
       },
       "batch": 6,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.\nCHARACTER: THE ELDER: the same person at about seventy-five, seen only from behind or as a soft silhouette in mist; slightly stooped, silver hair, long grey coat, and the same mustard-yellow scarf, now faded towards #C9A25A. Face never visible.\nSCENE: THE ADULT seen from behind wearing a virtual-reality headset in a dark room; in front of them a glowing rectangular doorway of light in which stands a soft silhouette of THE ELDER, same scarf, facing them.\nCOMPOSITION: Adult lower left foreground; the doorway centre-right.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.\nDEPTH: foreground: the adult; midground: the glowing doorway; background: dark room.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-58",
-      "file": "sy58_connection_comes_in_degrees.png",
+      "code": "SY-60",
+      "file": "sy60_connection_comes_in_degrees.png",
       "scene": "s06",
       "cue": {
         "sentence": 7,
@@ -1955,15 +2020,15 @@
       "camera_move": "Slow pan along the line towards the horizon.",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-59"
+        "out": "film dissolve to SY-61"
       },
       "batch": 6,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A chain of glowing lanterns strung on a line across a dark field at dusk from near the camera towards the horizon: near lanterns are bright and closely linked, the further ones grow dimmer and further apart until they fade into mist.\nCOMPOSITION: The line runs from the lower left to the horizon at the right.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: Cool blue-slate dusk from the window with one small warm practical light; the scarf is the only strong yellow.\nDEPTH: foreground: near lanterns; midground: the line across the field; background: mist at the horizon.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-59",
-      "file": "sy59_continuity_in_older_age.png",
+      "code": "SY-61",
+      "file": "sy61_continuity_in_older_age.png",
       "scene": "s06",
       "cue": {
         "sentence": 8,
@@ -1987,15 +2052,15 @@
       "camera_move": "Slow pull back (1.06 to 1.00).",
       "transition": {
         "in": "film dissolve",
-        "out": "cut to SY-60"
+        "out": "cut to SY-62"
       },
-      "batch": 6,
+      "batch": 7,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Two elderly people sitting side by side on a seafront bench at golden hour, seen from behind, a promenade curving away; warm light, calm sea.\nCOMPOSITION: Bench centre; promenade curving to the right.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: railing; midground: the two on the bench; background: sea and sky.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-60",
-      "file": "sy60_a_failure_of_imagination.png",
+      "code": "SY-62",
+      "file": "sy62_a_failure_of_imagination.png",
       "scene": "s06",
       "cue": {
         "sentence": 9,
@@ -2019,15 +2084,15 @@
       "camera_move": "Slow pan from the painted half to the blank half.",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-61"
+        "out": "film dissolve to SY-63"
       },
-      "batch": 6,
+      "batch": 7,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.\nSCENE: THE ADULT seen from behind standing before a very large canvas on an easel in an empty studio: the left half is a richly painted, detailed landscape in warm amber; the right half fades to bare primed canvas and pale fog; a brush hangs in the adult's hand.\nCOMPOSITION: The canvas fills most of the frame; the adult lower left.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: the adult; midground: the canvas; background: studio.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-61",
-      "file": "sy61_we_can_remember.png",
+      "code": "SY-63",
+      "file": "sy63_we_can_remember.png",
       "scene": "s06",
       "cue": {
         "sentence": 11,
@@ -2051,16 +2116,16 @@
       "camera_move": "Slow push-in on the photographs.",
       "transition": {
         "in": "film dissolve",
-        "out": "match cut to SY-62"
+        "out": "match cut to SY-64"
       },
-      "match_cut": "SY-62 (same desk)",
+      "match_cut": "SY-64 (same desk)",
       "batch": 7,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.\nSCENE: THE ADULT at a desk at night reading old letters and photographs spread out under a lamp, seen over the shoulder; every photograph is richly detailed (no faces visible in them).\nCOMPOSITION: Desk fills the lower two-thirds; the adult's shoulder at the right edge.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: letters; midground: photographs; background: lamp and dark room.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-62",
-      "file": "sy62_we_cannot_yet_meet_them.png",
+      "code": "SY-64",
+      "file": "sy64_we_cannot_yet_meet_them.png",
       "scene": "s06",
       "cue": {
         "sentence": 12,
@@ -2073,7 +2138,7 @@
       "required": true,
       "purpose": "We cannot yet meet them",
       "scene_prompt": "The same desk and lamp, but now the adult writes a letter whose paper fades into pale fog at its far edge; the far side of the desk dissolves into soft grey mist.",
-      "composition": "Same framing as SY-61.",
+      "composition": "Same framing as SY-63.",
       "camera_angle": "Behind and slightly above the figure, 35 mm lens feel.",
       "lighting": "Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.",
       "layers": {
@@ -2083,18 +2148,18 @@
       },
       "camera_move": "Locked; 8 s intentional hold.",
       "transition": {
-        "in": "match cut from SY-61",
+        "in": "match cut from SY-63",
         "out": "fade through black to chapter 6"
       },
-      "match_cut": "SY-61",
+      "match_cut": "SY-63",
       "hold": "8 s hold on 'the person we will become'",
       "batch": 7,
-      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: The same desk and lamp, but now the adult writes a letter whose paper fades into pale fog at its far edge; the far side of the desk dissolves into soft grey mist.\nCOMPOSITION: Same framing as SY-61.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.\nDEPTH: foreground: pen and letter; midground: desk fading; background: mist.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: The same desk and lamp, but now the adult writes a letter whose paper fades into pale fog at its far edge; the far side of the desk dissolves into soft grey mist.\nCOMPOSITION: Same framing as SY-63.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.\nDEPTH: foreground: pen and letter; midground: desk fading; background: mist.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-63",
-      "file": "sy63_chapter_6_plate.png",
+      "code": "SY-65",
+      "file": "sy65_chapter_6_plate.png",
       "scene": "s07",
       "cue": {
         "sentence": 0,
@@ -2118,7 +2183,7 @@
       "camera_move": "Slow crane up (1.00 to 1.08).",
       "transition": {
         "in": "fade up from black",
-        "out": "film dissolve to SY-64"
+        "out": "film dissolve to SY-66"
       },
       "text_space": "The fog over the river holds the chapter title.",
       "batch": 7,
@@ -2126,8 +2191,8 @@
       "intended_time": null
     },
     {
-      "code": "SY-64",
-      "file": "sy64_threads_that_run_through.png",
+      "code": "SY-66",
+      "file": "sy66_threads_that_run_through.png",
       "scene": "s07",
       "cue": {
         "sentence": 2,
@@ -2151,15 +2216,15 @@
       "camera_move": "Slow truck along the warp.",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-65"
+        "out": "film dissolve to SY-67"
       },
       "batch": 7,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: An old wooden loom by a window: the long warp threads run unbroken from one end to the other, one of them golden; some cross threads are worn and frayed, and fresh amber threads are being woven in to replace them. No people.\nCOMPOSITION: Warp runs left to right; the golden thread through the centre.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: loose thread ends; midground: the weave; background: window.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-65",
-      "file": "sy65_someone_you_would_struggle_t.png",
+      "code": "SY-67",
+      "file": "sy67_someone_you_would_struggle_t.png",
       "scene": "s07",
       "cue": {
         "sentence": 4,
@@ -2183,15 +2248,15 @@
       "camera_move": "Slow push into the room.",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-66"
+        "out": "film dissolve to SY-68"
       },
       "batch": 7,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.\nSCENE: THE ADULT at night in the doorway of a teenager's bedroom preserved for years: dusty pin-board of blank ticket stubs and pinned photographs (no faces), a guitar, a stack of records, a desk lamp left on; the room feels like a stranger's.\nCOMPOSITION: The adult's silhouette in the doorway, left; the room spreads right.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: door frame; midground: the adult; background: the bedroom.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-66",
-      "file": "sy66_a_kind_of_permission.png",
+      "code": "SY-68",
+      "file": "sy68_a_kind_of_permission.png",
       "scene": "s07",
       "cue": {
         "sentence": 6,
@@ -2215,15 +2280,15 @@
       "camera_move": "Slow push towards the window.",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-67"
+        "out": "film dissolve to SY-69"
       },
       "batch": 7,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A window being opened at dawn from inside a dim room: the curtains lift in the breeze and warm light pours across the floor; outside, the fog is thinning over a garden.\nCOMPOSITION: Window centre; light falls toward the camera.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: curtain edges; midground: the open window; background: garden in thinning fog.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-67",
-      "file": "sy67_the_photograph_again.png",
+      "code": "SY-69",
+      "file": "sy69_the_photograph_again.png",
       "scene": "s07",
       "cue": {
         "sentence": 7,
@@ -2247,7 +2312,7 @@
       "camera_move": "Very slow push-in (1.00 to 1.08).",
       "transition": {
         "in": "match cut from SY-01 framing",
-        "out": "film dissolve to SY-68"
+        "out": "film dissolve to SY-70"
       },
       "match_cut": "SY-01",
       "batch": 7,
@@ -2255,8 +2320,8 @@
       "intended_time": null
     },
     {
-      "code": "SY-68",
-      "file": "sy68_someone_is_coming.png",
+      "code": "SY-70",
+      "file": "sy70_someone_is_coming.png",
       "scene": "s07",
       "cue": {
         "sentence": 9,
@@ -2280,15 +2345,15 @@
       "camera_move": "Slow forward dolly up the path.",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-69"
+        "out": "film dissolve to SY-71"
       },
       "batch": 7,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A cottage in the early morning seen from the garden path: the front door left slightly open, a warm light on inside, two chairs at a small table visible through the window, one of them empty and pulled out.\nCOMPOSITION: Path from lower centre to the open door; the window to its right.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: garden path; midground: door and window; background: cottage and sky.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-69",
-      "file": "sy69_leave_them_room.png",
+      "code": "SY-71",
+      "file": "sy71_leave_them_room.png",
       "scene": "s07",
       "cue": {
         "sentence": 12,
@@ -2312,7 +2377,7 @@
       "camera_move": "Very slow push along the pier; hold 10 s.",
       "transition": {
         "in": "film dissolve",
-        "out": "film dissolve to SY-70"
+        "out": "film dissolve to SY-72"
       },
       "parallax": {
         "layer": "foreground",
@@ -2320,13 +2385,13 @@
         "pairs_with": "pier"
       },
       "hold": "10 s hold under the final philosophical line",
-      "batch": 7,
+      "batch": 8,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.\nCHARACTER: THE ELDER: the same person at about seventy-five, seen only from behind or as a soft silhouette in mist; slightly stooped, silver hair, long grey coat, and the same mustard-yellow scarf, now faded towards #C9A25A. Face never visible.\nSCENE: A long wooden pier stretching into morning fog over calm water: THE ADULT stands near the camera, seen from behind; at the far end of the pier, half in the mist, the silhouette of THE ELDER faces back towards them, the faded scarf just visible.\nCOMPOSITION: Pier from the lower centre to the vanishing point; the two figures on its axis.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.\nDEPTH: foreground: pier planks; midground: the adult; background: the elder in mist.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
     {
-      "code": "SY-70",
-      "file": "sy70_bookend.png",
+      "code": "SY-72",
+      "file": "sy72_bookend.png",
       "scene": "s07",
       "cue": {
         "sentence": 15,
@@ -2353,7 +2418,7 @@
         "out": "fade to black (end)"
       },
       "text_space": "The sky holds the end card.",
-      "batch": 7,
+      "batch": 8,
       "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.\nCHARACTER: THE ELDER: the same person at about seventy-five, seen only from behind or as a soft silhouette in mist; slightly stooped, silver hair, long grey coat, and the same mustard-yellow scarf, now faded towards #C9A25A. Face never visible.\nCHARACTER: THE CHILD: the same person at about nine, seen only from behind or far away, wearing a faded yellow sun hat (#E8A33D) and a white summer shirt. Face never visible.\nSCENE: The golden-hour shoreline: three figures walk away from camera along the water's edge, spaced apart, all seen from behind: THE CHILD in the yellow sun hat nearest, THE ADULT in the middle, THE ELDER furthest, almost in the haze; their footprints join into one line in the wet sand.\nCOMPOSITION: Shoreline diagonal from lower left to the horizon right; the figures along it.\nCAMERA: Wide, eye level, 24 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: wet sand and footprints; midground: the three figures; background: sea, haze and sun.\nNEGATIVE SPACE: The sky holds the end card. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
       "intended_time": null
     },
@@ -2475,7 +2540,7 @@
     },
     {
       "scene": "s04",
-      "what": "{\"type\": \"bars\", \"title\": \"How consistent traits stay over about 7 years (correlation)\", \"unit\": \"\", \"max\": 1.0, \"items\": [{\"label\": \"Childhood\", \"value\": 0.31}, {\"label\": \"College\", \"value\": 0.54}, {\"label\": \"Age 30\", \"value\": 0.64}, {\"label\": \"Ages 50 to 70\", \"value\": 0.74, \"highlight\": true}], \"note\": \"1.0 would mean nobody ever changes rank. Roberts & DelVecchio (2000)\"}"
+      "what": "{\"type\": \"bars\", \"title\": \"Do people keep their place? (over about 7 years)\", \"unit\": \"\", \"max\": 1.0, \"items\": [{\"label\": \"Childhood\", \"value\": 0.31}, {\"label\": \"College\", \"value\": 0.54}, {\"label\": \"Age 30\", \"value\": 0.64}, {\"label\": \"Ages 50 to 70\", \"value\": 0.74, \"highlight\": true}], \"note\": \"0 = the order is completely reshuffled \\u00b7 1 = everyone keeps their place. Roberts & DelVecchio (2000)\"}"
     },
     {
       "scene": "s05",
@@ -2486,5 +2551,5 @@
       "what": "{\"type\": \"dots\", \"total\": 174, \"duration\": 1.5, \"counterLabel\": \"took part at about 77\", \"title\": \"Sixty-three years later\", \"note\": \"of the 1,208 rated at 14\"}"
     }
   ],
-  "brief_generated_at": "2026-12-14T21:47:46+00:00"
+  "brief_generated_at": "2026-12-14T22:07:09+00:00"
 }
