@@ -147,3 +147,5 @@ Which brings us back to forgetting. Some researchers now argue that it isn't sim
 - Roediger, H. L., III, & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science, 17(3), 249-255. PMID 16507066. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1111/j.1467-9280.2006.01693.x&resultType=core&format=json
 - Anderson, J. R., & Schooler, L. J. (1991). Reflections of the Environment in Memory. Psychological Science, 2(6), 396-408. https://api.crossref.org/works/10.1111/j.1467-9280.1991.tb00174.x
 - Richards, B. A., & Frankland, P. W. (2017). The Persistence and Transience of Memory. Neuron, 94(6), 1071-1084. PMID 28641107. https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.neuron.2017.04.037&resultType=core&format=json
+
+> **On hold (2026-12-14):** the owner is choosing a new direction with ChatGPT. Nothing here is approved; no narration has been generated.
