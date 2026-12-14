@@ -1,0 +1,164 @@
+{
+  "concept_id": "c07-weird-minds",
+  "working_title": "The Weirdest People in the World",
+  "logline": "Psychology built its picture of 'human nature' mostly from one thin slice of humanity, and the story of how we found out, and of which famous 'cultural differences' themselves turned out shaky, is a lesson in how science corrects itself.",
+  "core_question": "When a psychology textbook says 'people do X', which people does it actually mean, and how much of what we call human nature is really just us?",
+  "claims": [
+    {
+      "text": "Henrich, Heine and Norenzayan argued that behavioural-science claims about humans rest largely on samples from Western, Educated, Industrialized, Rich and Democratic (WEIRD) societies, and that these samples are frequent outliers on many measures.",
+      "citation": "Henrich, J., Heine, S. J., & Norenzayan, A. (2010). The weirdest people in the world? Behavioral and Brain Sciences, 33(2-3), 61-83.",
+      "doi_or_url": "https://doi.org/10.1017/S0140525X0999152X (PubMed 20550733)",
+      "quote": "The findings suggest that members of WEIRD societies, including young children, are among the least representative populations one could find for generalizing about humans.",
+      "locator": "abstract (Europe PMC / PubMed record 20550733)",
+      "status": "verified",
+      "note": "This is a review of the comparative literature, not a single new experiment. The abstract lists the domains reviewed: visual perception, fairness, cooperation, spatial reasoning, categorization and inferential induction, moral reasoning, reasoning styles, self-concepts and the heritability of IQ. Target article with many open peer commentaries; quote the paper's question-mark title accurately."
+    },
+    {
+      "text": "Arnett's audit of six premier APA journals found that contributors, samples and editorial leadership were predominantly American, while Americans are under 5% of the world's population.",
+      "citation": "Arnett, J. J. (2008). The neglected 95%: Why American psychology needs to become less American. American Psychologist, 63(7), 602-614.",
+      "doi_or_url": "https://doi.org/10.1037/0003-066X.63.7.602 (PubMed 18855491)",
+      "quote": "This article proposes that psychological research published in APA journals focuses too narrowly on Americans, who comprise less than 5% of the world's population.",
+      "locator": "abstract (Europe PMC / PubMed 18855491)",
+      "status": "verified",
+      "note": "Covers six APA journals only, so it is not all of psychology. The 2021 follow-up (next claim) gives the updated figures."
+    },
+    {
+      "text": "Ten years on, a re-analysis of the same six journals (2014-2018) found samples and authors were still a little over 60% American, and majority-world authors and samples only about 4-5%.",
+      "citation": "Thalmayer, A. G., Toscanelli, C., & Arnett, J. J. (2021). The neglected 95% revisited: Is American psychology becoming less American? American Psychologist, 76(1), 116-129.",
+      "doi_or_url": "https://doi.org/10.1037/amp0000622 (PubMed 32271027)",
+      "quote": "Thus, it might be said that 11% of the world's population is now represented in these top psychology journals, but that 89% of the world's population continues to be neglected. Majority world authors and samples (4-5%) are still sorely lacking from the evidence base.",
+      "locator": "abstract (Europe PMC / PubMed 32271027)",
+      "status": "verified",
+      "note": "Use this as the 'has anything changed?' beat. Volume and pages confirmed via Crossref."
+    },
+    {
+      "text": "In the 1960s, Segall, Campbell and Herskovits reported substantial differences across 15 societies in how strongly people were fooled by geometric illusions, including the Müller-Lyer, and attributed this to differing 'habits of perceptual inference' (the 'carpentered world' idea).",
+      "citation": "Segall, M. H., Campbell, D. T., & Herskovits, M. J. (1963). Cultural differences in the perception of geometric illusions. Science, 139(3556), 769-771.",
+      "doi_or_url": "https://doi.org/10.1126/science.139.3556.769 (PubMed 13987678)",
+      "quote": "Data from 15 societies are presented showing substantial intersocietal differences of two types in susceptibility to geometric optical illusions. The pattern of response differences suggests the existence of different habits of perceptual inference which relate to cultural and ecological factors in the visual environment.",
+      "locator": "abstract (Europe PMC / PubMed 13987678)",
+      "status": "verified",
+      "note": "Data are more than 60 years old: fieldwork in the late 1950s and early 1960s, card-based stimuli, varying field administrators and very different testing conditions. The fuller report is the 1966 book 'The Influence of Culture on Visual Perception' (not opened). Henrich et al. 2010 used this as their opening example. Strongly contested; see the next claim."
+    },
+    {
+      "text": "A 2025/2026 Psychological Review paper argues that the 'cultural byproduct' account of the Müller-Lyer illusion is almost certainly false: the illusion appears in non-human animals, in other senses, and in congenitally blind people, and the original cross-cultural data were inconsistent and later misreported.",
+      "citation": "Amir, D., & Firestone, C. (2026). Is visual perception WEIRD? The Müller-Lyer illusion and the cultural byproduct hypothesis. Psychological Review, 133(5), 1082-1108 (advance online 2025).",
+      "doi_or_url": "https://doi.org/10.1037/rev0000549 (PubMed 40388159; preprint https://doi.org/10.31234/osf.io/y7mtf)",
+      "quote": "Yet, here we argue that it is almost certainly false. ... by reexamining historical data and ethnographic descriptions from the original case studies, we show that the evidence for cultural variation and its correlation with key cultural variables is in fact highly inconsistent, beset by questionable research practices, and misreported by later discussions.",
+      "locator": "abstract (Europe PMC / PubMed 40388159)",
+      "status": "verified",
+      "note": "This is a theoretical and historical review, not a new field study. It is the key twist for the film: the WEIRD paper's best-known illustration may itself be weak. It does not overturn the broader WEIRD sampling critique."
+    },
+    {
+      "text": "Behavioural economic games in 15 small-scale societies found that the self-interest model failed everywhere, and that behaviour varied much more between groups than in earlier student samples. Market integration and the payoffs to cooperation in daily life explained much of that group-level variation.",
+      "citation": "Henrich, J., Boyd, R., Bowles, S., Camerer, C., Fehr, E., Gintis, H., McElreath, R., et al. (2005). 'Economic man' in cross-cultural perspective: Behavioral experiments in 15 small-scale societies. Behavioral and Brain Sciences, 28(6), 795-815.",
+      "doi_or_url": "https://doi.org/10.1017/S0140525X05000142 (PubMed 16372952)",
+      "quote": "the higher the degree of market integration and the higher the payoffs to cooperation in everyday life, the greater the level of prosociality expressed in experimental games.",
+      "locator": "abstract (Europe PMC / PubMed 16372952)",
+      "status": "verified",
+      "note": "Ultimatum, public goods and dictator games. Samples per society were small, the experimenters were different people in each society, and stakes were set in local terms, so comparability across sites is debated (see the BBS commentaries). The earlier short report was Henrich et al. (2001), 'In search of Homo economicus', American Economic Review 91(2), 73-78, doi:10.1257/aer.91.2.73 (Crossref metadata only, no abstract opened). The Machiguenga pilot was Henrich (2000), AER 90(4), 973-979, doi:10.1257/aer.90.4.973 (metadata only)."
+    },
+    {
+      "text": "Many Labs 2 ran 28 findings across 125 samples in 36 countries and territories and found that heterogeneity across samples was generally small. Variation depended more on which effect was studied than on where, including in exploratory WEIRD versus less-WEIRD comparisons.",
+      "citation": "Klein, R. A., Vianello, M., Hasselman, F., et al. (2018). Many Labs 2: Investigating variation in replicability across samples and settings. Advances in Methods and Practices in Psychological Science, 1(4), 443-490.",
+      "doi_or_url": "https://doi.org/10.31234/osf.io/9654g (preprint record opened in Europe PMC; journal DOI 10.1177/2515245918810225 not opened)",
+      "quote": "In moderation tests, very little heterogeneity was attributable to task order, administration in lab versus online, and exploratory WEIRD versus less WEIRD culture comparisons. Cumulatively, variability in observed effect sizes was more attributable to the effect being studied than the sample or setting in which it was studied.",
+      "locator": "abstract (PsyArXiv preprint, Europe PMC PPR988812)",
+      "status": "verified",
+      "note": "This is an important counterweight. Most Many Labs 2 sites were still university samples, so 'less WEIRD' here mostly means non-US students, not small-scale societies. It is fair to say that for many lab effects, cultural variation was smaller than feared. It is not fair to say that culture doesn't matter."
+    },
+    {
+      "text": "Himba participants in rural Namibia were less susceptible to the Ebbinghaus size illusion than English participants, which the authors attribute to a local, detail-focused processing style.",
+      "citation": "de Fockert, J., Davidoff, J., Fagot, J., Parron, C., & Goldstein, J. (2007). More accurate size contrast judgments in the Ebbinghaus illusion by a remote culture. Journal of Experimental Psychology: Human Perception and Performance, 33(3), 738-742.",
+      "doi_or_url": "https://doi.org/10.1037/0096-1523.33.3.738 (PubMed 17563234)",
+      "quote": "The illusion was experienced less strongly by Himba compared with English participants, leading to more accurate size contrast judgments in the Himba.",
+      "locator": "abstract (Europe PMC / PubMed 17563234)",
+      "status": "verified",
+      "note": "This is a more modern cross-cultural perception result than the Müller-Lyer data, but it involves a different illusion and a single pair of populations. The Himba still showed the illusion, only more weakly. It is a candidate 'it's not all wrong' beat."
+    },
+    {
+      "text": "Muthukrishna et al. built a 'cultural distance' measure from World Values Survey data (using the fixation index, FST) so that researchers can quantify how far a sample is from the US or from China, rather than using a WEIRD / non-WEIRD binary.",
+      "citation": "Muthukrishna, M., Bell, A. V., Henrich, J., et al. (2020). Beyond Western, Educated, Industrial, Rich, and Democratic (WEIRD) psychology: Measuring and mapping scales of cultural and psychological distance. Psychological Science, 31(6), 678-701.",
+      "doi_or_url": "https://doi.org/10.1177/0956797620916782 (PubMed 32437234)",
+      "quote": "We applied the fixation index (FST), a meaningful statistic in evolutionary theory, to the World Values Survey of cultural beliefs and behaviors.",
+      "locator": "abstract (Europe PMC / PubMed 32437234)",
+      "status": "verified",
+      "note": "Useful for an animated map. The World Values Survey itself under-samples rural, non-literate populations."
+    },
+    {
+      "text": "Critics such as Ghai (2021) argue that the WEIRD label itself has become a crude dichotomy that should be retired in favour of richer descriptions of sample diversity.",
+      "citation": "Ghai, S. (2021). It's time to reimagine sample diversity and retire the WEIRD dichotomy. Nature Human Behaviour, 5, 971-972.",
+      "doi_or_url": "https://doi.org/10.1038/s41562-021-01175-9 (PubMed 34285391)",
+      "quote": "It's time to reimagine sample diversity and retire the WEIRD dichotomy.",
+      "locator": "title only (no abstract in Europe PMC record 34285391)",
+      "status": "secondary",
+      "note": "This is a comment piece. Only the title and metadata were confirmed. Paraphrase the argument cautiously."
+    }
+  ],
+  "replication_and_controversy": "Robust: the sampling skew itself (Arnett 2008; Thalmayer et al. 2021). Contested: how much the skew matters. Many Labs 2 found little cross-site heterogeneity for 28 lab effects, although its sites were mostly university samples. The Müller-Lyer 'carpentered world' story is the WEIRD paper's opening example, and it rests on 1960s data. Amir & Firestone (Psych Review 2025/26) argue the cultural-byproduct hypothesis is 'almost certainly false', citing inconsistent historical data, questionable research practices and later misreporting. An older rival explanation, that retinal pigmentation correlated with latitude rather than culture (Pollack and colleagues, 1960s-70s), was not opened here; describe it only as 'other explanations were proposed'. The ultimatum-game variation across small-scale societies is well documented, but small samples, different experimenters and differing stakes complicate comparisons. Do NOT claim: that non-Western people 'don't see' the Müller-Lyer illusion; that the WEIRD paper showed Westerners are 'wrong' or 'inferior'; that Henrich's 2020 book thesis (the Church's cousin-marriage ban made the West WEIRD) is established, because it is contested by historians and economists; or any single 'X% of participants are American' statistic without its source and date (the 96%/12% figure is from Arnett's 2003-2007 sample as cited by Henrich et al.; not verified here).",
+  "story_beats": [
+    "Hook: two lines with arrowheads. You see one as longer. The narrator says that in 1963 researchers reported that in some societies people barely saw the trick, and asks: what if even your eyes are cultural?",
+    "Setup: who psychology studies. Arnett's audit: most samples in top APA journals were American, from a country with under 5% of humanity. The scarf character walks through a lecture hall that seems to stretch across the world.",
+    "The name: in 2010 Henrich, Heine and Norenzayan coin WEIRD and argue these samples are 'frequent outliers', not a neutral baseline.",
+    "Fieldwork turn: the ultimatum game in 15 small-scale societies. Offers and rejections vary with market integration and with how cooperation pays off in daily life. 'Economic man' fails everywhere, but in different ways.",
+    "Rising stakes: if fairness and perception vary, which textbook 'universals' survive? A montage of the domains the 2010 review covered.",
+    "The twist: go back to the Müller-Lyer data. 1960s cards, varied testers. Amir & Firestone (2025/26) argue the cultural account is almost certainly false: the illusion shows up in animals, in touch and in blind people.",
+    "Second twist: Many Labs 2 runs 28 effects across 36 countries and finds that the effect mattered more than the place. Yet most of those sites were still universities.",
+    "Synthesis: both stories are true at once. Psychology sampled too narrowly, AND some of its most famous 'cultural differences' were too good to be true. The lesson is about how to check, not which side wins.",
+    "Payoff: the new tools, a cultural-distance map instead of a binary label, and why 'which humans?' should be the first question about any study you read.",
+    "Closing image: the two lines again. You still see the illusion, and so, it seems, does almost everyone. The narrator says the real illusion was thinking one population could stand in for all of us."
+  ],
+  "visual_ideas": [
+    "Animated Müller-Lyer figure, painted in amber on slate, with fins that morph; a measuring rule reveals the lines are equal.",
+    "A world map where dot sizes show the share of psychology samples versus the share of population (Arnett 2008 and Thalmayer et al. 2021 figures, with sources on screen).",
+    "Painted vignette: a field experimenter with an envelope of coins and a seated participant (generic, not identifiable) for the ultimatum game; a split-screen bar chart of offers (redraw only after obtaining the actual BBS 2005 table values).",
+    "Timeline card: 1963 Science paper, 2010 WEIRD, 2018 Many Labs 2, 2025 Amir & Firestone. It reads as 'science arguing with itself'.",
+    "Cultural-distance (FST) heat map inspired by Muthukrishna et al. 2020, redrawn from their open data (check the licence of the WVS-derived data before use).",
+    "The scarf character seen from behind in a carpentered room that dissolves into a round hut interior, then into a forest; the illusion figure persists in each.",
+    "Archival: an 1889 Müller-Lyer source figure could be redrawn, since the geometric figure itself is not copyrightable. No archival photos of real field participants (sensitivity and consent)."
+  ],
+  "youtube": {
+    "queries": [
+      "youtube WEIRD psychology \"weirdest people in the world\" video",
+      "\"WEIRD\" psychology youtube video Western Educated Industrialized Rich Democratic explained views",
+      "youtube Joseph Henrich WEIRDest people talk video views",
+      "youtube Müller-Lyer illusion culture carpentered world video"
+    ],
+    "videos": [
+      {
+        "title": "The WEIRDest People in the World (Emerging Science of Culture series)",
+        "channel": "UBC (talk by Joseph Henrich; listed on Henrich's Harvard 'watch' page)",
+        "views": "unknown",
+        "published": "November 2011 (per Henrich's page)",
+        "url": "https://www.youtube.com/watch?v=dmlfPY4T9bk",
+        "angle": "Academic lecture by the paper's lead author; long-form, no visuals beyond slides."
+      },
+      {
+        "title": "Who Are the Weirdest People in the World? (interview with Joseph Henrich)",
+        "channel": "PBS Amanpour and Company",
+        "views": "unknown",
+        "published": "2020 (book launch period; not confirmed)",
+        "url": "https://www.pbs.org/wnet/amanpour-and-company/video/who-are-the-weirdest-people-in-the-world",
+        "angle": "TV interview focused on the 2020 book (cousin-marriage / Church thesis), not on the replication debates."
+      },
+      {
+        "title": "Joseph Henrich — Humans defeated smarter species with cultural evolution",
+        "channel": "Dwarkesh Patel",
+        "views": "about 267K (third-party aggregator snapshot)",
+        "published": "unknown",
+        "url": "https://rosetta.to/u/dwarkeshpatel/joseph-henrich-humans-defeated-smarter-species-with-cultural-evolution",
+        "angle": "Long podcast interview on cultural evolution; WEIRD only in passing."
+      }
+    ],
+    "saturation": "low",
+    "gap": "The searches found no polished, visual explainer focused on the WEIRD sampling problem. The existing material is lectures, podcasts and interviews about Henrich's 2020 book. Nobody appears to tell the self-correcting story: the WEIRD argument, then the 2025/26 critique of its flagship Müller-Lyer example, then Many Labs 2's 'smaller than feared' result. Note that search results rarely surfaced YouTube pages directly, so mid-size explainers may exist that were not seen."
+  },
+  "risks": [
+    "Scientific: overstating the Müller-Lyer cross-cultural result. Present it as a 1960s claim now strongly disputed (Amir & Firestone 2025/26).",
+    "Scientific: Henrich's 2020 book thesis about the Church's marriage policies is contested. Keep the film on the 2010 sampling argument, or flag the book thesis as debated.",
+    "Sensitivity: avoid framing small-scale societies as exotic or 'primitive'. Do not show identifiable photos of named communities. Name societies respectfully, as the papers do (e.g. Machiguenga/Matsigenka), and check current preferred ethnonyms.",
+    "Sensitivity: 'WEIRD' can read as a slur on Westerners or as praise. Explain that it is a sampling label.",
+    "Production: ultimatum-game numbers per society must come from the original BBS 2005 tables, which were not opened here. Do not estimate them.",
+    "Legal: illusion figures are free to redraw; do not reuse journal figure scans."
+  ]
+}
