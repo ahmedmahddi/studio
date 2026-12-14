@@ -10,7 +10,7 @@ independently from primary and peer-reviewed sources, and the scenarios are our 
 
 | File | What it holds |
 |---|---|
-| `data/substack_posts.json` | Every scanned post with public engagement and its lift over the publication's own baseline |
+| `data/substack_all.json` | Every scanned post (9,590, de-duplicated; raw scan files are not committed) with public engagement and its lift over the publication's own baseline |
 | `data/substack_baselines.json` | Per-publication baselines (median engagement of recent free posts) |
 | `SUBSTACK_SIGNALS.md` | The shortlisted articles (30+), grouped by underlying idea, with engagement and lift |
 | `YOUTUBE_COMPETITION.md` | Existing YouTube coverage and demand for each idea |
