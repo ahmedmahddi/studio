@@ -1,0 +1,43 @@
+{
+  "machine": {
+    "cpus": 4,
+    "platform": "linux",
+    "mem_gb": 15.7
+  },
+  "ffmpeg": {
+    "wall_s": 39.3,
+    "cpu_s": 117.0,
+    "avg_cores_busy": 2.97,
+    "peak_rss_mb": 983,
+    "processes_seen": 5,
+    "log_tail": [
+      "  scene s2 (6.23s, chart)",
+      "  composing 2 scenes, 15.0s -> bench_ffmpeg_15s.mp4"
+    ],
+    "file": "bench_ffmpeg_15s.mp4",
+    "size_mb": 13.06,
+    "bitrate_kbps": 7303,
+    "duration_s": 15.0,
+    "resolution": "1920x1080",
+    "frames": 450,
+    "held_frames_pct": 22.2
+  },
+  "remotion": {
+    "wall_s": 83.9,
+    "cpu_s": 87.3,
+    "avg_cores_busy": 1.04,
+    "peak_rss_mb": 1783,
+    "processes_seen": 9,
+    "log_tail": [
+      "remotion: 3 shots, 15.0s",
+      "Done: bench_remotion_15s.mp4 (15.0s, Remotion 4.0.550)"
+    ],
+    "file": "bench_remotion_15s.mp4",
+    "size_mb": 19.42,
+    "bitrate_kbps": 10859,
+    "duration_s": 15.0,
+    "resolution": "1920x1080",
+    "frames": 450,
+    "held_frames_pct": 0.0
+  }
+}

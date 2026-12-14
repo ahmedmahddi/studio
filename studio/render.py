@@ -95,7 +95,9 @@ def _subtitle_style(script: dict, w: int, h: int) -> str:
             f"Shadow=0.6,MarginV={margin},Alignment=2")
 
 
-def render(project, script: dict, timings: dict[str, dict], kind: str, voice_mode: str) -> dict:
+def render(project, script: dict, timings: dict[str, dict], kind: str, voice_mode: str,
+           until: float | None = None, out_name: str | None = None) -> dict:
+    """`until`/`out_name` render only the first N seconds to a separate file (benchmarks)."""
     if kind not in ("final", "draft", "preview"):
         raise StudioError(kind)
     if kind == "final" and voice_mode != "production":
@@ -114,6 +116,13 @@ def render(project, script: dict, timings: dict[str, dict], kind: str, voice_mod
     durations = {sid: t["duration"] for sid, t in timings.items()}
     timeline = build_timeline(script, durations)
     total = timeline["total"]
+    if until is not None and until < total:
+        keep = [sc for sc in timeline["scenes"] if sc["start"] < until]
+        for sc in keep:
+            sc["duration"] = round(min(sc["duration"], until - sc["start"]) * fps) / fps
+        timeline = {"scenes": keep, "total": until}
+        script = dict(script, scenes=script["scenes"][:len(keep)])
+        total = until
     motions = resolve_motions(script["scenes"])
 
     clips = []
@@ -187,7 +196,7 @@ def render(project, script: dict, timings: dict[str, dict], kind: str, voice_mod
     if amix:
         graph.append(f"{amix}loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")
 
-    out = project.output_dir / output_name(project.id, kind)
+    out = project.output_dir / (out_name or output_name(project.id, kind))
     tmp_out = out.with_name("_tmp_" + out.name)
     args = [*inputs, "-filter_complex", ";".join(graph), "-map", f"[{vlast}]"]
     if amix:
@@ -213,7 +222,10 @@ def render(project, script: dict, timings: dict[str, dict], kind: str, voice_mod
         "ffmpeg": subprocess.run([ffmpeg_bin(), "-version"], capture_output=True, text=True).stdout.splitlines()[0],
         "host": platform.platform(),
     }
-    write_json(project.output_dir / f"render_{kind}.json", meta)
+    if out_name is None:                    # partial/benchmark renders never replace the manifest
+        write_json(project.output_dir / f"render_{kind}.json", meta)
+    else:
+        write_json(out.with_suffix(".json"), meta)
     return meta
 
 

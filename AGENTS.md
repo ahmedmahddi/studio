@@ -18,6 +18,11 @@
   No identifiable modern people and no visible trademarks.
 * **Credits:** every metered API call goes through `credits.guard()` before and `credits.record()` after.
   Never raise the caps in `credits.DEFAULTS` or `budget.json` without the owner's instruction.
+* **Node is allowed only in `remotion/`** (optional backend). Every package is pinned exactly, `npm ci` with
+  `ignore-scripts`; never `@latest`, never `npx create-*`, never a Remotion licence checkout or licence key.
+  Python remains the orchestrator; Remotion only draws pictures (see docs/REMOTION.md).
+* **Images:** conceptual visuals come from the owner's ChatGPT via `image_manifest.json` → brief → ZIP import.
+  Never automate the ChatGPT interface.
 * New stages go in `db.STAGES`, with a fingerprint in `Project.stage_hash`.
 * **Project isolation:** a command touches only `projects/<id>/` and its own rows in `studio.db`.
 * **Tests:** `python -m unittest discover tests` must pass. Add unit tests for timing and logic.

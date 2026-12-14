@@ -9,6 +9,7 @@ import json
 import os
 import sys
 import time
+from pathlib import Path
 
 from . import db
 from .project import Project
@@ -316,6 +317,36 @@ def cmd_audition(a):
         print(f"  {r['voice']}: {r['file']} ({r['seconds']}s, {r['characters']} chars)")
 
 
+def cmd_image_brief(a):
+    from .imagebrief import brief
+    print(f"  wrote {brief(Project(a.project))}")
+
+
+def cmd_import_images(a):
+    from .imagebrief import import_zip
+    rep = import_zip(Project(a.project), Path(a.zip), dry_run=a.dry_run)
+    for r in rep["results"]:
+        print(f"  {r['code']:<6} {r['status']:<9} {r.get('source_file', ''):<50} "
+              f"{r.get('matched_by', '')} {'; '.join(r.get('problems', []))}")
+    if rep["unmatched_files"]:
+        print(f"  unmatched: {', '.join(rep['unmatched_files'])}")
+    missing = [r["code"] for r in rep["results"] if r["status"] != "ok" and r.get("required", True)]
+    if missing:
+        raise StudioError(f"Required shots missing or rejected: {', '.join(missing)}")
+
+
+def cmd_remotion(a):
+    from .remotion_bridge import render as rrender
+    p = Project(a.project)
+    if not a.preview_voice:                     # natural voice = publishable: same gates as `render`
+        with db.connect() as conn:
+            db.get_project(conn, a.project)
+            check_gates(conn, p, "render", p.load_script())
+    meta = rrender(p, a.plan, "preview" if a.preview_voice else "production",
+                   until=a.until, out_name=a.out, concurrency=a.concurrency, scale=a.scale)
+    print(f"Done: {meta['output']} ({meta['duration']:.1f}s, Remotion {meta['remotion']})")
+
+
 def cmd_credits(a):
     from . import credits
     if a.clear_halt is not None:
@@ -387,6 +418,17 @@ def main(argv=None):
     s.add_argument("project"); s.add_argument("--voices", required=True, help="comma-separated Aura-2 voice ids")
     s.add_argument("--scene", action="append", help="scene id(s) to read (default: first two)")
     s.set_defaults(fn=cmd_audition)
+    s = sub.add_parser("image-brief", help="write IMAGE_PRODUCTION_BRIEF.md from image_manifest.json")
+    s.add_argument("project"); s.set_defaults(fn=cmd_image_brief)
+    s = sub.add_parser("import-images", help="import a ZIP of ChatGPT images (no renaming needed)")
+    s.add_argument("project"); s.add_argument("zip"); s.add_argument("--dry-run", action="store_true")
+    s.set_defaults(fn=cmd_import_images)
+    s = sub.add_parser("remotion-render", help="optional cinematic backend: render an edit plan with Remotion")
+    s.add_argument("project"); s.add_argument("--plan", default="cinematic.json")
+    s.add_argument("--preview-voice", action="store_true", help="use the preview narration (watermarked)")
+    s.add_argument("--until", type=float, help="render only the first N seconds")
+    s.add_argument("--out"); s.add_argument("--concurrency", type=int); s.add_argument("--scale", type=float, default=1.0)
+    s.set_defaults(fn=cmd_remotion)
     s = sub.add_parser("credits", help="free-credit ledger, caps and halts")
     s.add_argument("--json", action="store_true")
     s.add_argument("--clear-halt", nargs="?", const="", metavar="PROVIDER",

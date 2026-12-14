@@ -1,0 +1,164 @@
+{
+  "about": "15-second Remotion motion-design demonstration: the opening hook and title, then Janet's proportion idea. It uses only assets already licensed in this project (the 1905 LoC beach photo); the full edit will swap in the ChatGPT plates WL-01..WL-05 from image_manifest.json. Shot starts are tied to narration sentences, so the cut re-times itself for the natural voice.",
+  "fade_out": 0.6,
+  "hits": [
+    {
+      "scene": "s1",
+      "sentence": 2,
+      "offset": 1.35,
+      "label": "title lands"
+    }
+  ],
+  "shots": [
+    {
+      "id": "1a-shore",
+      "scene": "s1",
+      "kind": "plate",
+      "src": "assets/visuals/s1_loc-2016805490.jpg",
+      "grade": "warm",
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.1,
+          "x": 1.0,
+          "y": 0
+        },
+        {
+          "t": 5.6,
+          "scale": 1.2,
+          "x": -1.0,
+          "y": -1
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.35,
+        "vignette": 0.85,
+        "leak": 0.55,
+        "dust": 26
+      }
+    },
+    {
+      "id": "1b-title",
+      "scene": "s1",
+      "start": {
+        "scene": "s1",
+        "sentence": 2,
+        "offset": -0.25
+      },
+      "transition": {
+        "kind": "zoomThrough",
+        "duration": 0.6,
+        "motionBlur": true
+      },
+      "kind": "plate",
+      "src": "assets/visuals/s1_loc-2016805490.jpg",
+      "grade": "warm",
+      "blur": 14,
+      "dim": 0.5,
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.6,
+          "x": -3,
+          "y": 2
+        },
+        {
+          "t": 4.5,
+          "scale": 1.72,
+          "x": -4,
+          "y": 2
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.35,
+        "vignette": 0.95,
+        "leak": 0.75,
+        "dust": 40
+      },
+      "texts": [
+        {
+          "text": "A short documentary",
+          "style": "kicker",
+          "cue": {
+            "scene": "s1",
+            "sentence": 2,
+            "offset": 0.55
+          },
+          "x": 0.5,
+          "y": 0.36
+        },
+        {
+          "text": "Why Life\nFeels Shorter",
+          "style": "title",
+          "cue": {
+            "scene": "s1",
+            "sentence": 2,
+            "offset": 1.35
+          },
+          "x": 0.5,
+          "y": 0.52
+        }
+      ]
+    },
+    {
+      "id": "2a-janet",
+      "scene": "s2",
+      "start": {
+        "scene": "s2",
+        "at": "start"
+      },
+      "transition": {
+        "kind": "filmDissolve",
+        "duration": 0.6
+      },
+      "kind": "diagram",
+      "colors": [
+        "#0E1116",
+        "#232a36"
+      ],
+      "diagram": {
+        "type": "ribbon",
+        "title": "A life, drawn one year at a time",
+        "steps": [
+          {
+            "cue": {
+              "scene": "s2",
+              "sentence": 0,
+              "offset": 1.4
+            },
+            "total": 10,
+            "label": "is a tenth of life at age ten"
+          },
+          {
+            "cue": {
+              "scene": "s2",
+              "sentence": 2,
+              "offset": 0.0
+            },
+            "total": 50,
+            "label": "is a fiftieth at fifty"
+          }
+        ]
+      },
+      "texts": [
+        {
+          "text": "Paul Janet, 1877",
+          "style": "label",
+          "cue": {
+            "scene": "s2",
+            "sentence": 0,
+            "offset": 0.3
+          },
+          "x": 0.14,
+          "y": 0.18,
+          "align": "left"
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.3,
+        "vignette": 0.75,
+        "dust": 12
+      }
+    }
+  ]
+}

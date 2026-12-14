@@ -1,0 +1,622 @@
+{
+  "manifest_version": 1,
+  "project": "why-life-feels-shorter",
+  "title": "Why Life Feels Shorter as You Get Older",
+  "generator": "ChatGPT (image generation, owner's existing Plus subscription)",
+  "delivery": {
+    "how": "Paste the whole of IMAGE_PRODUCTION_BRIEF.md into ONE new ChatGPT conversation and send it. ChatGPT generates the images one by one, in the listed order. Download each image as it appears (any filename is fine), put all the downloads into one ZIP, and give the ZIP to Claude. Nothing needs renaming, resizing or sorting.",
+    "matching": "The importer matches each file by the shot code in its name (e.g. 'WL-03') when present; otherwise by download order, checked against each slot's shape and transparency, and shows a labelled contact sheet for review.",
+    "landscape_size": "1536x1024 (ChatGPT landscape). The video uses a 16:9 crop of the middle 1536x864 band, so nothing important may sit in the top or bottom 80 pixels.",
+    "layer_size": "1536x1024 PNG with a transparent background."
+  },
+  "identity": {
+    "name": "Lantern of Memory",
+    "logline": "Time is measured by the memories we keep. New experiences glow like warm lanterns; routine days fade into cool, identical grey.",
+    "style": "Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.",
+    "palette": [
+      {
+        "name": "Lantern amber",
+        "hex": "#E8A33D",
+        "use": "new experiences, memories that last, warm light, key accent"
+      },
+      {
+        "name": "Ember",
+        "hex": "#B5532E",
+        "use": "deep warm shadows, sunsets"
+      },
+      {
+        "name": "Parchment",
+        "hex": "#F2E6CF",
+        "use": "highlights, paper, typography"
+      },
+      {
+        "name": "Routine slate",
+        "hex": "#5B6B7A",
+        "use": "routine, repetition, fading time"
+      },
+      {
+        "name": "Fog",
+        "hex": "#A9B4BE",
+        "use": "haze, distance, mist"
+      },
+      {
+        "name": "Night ink",
+        "hex": "#0E1116",
+        "use": "deep backgrounds, vignettes"
+      }
+    ],
+    "rules": [
+      "No text, letters, numbers, logos, signatures or watermarks anywhere in the image.",
+      "No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters.",
+      "Do not imitate the style of any named living artist or studio.",
+      "Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify.",
+      "Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important).",
+      "Leave calm negative space where the shot notes say text will be placed."
+    ],
+    "characters": {
+      "child": "THE CHILD: a nine-year-old seen only from behind or far away, slim, bare-legged, wearing a faded yellow sun hat (colour #E8A33D) and a simple white summer shirt. Face never visible.",
+      "adult": "THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible."
+    },
+    "motifs": [
+      "Amber lantern-light points = memories being formed; they appear around novel moments and are absent in routine scenes.",
+      "The yellow of the child's hat and the adult's scarf links the two ages; shots are composed so the yellow sits in the same frame position for match cuts.",
+      "The shoreline at golden hour opens and closes the film (bookend)."
+    ]
+  },
+  "shots": [
+    {
+      "code": "WL-01",
+      "file": "wl01_summer_shore_bg.png",
+      "scene": "s1",
+      "cue": {
+        "sentence": 0,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Hook: the felt memory of an endless childhood summer.",
+      "scene_prompt": "An endless summer shoreline at golden hour. A wide, calm sea meets a vast sky full of soft towering clouds lit amber and parchment. Gentle waves leave long glassy reflections on wet sand. Far out, a few tiny sailboats. The beach is empty: no people in this image.",
+      "composition": "Extreme wide shot, low horizon on the lower third, huge sky. Leave the left-centre of the frame open: THE CHILD will be added as a separate foreground layer there.",
+      "camera_angle": "Eye level from a child's height (about 1.1 m), 24 mm lens feel.",
+      "lighting": "Low warm sun just out of frame right, long soft shadows, atmospheric haze, warm amber highlights, cool blue-grey shadows in the sea.",
+      "layers": {
+        "foreground": "nothing (supplied by WL-02)",
+        "midground": "wet sand and gentle surf",
+        "background": "sea, sailboats, enormous clouds"
+      },
+      "camera_move": "Slow eased push-in (scale 1.00 to 1.08 over 6 s) with the sky drifting slower than the sand (2.5D parallax).",
+      "parallax": {
+        "layer": "background",
+        "depth": 0.2,
+        "pairs_with": "WL-02"
+      },
+      "transition": {
+        "in": "fade from black over 1.2 s with the first notes of music",
+        "out": "match cut on the yellow hat to WL-03 (scarf in the same position)"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: An endless summer shoreline at golden hour. A wide, calm sea meets a vast sky full of soft towering clouds lit amber and parchment. Gentle waves leave long glassy reflections on wet sand. Far out, a few tiny sailboats. The beach is empty: no people in this image.\nCOMPOSITION: Extreme wide shot, low horizon on the lower third, huge sky. Leave the left-centre of the frame open: THE CHILD will be added as a separate foreground layer there.\nCAMERA: Eye level from a child's height (about 1.1 m), 24 mm lens feel.\nLIGHTING: Low warm sun just out of frame right, long soft shadows, atmospheric haze, warm amber highlights, cool blue-grey shadows in the sea.\nDEPTH: foreground: nothing (supplied by WL-02); midground: wet sand and gentle surf; background: sea, sailboats, enormous clouds.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 0.8
+    },
+    {
+      "code": "WL-02",
+      "file": "wl02_child_fg.png",
+      "scene": "s1",
+      "cue": {
+        "sentence": 0,
+        "offset": 0.0
+      },
+      "role": "layer",
+      "transparent": true,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": false,
+      "purpose": "Foreground layer for parallax over WL-01.",
+      "scene_prompt": "THE CHILD standing at the water's edge, seen from directly behind, looking out to sea, one hand holding the brim of the yellow sun hat against a light breeze. Small tufts of dune grass in the bottom-left corner. Transparent background: only the child and the grass tufts are painted; everything else is fully transparent.",
+      "composition": "The child stands left of centre (about 38% from the left edge), feet near the bottom third line, the hat at roughly 45% height. Full figure visible with space around it.",
+      "camera_angle": "Eye level, 24 mm feel, matching WL-01.",
+      "lighting": "Warm back-light rim from the right, matching WL-01; soft shadow falling towards camera.",
+      "layers": {
+        "foreground": "child and grass tufts",
+        "midground": "transparent",
+        "background": "transparent"
+      },
+      "camera_move": "Moves about 2.5 times faster than WL-01 during the push-in, creating depth.",
+      "parallax": {
+        "layer": "foreground",
+        "depth": 0.8,
+        "pairs_with": "WL-01"
+      },
+      "transition": {
+        "in": "with WL-01",
+        "out": "the hat position becomes the scarf position in WL-03 (match cut)"
+      },
+      "fallback": "If ChatGPT cannot produce transparency, the shot uses WL-01 alone with a 2D camera move.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape, PNG with a fully transparent background.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE CHILD: a nine-year-old seen only from behind or far away, slim, bare-legged, wearing a faded yellow sun hat (colour #E8A33D) and a simple white summer shirt. Face never visible.\nSCENE: THE CHILD standing at the water's edge, seen from directly behind, looking out to sea, one hand holding the brim of the yellow sun hat against a light breeze. Small tufts of dune grass in the bottom-left corner. Transparent background: only the child and the grass tufts are painted; everything else is fully transparent.\nCOMPOSITION: The child stands left of centre (about 38% from the left edge), feet near the bottom third line, the hat at roughly 45% height. Full figure visible with space around it.\nCAMERA: Eye level, 24 mm feel, matching WL-01.\nLIGHTING: Warm back-light rim from the right, matching WL-01; soft shadow falling towards camera.\nDEPTH: foreground: child and grass tufts; midground: transparent; background: transparent.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 0.8
+    },
+    {
+      "code": "WL-03",
+      "file": "wl03_years_vanish.png",
+      "scene": "s1",
+      "cue": {
+        "sentence": 1,
+        "offset": -0.2
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "'Now whole years seem to vanish.'",
+      "scene_prompt": "THE ADULT stands still on a city railway platform at dusk while everything around them streams past as long motion-blurred streaks of cool slate-grey light: commuters, a passing train, and dozens of loose calendar pages fluttering away into the dark. The adult is the only sharp, still element.",
+      "composition": "The adult is seen from behind, left of centre, with the mustard scarf at the same frame position as the child's hat in WL-02 (about 38% from the left, 45% height). Streaks run from right to left across the frame.",
+      "camera_angle": "Eye level, 35 mm feel, slightly longer lens than WL-01.",
+      "lighting": "Cool blue-grey platform light, a single warm glow on the scarf only; deep night-ink shadows.",
+      "layers": {
+        "foreground": "blurred calendar pages crossing close to the lens",
+        "midground": "the adult, sharp",
+        "background": "streaking train and crowd"
+      },
+      "camera_move": "Almost static; a very slow drift right to left (1.5% of width) so the streaks feel faster.",
+      "parallax": null,
+      "transition": {
+        "in": "match cut from WL-01/WL-02 on the yellow accent",
+        "out": "zoom-through into WL-04"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.\nSCENE: THE ADULT stands still on a city railway platform at dusk while everything around them streams past as long motion-blurred streaks of cool slate-grey light: commuters, a passing train, and dozens of loose calendar pages fluttering away into the dark. The adult is the only sharp, still element.\nCOMPOSITION: The adult is seen from behind, left of centre, with the mustard scarf at the same frame position as the child's hat in WL-02 (about 38% from the left, 45% height). Streaks run from right to left across the frame.\nCAMERA: Eye level, 35 mm feel, slightly longer lens than WL-01.\nLIGHTING: Cool blue-grey platform light, a single warm glow on the scarf only; deep night-ink shadows.\nDEPTH: foreground: blurred calendar pages crossing close to the lens; midground: the adult, sharp; background: streaking train and crowd.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 3.0
+    },
+    {
+      "code": "WL-04",
+      "file": "wl04_watch_in_sand.png",
+      "scene": "s1",
+      "cue": {
+        "sentence": 2,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "'Time speeds up as we age': background for the title card.",
+      "scene_prompt": "Macro close-up of an old brass pocket watch lying open in fine sand at the shoreline, its glass face catching amber sunset light, its hands soft and blurred as if spinning. Grains of sand drift across it. Shallow depth of field, a bokeh of warm sea sparkles behind. The watch face has plain marks only, no numerals or text.",
+      "composition": "Watch in the lower-right third; the upper-left two thirds are soft, dark-warm bokeh left empty for the title.",
+      "camera_angle": "High angle looking down about 30 degrees, macro 100 mm feel.",
+      "lighting": "Low golden back-light, glinting highlights on brass, dark ink vignette.",
+      "layers": {
+        "foreground": "out-of-focus sand grains",
+        "midground": "watch",
+        "background": "sea bokeh"
+      },
+      "camera_move": "Zoom-through arrival (scale 1.35 to 1.0 with motion blur), then still while the title lands.",
+      "parallax": null,
+      "transition": {
+        "in": "zoom-through from WL-03",
+        "out": "film dissolve to WL-05"
+      },
+      "text_space": "Title 'Why Life Feels Shorter' sits upper left.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Macro close-up of an old brass pocket watch lying open in fine sand at the shoreline, its glass face catching amber sunset light, its hands soft and blurred as if spinning. Grains of sand drift across it. Shallow depth of field, a bokeh of warm sea sparkles behind. The watch face has plain marks only, no numerals or text.\nCOMPOSITION: Watch in the lower-right third; the upper-left two thirds are soft, dark-warm bokeh left empty for the title.\nCAMERA: High angle looking down about 30 degrees, macro 100 mm feel.\nLIGHTING: Low golden back-light, glinting highlights on brass, dark ink vignette.\nDEPTH: foreground: out-of-focus sand grains; midground: watch; background: sea bokeh.\nNEGATIVE SPACE: Title 'Why Life Feels Shorter' sits upper left. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 5.2
+    },
+    {
+      "code": "WL-05",
+      "file": "wl05_study_1877_bg.png",
+      "scene": "s2",
+      "cue": {
+        "sentence": 0,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Paul Janet, 1877: the 'proportion' idea.",
+      "scene_prompt": "A 19th-century philosopher's study at night in Paris, 1870s: a heavy wooden desk by a tall window with rain, stacks of leather books, an inkwell and quill, an open notebook showing a hand-drawn circle divided into slices (no writing), a brass desk lamp casting a pool of warm light. No people.",
+      "composition": "Desk across the lower half, the open notebook at centre; the right third is a dark, softly lit wall left calm for an animated diagram.",
+      "camera_angle": "Slightly elevated three-quarter view, 35 mm feel.",
+      "lighting": "Single warm lamp, deep ink shadows, cool blue rain light from the window.",
+      "layers": {
+        "foreground": "nothing (supplied by WL-06)",
+        "midground": "desk, notebook, books",
+        "background": "window with rain, bookshelves"
+      },
+      "camera_move": "Slow lateral truck right (3% of width) with the WL-06 foreground passing faster.",
+      "parallax": {
+        "layer": "background",
+        "depth": 0.3,
+        "pairs_with": "WL-06"
+      },
+      "transition": {
+        "in": "film dissolve from WL-04",
+        "out": "the notebook circle becomes the animated diagram (mask reveal)"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A 19th-century philosopher's study at night in Paris, 1870s: a heavy wooden desk by a tall window with rain, stacks of leather books, an inkwell and quill, an open notebook showing a hand-drawn circle divided into slices (no writing), a brass desk lamp casting a pool of warm light. No people.\nCOMPOSITION: Desk across the lower half, the open notebook at centre; the right third is a dark, softly lit wall left calm for an animated diagram.\nCAMERA: Slightly elevated three-quarter view, 35 mm feel.\nLIGHTING: Single warm lamp, deep ink shadows, cool blue rain light from the window.\nDEPTH: foreground: nothing (supplied by WL-06); midground: desk, notebook, books; background: window with rain, bookshelves.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 9.7
+    },
+    {
+      "code": "WL-06",
+      "file": "wl06_study_fg.png",
+      "scene": "s2",
+      "cue": {
+        "sentence": 0,
+        "offset": 0.0
+      },
+      "role": "layer",
+      "transparent": true,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": false,
+      "purpose": "Foreground parallax layer for WL-05.",
+      "scene_prompt": "Out-of-focus foreground objects on the edge of the same 1870s desk: a brass candlestick with a lit candle on the far left and the curved back of a wooden chair on the far right, both soft and blurred as if very close to the lens. Transparent background: everything else is fully transparent.",
+      "composition": "Objects only at the far left and far right edges; the centre 60% is completely empty and transparent.",
+      "camera_angle": "Matching WL-05.",
+      "lighting": "Warm candle glow matching WL-05.",
+      "layers": {
+        "foreground": "candle, chair back",
+        "midground": "transparent",
+        "background": "transparent"
+      },
+      "camera_move": "Moves about 3 times faster than WL-05.",
+      "parallax": {
+        "layer": "foreground",
+        "depth": 0.9,
+        "pairs_with": "WL-05"
+      },
+      "transition": {
+        "in": "with WL-05",
+        "out": "with WL-05"
+      },
+      "fallback": "Optional; WL-05 alone works.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape, PNG with a fully transparent background.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Out-of-focus foreground objects on the edge of the same 1870s desk: a brass candlestick with a lit candle on the far left and the curved back of a wooden chair on the far right, both soft and blurred as if very close to the lens. Transparent background: everything else is fully transparent.\nCOMPOSITION: Objects only at the far left and far right edges; the centre 60% is completely empty and transparent.\nCAMERA: Matching WL-05.\nLIGHTING: Warm candle glow matching WL-05.\nDEPTH: foreground: candle, chair back; midground: transparent; background: transparent.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 9.7
+    },
+    {
+      "code": "WL-07",
+      "file": "wl07_lantern_field.png",
+      "scene": "s3",
+      "cue": {
+        "sentence": 0,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Atmospheric backdrop for the animated survey chart (1,865 adults).",
+      "scene_prompt": "A vast dark plain at blue hour under a deep night-ink sky, covered to the horizon by countless tiny, evenly spaced points of soft lantern light, like a field of fireflies arranged in loose rows; mist hanging low between them. Abstract and calm, no people, no buildings.",
+      "composition": "Horizon at the upper third; the lights fill the lower two thirds. The frame is deliberately even and quiet so an animated dot chart can sit on top.",
+      "camera_angle": "Elevated, looking out over the plain, 50 mm feel.",
+      "lighting": "Dim, cool fog, small warm points; very low contrast.",
+      "layers": {
+        "foreground": "nearest lights slightly blurred",
+        "midground": "rows of lights",
+        "background": "misty horizon"
+      },
+      "camera_move": "Very slow rise (tilt-down feel), almost still; it is a backdrop.",
+      "parallax": null,
+      "transition": {
+        "in": "match dissolve: the diagram's dots become the field of lights",
+        "out": "cut to WL-08 on the word 'rushed'"
+      },
+      "text_space": "The whole frame is darkened under the chart.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A vast dark plain at blue hour under a deep night-ink sky, covered to the horizon by countless tiny, evenly spaced points of soft lantern light, like a field of fireflies arranged in loose rows; mist hanging low between them. Abstract and calm, no people, no buildings.\nCOMPOSITION: Horizon at the upper third; the lights fill the lower two thirds. The frame is deliberately even and quiet so an animated dot chart can sit on top.\nCAMERA: Elevated, looking out over the plain, 50 mm feel.\nLIGHTING: Dim, cool fog, small warm points; very low contrast.\nDEPTH: foreground: nearest lights slightly blurred; midground: rows of lights; background: misty horizon.\nNEGATIVE SPACE: The whole frame is darkened under the chart. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 20.2
+    },
+    {
+      "code": "WL-08",
+      "file": "wl08_rushed_crowd.png",
+      "scene": "s4",
+      "cue": {
+        "sentence": 1,
+        "offset": -0.3
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "'Feeling busy and rushed.'",
+      "scene_prompt": "THE ADULT hurries across a wide city crossing in the morning, mid-stride, phone in hand, surrounded by a dense crowd smeared into fast horizontal motion blur in cool slate tones. Overhead, faint ghost-images of clocks and to-do cards whirl in the air. The scarf flies backwards.",
+      "composition": "The adult in the right third, moving left; strong diagonal lines of motion; the left third is a soft blur suitable for a small chart.",
+      "camera_angle": "Low angle, 28 mm feel, slight Dutch tilt (5 degrees).",
+      "lighting": "Flat, cool overcast light; the scarf is the only warm colour.",
+      "layers": {
+        "foreground": "blurred passers-by crossing the lens",
+        "midground": "the adult",
+        "background": "buildings dissolving into blur"
+      },
+      "camera_move": "Fast whip-pan arrival (motion blur) settling into a held frame.",
+      "parallax": null,
+      "transition": {
+        "in": "whip-pan with motion blur on 'rushed'",
+        "out": "film dissolve to the William James portrait (archival)"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.\nSCENE: THE ADULT hurries across a wide city crossing in the morning, mid-stride, phone in hand, surrounded by a dense crowd smeared into fast horizontal motion blur in cool slate tones. Overhead, faint ghost-images of clocks and to-do cards whirl in the air. The scarf flies backwards.\nCOMPOSITION: The adult in the right third, moving left; strong diagonal lines of motion; the left third is a soft blur suitable for a small chart.\nCAMERA: Low angle, 28 mm feel, slight Dutch tilt (5 degrees).\nLIGHTING: Flat, cool overcast light; the scarf is the only warm colour.\nDEPTH: foreground: blurred passers-by crossing the lens; midground: the adult; background: buildings dissolving into blur.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 31.6
+    },
+    {
+      "code": "WL-09",
+      "file": "wl09_hollow_years.png",
+      "scene": "s5",
+      "cue": {
+        "sentence": 1,
+        "offset": 1.2
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "William James: routine makes the years 'grow hollow and collapse'.",
+      "scene_prompt": "A tall tower built from hundreds of identical grey paper calendar pages, standing in an empty misty space; its centre is hollow and it is softly collapsing inward, pages folding and drifting down like ash. A single small amber page glows at the very top. Quiet, melancholic, surreal but painterly. The pages are blank: no numbers or letters.",
+      "composition": "Tower in the centre, from slightly below; generous empty space above for a quotation.",
+      "camera_angle": "Low angle looking up, 35 mm feel.",
+      "lighting": "Cool diffuse fog light, the amber page the only warm point; dark vignette.",
+      "layers": {
+        "foreground": "drifting pages close to the lens",
+        "midground": "tower",
+        "background": "mist"
+      },
+      "camera_move": "Slow push-in with drifting particle pages in front (overlay).",
+      "parallax": null,
+      "transition": {
+        "in": "mask reveal from the archival portrait (a vertical page-shaped wipe)",
+        "out": "match cut: the grey pages become WL-10's grey desks"
+      },
+      "text_space": "Quote sits in the upper third.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A tall tower built from hundreds of identical grey paper calendar pages, standing in an empty misty space; its centre is hollow and it is softly collapsing inward, pages folding and drifting down like ash. A single small amber page glows at the very top. Quiet, melancholic, surreal but painterly. The pages are blank: no numbers or letters.\nCOMPOSITION: Tower in the centre, from slightly below; generous empty space above for a quotation.\nCAMERA: Low angle looking up, 35 mm feel.\nLIGHTING: Cool diffuse fog light, the amber page the only warm point; dark vignette.\nDEPTH: foreground: drifting pages close to the lens; midground: tower; background: mist.\nNEGATIVE SPACE: Quote sits in the upper third. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 39.9
+    },
+    {
+      "code": "WL-10",
+      "file": "wl10_routine_days.png",
+      "scene": "s6",
+      "cue": {
+        "sentence": 0,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "'Routine tasks are remembered as shorter.'",
+      "scene_prompt": "An endless office of identical grey desks in perfect rows receding to a vanishing point under flat fluorescent light, each desk with the same lamp, the same mug and the same stack of papers. THE ADULT sits at one desk in the middle distance, seen from behind, small, the scarf a muted mustard. Everything is cool slate grey and perfectly repetitive.",
+      "composition": "Symmetrical one-point perspective; the adult just left of centre; the right half is pure repetition (it will be wiped away).",
+      "camera_angle": "Eye level, centred, 35 mm feel.",
+      "lighting": "Flat, shadowless, cool fluorescent; desaturated.",
+      "layers": {
+        "foreground": "edge of the nearest desk",
+        "midground": "the adult",
+        "background": "infinite rows"
+      },
+      "camera_move": "Locked-off; the repetition is the point. A slow, barely visible push.",
+      "parallax": null,
+      "transition": {
+        "in": "match cut from WL-09 (grey pages to grey desks)",
+        "out": "split-screen mask reveal: WL-11 slides in from the right"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.\nSCENE: An endless office of identical grey desks in perfect rows receding to a vanishing point under flat fluorescent light, each desk with the same lamp, the same mug and the same stack of papers. THE ADULT sits at one desk in the middle distance, seen from behind, small, the scarf a muted mustard. Everything is cool slate grey and perfectly repetitive.\nCOMPOSITION: Symmetrical one-point perspective; the adult just left of centre; the right half is pure repetition (it will be wiped away).\nCAMERA: Eye level, centred, 35 mm feel.\nLIGHTING: Flat, shadowless, cool fluorescent; desaturated.\nDEPTH: foreground: edge of the nearest desk; midground: the adult; background: infinite rows.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 46.4
+    },
+    {
+      "code": "WL-11",
+      "file": "wl11_novel_holiday.png",
+      "scene": "s6",
+      "cue": {
+        "sentence": 0,
+        "offset": 3.5
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "'A holiday that flies by feels long in hindsight.'",
+      "scene_prompt": "THE ADULT, seen from behind, walks into a vivid hillside harbour town at dusk on holiday: winding stone steps, strings of warm lanterns, a busy night market with fruit stalls and colourful awnings (no signs or lettering), the sea below. Dozens of small amber light points float around the adult like freshly made memories.",
+      "composition": "The adult in the left third walking into frame; lanterns lead the eye to the upper right; rich layered depth.",
+      "camera_angle": "Slightly low, 28 mm feel, following from behind.",
+      "lighting": "Warm lantern light everywhere, deep blue dusk sky, high colour, the opposite of WL-10.",
+      "layers": {
+        "foreground": "hanging lanterns close to the lens",
+        "midground": "the adult and the steps",
+        "background": "harbour and sea"
+      },
+      "camera_move": "Gentle forward dolly with lantern bokeh drifting past (overlay).",
+      "parallax": null,
+      "transition": {
+        "in": "split-screen mask reveal over WL-10",
+        "out": "film dissolve to WL-12"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.\nSCENE: THE ADULT, seen from behind, walks into a vivid hillside harbour town at dusk on holiday: winding stone steps, strings of warm lanterns, a busy night market with fruit stalls and colourful awnings (no signs or lettering), the sea below. Dozens of small amber light points float around the adult like freshly made memories.\nCOMPOSITION: The adult in the left third walking into frame; lanterns lead the eye to the upper right; rich layered depth.\nCAMERA: Slightly low, 28 mm feel, following from behind.\nLIGHTING: Warm lantern light everywhere, deep blue dusk sky, high colour, the opposite of WL-10.\nDEPTH: foreground: hanging lanterns close to the lens; midground: the adult and the steps; background: harbour and sea.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 49.9
+    },
+    {
+      "code": "WL-12",
+      "file": "wl12_fewer_images.png",
+      "scene": "s7",
+      "cue": {
+        "sentence": 0,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Bejan's proposal: ageing minds take in fewer new images each day.",
+      "scene_prompt": "A long dim gallery corridor seen in deep perspective. Near the camera the walls are densely hung with glowing framed paintings of vivid moments (abstract, colourful, no recognisable artworks); further down the corridor the frames become sparse, then empty, then fade into grey mist. THE ADULT stands small in the middle of the corridor, looking ahead.",
+      "composition": "One-point perspective, vanishing point slightly right of centre; dense to sparse from front to back.",
+      "camera_angle": "Eye level, 24 mm feel.",
+      "lighting": "Each frame glows warm amber near camera; light fades to cool slate down the corridor.",
+      "layers": {
+        "foreground": "nearest frames",
+        "midground": "the adult",
+        "background": "empty frames, mist"
+      },
+      "camera_move": "Slow push down the corridor (zoom 1.0 to 1.15) as frames thin out.",
+      "parallax": null,
+      "transition": {
+        "in": "film dissolve from WL-11",
+        "out": "zoom-through the end of the corridor into WL-13"
+      },
+      "text_space": "A small source line at the top: 'Bejan (2019): a proposal, not a proven fact'.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.\nSCENE: A long dim gallery corridor seen in deep perspective. Near the camera the walls are densely hung with glowing framed paintings of vivid moments (abstract, colourful, no recognisable artworks); further down the corridor the frames become sparse, then empty, then fade into grey mist. THE ADULT stands small in the middle of the corridor, looking ahead.\nCOMPOSITION: One-point perspective, vanishing point slightly right of centre; dense to sparse from front to back.\nCAMERA: Eye level, 24 mm feel.\nLIGHTING: Each frame glows warm amber near camera; light fades to cool slate down the corridor.\nDEPTH: foreground: nearest frames; midground: the adult; background: empty frames, mist.\nNEGATIVE SPACE: A small source line at the top: 'Bejan (2019): a proposal, not a proven fact'. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 55.3
+    },
+    {
+      "code": "WL-13",
+      "file": "wl13_shore_return_bg.png",
+      "scene": "s7",
+      "cue": {
+        "sentence": 1,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Bookend and takeaway: 'Fill your years with firsts.'",
+      "scene_prompt": "The same golden-hour shoreline as the opening (calm sea, enormous amber and parchment clouds, long reflections on wet sand), but now dozens of soft amber light points rise gently from the sand and the sea into the sky like slow fireflies. No people in this image.",
+      "composition": "Matches WL-01: low horizon on the lower third, huge sky, open space left of centre for WL-14. The upper-centre sky is calm for the closing title.",
+      "camera_angle": "Eye level at adult height (1.6 m), 24 mm feel.",
+      "lighting": "Low warm sun, haze, slightly brighter and warmer than WL-01.",
+      "layers": {
+        "foreground": "nothing (supplied by WL-14)",
+        "midground": "sand, surf, rising lights",
+        "background": "sea and sky"
+      },
+      "camera_move": "Slow pull-back (scale 1.10 to 1.00): the opposite of the opening push-in.",
+      "parallax": {
+        "layer": "background",
+        "depth": 0.2,
+        "pairs_with": "WL-14"
+      },
+      "transition": {
+        "in": "zoom-through from WL-12",
+        "out": "fade to black with the music"
+      },
+      "text_space": "Closing title 'Fill your years with firsts' upper centre.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: The same golden-hour shoreline as the opening (calm sea, enormous amber and parchment clouds, long reflections on wet sand), but now dozens of soft amber light points rise gently from the sand and the sea into the sky like slow fireflies. No people in this image.\nCOMPOSITION: Matches WL-01: low horizon on the lower third, huge sky, open space left of centre for WL-14. The upper-centre sky is calm for the closing title.\nCAMERA: Eye level at adult height (1.6 m), 24 mm feel.\nLIGHTING: Low warm sun, haze, slightly brighter and warmer than WL-01.\nDEPTH: foreground: nothing (supplied by WL-14); midground: sand, surf, rising lights; background: sea and sky.\nNEGATIVE SPACE: Closing title 'Fill your years with firsts' upper centre. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 60.3
+    },
+    {
+      "code": "WL-14",
+      "file": "wl14_adult_fg.png",
+      "scene": "s7",
+      "cue": {
+        "sentence": 1,
+        "offset": 0.0
+      },
+      "role": "layer",
+      "transparent": true,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": false,
+      "purpose": "Foreground layer for WL-13 (bookend of WL-02).",
+      "scene_prompt": "THE ADULT standing barefoot at the water's edge, seen from directly behind, coat over one arm, the mustard scarf lifting in the breeze, holding the faded yellow child's sun hat loosely at their side. Small tufts of dune grass in the bottom-left corner. Transparent background: only the adult and the grass tufts are painted.",
+      "composition": "Exactly the position of THE CHILD in WL-02: about 38% from the left, feet near the bottom third line.",
+      "camera_angle": "Eye level, 24 mm feel, matching WL-13.",
+      "lighting": "Warm back-light rim from the right.",
+      "layers": {
+        "foreground": "adult and grass",
+        "midground": "transparent",
+        "background": "transparent"
+      },
+      "camera_move": "Moves about 2.5 times faster than WL-13.",
+      "parallax": {
+        "layer": "foreground",
+        "depth": 0.8,
+        "pairs_with": "WL-13"
+      },
+      "transition": {
+        "in": "with WL-13",
+        "out": "with WL-13"
+      },
+      "fallback": "If ChatGPT cannot produce transparency, the shot uses WL-13 alone.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape, PNG with a fully transparent background.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.\nSCENE: THE ADULT standing barefoot at the water's edge, seen from directly behind, coat over one arm, the mustard scarf lifting in the breeze, holding the faded yellow child's sun hat loosely at their side. Small tufts of dune grass in the bottom-left corner. Transparent background: only the adult and the grass tufts are painted.\nCOMPOSITION: Exactly the position of THE CHILD in WL-02: about 38% from the left, feet near the bottom third line.\nCAMERA: Eye level, 24 mm feel, matching WL-13.\nLIGHTING: Warm back-light rim from the right.\nDEPTH: foreground: adult and grass; midground: transparent; background: transparent.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": 60.3
+    },
+    {
+      "code": "WL-T1",
+      "file": "wlt1_thumbnail_ages.png",
+      "scene": "thumbnail",
+      "cue": null,
+      "role": "thumbnail",
+      "transparent": false,
+      "aspect": "3:2 landscape (cropped to 16:9 for YouTube)",
+      "size": "1536x1024",
+      "required": false,
+      "purpose": "Thumbnail concept A: the two ages.",
+      "scene_prompt": "Split composition. Left half: THE CHILD in the yellow sun hat at a sunlit shoreline, surrounded by glowing amber memory lights, seen from behind. Right half: THE ADULT in the charcoal coat and mustard scarf on a grey city street, with grey calendar pages blowing away, seen from behind. A soft diagonal seam of light divides the halves. Bold, high contrast, readable at small size.",
+      "composition": "Two strong silhouettes, one per half; the right third of the upper half is kept dark and simple for a short title to be added later.",
+      "camera_angle": "Eye level, 35 mm feel.",
+      "lighting": "Warm left, cool right, strong rim light on both figures.",
+      "layers": {
+        "foreground": "figures",
+        "midground": "settings",
+        "background": "sky and street"
+      },
+      "camera_move": "n/a (still)",
+      "parallax": null,
+      "transition": null,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape (cropped to 16:9 for YouTube).\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE CHILD: a nine-year-old seen only from behind or far away, slim, bare-legged, wearing a faded yellow sun hat (colour #E8A33D) and a simple white summer shirt. Face never visible.\nCHARACTER: THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.\nSCENE: Split composition. Left half: THE CHILD in the yellow sun hat at a sunlit shoreline, surrounded by glowing amber memory lights, seen from behind. Right half: THE ADULT in the charcoal coat and mustard scarf on a grey city street, with grey calendar pages blowing away, seen from behind. A soft diagonal seam of light divides the halves. Bold, high contrast, readable at small size.\nCOMPOSITION: Two strong silhouettes, one per half; the right third of the upper half is kept dark and simple for a short title to be added later.\nCAMERA: Eye level, 35 mm feel.\nLIGHTING: Warm left, cool right, strong rim light on both figures.\nDEPTH: foreground: figures; midground: settings; background: sky and street.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": null
+    },
+    {
+      "code": "WL-T2",
+      "file": "wlt2_thumbnail_calendar_sand.png",
+      "scene": "thumbnail",
+      "cue": null,
+      "role": "thumbnail",
+      "transparent": false,
+      "aspect": "3:2 landscape (cropped to 16:9 for YouTube)",
+      "size": "1536x1024",
+      "required": false,
+      "purpose": "Thumbnail concept B: time running out.",
+      "scene_prompt": "A single grey paper calendar block, its pages blank, standing on a dark surface; the upper pages are dissolving into a stream of glowing amber sand that pours upward and away into a dark sky. One page in the middle glows warm amber. Dramatic, simple, iconic, very high contrast, readable at small size.",
+      "composition": "The calendar block centred slightly left; the sand stream sweeps to the upper right; clean dark space at the left for a short title.",
+      "camera_angle": "Slightly low, 50 mm feel.",
+      "lighting": "Strong warm key light from the right, night-ink background.",
+      "layers": {
+        "foreground": "calendar",
+        "midground": "sand stream",
+        "background": "dark sky"
+      },
+      "camera_move": "n/a (still)",
+      "parallax": null,
+      "transition": null,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape (cropped to 16:9 for YouTube).\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A single grey paper calendar block, its pages blank, standing on a dark surface; the upper pages are dissolving into a stream of glowing amber sand that pours upward and away into a dark sky. One page in the middle glows warm amber. Dramatic, simple, iconic, very high contrast, readable at small size.\nCOMPOSITION: The calendar block centred slightly left; the sand stream sweeps to the upper right; clean dark space at the left for a short title.\nCAMERA: Slightly low, 50 mm feel.\nLIGHTING: Strong warm key light from the right, night-ink background.\nDEPTH: foreground: calendar; midground: sand stream; background: dark sky.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed.",
+      "intended_time": null
+    }
+  ],
+  "archival": [
+    {
+      "scene": "s5",
+      "asset": "assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg",
+      "why": "William James is a real historical person; an authentic 1880 portrait is required for documentary accuracy."
+    }
+  ],
+  "procedural": [
+    {
+      "scene": "s2",
+      "what": "Animated 'ribbon of years' diagram: at ten a year is 1/10 of a life, at fifty 1/50."
+    },
+    {
+      "scene": "s3",
+      "what": "Animated dot chart: 1,865 survey participants (Friedman & Janssen 2010)."
+    },
+    {
+      "scene": "s4",
+      "what": "Small animated bar comparison: age 4% vs feeling rushed 10% of variance."
+    }
+  ],
+  "brief_generated_at": "2026-12-14T15:34:30+00:00"
+}

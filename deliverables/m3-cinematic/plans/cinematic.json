@@ -1,0 +1,697 @@
+{
+  "about": "Full cinematic edit plan (Remotion backend). Image codes WL-xx resolve to the ChatGPT images imported with `import-images`; everything is anchored to narration sentences, so the cut follows the natural voice. See CINEMATIC_STORYBOARD.md for the creative intent of each shot.",
+  "fade_out": 1.5,
+  "hits": [
+    {
+      "scene": "s1",
+      "sentence": 2,
+      "offset": 1.35,
+      "label": "title lands"
+    },
+    {
+      "scene": "s4",
+      "sentence": 1,
+      "offset": 0.0,
+      "label": "'rushed' whip-pan"
+    },
+    {
+      "scene": "s7",
+      "sentence": 1,
+      "offset": 1.2,
+      "label": "closing title"
+    }
+  ],
+  "shots": [
+    {
+      "id": "01-endless-summer",
+      "scene": "s1",
+      "kind": "plate",
+      "src": "WL-01",
+      "layers": [
+        {
+          "src": "WL-02",
+          "depth": 2.4
+        }
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "t": 2.6,
+          "scale": 1.08,
+          "x": -1,
+          "y": 0
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.3,
+        "vignette": 0.7,
+        "leak": 0.6,
+        "dust": 22
+      }
+    },
+    {
+      "id": "02-years-vanish",
+      "scene": "s1",
+      "start": {
+        "scene": "s1",
+        "sentence": 1,
+        "offset": -0.2
+      },
+      "transition": {
+        "kind": "cut",
+        "duration": 0
+      },
+      "kind": "plate",
+      "src": "WL-03",
+      "grade": "cool",
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.04,
+          "x": 0.8,
+          "y": 0
+        },
+        {
+          "t": 2.4,
+          "scale": 1.06,
+          "x": -0.8,
+          "y": 0
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.3,
+        "vignette": 0.85
+      }
+    },
+    {
+      "id": "03-title",
+      "scene": "s1",
+      "start": {
+        "scene": "s1",
+        "sentence": 2,
+        "offset": -0.25
+      },
+      "transition": {
+        "kind": "zoomThrough",
+        "duration": 0.6
+      },
+      "kind": "plate",
+      "src": "WL-04",
+      "grade": "warm",
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "t": 4.5,
+          "scale": 1.05,
+          "x": 0.5,
+          "y": 0
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.3,
+        "vignette": 0.9,
+        "leak": 0.7,
+        "dust": 30
+      },
+      "texts": [
+        {
+          "text": "A short documentary",
+          "style": "kicker",
+          "cue": {
+            "scene": "s1",
+            "sentence": 2,
+            "offset": 0.55
+          },
+          "x": 0.32,
+          "y": 0.3
+        },
+        {
+          "text": "Why Life\nFeels Shorter",
+          "style": "title",
+          "cue": {
+            "scene": "s1",
+            "sentence": 2,
+            "offset": 1.35
+          },
+          "x": 0.32,
+          "y": 0.45
+        }
+      ]
+    },
+    {
+      "id": "04-janet-study",
+      "scene": "s2",
+      "start": {
+        "scene": "s2",
+        "at": "start"
+      },
+      "transition": {
+        "kind": "filmDissolve",
+        "duration": 0.8
+      },
+      "kind": "plate",
+      "src": "WL-05",
+      "layers": [
+        {
+          "src": "WL-06",
+          "depth": 3.0
+        }
+      ],
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.05,
+          "x": 1.5,
+          "y": 0
+        },
+        {
+          "t": 4.5,
+          "scale": 1.07,
+          "x": -1.5,
+          "y": 0
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.3,
+        "vignette": 0.85,
+        "dust": 10
+      },
+      "texts": [
+        {
+          "text": "Paul Janet, 1877",
+          "style": "label",
+          "cue": {
+            "scene": "s2",
+            "sentence": 0,
+            "offset": 0.3
+          },
+          "x": 0.08,
+          "y": 0.14,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "id": "05-ribbon",
+      "scene": "s2",
+      "start": {
+        "scene": "s2",
+        "sentence": 1,
+        "offset": -0.4
+      },
+      "transition": {
+        "kind": "maskWipe",
+        "duration": 0.7
+      },
+      "kind": "diagram",
+      "colors": [
+        "#0E1116",
+        "#232a36"
+      ],
+      "diagram": {
+        "type": "ribbon",
+        "title": "A life, drawn one year at a time",
+        "steps": [
+          {
+            "cue": {
+              "scene": "s2",
+              "sentence": 1,
+              "offset": 0.0
+            },
+            "total": 10,
+            "label": "is a tenth of life at age ten"
+          },
+          {
+            "cue": {
+              "scene": "s2",
+              "sentence": 2,
+              "offset": 0.0
+            },
+            "total": 50,
+            "label": "is a fiftieth at fifty"
+          }
+        ]
+      },
+      "atmosphere": {
+        "grain": 0.25,
+        "vignette": 0.7,
+        "dust": 8
+      }
+    },
+    {
+      "id": "06-survey",
+      "scene": "s3",
+      "start": {
+        "scene": "s3",
+        "at": "start"
+      },
+      "transition": {
+        "kind": "filmDissolve",
+        "duration": 0.7
+      },
+      "kind": "diagram",
+      "src": "WL-07",
+      "dim": 0.55,
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.04,
+          "x": 0,
+          "y": 0.6
+        },
+        {
+          "t": 10,
+          "scale": 1.06,
+          "x": 0,
+          "y": -0.6
+        }
+      ],
+      "diagram": {
+        "type": "dots",
+        "title": "Friedman & Janssen (2010)",
+        "total": 1865,
+        "cue": {
+          "scene": "s3",
+          "sentence": 0,
+          "offset": 0.6
+        },
+        "duration": 3.2,
+        "counterLabel": "adults surveyed",
+        "note": "Aged 16 to 80, from two countries"
+      },
+      "texts": [
+        {
+          "text": "Age effect: very small,\nexcept for the last ten years",
+          "style": "label",
+          "cue": {
+            "scene": "s3",
+            "sentence": 0,
+            "offset": 5.6
+          },
+          "x": 0.55,
+          "y": 0.2,
+          "align": "left"
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.25,
+        "vignette": 0.8
+      }
+    },
+    {
+      "id": "07-rushed",
+      "scene": "s4",
+      "start": {
+        "scene": "s4",
+        "sentence": 1,
+        "offset": -0.25
+      },
+      "transition": {
+        "kind": "slide",
+        "duration": 0.35
+      },
+      "kind": "plate",
+      "src": "WL-08",
+      "grade": "cool",
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.12,
+          "x": 2,
+          "y": 0
+        },
+        {
+          "t": 1.2,
+          "scale": 1.06,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "t": 6,
+          "scale": 1.07,
+          "x": -0.4,
+          "y": 0
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.3,
+        "vignette": 0.85
+      }
+    },
+    {
+      "id": "07b-rushed-bars",
+      "scene": "s4",
+      "start": {
+        "scene": "s4",
+        "sentence": 1,
+        "offset": 1.4
+      },
+      "transition": {
+        "kind": "fade",
+        "duration": 0.5
+      },
+      "kind": "diagram",
+      "src": "WL-08",
+      "dim": 0.7,
+      "blur": 18,
+      "grade": "cool",
+      "diagram": {
+        "type": "bars",
+        "title": "What predicted time's felt speed",
+        "unit": "%",
+        "max": 12,
+        "cue": {
+          "scene": "s4",
+          "sentence": 1,
+          "offset": 1.6
+        },
+        "items": [
+          {
+            "label": "Age (speed of the last ten years)",
+            "value": 4
+          },
+          {
+            "label": "Feeling busy and rushed",
+            "value": 10,
+            "highlight": true
+          }
+        ],
+        "note": "Share of variance explained. Friedman & Janssen (2010), via BPS Research Digest"
+      },
+      "atmosphere": {
+        "grain": 0.25,
+        "vignette": 0.8
+      }
+    },
+    {
+      "id": "08-james",
+      "scene": "s5",
+      "start": {
+        "scene": "s5",
+        "at": "start"
+      },
+      "transition": {
+        "kind": "filmDissolve",
+        "duration": 0.8
+      },
+      "kind": "plate",
+      "src": "assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg",
+      "grade": "sepia",
+      "blur": 0,
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "t": 5,
+          "scale": 1.1,
+          "x": 0,
+          "y": 2
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.35,
+        "vignette": 0.9,
+        "dust": 12
+      },
+      "texts": [
+        {
+          "text": "William James, 1890",
+          "style": "label",
+          "cue": {
+            "scene": "s5",
+            "sentence": 1,
+            "offset": 0.2
+          },
+          "x": 0.08,
+          "y": 0.14,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "id": "09-hollow-years",
+      "scene": "s5",
+      "start": {
+        "scene": "s5",
+        "sentence": 1,
+        "offset": 1.2
+      },
+      "transition": {
+        "kind": "maskWipe",
+        "duration": 0.8
+      },
+      "kind": "plate",
+      "src": "WL-09",
+      "grade": "faded",
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "t": 6,
+          "scale": 1.08,
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.3,
+        "vignette": 0.9,
+        "dust": 18
+      },
+      "texts": [
+        {
+          "text": "“the years grow hollow\nand collapse”",
+          "style": "quote",
+          "cue": {
+            "scene": "s5",
+            "sentence": 1,
+            "offset": 3.2
+          },
+          "x": 0.5,
+          "y": 0.22
+        }
+      ]
+    },
+    {
+      "id": "10-routine",
+      "scene": "s6",
+      "start": {
+        "scene": "s6",
+        "at": "start"
+      },
+      "transition": {
+        "kind": "cut",
+        "duration": 0
+      },
+      "kind": "plate",
+      "src": "WL-10",
+      "grade": "mono",
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.02,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "t": 4,
+          "scale": 1.04,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.25,
+        "vignette": 0.7
+      },
+      "texts": [
+        {
+          "text": "Routine: remembered as shorter",
+          "style": "label",
+          "cue": {
+            "scene": "s6",
+            "sentence": 0,
+            "offset": 0.8
+          },
+          "x": 0.08,
+          "y": 0.12,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "id": "11-novelty",
+      "scene": "s6",
+      "start": {
+        "scene": "s6",
+        "sentence": 0,
+        "offset": 3.5
+      },
+      "transition": {
+        "kind": "maskWipe",
+        "duration": 1.0
+      },
+      "kind": "plate",
+      "src": "WL-11",
+      "grade": "warm",
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "t": 5,
+          "scale": 1.1,
+          "x": -1,
+          "y": -1
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.25,
+        "vignette": 0.75,
+        "leak": 0.6,
+        "dust": 28
+      },
+      "texts": [
+        {
+          "text": "Novelty: long in hindsight",
+          "style": "label",
+          "cue": {
+            "scene": "s6",
+            "sentence": 0,
+            "offset": 4.4
+          },
+          "x": 0.56,
+          "y": 0.2,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "id": "12-fewer-images",
+      "scene": "s7",
+      "start": {
+        "scene": "s7",
+        "at": "start"
+      },
+      "transition": {
+        "kind": "filmDissolve",
+        "duration": 0.8
+      },
+      "kind": "plate",
+      "src": "WL-12",
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "t": 5.5,
+          "scale": 1.15,
+          "x": -1,
+          "y": 0
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.3,
+        "vignette": 0.85
+      },
+      "texts": [
+        {
+          "text": "Bejan (2019): a proposal, not a proven fact",
+          "style": "source",
+          "cue": {
+            "scene": "s7",
+            "sentence": 0,
+            "offset": 0.4
+          },
+          "until_cue": {
+            "scene": "s7",
+            "sentence": 1,
+            "offset": -0.5
+          },
+          "x": 0.08,
+          "y": 0.1,
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "id": "13-shore-return",
+      "scene": "s7",
+      "start": {
+        "scene": "s7",
+        "sentence": 1,
+        "offset": -0.3
+      },
+      "transition": {
+        "kind": "zoomThrough",
+        "duration": 0.8
+      },
+      "kind": "plate",
+      "src": "WL-13",
+      "layers": [
+        {
+          "src": "WL-14",
+          "depth": 2.4
+        }
+      ],
+      "grade": "warm",
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.1,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "t": 7,
+          "scale": 1.0,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.3,
+        "vignette": 0.75,
+        "leak": 0.8,
+        "dust": 36
+      },
+      "texts": [
+        {
+          "text": "Fill your years\nwith firsts",
+          "style": "title",
+          "cue": {
+            "scene": "s7",
+            "sentence": 1,
+            "offset": 1.2
+          },
+          "x": 0.5,
+          "y": 0.3
+        }
+      ]
+    }
+  ]
+}

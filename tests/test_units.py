@@ -318,3 +318,128 @@ class Milestone21Test(unittest.TestCase):
         from studio.tts import audition
         with self.assertRaises(StudioError):
             audition(None, {"scenes": []}, ["aura-2-x-en; rm -rf /"], None)
+
+
+class ImageImportTest(unittest.TestCase):
+    def setUp(self):
+        import shutil
+        import tempfile
+        root = Path(tempfile.mkdtemp())
+        shutil.copy(Path("projects/why-life-feels-shorter/image_manifest.json"), root / "image_manifest.json")
+        self.proj = _FakeProject(root)
+        self.proj.output_dir = root / "output"
+
+    def _png(self, w=1536, h=1024, transparent=False):
+        import io
+        from PIL import Image
+        im = Image.new("RGBA" if transparent else "RGB", (w, h), (0, 0, 0, 0) if transparent else (200, 150, 60))
+        if transparent:
+            im.paste((230, 160, 60, 255), (500, 300, 700, 900))
+        buf = io.BytesIO()
+        im.save(buf, "PNG")
+        return buf.getvalue()
+
+    def _zip(self, members):
+        import zipfile
+        z = self.proj.dir / "in.zip"
+        with zipfile.ZipFile(z, "w") as zf:
+            for name, data in members:
+                zf.writestr(name, data)
+        return z
+
+    def test_matches_codes_then_download_order_and_registers(self):
+        from studio.imagebrief import import_zip
+        z = self._zip([
+            ("WL-04 watch.png", self._png()),                                   # by code
+            ("ChatGPT Image Dec 14, 2026, 03_10_05 PM.png", self._png()),       # 1st plate -> WL-01
+            ("ChatGPT Image Dec 14, 2026, 03_12_00 PM.png", self._png(transparent=True)),  # -> WL-02
+            ("ChatGPT Image Dec 14, 2026, 03_11_00 PM.png", self._png()),       # 2nd plate -> WL-03
+            ("../escape.png", self._png()),                                     # traversal: ignored
+            ("notes.txt", b"hello"),
+        ])
+        rep = import_zip(self.proj, z)
+        by = {r["code"]: r for r in rep["results"]}
+        self.assertEqual(by["WL-04"]["matched_by"], "code in filename")
+        self.assertEqual(by["WL-01"]["source_file"], "ChatGPT Image Dec 14, 2026, 03_10_05 PM.png")
+        self.assertEqual(by["WL-03"]["source_file"], "ChatGPT Image Dec 14, 2026, 03_11_00 PM.png")
+        self.assertEqual(by["WL-02"]["status"], "ok")
+        self.assertTrue((self.proj.dir / "assets/generated/wl02_child_fg.png").exists())
+        self.assertFalse((self.proj.dir.parent / "escape.png").exists())
+        reg = json.loads(self.proj.assets_path.read_text())["assets"]
+        self.assertTrue(all(a["license"] == "Owned (generated in-house)" and a["commercial_use"] for a in reg))
+        self.assertEqual(len(reg), 4)
+        self.assertEqual(by["WL-05"]["status"], "missing")
+        self.assertTrue((self.proj.dir / "assets/image_import_sheet.jpg").exists())
+
+    def test_rejects_wrong_shape_or_missing_transparency(self):
+        from studio.imagebrief import import_zip
+        z = self._zip([("wl02.png", self._png()), ("wl01.png", self._png(600, 400))])
+        by = {r["code"]: r for r in import_zip(self.proj, z)["results"]}
+        self.assertIn("expected a transparent background", by["WL-02"]["problems"])
+        self.assertTrue(any("too small" in p for p in by["WL-01"]["problems"]))
+        self.assertFalse(self.proj.assets_path.exists())
+
+    def test_every_prompt_is_self_contained(self):
+        from studio.imagebrief import brief, load
+        brief(self.proj)
+        for s in load(self.proj)["shots"]:
+            self.assertIn("STYLE:", s["prompt"])
+            self.assertIn("No text", s["prompt"])
+            if "THE ADULT" in s["scene_prompt"]:
+                self.assertIn("CHARACTER: THE ADULT", s["prompt"])
+
+
+class RemotionPlanTest(unittest.TestCase):
+    """The edit plan is anchored to narration sentences and must tile the timeline exactly."""
+
+    def _project(self):
+        import tempfile
+        from studio.util import write_json
+        root = Path(tempfile.mkdtemp())
+        p = _FakeProject(root)
+        p.id = "t"
+        p.narration_dir = root / "narration"
+        p.preview_narration_dir = root / "narration" / "preview"
+        p.preview_narration_dir.mkdir(parents=True)
+        script = {"id": "t", "format": {"width": 1920, "height": 1080, "fps": 30},
+                  "transition": {"type": "fade", "duration": 0.6},
+                  "scenes": [{"id": "s1", "narration": "One. Two."}, {"id": "s2", "narration": "Three."}]}
+        p.load_script = lambda: script
+        write_json(p.preview_narration_dir / "s1.json", {"duration": 4.0, "sentences": [
+            {"text": "One.", "start": 0.0, "end": 1.5}, {"text": "Two.", "start": 2.0, "end": 4.0}]})
+        write_json(p.preview_narration_dir / "s2.json", {"duration": 3.0, "sentences": [
+            {"text": "Three.", "start": 0.0, "end": 3.0}]})
+        (root / "a.jpg").write_bytes(b"x")
+        return p
+
+    def test_shots_follow_sentences_and_tile_the_timeline(self):
+        from studio.remotion_bridge import build_props
+        p = self._project()
+        plan = {"shots": [
+            {"id": "a", "scene": "s1", "src": "a.jpg"},
+            {"id": "b", "scene": "s1", "src": "a.jpg", "start": {"scene": "s1", "sentence": 1},
+             "transition": {"kind": "zoomThrough", "duration": 0.5},
+             "texts": [{"text": "T", "style": "title", "cue": {"scene": "s1", "sentence": 1, "offset": 0.5}}]},
+            {"id": "c", "scene": "s2", "kind": "diagram", "start": {"scene": "s2", "at": "start"},
+             "transition": {"kind": "filmDissolve", "duration": 0.6}}]}
+        props, timeline, _ = build_props(p, plan, "preview", None, None)
+        s = props["shots"]
+        # sentence 1 of s1 starts at speech_start (0.8) + 2.0 = 2.8 s
+        self.assertAlmostEqual(s[0]["duration"], 2.8 + 0.5, places=3)
+        self.assertAlmostEqual(s[1]["texts"][0]["at"], 0.5, places=3)
+        overlaps = sum(x.get("transitionIn", {}).get("duration", 0) for x in s)
+        self.assertAlmostEqual(sum(x["duration"] for x in s) - overlaps, timeline["total"], places=2)
+        self.assertEqual([c["kind"] for c in props["cues"]], ["sentence"] * 3)
+        self.assertTrue(props["subtitles"])
+
+    def test_until_truncates_and_unknown_code_is_refused(self):
+        from studio.remotion_bridge import build_props
+        p = self._project()
+        plan = {"shots": [{"id": "a", "scene": "s1", "src": "a.jpg"},
+                          {"id": "c", "scene": "s2", "start": {"scene": "s2", "at": "start"}, "src": "a.jpg"}]}
+        props, _, _ = build_props(p, plan, "preview", 3.0, "DRAFT")
+        self.assertEqual(len(props["shots"]), 1)
+        self.assertEqual(props["duration"], 3.0)
+        self.assertEqual(props["watermark"], "DRAFT")
+        with self.assertRaises(StudioError):
+            build_props(p, {"shots": [{"id": "a", "scene": "s1", "src": "missing.jpg"}]}, "preview", None, None)

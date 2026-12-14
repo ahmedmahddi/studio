@@ -1,0 +1,26 @@
+{
+  "name": "studio-remotion",
+  "private": true,
+  "description": "Optional cinematic composition backend for the studio (Remotion). Python orchestrates; this only renders frames.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/motion-blur": "4.0.550",
+    "@remotion/paths": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "@remotion/shapes": "4.0.550",
+    "@remotion/transitions": "4.0.550",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

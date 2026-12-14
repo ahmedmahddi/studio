@@ -117,6 +117,18 @@ Last updated: Milestone 2. For the milestone's results and test evidence, see
 | Owner-only approvals | Agents may prepare everything but never approve a gate. This is enforced in code and was also blocked by the agent harness when attempted. |
 | Media kept out of git | Assets are large and reproducible from the register. `assets.json`, with full provenance, is committed. |
 
+### M3 decisions
+
+- **Remotion as an optional picture backend.** It is not a rewrite: Python keeps orchestration,
+  gates, licensing, credits, the queue, audio and QC. It is pinned to 4.0.550 and free only for
+  individuals and companies of 3 or fewer people (docs/REMOTION.md). FFmpeg stays the default
+  and the fallback.
+- **ChatGPT illustrations by default for conceptual imagery**, with archival material where
+  accuracy needs it. One manifest drives the prompt brief, the ZIP import and the edit plan
+  (docs/IMAGES.md).
+- **Edit plans are anchored to narration sentences, not seconds**, so the natural voice re-times
+  the cut automatically.
+
 ## 3. Blockers
 
 | # | Blocker | Impact | Who can resolve it |

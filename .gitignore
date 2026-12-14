@@ -8,3 +8,5 @@ projects/*/narration/
 projects/*/assets/
 library/
 projects/*/auditions/
+remotion/node_modules/
+remotion/out/

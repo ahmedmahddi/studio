@@ -40,6 +40,9 @@ python -m studio qc my-film                      # fail-closed; bound to output 
 python -m studio approve my-film final           # owner: after watching; requires passing QC
 python -m studio report my-film                  # licensing, research, production, storyboard
 python -m studio credits                         # metered spend vs caps (never billed)
+python -m studio image-brief my-film             # ChatGPT prompt package from image_manifest.json
+python -m studio import-images my-film images.zip   # owner's ChatGPT downloads, any filenames
+python -m studio remotion-render my-film --preview-voice   # optional cinematic backend (docs/REMOTION.md)
 python -m studio audition my-film --voices aura-2-draco-en,aura-2-pluto-en --scene s1
 ```
 
