@@ -439,6 +439,226 @@
         "original_sha256": "a61f5b44ce616c2c7f671f7e97283797cd8a1177dffeb078f919c3f37d65812e",
         "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
       }
+    },
+    {
+      "path": "assets/generated/sy21_memory_is_a_storyteller.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-21",
+      "title": "SY-21: Memory is a storyteller",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:14:52+00:00",
+      "provenance_file": "assets/provenance/sy21_memory_is_a_storyteller.json",
+      "sha256": "5a85567421c0b7f1baad42c2ac871659da0e6ee190e67ee61f06dde521c6ea35",
+      "download": {
+        "original_sha256": "4f9fb0baded8b0e1cf6a78a714b44543e8ebd8a22ee842e8d95604a9a5e44d42",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy22_a_dispute_in_print.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-22",
+      "title": "SY-22: A dispute in print",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:14:52+00:00",
+      "provenance_file": "assets/provenance/sy22_a_dispute_in_print.json",
+      "sha256": "b72dca58ed69da9eb332a1cd2e32bca676b7c68a66e88d0990f7d004a58976a0",
+      "download": {
+        "original_sha256": "bc3ec8de4e6271ad553af27fe1c218e13c1d3658781873038ba31fefe4422275",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy23_how_change_is_measured.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-23",
+      "title": "SY-23: How change is measured",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:14:52+00:00",
+      "provenance_file": "assets/provenance/sy23_how_change_is_measured.json",
+      "sha256": "b0f74f089305855ba0d229e4bad45d59ddc1b1106e98dddc510a352deb8cc061",
+      "download": {
+        "original_sha256": "fe093dfc41d375c95acb507e791f997d3727f5fc76df3be1d39756e96c28b179",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy24_the_pattern_keeps_reappearin.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-24",
+      "title": "SY-24: The pattern keeps reappearing",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:14:52+00:00",
+      "provenance_file": "assets/provenance/sy24_the_pattern_keeps_reappearin.json",
+      "sha256": "ea47c25cab4d088a30733d4c0d8008a956a5c174b10f9417c7fefe0d36e8b4e0",
+      "download": {
+        "original_sha256": "9b64b976e5765a5ad9e31fd4eaf4dc2f8ca480d038ec6afc440e89f44a724b08",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy25_children_see_it_too.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-25",
+      "title": "SY-25: Children see it too",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:14:52+00:00",
+      "provenance_file": "assets/provenance/sy25_children_see_it_too.json",
+      "sha256": "a08fca589a985b555c5978d4b532271ebbc1f7e9618541f4bb009af5fb8634e1",
+      "download": {
+        "original_sha256": "5a61393d40602b5a3fbabb9794b48cbbe73fb28268dd27e1c255967622da01ff",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy26_across_cultures.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-26",
+      "title": "SY-26: Across cultures",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:14:52+00:00",
+      "provenance_file": "assets/provenance/sy26_across_cultures.json",
+      "sha256": "62b3c78e6971c11600606366b8b1fa0b12b5352657b0ab16af9430b25a089a97",
+      "download": {
+        "original_sha256": "cbdecc0f25d9938d916c0347a1b4c10c752ba7bda43ec903765e5f9bf5c610df",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy27_how_wrong_is_it.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-27",
+      "title": "SY-27: How wrong is it?",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:14:52+00:00",
+      "provenance_file": "assets/provenance/sy27_how_wrong_is_it.json",
+      "sha256": "aa314c9f1b949d4e755bf2807634b8ab8d7217b780279954ac80f505bb0dfb6c",
+      "download": {
+        "original_sha256": "81d3e6da571e29a6a703ad678cf4295d02c5c23a2c6f4cbb6b2de1bf6cb65381",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy28_people_actually_followed.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-28",
+      "title": "SY-28: People actually followed",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:14:52+00:00",
+      "provenance_file": "assets/provenance/sy28_people_actually_followed.json",
+      "sha256": "a1730fb488464bff447867f65ada570bb22c5696fe4e59cdfca430e0a473f19d",
+      "download": {
+        "original_sha256": "90162c3027c1b53647e78628f73696270ebe96a3d9659bbb4cee4724079464db",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy29_chapter_3_plate.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-29",
+      "title": "SY-29: Chapter 3 plate: the braided river",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:14:52+00:00",
+      "provenance_file": "assets/provenance/sy29_chapter_3_plate.json",
+      "sha256": "9af83da0d7262a56f80ba7f5cd524e9bef664b7a11b9674f7a165965470745ae",
+      "download": {
+        "original_sha256": "b902401200364051b5d0021388cfd5f7c3c3f39129b5fb9f03e38cc876310326",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy30_a_consistent_direction.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-30",
+      "title": "SY-30: A consistent direction",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:14:52+00:00",
+      "provenance_file": "assets/provenance/sy30_a_consistent_direction.json",
+      "sha256": "a90c62ceac498b4d2db56f64c24183e528011df0c77ca37d2496e54dadcac5e1",
+      "download": {
+        "original_sha256": "2bb28dc34abcbbd85ddc9b459cfb99eb097691bb932937f640a30bc6eb6d1555",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
     }
   ]
 }

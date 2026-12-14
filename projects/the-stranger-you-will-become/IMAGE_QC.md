@@ -36,3 +36,18 @@ Consistency: the adult's hair, coat and scarf match across SY-01 to SY-06.
 | SY-20 | ok | Passing carriages with tiny silhouettes (simpler than the brief's facing-backwards/forwards idea, but it works as the cut accent). |
 
 Consistency: scarf, coat and hair match Batch 1.
+
+## Batch 3 (SY-21 to SY-30): imported 2026-12-14, all 10 matched by code, all technical checks passed
+
+| Code | Verdict | Notes |
+|---|---|---|
+| SY-21 | ok | Magic-lantern projection of a lit road; strong. |
+| SY-22 | ok | Two empty scholars' desks, pages in mid-air. |
+| SY-23 | ok | Tape measure (blank tick marks only) and compass; space top right for the two labels. |
+| SY-24 | ok | Rows of identical prints of the hilltop scene; press in front. |
+| SY-25 | ok | Children from behind; the child's yellow sun hat; chalk earlier-selves on the wall. |
+| SY-26 | ok | Japanese street and American diner joined by a bridge; no signs or plates readable. |
+| SY-27 | ok | Scales with a lantern; the other pan holds an open book instead of a folded map (fine). |
+| SY-28 | ok | Corridor of filing cabinets, open drawers of cards. |
+| SY-29 | ok | Braided river delta; calm sand at centre for the chapter title. |
+| SY-30 | ok | One oak in four seasons. |
