@@ -115,7 +115,7 @@ def brief(project) -> Path:
          "following each prompt exactly. Do not add any text to the images. After each image, "
          "continue with the next one without waiting for me.", "",
          "If ChatGPT stops after an image, reply **next** until the list is done. If an image "
-         "comes out wrong, reply **redo WL-xx** (its code); only the last version of each is needed.", "",
+         f"comes out wrong, reply **redo <code>** (e.g. **redo {m['shots'][0]['code']}**); only the last version of each is needed.", "",
          f"## Master visual identity: {ident['name']}", "", ident["logline"], "",
          f"**Artistic direction.** {ident['style']}", "",
          "**Colour palette**", "", "| Colour | Hex | Use |", "|---|---|---|",
@@ -149,7 +149,7 @@ def brief(project) -> Path:
         L += ["", "**Prompt:**", "", "```text", s["prompt"], "```", ""]
     if m.get("archival") or m.get("procedural"):
         L += ["## Not generated (for context)", ""]
-        L += [f"- {a['scene']}: archival `{Path(a['asset']).name}`: {a['why']}" for a in m.get("archival", [])]
+        L += [f"- {a['scene']}: archival `{Path(a.get('asset') or a.get('commons', '')).name}`: {a['why']}" for a in m.get("archival", [])]
         L += [f"- {p['scene']}: animated in the edit: {p['what']}" for p in m.get("procedural", [])]
         L.append("")
     out = project.dir / BRIEF

@@ -1,0 +1,490 @@
+{
+  "sources": [
+    {
+      "id": "ebbinghaus1913",
+      "citation": "Ebbinghaus, H. (1913). Memory: A Contribution to Experimental Psychology (H. A. Ruger & C. E. Bussenius, Trans.). New York: Teachers College, Columbia University. (Original work published 1885 as Über das Gedächtnis.) Chapter VII, Sections 26-30; Chapter VIII, Section 34. Online edition: Classics in the History of Psychology (C. D. Green, York University).",
+      "url": "https://psychclassics.yorku.ca/Ebbinghaus/memory7.htm",
+      "type": "primary source (book, English translation, public domain)"
+    },
+    {
+      "id": "ebbinghaus1913_ch8",
+      "citation": "Ebbinghaus, H. (1913). Memory: A Contribution to Experimental Psychology, Chapter VIII 'Retention as a Function of Repeated Learning', Section 34. Classics in the History of Psychology edition.",
+      "url": "https://psychclassics.yorku.ca/Ebbinghaus/memory8.htm",
+      "type": "primary source (book chapter, public domain)"
+    },
+    {
+      "id": "ebbinghaus1913_table",
+      "citation": "Ebbinghaus (1913), Chapter VII, Section 29 summary table of savings (Q) by interval, scanned table image on the Classics in the History of Psychology edition.",
+      "url": "https://psychclassics.yorku.ca/Ebbinghaus/table23.jpg",
+      "type": "primary source (scanned table image)"
+    },
+    {
+      "id": "murre2015",
+      "citation": "Murre, J. M. J., & Dros, J. (2015). Replication and Analysis of Ebbinghaus' Forgetting Curve. PLOS ONE, 10(7), e0120644.",
+      "doi": "10.1371/journal.pone.0120644",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644",
+      "type": "peer-reviewed journal article (open access, CC BY)"
+    },
+    {
+      "id": "cepeda2006",
+      "citation": "Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychological Bulletin, 132(3), 354-380. PMID 16719566.",
+      "doi": "10.1037/0033-2909.132.3.354",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1037/0033-2909.132.3.354&resultType=core&format=json",
+      "type": "peer-reviewed meta-analysis (abstract via Europe PMC)"
+    },
+    {
+      "id": "jenkins1924",
+      "citation": "Jenkins, J. G., & Dallenbach, K. M. (1924). Obliviscence during Sleep and Waking. The American Journal of Psychology, 35(4), 605-612.",
+      "doi": "10.2307/1414040",
+      "url": "https://archive.org/stream/sim_american-journal-of-psychology_1924-10_35_4/sim_american-journal-of-psychology_1924-10_35_4_djvu.txt",
+      "type": "primary source (peer-reviewed article, 1924; OCR full text of the journal issue on Internet Archive)"
+    },
+    {
+      "id": "bartlett1932",
+      "citation": "Bartlett, F. C. (1932). Remembering: A Study in Experimental and Social Psychology. Cambridge: Cambridge University Press.",
+      "url": "https://archive.org/details/rememberingstudy00bart",
+      "type": "primary source (book) - NOT read: Internet Archive copies are lending-restricted; listed for citation only"
+    },
+    {
+      "id": "liu2021",
+      "citation": "Liu, J., Zhang, H., Yu, T., Ren, L., Ni, D., Yang, Q., Lu, B., Zhang, L., Axmacher, N., & Xue, G. (2021). Transformative neural representations support long-term episodic memory. Science Advances, 7(41), eabg9715. PMID 34623910; PMCID PMC8500506.",
+      "doi": "10.1126/sciadv.abg9715",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8500506/fullTextXML",
+      "type": "peer-reviewed journal article (open access; secondary source for Bartlett quotation)"
+    },
+    {
+      "id": "denis2024",
+      "citation": "Denis, D., DiPietro, C., Spreng, R. N., Schacter, D. L., Stickgold, R., & Payne, J. D. (2024). Sleep and retrieval practice both strengthen and distort story recollection. Sleep Advances, 5(1), zpae083. PMID 39687716; PMCID PMC11648565.",
+      "doi": "10.1093/sleepadvances/zpae083",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1093/sleepadvances/zpae083&resultType=core&format=json",
+      "type": "peer-reviewed journal article (open access; abstract via Europe PMC)"
+    },
+    {
+      "id": "loftus1974",
+      "citation": "Loftus, E. F., & Palmer, J. C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. Journal of Verbal Learning and Verbal Behavior, 13(5), 585-589.",
+      "doi": "10.1016/S0022-5371(74)80011-3",
+      "url": "https://api.crossref.org/works/10.1016/S0022-5371(74)80011-3",
+      "type": "primary source (peer-reviewed article) - metadata only via Crossref; abstract/full text not accessible from this environment"
+    },
+    {
+      "id": "misinfo2013",
+      "citation": "Lommen, M. J., Engelhard, I. M., & van den Hout, M. A. (2013). Susceptibility to long-term misinformation effect outside of the laboratory. European Journal of Psychotraumatology, 4. PMID 23671760; PMCID PMC3644056.",
+      "doi": "10.3402/ejpt.v4i0.19864",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3644056/fullTextXML",
+      "type": "peer-reviewed journal article (open access; secondary description of Loftus & Palmer 1974)"
+    },
+    {
+      "id": "engelhard2012",
+      "citation": "Engelhard, I. M. (2012). Making science work in mental health care. European Journal of Psychotraumatology, 3. PMID 22893840; PMCID PMC3402135.",
+      "doi": "10.3402/ejpt.v3i0.18740",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3402135/fullTextXML",
+      "type": "peer-reviewed journal article (open access; secondary description of Loftus & Palmer 1974, approximate figures)"
+    },
+    {
+      "id": "roediger2006",
+      "citation": "Roediger, H. L., III, & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science, 17(3), 249-255. PMID 16507066.",
+      "doi": "10.1111/j.1467-9280.2006.01693.x",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1111/j.1467-9280.2006.01693.x&resultType=core&format=json",
+      "type": "peer-reviewed journal article (abstract via Europe PMC)"
+    },
+    {
+      "id": "anderson1991",
+      "citation": "Anderson, J. R., & Schooler, L. J. (1991). Reflections of the Environment in Memory. Psychological Science, 2(6), 396-408.",
+      "doi": "10.1111/j.1467-9280.1991.tb00174.x",
+      "url": "https://api.crossref.org/works/10.1111/j.1467-9280.1991.tb00174.x",
+      "type": "peer-reviewed journal article (abstract via Crossref metadata)"
+    },
+    {
+      "id": "richards2017",
+      "citation": "Richards, B. A., & Frankland, P. W. (2017). The Persistence and Transience of Memory. Neuron, 94(6), 1071-1084. PMID 28641107.",
+      "doi": "10.1016/j.neuron.2017.04.037",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1016/j.neuron.2017.04.037&resultType=core&format=json",
+      "type": "peer-reviewed review article (abstract via Europe PMC)"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1_method",
+      "text": "In 1879-80 Ebbinghaus tested himself: he memorised series of 13 nonsense syllables until he could recite them twice without error, then relearned them after a delay and measured how much time he saved.",
+      "evidence": [
+        {
+          "source": "ebbinghaus1913",
+          "quote": "The investigations in question fell in the year 1879-80 and comprised 163 double tests. Each double test consisted in learning eight series of 13 syllables each (with the exception of 38 double tests taken from 11-12 A.M. which contained only six series each) and then in relearning them after a definite time. The learning was continued until two errorless recitations of the series in question were possible.",
+          "locator": "Chapter VII, Section 27"
+        },
+        {
+          "source": "ebbinghaus1913",
+          "quote": "(This saving in work is each time the measure for the amount remembered at the end of the interval.)",
+          "locator": "Chapter VII, Section 28"
+        }
+      ],
+      "status": "verified",
+      "note": "Single subject (Ebbinghaus himself). The measure is 'savings' in relearning time, not the percentage of syllables a person could recall."
+    },
+    {
+      "id": "c2_curve",
+      "text": "Ebbinghaus found forgetting was fast at first and then slowed: after an hour he needed about half the original effort to relearn, yet even after a month about a fifth of the original learning still saved him work.",
+      "evidence": [
+        {
+          "source": "ebbinghaus1913",
+          "quote": "One hour after the end of the learning, the forgetting had already progressed so far that one half the amount of the original work had to be expended before the series could be reproduced again; after 8 hours the work to be made up amounted to two thirds of the first effort.",
+          "locator": "Chapter VII, Section 29, para. 1"
+        },
+        {
+          "source": "ebbinghaus1913",
+          "quote": "After 24 hours about one third was always remembered; after 6 days about one fourth, and after a whole month fully one fifth of the first work persisted in effect.",
+          "locator": "Chapter VII, Section 29, para. 1"
+        },
+        {
+          "source": "jenkins1924",
+          "quote": "Ebbinghaus found that forgetting is a function of time: it is very rapid at first, but becomes progressively slower as time elapses.",
+          "locator": "p. 605, opening paragraph (OCR text)"
+        }
+      ],
+      "status": "verified",
+      "note": "Narrate as 'savings' or 'relearning effort', not 'he remembered X% of the syllables'. Numeric table values are in ebbinghaus_data."
+    },
+    {
+      "id": "c3_replication",
+      "text": "In 2015 researchers repeated Ebbinghaus's experiment on a single volunteer and got a forgetting curve similar to his original.",
+      "evidence": [
+        {
+          "source": "murre2015",
+          "quote": "We present a successful replication of Ebbinghaus’ classic forgetting curve from 1880 based on the method of savings. One subject spent 70 hours learning lists and relearning them after 20 min, 1 hour, 9 hours, 1 day, 2 days, or 31 days. The results are similar to Ebbinghaus' original data.",
+          "locator": "Abstract"
+        },
+        {
+          "source": "murre2015",
+          "quote": "We conclude that the Ebbinghaus forgetting curve has indeed been replicated and that it is not completely smooth but most probably shows a jump upwards starting at the 24 hour data point.",
+          "locator": "Abstract"
+        },
+        {
+          "source": "murre2015",
+          "quote": "The second author, J. Dros, (22 years, male) was the only subject in the experiment.",
+          "locator": "Methods, 'Subject'"
+        }
+      ],
+      "status": "verified",
+      "note": "Again one subject (n=1). The replication used no 6-day interval. The PLOS page shows an apostrophe as a curly quote in the first sentence; Europe PMC renders it straight."
+    },
+    {
+      "id": "c4_spacing_ebbinghaus",
+      "text": "Ebbinghaus also noticed that spreading repetitions over several days worked better than cramming them into one session.",
+      "evidence": [
+        {
+          "source": "ebbinghaus1913_ch8",
+          "quote": "For the relearning of a 12-syllable series at a definite time, accordingly, 38 repetitions, distributed in a certain way over the three preceding days, had just as favorable an effect as 68 repetitions made on the day just previous.",
+          "locator": "Chapter VIII, Section 34"
+        },
+        {
+          "source": "ebbinghaus1913_ch8",
+          "quote": "It makes the assumption probable that with any considerable number of repetitions a suitable distribution of them over a space of time is decidedly more advantageous than the massing of them at a single time.",
+          "locator": "Chapter VIII, Section 34"
+        }
+      ],
+      "status": "verified",
+      "note": "Ebbinghaus himself calls this 'probable' and based on 'so few researches'; keep the narration tentative."
+    },
+    {
+      "id": "c5_spacing_meta",
+      "text": "A 2006 meta-analysis of hundreds of experiments confirmed the spacing effect and found that the best gap between study sessions grows the longer you need to remember.",
+      "evidence": [
+        {
+          "source": "cepeda2006",
+          "quote": "This review found 839 assessments of distributed practice in 317 experiments located in 184 articles.",
+          "locator": "Abstract"
+        },
+        {
+          "source": "cepeda2006",
+          "quote": "Analyses suggest that ISI and retention interval operate jointly to affect final-test retention; specifically, the ISI producing maximal retention increased as retention interval increased.",
+          "locator": "Abstract"
+        }
+      ],
+      "status": "verified",
+      "note": "ISI = interstudy interval (gap between study sessions). The abstract does not give an effect size; do not invent one."
+    },
+    {
+      "id": "c6_sleep",
+      "text": "In 1924 Jenkins and Dallenbach found that people recalled more nonsense syllables after sleeping than after the same time awake, and argued that forgetting is driven more by interference from new experiences than by simple decay.",
+      "evidence": [
+        {
+          "source": "jenkins1924",
+          "quote": "The curves of the waking experiments take the familiar form: a sharp decline which becomes progressively flatter. The form of the curves of the sleep experiments, however, is very different: after a small initial decline the curves flatten and a high and constant level is thenceforth maintained.",
+          "locator": "p. 610"
+        },
+        {
+          "source": "jenkins1924",
+          "quote": "after 8 hrs. of sleep he reproduced 8 syllables, whereas he reproduced but 3 after a like interval of waking.",
+          "locator": "p. 611 (subsidiary subject B)"
+        },
+        {
+          "source": "jenkins1924",
+          "quote": "The results of our Study as a whole indicate that forgetting is not so much a matter of the decay of old impressions and associations as it is a matter of the interference, inhibition, or obliteration of the old by the new.",
+          "locator": "p. 612, final paragraph"
+        }
+      ],
+      "status": "verified",
+      "note": "Quotes are from Internet Archive OCR; the OCR renders 'a matter' as '@ matter' and the article title as 'Os.iviscence'; corrected here only for those OCR glitches. Very small study: two main subjects (Cornell seniors) plus two subsidiary subjects. Ebbinghaus himself raised the sleep idea and rejected it (Ch. VII Sec. 29 para 2) - a nice narrative hook."
+    },
+    {
+      "id": "c6b_ebbinghaus_sleep_hint",
+      "text": "Ebbinghaus noticed an odd bump in his own data around the one-day mark and considered, then set aside, the idea that sleep slowed forgetting.",
+      "evidence": [
+        {
+          "source": "ebbinghaus1913",
+          "quote": "It does not become credible even under the plausible assumption that night and sleep, which form a greater part of the 15 hours but a smaller part of the 24, retard considerably the decrease in the after-effect.",
+          "locator": "Chapter VII, Section 29, para. 2"
+        },
+        {
+          "source": "jenkins1924",
+          "quote": "His figures for the 8.8 hr., 1 and 2 day intervals are not only “credible” but are confirmed by this Study.",
+          "locator": "p. 611 (OCR renders the quote marks around credible as garbled characters and adds a footnote marker after Study; both normalised)"
+        }
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "c7_bartlett",
+      "text": "Frederic Bartlett argued in 1932 that remembering is an imaginative reconstruction rather than the replay of fixed traces.",
+      "evidence": [
+        {
+          "source": "liu2021",
+          "quote": "As Bartlett (1) noted, “Remembering is not the re-excitation of innumerable fixed, lifeless and fragmentary traces, but rather an imaginative reconstruction or construction.”",
+          "locator": "Introduction, first paragraph"
+        }
+      ],
+      "status": "unverified",
+      "note": "Only a secondary quotation was confirmed. Bartlett's 1932 book could not be opened (Internet Archive copies are lending-restricted), so his exact wording is unconfirmed. The Liu et al. wording ('but rather ...') probably differs from the original; do NOT put this on screen as Bartlett's verbatim words. Safe narration: 'Bartlett argued that remembering is reconstruction, not replay.'"
+    },
+    {
+      "id": "c7b_war_of_ghosts_modern",
+      "text": "Bartlett's 'War of the Ghosts' folktale is still used today to study how memories of stories become distorted over time.",
+      "evidence": [
+        {
+          "source": "denis2024",
+          "quote": "Undergraduate students listened to a recording of the \"War of the Ghosts,\" a Native American folktale, and were assigned to either a sleep or wake delay group, and either a retrieval practice or listen-only study condition.",
+          "locator": "Abstract"
+        },
+        {
+          "source": "denis2024",
+          "quote": "These findings suggest both sleep and retrieval practice contribute to narrative memory stabilization and distortion.",
+          "locator": "Abstract"
+        }
+      ],
+      "status": "verified",
+      "note": "Details of Bartlett's original 1932 War of the Ghosts procedure (repeated reproduction by Cambridge participants) were NOT verified from an opened source; describe it only in general terms or find a primary/open source first."
+    },
+    {
+      "id": "c8_loftus",
+      "text": "In 1974 Loftus and Palmer showed people a film of a car crash; those asked how fast the cars were going when they 'smashed' gave higher speed estimates than those asked with 'hit', and a week later were more likely to falsely report seeing broken glass.",
+      "evidence": [
+        {
+          "source": "misinfo2013",
+          "quote": "Then some of them were asked to estimate the speed of the cars when they “smashed” into each other, whereas others received the same question in which the word “smashed” had been replaced by “hit”. The “smashed” group made higher speed estimates than the “hit” group, and was more likely to report 1 week later that they had seen broken glass in the film, even though no broken glass had been shown.",
+          "locator": "Introduction, first paragraph"
+        },
+        {
+          "source": "engelhard2012",
+          "quote": "This word influenced the estimated speed: with “hit”, participants guessed approximately 55 km per hour; with “smashed” they thought 66 km.",
+          "locator": "Section 'Imagination inflation'"
+        }
+      ],
+      "status": "verified",
+      "note": "Verified from open-access secondary sources only; the original abstract (Elsevier) could not be opened. The exact mph means per verb and the broken-glass counts were NOT verified - do not quote specific mph figures or percentages. Engelhard's km/h figures are approximate conversions in a secondary source; if used, say 'roughly'."
+    },
+    {
+      "id": "c9_testing",
+      "text": "Taking practice tests improved long-term retention more than restudying, even though restudying made students feel more confident.",
+      "evidence": [
+        {
+          "source": "roediger2006",
+          "quote": "When the final test was given after 5 min, repeated studying improved recall relative to repeated testing. However, on the delayed tests, prior testing produced substantially greater retention than studying, even though repeated studying increased students' confidence in their ability to remember the material.",
+          "locator": "Abstract"
+        },
+        {
+          "source": "roediger2006",
+          "quote": "Testing is a powerful means of improving learning, not just assessing it.",
+          "locator": "Abstract"
+        }
+      ],
+      "status": "verified",
+      "note": "The 5-minute reversal (restudying wins short-term) is a good honest twist. Delays tested: 5 min, 2 days, 1 week."
+    },
+    {
+      "id": "c10_adaptive",
+      "text": "Some researchers argue that forgetting is useful: it clears out outdated details so memory can help us make better decisions.",
+      "evidence": [
+        {
+          "source": "richards2017",
+          "quote": "Specifically, we argue that transience (1) enhances flexibility, by reducing the influence of outdated information on memory-guided decision-making, and (2) prevents overfitting to specific past events, thereby promoting generalization.",
+          "locator": "Abstract"
+        },
+        {
+          "source": "richards2017",
+          "quote": "Rather, the goal of memory is to optimize decision-making. As such, transience is as important as persistence in mnemonic systems.",
+          "locator": "Abstract"
+        },
+        {
+          "source": "anderson1991",
+          "quote": "It is argued that human memory has the form it does because it is adapted to these environmental relationships.",
+          "locator": "Abstract"
+        }
+      ],
+      "status": "verified",
+      "note": "Richards & Frankland is a theoretical review/proposal ('we propose', 'we argue'); narrate as an argument, not an established fact."
+    }
+  ],
+  "ebbinghaus_data": {
+    "unit": "Savings (Q): percentage of the original learning time saved when relearning (Ebbinghaus's measure of what was retained). NOT percent of syllables recalled.",
+    "points": [
+      [
+        "20 minutes",
+        0.33,
+        58.2
+      ],
+      [
+        "1 hour",
+        1.0,
+        44.2
+      ],
+      [
+        "about 9 hours",
+        8.8,
+        35.8
+      ],
+      [
+        "1 day",
+        24.0,
+        33.7
+      ],
+      [
+        "2 days",
+        48.0,
+        27.8
+      ],
+      [
+        "6 days",
+        144.0,
+        25.4
+      ],
+      [
+        "31 days",
+        744.0,
+        21.1
+      ]
+    ],
+    "quote": "After 24 hours about one third was always remembered; after 6 days about one fourth, and after a whole month fully one fifth of the first work persisted in effect.",
+    "locator": "Values transcribed from the Section 29 summary table (scanned image table23.jpg, columns 'After X hours' and 'Q'); quote from Chapter VII, Section 29, para. 1 of the Ruger & Bussenius translation. The table's 'forgotten' column (100-Q) reads 41.8, 55.8, 64.2, 66.3, 72.2, 74.6, 78.9, and Jenkins & Dallenbach (1924, p. 605) restate exactly these forgotten percentages; the 33.7 value is also quoted in Ebbinghaus's text."
+  },
+  "visuals": [
+    {
+      "title": "Hermann Ebbinghaus, portrait photograph",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ebbinghaus2.jpg",
+      "author": "Unknown author",
+      "date": "before 1909",
+      "licence": "{{PD-old-70}} (Public domain)",
+      "rights_basis": "Photograph of Ebbinghaus (d. 1909) taken before 1909; Commons tags it as author died more than 70 years ago. Author unknown, so this rests on age of the photo (>115 years)."
+    },
+    {
+      "title": "Hermann Ebbinghaus, portrait (Humboldt University collections)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Ebbinghaus.jpg",
+      "author": "Müller, Marie (as stated on the file page)",
+      "date": "given as 1850 on the file page (likely wrong; 1850 is Ebbinghaus's birth year)",
+      "licence": "{{PD-old}} (Public domain)",
+      "rights_basis": "Portrait of a man who died in 1909, so the photo predates 1909. The file page's date and author information looks unreliable, so prefer Ebbinghaus2.jpg."
+    },
+    {
+      "title": "Portrait of Herman Ebbinghaus, Zeitschrift für Psychologie, 1909 (Wellcome Collection)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Zeitschrift_fur_Psychologie,_1909;_Herman_Ebbinghaus._Wellcome_L0003734.jpg",
+      "author": "Not stated (Wellcome Images)",
+      "date": "1909 (publication)",
+      "licence": "CC BY 4.0 (Wellcome Images)",
+      "rights_basis": "Not tagged PD on Commons; licensed CC BY 4.0, so on-screen attribution to Wellcome Collection is required. The underlying 1909 publication is over 115 years old."
+    },
+    {
+      "title": "Memory: A Contribution to Experimental Psychology (1913), full scanned book (DjVu)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Memory_(1913).djvu",
+      "author": "Hermann Ebbinghaus (trans. Ruger & Bussenius)",
+      "date": "1913",
+      "licence": "{{PD-US}}",
+      "rights_basis": "US publication in 1913 (before 1931). Can supply page scans, e.g. Chapter VII and the Section 29 table."
+    },
+    {
+      "title": "Memory (1913), graphic on page 42",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Memory_1913_pg_42.png",
+      "author": "Hermann Ebbinghaus",
+      "date": "1913",
+      "licence": "{{PD-US}}",
+      "rights_basis": "US publication in 1913 (before 1931). Content is a figure/graphic from the book; check what it shows before use."
+    },
+    {
+      "title": "Memory (1913), graphic on page 43 (upper)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Memory_1913_pg_43a.png",
+      "author": "Hermann Ebbinghaus",
+      "date": "1913",
+      "licence": "{{PD-US}}",
+      "rights_basis": "US publication in 1913 (before 1931)."
+    },
+    {
+      "title": "Memory (1913), graphic labelled page 44 (file name pg 48)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Memory_1913_pg_48.png",
+      "author": "Hermann Ebbinghaus",
+      "date": "1913",
+      "licence": "{{PD-US}}",
+      "rights_basis": "US publication in 1913 (before 1931). The file name says pg 48 but the description says page 44; check before use."
+    },
+    {
+      "title": "Über das Gedächtnis (1885), Fig. 2: learning times across successive syllable series",
+      "page_url": "https://commons.wikimedia.org/wiki/File:%C3%9Cber_das_Ged%C3%A4chtnis._Untersuchungen_zur_experimentellen_Psychologie,_Fig_2.png",
+      "author": "Hermann Ebbinghaus",
+      "date": "1885",
+      "licence": "{{PD-old-70-expired}}",
+      "rights_basis": "Published 1885; author died 1909 (more than 70 years ago). This is a learning-time figure, NOT the forgetting curve."
+    },
+    {
+      "title": "Über das Gedächtnis (1885), Fig. 4",
+      "page_url": "https://commons.wikimedia.org/wiki/File:%C3%9Cber_das_Ged%C3%A4chtnis._Untersuchungen_zur_experimentellen_Psychologie,_Fig_4.png",
+      "author": "Hermann Ebbinghaus",
+      "date": "1885",
+      "licence": "{{PD-old-70-expired}}",
+      "rights_basis": "Published 1885; author died 1909."
+    },
+    {
+      "title": "Wundt research group, Leipzig, ca. 1880 (19th-century psychology laboratory)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Wundt-research-group.jpg",
+      "author": "Unknown author",
+      "date": "circa 1880",
+      "licence": "{{PD-old}}",
+      "rights_basis": "Created around 1880 (before 1900); anonymous work, published more than 70 years ago."
+    },
+    {
+      "title": "Introspection experiments in Leipzig (Wundt's laboratory), alternate version",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Leipzig%27te_i%C3%A7g%C3%B6zlem_denemeleri.jpg",
+      "author": "Unknown author",
+      "date": "by 1920 (Commons also places it in 'Scientists in 1880')",
+      "licence": "{{PD-old}}",
+      "rights_basis": "Anonymous photograph over 100 years old. Source unknown, so it is weaker than Wundt-research-group.jpg."
+    },
+    {
+      "title": "Sir Frederic Charles Bartlett, 1948 (Bassano Ltd, National Portrait Gallery negative)",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Frederic_Bartlett_in_1948.jpg",
+      "author": "Bassano Ltd",
+      "date": "1948-02-05",
+      "licence": "{{PD-Scan|PD-UK-unknown}}",
+      "rights_basis": "Commons treats it as a UK work of unknown authorship more than 70 years old. RISK: Bassano Ltd is a named studio and US copyright status for a 1948 photo is uncertain. Use with caution or replace with a graphic."
+    }
+  ],
+  "warnings": [
+    "Network: psychclassics.yorku.ca, PubMed, Europe PMC, PLOS, Crossref and archive.org were blocked at first. With approval, they were added to the 'studio' environment's allowed hosts. ScienceDirect, JSTOR, APA PsycNet and archive.org data nodes were not reachable, so I could not open the Loftus & Palmer abstract, the Jenkins & Dallenbach JSTOR page, or Bartlett's book.",
+    "Ebbinghaus's measure is SAVINGS in relearning time, not % of material recalled. The popular claim 'we forget X% within a day' misstates it. On a chart, label the y-axis 'relearning time saved (%)'.",
+    "Ebbinghaus's '9 hours' interval is 8.8 hours in his table. The 1-hour and 8.8-hour values had a time-of-day correction that he himself calls unreliable. He also suspected the 24-hour value (33.7) was 1-2 points too high, though a later control test gave 33.4.",
+    "Both the 1885 study and the 2015 replication used a single subject with nonsense syllables. Avoid generalising the exact numbers to all memory.",
+    "Jenkins & Dallenbach (1924) had only two main subjects. The quotes come from Internet Archive OCR of the 1924 journal issue, with trivial OCR glitches corrected (noted per claim).",
+    "Loftus & Palmer (1974): the exact speed means per verb and the broken-glass counts were NOT verified from an opened source. Use only the qualitative finding, or verify the numbers from the original before narrating them.",
+    "Bartlett (1932): the primary text was not opened. The famous 'imaginative reconstruction' line is confirmed only as quoted by Liu et al. (2021), whose wording likely differs from Bartlett's. Do not show it as a verbatim on-screen quote. Details of the original War of the Ghosts procedure are unverified.",
+    "No public-domain image of Bartlett was found with secure rights. The 1948 Bassano photo carries PD-UK-unknown but has US and authorship uncertainty. No images of living scientists are included.",
+    "Wellcome portrait of Ebbinghaus is CC BY 4.0, not PD: on-screen credit is required.",
+    "Commons file Ebbinghaus.jpg lists date 1850 (Ebbinghaus's birth year), which is almost certainly wrong. Prefer Ebbinghaus2.jpg.",
+    "Commons search API was rate-limited/busy during research. Visuals were found mainly via category listings, so further lab-apparatus images (e.g. memory drums, chronoscopes) may exist but were not checked."
+  ]
+}

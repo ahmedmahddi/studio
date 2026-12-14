@@ -1,0 +1,670 @@
+{
+  "manifest_version": 1,
+  "project": "why-we-forget",
+  "title": "Why We Forget: The 140-Year Hunt for How Memory Works",
+  "generator": "ChatGPT (image generation, owner's existing Plus subscription)",
+  "delivery": {
+    "how": "Paste the whole of IMAGE_PRODUCTION_BRIEF.md into ONE new ChatGPT conversation and send it. ChatGPT generates the images one by one, in the listed order. Download each image as it appears (any filename is fine), put all the downloads into one ZIP, and give the ZIP to Claude. Nothing needs renaming, resizing or sorting.",
+    "matching": "The importer matches each file by the shot code in its name (e.g. 'WL-03') when present; otherwise by download order, checked against each slot's shape and transparency, and shows a labelled contact sheet for review.",
+    "landscape_size": "1536x1024 (ChatGPT landscape). The video uses a 16:9 crop of the middle 1536x864 band, so nothing important may sit in the top or bottom 80 pixels.",
+    "layer_size": "1536x1024 PNG with a transparent background."
+  },
+  "identity": {
+    "name": "Lantern of Memory: Why We Forget",
+    "logline": "Memories are warm lantern-lights; forgetting is the slate fog that gathers around them. Some lights fade, some are knocked out by new ones, and some are rebuilt a little differently each time they are lit.",
+    "style": "Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.",
+    "palette": [
+      {
+        "name": "Lantern amber",
+        "hex": "#E8A33D",
+        "use": "new experiences, memories that last, warm light, key accent"
+      },
+      {
+        "name": "Ember",
+        "hex": "#B5532E",
+        "use": "deep warm shadows, sunsets"
+      },
+      {
+        "name": "Parchment",
+        "hex": "#F2E6CF",
+        "use": "highlights, paper, typography"
+      },
+      {
+        "name": "Routine slate",
+        "hex": "#5B6B7A",
+        "use": "routine, repetition, fading time"
+      },
+      {
+        "name": "Fog",
+        "hex": "#A9B4BE",
+        "use": "haze, distance, mist"
+      },
+      {
+        "name": "Night ink",
+        "hex": "#0E1116",
+        "use": "deep backgrounds, vignettes"
+      }
+    ],
+    "rules": [
+      "No text, letters, numbers, logos, signatures or watermarks anywhere in the image.",
+      "No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters.",
+      "Do not imitate the style of any named living artist or studio.",
+      "Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify.",
+      "Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important).",
+      "Leave calm negative space where the shot notes say text will be placed.",
+      "No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind."
+    ],
+    "characters": {
+      "adult": "THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.",
+      "researcher": "THE RESEARCHER: a bearded man of about thirty in an 1880s dark frock coat and waistcoat, seen ONLY from behind or as a small silhouette at a desk; never a face. He is a dramatised stand-in, not a portrait of anyone."
+    },
+    "motifs": [
+      "Amber lantern-lights = memories. They dim and drift away when forgotten, flicker when disturbed by slate-grey shapes (interference), and re-light slightly changed when recalled (reconstruction).",
+      "The adult's mustard-yellow scarf is the channel's recurring thread: the viewer's stand-in in the present.",
+      "The same desk composition is used in 1880 and in the present day, so the two match-cut.",
+      "The film opens on an ordinary evening and closes on a dawn hilltop (bookend: forgetting, then renewal)."
+    ]
+  },
+  "shots": [
+    {
+      "code": "WF-01",
+      "file": "wf01_ordinary_evening.png",
+      "scene": "s01",
+      "cue": {
+        "sentence": 0,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Hook: an ordinary day already slipping away.",
+      "scene_prompt": "THE ADULT sits alone at a small kitchen table by a tall window at dusk, seen in three-quarter rear view, a half-finished cup of tea and a plate beside them. The room is in cool routine slate tones. Through the open window, a dozen tiny amber lantern-lights drift up and away into the blue evening, fading as they go.",
+      "composition": "Medium-wide. The adult sits right of centre, the window fills the left half. The drifting lights trail from the window towards the upper left.",
+      "camera_angle": "Seated eye level, 35 mm feel.",
+      "lighting": "Cool blue dusk from the window, one small warm lamp on the table; the scarf is the only strong yellow.",
+      "layers": {
+        "foreground": "table edge, cup",
+        "midground": "the adult at the table",
+        "background": "window, evening sky, drifting lights"
+      },
+      "camera_move": "Slow push-in towards the window (1.00 to 1.08) as the lights drift away.",
+      "transition": {
+        "in": "fade from black",
+        "out": "film dissolve to WF-02"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.\nSCENE: THE ADULT sits alone at a small kitchen table by a tall window at dusk, seen in three-quarter rear view, a half-finished cup of tea and a plate beside them. The room is in cool routine slate tones. Through the open window, a dozen tiny amber lantern-lights drift up and away into the blue evening, fading as they go.\nCOMPOSITION: Medium-wide. The adult sits right of centre, the window fills the left half. The drifting lights trail from the window towards the upper left.\nCAMERA: Seated eye level, 35 mm feel.\nLIGHTING: Cool blue dusk from the window, one small warm lamp on the table; the scarf is the only strong yellow.\nDEPTH: foreground: table edge, cup; midground: the adult at the table; background: window, evening sky, drifting lights.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 0.8
+    },
+    {
+      "code": "WF-02",
+      "file": "wf02_corridor_of_days.png",
+      "scene": "s01",
+      "cue": {
+        "sentence": 4,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Title card: identical days dissolving into fog.",
+      "scene_prompt": "An endless corridor of identical grey doors receding into slate fog, each doorway faintly lit; near the camera a few doors glow warm amber, the rest fade to grey in the distance. Loose blank paper pages float down the corridor.",
+      "composition": "Symmetrical one-point perspective, vanishing point at centre.",
+      "camera_angle": "Eye level, 28 mm feel.",
+      "lighting": "Cool diffuse fog light; warm amber spill from the nearest doors.",
+      "layers": {
+        "foreground": "floating blank pages",
+        "midground": "near amber doorways",
+        "background": "grey doors receding into fog"
+      },
+      "camera_move": "Slow forward dolly down the corridor (scale 1.00 to 1.12).",
+      "transition": {
+        "in": "film dissolve from WF-01",
+        "out": "dissolve to the archival portrait (s02)"
+      },
+      "text_space": "The centre third (around the vanishing point) holds the title 'Why We Forget'.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: An endless corridor of identical grey doors receding into slate fog, each doorway faintly lit; near the camera a few doors glow warm amber, the rest fade to grey in the distance. Loose blank paper pages float down the corridor.\nCOMPOSITION: Symmetrical one-point perspective, vanishing point at centre.\nCAMERA: Eye level, 28 mm feel.\nLIGHTING: Cool diffuse fog light; warm amber spill from the nearest doors.\nDEPTH: foreground: floating blank pages; midground: near amber doorways; background: grey doors receding into fog.\nNEGATIVE SPACE: The centre third (around the vanishing point) holds the title 'Why We Forget'. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 9.4
+    },
+    {
+      "code": "WF-03",
+      "file": "wf03_study_1879.png",
+      "scene": "s02",
+      "cue": {
+        "sentence": 1,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "The self-experiment: lamplit study, 1879.",
+      "scene_prompt": "A modest 1879 scholar's study at night. THE RESEARCHER sits at a wooden desk, seen from directly behind, bent over rows of small blank paper cards laid out in neat lines. An oil lamp, an open pocket watch, an inkwell and a closed notebook. Bookshelves fade into darkness.",
+      "composition": "The desk and figure sit in the right half; the cards spread across the lower centre. Left third is dark shelving.",
+      "camera_angle": "Slightly above, over-the-shoulder from behind, 35 mm feel.",
+      "lighting": "A single warm oil lamp, deep ember shadows, dust in the lamplight.",
+      "layers": {
+        "foreground": "desk edge with cards",
+        "midground": "the researcher",
+        "background": "shelves in darkness"
+      },
+      "camera_move": "Slow lateral truck right (3% of width) towards the lamp.",
+      "transition": {
+        "in": "dissolve from portrait",
+        "out": "cut to WF-04 (insert)"
+      },
+      "text_space": "Upper-left dark shelving can hold a source caption.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE RESEARCHER: a bearded man of about thirty in an 1880s dark frock coat and waistcoat, seen ONLY from behind or as a small silhouette at a desk; never a face. He is a dramatised stand-in, not a portrait of anyone.\nSCENE: A modest 1879 scholar's study at night. THE RESEARCHER sits at a wooden desk, seen from directly behind, bent over rows of small blank paper cards laid out in neat lines. An oil lamp, an open pocket watch, an inkwell and a closed notebook. Bookshelves fade into darkness.\nCOMPOSITION: The desk and figure sit in the right half; the cards spread across the lower centre. Left third is dark shelving.\nCAMERA: Slightly above, over-the-shoulder from behind, 35 mm feel.\nLIGHTING: A single warm oil lamp, deep ember shadows, dust in the lamplight.\nDEPTH: foreground: desk edge with cards; midground: the researcher; background: shelves in darkness.\nNEGATIVE SPACE: Upper-left dark shelving can hold a source caption. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 29.3
+    },
+    {
+      "code": "WF-04",
+      "file": "wf04_cards_and_watch.png",
+      "scene": "s02",
+      "cue": {
+        "sentence": 3,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Insert: learning, timed.",
+      "scene_prompt": "Close-up of a man's hands in 1880s cuffs turning over one small blank card among neat rows of blank cards on a wooden desk. An open brass pocket watch beside them, its hands visible but no numerals readable. The cards are completely blank.",
+      "composition": "Tight insert; the watch in the left third, hands and cards centre-right.",
+      "camera_angle": "Top-down at a 60-degree angle, macro 85 mm feel, shallow depth of field.",
+      "lighting": "Warm lamplight from the upper right, rich ember shadows.",
+      "layers": {
+        "foreground": "cards in focus",
+        "midground": "hands",
+        "background": "desk grain falling out of focus"
+      },
+      "camera_move": "Very slow push-in on the watch (1.00 to 1.06).",
+      "transition": {
+        "in": "cut from WF-03",
+        "out": "zoom-through into the chart (s03)"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Close-up of a man's hands in 1880s cuffs turning over one small blank card among neat rows of blank cards on a wooden desk. An open brass pocket watch beside them, its hands visible but no numerals readable. The cards are completely blank.\nCOMPOSITION: Tight insert; the watch in the left third, hands and cards centre-right.\nCAMERA: Top-down at a 60-degree angle, macro 85 mm feel, shallow depth of field.\nLIGHTING: Warm lamplight from the upper right, rich ember shadows.\nDEPTH: foreground: cards in focus; midground: hands; background: desk grain falling out of focus.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 43.5
+    },
+    {
+      "code": "WF-05",
+      "file": "wf05_descending_stair.png",
+      "scene": "s03",
+      "cue": {
+        "sentence": 4,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "The curve as a landscape: steep, then gentle.",
+      "scene_prompt": "A vast staircase carved into a misty cliff, descending from upper left to lower right: the first steps are very steep and tall, then they become long, almost flat terraces that stretch away into fog. Small amber lanterns sit on each step, bright at the top and growing dimmer further down, but never quite going out.",
+      "composition": "The steep section occupies the left third, the long flat terraces sweep across the right two-thirds.",
+      "camera_angle": "Side-on, slightly elevated, 50 mm feel.",
+      "lighting": "Late-afternoon light from the left, slate fog to the right.",
+      "layers": {
+        "foreground": "nearest terraces",
+        "midground": "the staircase",
+        "background": "cliff and fog"
+      },
+      "camera_move": "Slow pan left to right following the steps downwards.",
+      "transition": {
+        "in": "dissolve from the chart",
+        "out": "dissolve to WF-06"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A vast staircase carved into a misty cliff, descending from upper left to lower right: the first steps are very steep and tall, then they become long, almost flat terraces that stretch away into fog. Small amber lanterns sit on each step, bright at the top and growing dimmer further down, but never quite going out.\nCOMPOSITION: The steep section occupies the left third, the long flat terraces sweep across the right two-thirds.\nCAMERA: Side-on, slightly elevated, 50 mm feel.\nLIGHTING: Late-afternoon light from the left, slate fog to the right.\nDEPTH: foreground: nearest terraces; midground: the staircase; background: cliff and fog.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 75.0
+    },
+    {
+      "code": "WF-06",
+      "file": "wf06_study_at_night.png",
+      "scene": "s04",
+      "cue": {
+        "sentence": 0,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "The puzzle at night: did sleep slow forgetting?",
+      "scene_prompt": "The same 1879 study late at night, now empty: the lamp turned low, the cards stacked. Through the window, a moonlit small German town asleep, its roofs silver, only one or two windows still glowing amber.",
+      "composition": "The window fills the centre; the desk silhouette is in the lower right foreground.",
+      "camera_angle": "Eye level from inside the room, 35 mm feel.",
+      "lighting": "Cool moonlight, a very low warm lamp glow.",
+      "layers": {
+        "foreground": "desk silhouette",
+        "midground": "window frame",
+        "background": "sleeping town under moonlight"
+      },
+      "camera_move": "Slow push towards the window (1.00 to 1.07).",
+      "transition": {
+        "in": "dissolve from WF-05",
+        "out": "fade through black to WF-07"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: The same 1879 study late at night, now empty: the lamp turned low, the cards stacked. Through the window, a moonlit small German town asleep, its roofs silver, only one or two windows still glowing amber.\nCOMPOSITION: The window fills the centre; the desk silhouette is in the lower right foreground.\nCAMERA: Eye level from inside the room, 35 mm feel.\nLIGHTING: Cool moonlight, a very low warm lamp glow.\nDEPTH: foreground: desk silhouette; midground: window frame; background: sleeping town under moonlight.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 86.8
+    },
+    {
+      "code": "WF-07",
+      "file": "wf07_dormitory_sleep.png",
+      "scene": "s05",
+      "cue": {
+        "sentence": 2,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Sleep: memories held steady.",
+      "scene_prompt": "A 1920s university dormitory room at night, two narrow iron beds with sleeping figures seen only as shapes under blankets, far from camera. Above the beds, a few amber lantern-lights hover calmly, perfectly still.",
+      "composition": "Wide; the beds sit in the lower half, the still lights in the upper centre.",
+      "camera_angle": "Eye level from the doorway, 28 mm feel.",
+      "lighting": "Moonlight through tall windows, very still, deep blue.",
+      "layers": {
+        "foreground": "door frame edge",
+        "midground": "beds and sleepers",
+        "background": "tall windows"
+      },
+      "camera_move": "Almost static; a 1% drift to stress stillness.",
+      "transition": {
+        "in": "fade up from black",
+        "out": "hard cut to WF-08 (contrast)"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A 1920s university dormitory room at night, two narrow iron beds with sleeping figures seen only as shapes under blankets, far from camera. Above the beds, a few amber lantern-lights hover calmly, perfectly still.\nCOMPOSITION: Wide; the beds sit in the lower half, the still lights in the upper centre.\nCAMERA: Eye level from the doorway, 28 mm feel.\nLIGHTING: Moonlight through tall windows, very still, deep blue.\nDEPTH: foreground: door frame edge; midground: beds and sleepers; background: tall windows.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 114.6
+    },
+    {
+      "code": "WF-08",
+      "file": "wf08_busy_street_interference.png",
+      "scene": "s05",
+      "cue": {
+        "sentence": 4,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Waking: new experience interferes.",
+      "scene_prompt": "A bustling 1920s American college-town street at midday, crowds of small, unidentifiable figures, a tram, flapping blank newspapers. Among them, a handful of amber lantern-lights are being jostled and dimmed by swirling slate-grey shapes.",
+      "composition": "Wide, busy; the amber lights cluster in the centre being pushed apart.",
+      "camera_angle": "Slightly elevated, 35 mm feel.",
+      "lighting": "Flat, bright overcast daylight in slate tones; the amber lights are the only warmth.",
+      "layers": {
+        "foreground": "blowing blank papers",
+        "midground": "crowds and tram",
+        "background": "storefronts"
+      },
+      "camera_move": "Quick handheld-feel drift (2% shake) then settle.",
+      "transition": {
+        "in": "hard cut from WF-07",
+        "out": "dissolve to WF-09"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A bustling 1920s American college-town street at midday, crowds of small, unidentifiable figures, a tram, flapping blank newspapers. Among them, a handful of amber lantern-lights are being jostled and dimmed by swirling slate-grey shapes.\nCOMPOSITION: Wide, busy; the amber lights cluster in the centre being pushed apart.\nCAMERA: Slightly elevated, 35 mm feel.\nLIGHTING: Flat, bright overcast daylight in slate tones; the amber lights are the only warmth.\nDEPTH: foreground: blowing blank papers; midground: crowds and tram; background: storefronts.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 124.4
+    },
+    {
+      "code": "WF-09",
+      "file": "wf09_desk_present_day.png",
+      "scene": "s06",
+      "cue": {
+        "sentence": 0,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "135 years later, the same desk.",
+      "scene_prompt": "A present-day small study at night in exactly the same composition as the 1879 study: a plain wooden desk with a closed laptop, a phone face-down, a desk lamp, neat stacks of blank index cards, and an empty office chair pushed back. The scene is empty of people.",
+      "composition": "Desk in the right half, cards across the lower centre, dark shelving in the left third (matching WF-03).",
+      "camera_angle": "Slightly above, from behind the chair, 35 mm feel (match WF-03).",
+      "lighting": "A single warm desk lamp, cool blue monitor-free shadows.",
+      "layers": {
+        "foreground": "desk edge with cards",
+        "midground": "chair and desk",
+        "background": "shelves"
+      },
+      "camera_move": "Slow lateral truck right, the same speed as WF-03 for the match cut.",
+      "transition": {
+        "in": "match cut from WF-03 composition",
+        "out": "dissolve to WF-10"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A present-day small study at night in exactly the same composition as the 1879 study: a plain wooden desk with a closed laptop, a phone face-down, a desk lamp, neat stacks of blank index cards, and an empty office chair pushed back. The scene is empty of people.\nCOMPOSITION: Desk in the right half, cards across the lower centre, dark shelving in the left third (matching WF-03).\nCAMERA: Slightly above, from behind the chair, 35 mm feel (match WF-03).\nLIGHTING: A single warm desk lamp, cool blue monitor-free shadows.\nDEPTH: foreground: desk edge with cards; midground: chair and desk; background: shelves.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 146.4
+    },
+    {
+      "code": "WF-10",
+      "file": "wf10_lanterns_spaced_path.png",
+      "scene": "s07",
+      "cue": {
+        "sentence": 2,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Spacing: many small lights over time.",
+      "scene_prompt": "At dusk, a winding hillside path dotted with small amber lanterns spaced at even intervals over three low hills, all still glowing. In the foreground, THE ADULT walks the path, seen from behind. In the far valley to the right, a single large bonfire is burning out to grey smoke.",
+      "composition": "The path winds from lower left to the upper right; the dying bonfire is small, far right.",
+      "camera_angle": "Slightly elevated, behind the adult, 35 mm feel.",
+      "lighting": "Fading golden dusk light, cool slate valley.",
+      "layers": {
+        "foreground": "the adult on the path",
+        "midground": "lanterns over the hills",
+        "background": "valley with dying bonfire"
+      },
+      "camera_move": "Slow crane up and forward over the path (1.00 to 1.10).",
+      "transition": {
+        "in": "dissolve from WF-09",
+        "out": "dissolve to WF-11"
+      },
+      "text_space": "Upper-left sky can hold a counter and source caption.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.\nSCENE: At dusk, a winding hillside path dotted with small amber lanterns spaced at even intervals over three low hills, all still glowing. In the foreground, THE ADULT walks the path, seen from behind. In the far valley to the right, a single large bonfire is burning out to grey smoke.\nCOMPOSITION: The path winds from lower left to the upper right; the dying bonfire is small, far right.\nCAMERA: Slightly elevated, behind the adult, 35 mm feel.\nLIGHTING: Fading golden dusk light, cool slate valley.\nDEPTH: foreground: the adult on the path; midground: lanterns over the hills; background: valley with dying bonfire.\nNEGATIVE SPACE: Upper-left sky can hold a counter and source caption. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 182.6
+    },
+    {
+      "code": "WF-11",
+      "file": "wf11_rebuilt_house.png",
+      "scene": "s08",
+      "cue": {
+        "sentence": 1,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Reconstruction: memory is rebuilt, not replayed.",
+      "scene_prompt": "A small house being rebuilt in mid-air out of floating fragments: blank paper scraps, pieces of glowing amber light, and slate-grey fog. Some parts are solid, some are still drifting into place, and some pieces fit slightly differently from the gaps. THE ADULT stands at the bottom of the frame, seen from behind, looking up at it.",
+      "composition": "The house floats centre; the adult is small in the lower centre.",
+      "camera_angle": "Low angle looking up, 28 mm feel.",
+      "lighting": "Soft warm light from within the house, cool fog around.",
+      "layers": {
+        "foreground": "the adult",
+        "midground": "the floating house",
+        "background": "foggy evening sky"
+      },
+      "camera_move": "Slow push-in towards the house (1.00 to 1.08) with fragments drifting.",
+      "transition": {
+        "in": "dissolve from WF-10",
+        "out": "dissolve to WF-12"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.\nSCENE: A small house being rebuilt in mid-air out of floating fragments: blank paper scraps, pieces of glowing amber light, and slate-grey fog. Some parts are solid, some are still drifting into place, and some pieces fit slightly differently from the gaps. THE ADULT stands at the bottom of the frame, seen from behind, looking up at it.\nCOMPOSITION: The house floats centre; the adult is small in the lower centre.\nCAMERA: Low angle looking up, 28 mm feel.\nLIGHTING: Soft warm light from within the house, cool fog around.\nDEPTH: foreground: the adult; midground: the floating house; background: foggy evening sky.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 205.5
+    },
+    {
+      "code": "WF-12",
+      "file": "wf12_book_of_light.png",
+      "scene": "s08",
+      "cue": {
+        "sentence": 3,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "A story that changes as it is retold.",
+      "scene_prompt": "An old open book on a dark wooden table. Its blank pages lift off one by one and drift upwards, turning into small paper birds made of amber light; as they rise, each bird changes shape slightly from the last. The pages carry no writing.",
+      "composition": "The book in the lower third, the rising birds fill the upper two-thirds.",
+      "camera_angle": "Eye level with the table, 50 mm feel.",
+      "lighting": "Warm glow from the pages themselves, night-ink background.",
+      "layers": {
+        "foreground": "book",
+        "midground": "rising light-birds",
+        "background": "darkness"
+      },
+      "camera_move": "Slow tilt up following the birds.",
+      "transition": {
+        "in": "dissolve from WF-11",
+        "out": "fade through black to WF-13"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: An old open book on a dark wooden table. Its blank pages lift off one by one and drift upwards, turning into small paper birds made of amber light; as they rise, each bird changes shape slightly from the last. The pages carry no writing.\nCOMPOSITION: The book in the lower third, the rising birds fill the upper two-thirds.\nCAMERA: Eye level with the table, 50 mm feel.\nLIGHTING: Warm glow from the pages themselves, night-ink background.\nDEPTH: foreground: book; midground: rising light-birds; background: darkness.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 214.5
+    },
+    {
+      "code": "WF-13",
+      "file": "wf13_screening_room_1974.png",
+      "scene": "s09",
+      "cue": {
+        "sentence": 1,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "The film: a crash shown, a question asked.",
+      "scene_prompt": "A small 1970s university classroom darkened for a film: rows of seated people seen only from behind as silhouettes, a projector beam cutting through dusty air, the screen at the front glowing a soft blank amber with no image on it.",
+      "composition": "The screen in the upper centre, the projector beam from the upper right.",
+      "camera_angle": "From the back row, eye level, 35 mm feel.",
+      "lighting": "Only the projector light; deep slate shadows.",
+      "layers": {
+        "foreground": "backs of heads",
+        "midground": "rows of seats",
+        "background": "the glowing blank screen"
+      },
+      "camera_move": "Slow push towards the screen (1.00 to 1.06).",
+      "transition": {
+        "in": "fade up from black",
+        "out": "cut to WF-14"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A small 1970s university classroom darkened for a film: rows of seated people seen only from behind as silhouettes, a projector beam cutting through dusty air, the screen at the front glowing a soft blank amber with no image on it.\nCOMPOSITION: The screen in the upper centre, the projector beam from the upper right.\nCAMERA: From the back row, eye level, 35 mm feel.\nLIGHTING: Only the projector light; deep slate shadows.\nDEPTH: foreground: backs of heads; midground: rows of seats; background: the glowing blank screen.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 233.1
+    },
+    {
+      "code": "WF-14",
+      "file": "wf14_glass_never_there.png",
+      "scene": "s09",
+      "cue": {
+        "sentence": 4,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "False memory: glass that was never there.",
+      "scene_prompt": "Shards of broken glass hang suspended in the air over an empty, rain-wet night street, catching amber streetlight; at the edges of the frame the shards are dissolving into slate mist, as if they were never real. No cars, no people.",
+      "composition": "Shards concentrated in the centre, dissolving towards the edges.",
+      "camera_angle": "Low angle, 35 mm feel, shallow depth of field.",
+      "lighting": "Amber streetlight from the left, blue night elsewhere.",
+      "layers": {
+        "foreground": "nearest shards in focus",
+        "midground": "more shards",
+        "background": "empty wet street"
+      },
+      "camera_move": "Very slow drift right with shards at different depths (2.5D).",
+      "transition": {
+        "in": "cut from WF-13",
+        "out": "dissolve to WF-15"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Shards of broken glass hang suspended in the air over an empty, rain-wet night street, catching amber streetlight; at the edges of the frame the shards are dissolving into slate mist, as if they were never real. No cars, no people.\nCOMPOSITION: Shards concentrated in the centre, dissolving towards the edges.\nCAMERA: Low angle, 35 mm feel, shallow depth of field.\nLIGHTING: Amber streetlight from the left, blue night elsewhere.\nDEPTH: foreground: nearest shards in focus; midground: more shards; background: empty wet street.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 245.1
+    },
+    {
+      "code": "WF-15",
+      "file": "wf15_testing_cards.png",
+      "scene": "s10",
+      "cue": {
+        "sentence": 1,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Retrieval practice: testing yourself.",
+      "scene_prompt": "THE ADULT at a lamplit desk at night, seen in three-quarter rear view, turning over one of a stack of blank index cards; as each card is turned, a small amber lantern-light rises from it and stays glowing above the desk. Several such lights already hover there.",
+      "composition": "The adult left of centre, the rising lights in the upper right.",
+      "camera_angle": "Over-the-shoulder, 35 mm feel (echoes WF-03 and WF-09).",
+      "lighting": "Warm desk lamp, cool blue room.",
+      "layers": {
+        "foreground": "card stack",
+        "midground": "the adult",
+        "background": "dark room with hovering lights"
+      },
+      "camera_move": "Slow push-in (1.00 to 1.07).",
+      "transition": {
+        "in": "dissolve from WF-14",
+        "out": "dissolve to WF-16"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.\nSCENE: THE ADULT at a lamplit desk at night, seen in three-quarter rear view, turning over one of a stack of blank index cards; as each card is turned, a small amber lantern-light rises from it and stays glowing above the desk. Several such lights already hover there.\nCOMPOSITION: The adult left of centre, the rising lights in the upper right.\nCAMERA: Over-the-shoulder, 35 mm feel (echoes WF-03 and WF-09).\nLIGHTING: Warm desk lamp, cool blue room.\nDEPTH: foreground: card stack; midground: the adult; background: dark room with hovering lights.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 258.1
+    },
+    {
+      "code": "WF-16",
+      "file": "wf16_orchard_pruning.png",
+      "scene": "s11",
+      "cue": {
+        "sentence": 1,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Forgetting as pruning: clearing the outdated.",
+      "scene_prompt": "THE ADULT in an orchard at golden hour, seen from behind, pruning a fruit tree; cut twigs and leaves fall and turn into fading amber sparks before they reach the ground, while the tree's remaining branches glow healthy and strong.",
+      "composition": "The adult and tree centre-left, falling sparks centre, open orchard to the right.",
+      "camera_angle": "Eye level, 50 mm feel.",
+      "lighting": "Low warm golden-hour sun from the right, long shadows.",
+      "layers": {
+        "foreground": "falling leaves and sparks",
+        "midground": "the adult and the tree",
+        "background": "orchard rows"
+      },
+      "camera_move": "Slow lateral truck left.",
+      "transition": {
+        "in": "dissolve from WF-15",
+        "out": "dissolve to WF-17"
+      },
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.\nSCENE: THE ADULT in an orchard at golden hour, seen from behind, pruning a fruit tree; cut twigs and leaves fall and turn into fading amber sparks before they reach the ground, while the tree's remaining branches glow healthy and strong.\nCOMPOSITION: The adult and tree centre-left, falling sparks centre, open orchard to the right.\nCAMERA: Eye level, 50 mm feel.\nLIGHTING: Low warm golden-hour sun from the right, long shadows.\nDEPTH: foreground: falling leaves and sparks; midground: the adult and the tree; background: orchard rows.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 282.7
+    },
+    {
+      "code": "WF-17",
+      "file": "wf17_dawn_hilltop.png",
+      "scene": "s11",
+      "cue": {
+        "sentence": 4,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Closing: renewal at dawn.",
+      "scene_prompt": "THE ADULT stands on a hilltop at dawn, seen from behind, looking over a valley town. In the town some amber window-lights are going out while new ones are flickering on. The sky shifts from slate blue to warm parchment at the horizon.",
+      "composition": "The adult stands right of centre on the hill, the town spreads below left.",
+      "camera_angle": "Behind and slightly below the adult, 35 mm feel.",
+      "lighting": "Dawn light rising behind the far hills.",
+      "layers": {
+        "foreground": "grass on the hilltop",
+        "midground": "the adult",
+        "background": "valley town and dawn sky"
+      },
+      "camera_move": "Slow pull back (1.10 to 1.00) and fade out.",
+      "transition": {
+        "in": "dissolve from WF-16",
+        "out": "fade to black (end)"
+      },
+      "text_space": "The sky above the horizon can hold the closing line.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the same person at about forty-five, seen only from behind, in silhouette, or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D) that echoes the child's sun hat. Face never visible.\nSCENE: THE ADULT stands on a hilltop at dawn, seen from behind, looking over a valley town. In the town some amber window-lights are going out while new ones are flickering on. The sky shifts from slate blue to warm parchment at the horizon.\nCOMPOSITION: The adult stands right of centre on the hill, the town spreads below left.\nCAMERA: Behind and slightly below the adult, 35 mm feel.\nLIGHTING: Dawn light rising behind the far hills.\nDEPTH: foreground: grass on the hilltop; midground: the adult; background: valley town and dawn sky.\nNEGATIVE SPACE: The sky above the horizon can hold the closing line. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": 297.7
+    },
+    {
+      "code": "WF-T1",
+      "file": "wft1_thumbnail_watch.png",
+      "scene": "thumb",
+      "cue": {
+        "sentence": 0,
+        "offset": 0.0
+      },
+      "role": "thumbnail",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": false,
+      "purpose": "Thumbnail A: a memory dissolving.",
+      "scene_prompt": "A single antique brass pocket watch floating against a deep slate background, its lower half crumbling into hundreds of glowing amber particles that drift away. No numerals readable on the dial.",
+      "composition": "The watch in the right half; the left half is empty dark background for a large title.",
+      "camera_angle": "Straight on, 85 mm feel.",
+      "lighting": "Dramatic warm rim light, deep shadows.",
+      "layers": {
+        "foreground": "particles",
+        "midground": "the watch",
+        "background": "dark slate background"
+      },
+      "camera_move": "n/a (still)",
+      "transition": {
+        "in": "n/a",
+        "out": "n/a"
+      },
+      "text_space": "The whole left half stays empty for the thumbnail title.",
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A single antique brass pocket watch floating against a deep slate background, its lower half crumbling into hundreds of glowing amber particles that drift away. No numerals readable on the dial.\nCOMPOSITION: The watch in the right half; the left half is empty dark background for a large title.\nCAMERA: Straight on, 85 mm feel.\nLIGHTING: Dramatic warm rim light, deep shadows.\nDEPTH: foreground: particles; midground: the watch; background: dark slate background.\nNEGATIVE SPACE: The whole left half stays empty for the thumbnail title. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image. No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. No depiction of any real historical person's face; THE RESEARCHER is a generic period figure seen from behind.",
+      "intended_time": null
+    }
+  ],
+  "archival": [
+    {
+      "scene": "s02",
+      "commons": "File:Ebbinghaus2.jpg",
+      "licence": "PD-old-70",
+      "why": "Hermann Ebbinghaus is a real historical person: an authentic portrait, not an illustration."
+    },
+    {
+      "scene": "s02",
+      "commons": "File:Memory_1913_pg_42.png",
+      "licence": "PD-US",
+      "why": "A page graphic from the 1913 English translation, as period texture."
+    }
+  ],
+  "procedural": [
+    {
+      "scene": "s03",
+      "what": "Forgetting-curve line chart from Ebbinghaus's own table (relearning time saved, %)."
+    },
+    {
+      "scene": "s05",
+      "what": "Two bars, same subject and unit: 8 syllables after sleep vs 3 after waking (Jenkins & Dallenbach 1924)."
+    },
+    {
+      "scene": "s06",
+      "what": "The 2015 replication curve drawn over the 1885 curve (shape only; no invented values)."
+    },
+    {
+      "scene": "s07",
+      "what": "38 vs 68 repetitions (same unit), then a counter: 317 experiments (Cepeda et al. 2006)."
+    },
+    {
+      "scene": "s10",
+      "what": "Three-step timeline (5 min, 2 days, 1 week): which method wins at each; no numbers."
+    }
+  ],
+  "brief_generated_at": "2026-12-14T18:30:49+00:00"
+}

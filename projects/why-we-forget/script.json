@@ -8,14 +8,19 @@
     "fps": 30
   },
   "voice": {
-    "provider": "azure",
-    "voice": "en-US-AndrewMultilingualNeural",
-    "preview_provider": "flite"
+    "provider": "deepgram",
+    "voice": "aura-2-pluto-en",
+    "preview_provider": "flite",
+    "preview_voice": "slt",
+    "tempo": 1.0
   },
-  "music": null,
+  "music": {
+    "file": "assets/music/pad.wav",
+    "volume": 0.3
+  },
   "transition": {
     "type": "fade",
-    "duration": 0.7
+    "duration": 0.6
   },
   "subtitles": {
     "burn": true
@@ -23,20 +28,268 @@
   "scenes": [
     {
       "id": "s01",
-      "narration": "Replace with narration.",
       "claims": [],
+      "narration": "Think back to last Tuesday. Not the big moments, the ordinary ones. What did you have for lunch? Who was the first person you spoke to? If those details are already gone, you're in good company. In 1879, one man set out to measure exactly how fast memories slip away. What he found started a hunt that has lasted more than a hundred and forty years: the search for why we forget.",
+      "direction": "COLD OPEN. The adult in the yellow scarf at an ordinary table; amber memory-lights drift out of an open window. Title lands on the dissolve into the corridor of identical days.",
       "background": {
         "type": "color",
-        "color": "#101018",
-        "color2": "#2a2040"
+        "color": "#0e1116",
+        "color2": "#1f2a36",
+        "motion": "static"
       },
       "layers": [
         {
           "type": "text",
-          "text": "Why We Forget: The 140-Year Hunt for How Memory Works",
-          "style": "title"
+          "text": "Why We Forget",
+          "style": "title",
+          "start": 22.0
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "claims": [
+        "c1_method"
+      ],
+      "narration": "His name was Hermann Ebbinghaus, and his plan was unusual. Instead of studying memory through stories or experiences, he built lists of meaningless syllables, so that nothing he already knew could help him. Then, through 1879 and 1880, he became his own experiment. He learned series of thirteen syllables until he could recite each one twice without a mistake. Later, he learned the same series again. And he measured one thing: how much time the second learning saved him. If any time was saved, something of the first learning was still there.",
+      "direction": "Archival portrait, then the lamplit study (illustration, researcher seen from behind). Blank cards, pocket watch. Source caption: Ebbinghaus (1885).",
+      "background": {
+        "type": "color",
+        "color": "#2a1d18",
+        "color2": "#0e1116",
+        "motion": "static"
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "Ebbinghaus (1885), Über das Gedächtnis",
+          "style": "source",
+          "start": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "claims": [
+        "c2_curve"
+      ],
+      "narration": "The result became the most famous graph in memory research. One hour after learning, he needed about half of the original effort to learn a series again. After a day, only about a third of the work was still saved. But then the fall slowed down. After six days, about a quarter remained. And even after a whole month, about a fifth of the original learning was still paying off. Forgetting is fast at first, and then slow.",
+      "direction": "THE CURVE. Honest line chart from Ebbinghaus's own table: relearning time saved (%), seven intervals. Points light up on the spoken intervals. Label: one subject; savings, not recall.",
+      "background": {
+        "type": "chart",
+        "color": "#0e1116",
+        "color2": "#1f2a36",
+        "start": 0.3,
+        "box": {
+          "x": 0.1,
+          "y": 0.06,
+          "w": 0.8,
+          "h": 0.6
+        },
+        "chart": {
+          "kind": "line",
+          "title": "Ebbinghaus (1885): relearning time saved (%)",
+          "labels": [
+            "20 min",
+            "1 h",
+            "8.8 h",
+            "1 day",
+            "2 days",
+            "6 days",
+            "31 days"
+          ],
+          "values": [
+            58.2,
+            44.2,
+            35.8,
+            33.7,
+            27.8,
+            25.4,
+            21.1
+          ],
+          "min": 0,
+          "max": 70,
+          "duration": 6.0
+        }
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "One subject: Ebbinghaus himself. Measured as time saved, not words recalled.",
+          "style": "caption",
+          "position": {
+            "x": 0.5,
+            "y": 0.73
+          },
+          "start": 4.0
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "claims": [
+        "c6b_ebbinghaus_sleep_hint"
+      ],
+      "narration": "But one part of the curve looked wrong to him. Between about nine hours and a full day, he had barely forgotten anything more. Ebbinghaus suspected an error. Even if night and sleep slowed forgetting, he wrote, the figure still didn't seem credible. So he set the puzzle aside.",
+      "direction": "The study at night: moonlit window, the sleeping town. The curve's flat stretch between 8.8 h and 1 day glows on a ghosted chart.",
+      "background": {
+        "type": "color",
+        "color": "#0e1116",
+        "color2": "#1b2230",
+        "motion": "static"
+      },
+      "layers": []
+    },
+    {
+      "id": "s05",
+      "claims": [
+        "c6_sleep",
+        "c6b_ebbinghaus_sleep_hint"
+      ],
+      "narration": "Almost forty years later, two researchers at Cornell, Jenkins and Dallenbach, picked that puzzle up. Their study was tiny, with just two main volunteers. The volunteers learned nonsense syllables, and then either went to sleep, or carried on with their day. After eight hours of sleep, one of them recalled eight syllables. After eight hours awake, only three. Awake, recall kept falling. After sleep, it levelled off. Their conclusion changed the question. Forgetting, they wrote, is not so much the decay of old memories as the interference of the new with the old. And Ebbinghaus's strange figures? Not only credible, they said. Confirmed.",
+      "direction": "Night dormitory (sleep) against a busy daytime street (interference): slate shapes jostle amber lights. Two-bar graphic, same subject, same unit: 8 vs 3 syllables. Source caption.",
+      "background": {
+        "type": "color",
+        "color": "#0e1116",
+        "color2": "#1f2a36",
+        "motion": "static"
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "Jenkins & Dallenbach (1924), American Journal of Psychology",
+          "style": "source",
+          "start": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "claims": [
+        "c3_replication"
+      ],
+      "narration": "In 2015, two researchers repeated Ebbinghaus's experiment as closely as they could. Again there was a single subject: one of the authors, who spent seventy hours learning and relearning lists. His forgetting curve looked remarkably like the original. And it was not completely smooth. Starting at the twenty-four hour mark, there was a small jump upward. More than a century later, Ebbinghaus's bump was still there.",
+      "direction": "Match cut: the 1880 desk becomes a modern desk in the same composition, empty chair. The 2015 points draw over the 1885 curve. Source caption: Murre & Dros (2015), PLOS ONE.",
+      "background": {
+        "type": "color",
+        "color": "#1f2a36",
+        "color2": "#0e1116",
+        "motion": "static"
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "Murre & Dros (2015), PLOS ONE",
+          "style": "source",
+          "start": 1.5
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "claims": [
+        "c4_spacing_ebbinghaus",
+        "c5_spacing_meta"
+      ],
+      "narration": "Ebbinghaus had spotted something else as well. To relearn a series, thirty-eight repetitions spread over three days did as much good as sixty-eight crammed into the day before. He called the conclusion only probable. More than a century later, a review of three hundred and seventeen experiments tested the idea at scale. Spreading study out beats massing it together. And the longer you need to remember something, the longer the best gap between study sessions becomes.",
+      "direction": "Lanterns spaced along a hillside path at dusk versus one bonfire burning out. 38 vs 68 repetitions (same unit). Counter: 317 experiments. Source caption: Cepeda et al. (2006).",
+      "background": {
+        "type": "color",
+        "color": "#2a1d18",
+        "color2": "#0e1116",
+        "motion": "static"
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "Cepeda et al. (2006), Psychological Bulletin",
+          "style": "source",
+          "start": 14.0
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "claims": [
+        "c7_bartlett",
+        "c7b_war_of_ghosts_modern"
+      ],
+      "narration": "But lists of syllables leave out what memory is mostly for: meaning. In 1932, the psychologist Frederic Bartlett argued that remembering is not the replay of fixed traces. It is an act of reconstruction. Each time we remember, we rebuild. One of the stories Bartlett used, a folktale called The War of the Ghosts, is still used in memory research today, to study how a story both holds together and changes with sleep and recall.",
+      "direction": "A house rebuilt from floating fragments of paper and light; an old book whose pages lift away as light and change shape. No direct quotation on screen (wording unverified).",
+      "background": {
+        "type": "color",
+        "color": "#0e1116",
+        "color2": "#2a1d18",
+        "motion": "static"
+      },
+      "layers": []
+    },
+    {
+      "id": "s09",
+      "claims": [
+        "c8_loftus"
+      ],
+      "narration": "And if memory is rebuilt, can someone else steer the rebuilding? In 1974, Loftus and Palmer showed people a film of a car crash, then asked how fast the cars were going when they hit each other. For some people, one word was different. Not hit, but smashed. That group estimated higher speeds. And a week later, they were more likely to say they had seen broken glass. There was no broken glass in the film.",
+      "direction": "A 1970s screening room, audience from behind, the screen a blank amber glow (no crash shown). Then glass shards that dissolve: the glass that was never there. No numbers on screen.",
+      "background": {
+        "type": "color",
+        "color": "#0e1116",
+        "color2": "#1f2a36",
+        "motion": "static"
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "Loftus & Palmer (1974), J. Verbal Learning and Verbal Behavior",
+          "style": "source",
+          "start": 2.5
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "claims": [
+        "c9_testing"
+      ],
+      "narration": "So how do we hold on to what matters? In 2006, Roediger and Karpicke had students either study material again, or test themselves on it. Five minutes later, studying again looked like the winner. But two days later, and again after a week, the students who had tested themselves remembered much more. Studying again felt better. It made students more confident. Testing actually worked.",
+      "direction": "The adult at a lamplit desk with face-down cards, amber lights rising as each is recalled. Timeline graphic: 5 min / 2 days / 1 week, which method wins at each (no invented numbers).",
+      "background": {
+        "type": "color",
+        "color": "#2a1d18",
+        "color2": "#0e1116",
+        "motion": "static"
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "Roediger & Karpicke (2006), Psychological Science",
+          "style": "source",
+          "start": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "claims": [
+        "c10_adaptive"
+      ],
+      "narration": "Which brings us back to forgetting. Some researchers now argue that it isn't simply failure. In their view, letting details fade clears away what is out of date, and helps us generalise instead of clinging to one moment from the past. The goal of memory, they suggest, is not to keep everything. It is to help us decide what to do next. Ebbinghaus measured how fast we forget. A century and a half later, the better question may be: what is forgetting for?",
+      "direction": "The adult pruning an orchard at golden hour, leaves falling as amber light. Closing: hilltop at dawn, town lights going out and new ones lighting. Caption: 'an argument, not a settled fact'.",
+      "background": {
+        "type": "color",
+        "color": "#2a1d18",
+        "color2": "#1f2a36",
+        "motion": "static"
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "Richards & Frankland (2017), Neuron: an argument, not a settled fact",
+          "style": "source",
+          "start": 2.0
         }
       ]
     }
-  ]
+  ],
+  "series": "mind-and-time"
 }
