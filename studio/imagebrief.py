@@ -111,9 +111,14 @@ def brief(project) -> Path:
     L = [f"# Image production brief: {m['title']}", "",
          "## How to use this brief (owner)", "", m["delivery"]["how"], "",
          "**Message to send to ChatGPT with this document:**", "",
-         "> Please generate every image in the SHOT LIST below, one at a time, in order, "
-         "following each prompt exactly. Do not add any text to the images. After each image, "
-         "continue with the next one without waiting for me.", "",
+         *(["> Please read this whole document first. Then generate the images of BATCH 1 only, one at a "
+            "time, in order, following each prompt exactly. Do not add any text to the images. After each "
+            "image, continue with the next one in the batch without waiting for me. When I reply **next "
+            "batch**, do the next batch the same way.", ""]
+           if any(s.get("batch") for s in m["shots"]) else
+           ["> Please generate every image in the SHOT LIST below, one at a time, in order, "
+            "following each prompt exactly. Do not add any text to the images. After each image, "
+            "continue with the next one without waiting for me.", ""]),
          "If ChatGPT stops after an image, reply **next** until the list is done. If an image "
          f"comes out wrong, reply **redo <code>** (e.g. **redo {m['shots'][0]['code']}**); only the last version of each is needed.", "",
          f"## Master visual identity: {ident['name']}", "", ident["logline"], "",
@@ -133,7 +138,15 @@ def brief(project) -> Path:
         L.append(f"| {s['code']} | {s['scene']} | {t} | `{s['file']}` | {s['role']}"
                  f"{' (transparent)' if s.get('transparent') else ''} | {s['camera_move']} | {out} |")
     L += ["", "## SHOT LIST (generate in this order)", ""]
+    batches = sorted({s["batch"] for s in m["shots"] if s.get("batch")})
+    current = None
     for s in m["shots"]:
+        if s.get("batch") and s["batch"] != current:
+            current = s["batch"]
+            codes = [x["code"] for x in m["shots"] if x.get("batch") == current]
+            L += [f"## BATCH {current} of {len(batches)} ({codes[0]} to {codes[-1]}, {len(codes)} images)", "",
+                  f"> Generate the {len(codes)} images of BATCH {current}, one at a time, in order. Then stop and "
+                  "wait until the owner replies **next batch**.", ""]
         t = "" if s.get("intended_time") is None else f" · about {s['intended_time']:.1f} s"
         L += [f"### {s['code']} · scene {s['scene']}{t} · `{s['file']}`", "",
               f"*Purpose:* {s['purpose']}  ",

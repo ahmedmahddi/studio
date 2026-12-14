@@ -1,0 +1,1535 @@
+{
+  "project": "the-stranger-you-will-become",
+  "chapters": [
+    {
+      "scene": "s01",
+      "chapter": "Cold open",
+      "title": "The photograph",
+      "sentences": [
+        "Find a photograph of yourself from ten years ago.",
+        "Look closely at the face.",
+        "You know that person completely: the songs they played too loud, the friend they were sure they would never lose, the future they had already decided on.",
+        "And you know, with a strange kind of tenderness, how much of it turned out differently.",
+        "Now try something harder.",
+        "Picture yourself ten years from now.",
+        "Most of us see someone familiar: the same tastes, the same values, the same self, only a little older.",
+        "It feels like a reasonable guess.",
+        "Psychologists have found, again and again, that it is probably wrong, though not always in the way you might expect.",
+        "Around 1950, teachers in schools across Scotland rated some twelve hundred fourteen-year-olds on six qualities of character.",
+        "More than sixty years later, researchers went looking for those children.",
+        "What they found, and what they could not find, is the story of this film: the story of the stranger you will become."
+      ],
+      "items": [
+        {
+          "type": "illustration",
+          "code": "SY-01",
+          "cue": {
+            "sentence": 0,
+            "offset": 0.0
+          },
+          "purpose": "Photograph in hands: the hook",
+          "camera": "Pull-out reveal: from tight on the photograph (1.35) to the hands and table (1.03), then hold.",
+          "transition_in": "first frame, music present from frame one",
+          "transition_out": "push into the photograph: zoom-through to SY-02",
+          "match_cut": "SY-67 repeats this exact framing in morning light"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-02",
+          "cue": {
+            "sentence": 2,
+            "offset": 0.0
+          },
+          "purpose": "Inside the photograph: songs too loud",
+          "camera": "Slow drift right (2% of width) with the lights moving faster (2.5D).",
+          "transition_in": "zoom-through from SY-01",
+          "transition_out": "film dissolve to SY-03"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-03",
+          "cue": {
+            "sentence": 2,
+            "offset": 5.5
+          },
+          "purpose": "The friend you would never lose",
+          "camera": "Slow push-in (1.00 to 1.06).",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-04"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-04",
+          "cue": {
+            "sentence": 3,
+            "offset": 0.0
+          },
+          "purpose": "Back to the present: tenderness",
+          "camera": "Locked with a 1% drift: a deliberate 8 s hold.",
+          "transition_in": "film dissolve",
+          "transition_out": "cut to SY-05",
+          "hold": "8 s intentional hold on 'tenderness'"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-05",
+          "cue": {
+            "sentence": 4,
+            "offset": 0.0
+          },
+          "purpose": "The fogged mirror: the future self",
+          "camera": "Slow push into the mirror (1.00 to 1.10).",
+          "transition_in": "cut on 'Now try something harder'",
+          "transition_out": "film dissolve to SY-06",
+          "parallax": {
+            "layer": "foreground",
+            "depth": 0.6,
+            "pairs_with": "mirror plate"
+          }
+        },
+        {
+          "type": "illustration",
+          "code": "SY-06",
+          "cue": {
+            "sentence": 7,
+            "offset": 0.0
+          },
+          "purpose": "The road ahead looks like today",
+          "camera": "Slow forward dolly (1.00 to 1.12).",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-07",
+          "text_space": "The fog above the road can hold a caption."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-07",
+          "cue": {
+            "sentence": 9,
+            "offset": 0.0
+          },
+          "purpose": "Scotland, around 1950",
+          "camera": "Slow lateral truck right (3% of width).",
+          "transition_in": "film dissolve",
+          "transition_out": "cut to SY-08"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-08",
+          "cue": {
+            "sentence": 10,
+            "offset": 0.0
+          },
+          "purpose": "The teacher's ledger",
+          "camera": "Very slow push-in on the nib (1.00 to 1.05).",
+          "transition_in": "cut from SY-07",
+          "transition_out": "film dissolve to SY-09"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-09",
+          "cue": {
+            "sentence": 11,
+            "offset": 0.0
+          },
+          "purpose": "The records wait: title card plate",
+          "camera": "Slow pull-back (1.10 to 1.00) as the title lands; 10 s hold.",
+          "transition_in": "film dissolve",
+          "transition_out": "fade to black, then chapter card",
+          "hold": "title hold 4 s after the last sentence",
+          "text_space": "Upper half holds the film title 'THE STRANGER YOU WILL BECOME'."
+        },
+        {
+          "type": "type",
+          "code": "G-01",
+          "cue": {
+            "sentence": 11,
+            "offset": 2.0
+          },
+          "what": "Film title 'THE STRANGER YOU WILL BECOME' (title style, mask reveal) over SY-09, blurred and dimmed; 4 s hold after the last word."
+        }
+      ]
+    },
+    {
+      "scene": "s02",
+      "chapter": "Chapter 1",
+      "title": "The end of history",
+      "sentences": [
+        "In 2013, three psychologists, Jordi Quoidbach, Daniel Gilbert and Timothy Wilson, published a short paper in the journal Science.",
+        "They had asked more than nineteen thousand people, aged eighteen to sixty-eight, about change.",
+        "Some described how much their personality, their values and their preferences had changed over the past ten years.",
+        "Others predicted how much those same things would change over the next ten.",
+        "Then the researchers lined the answers up, comparing what people of one age predicted with what people ten years older remembered.",
+        "The pattern was the same at every age.",
+        "Young, middle-aged and older people all believed they had changed a lot in the past, but would change relatively little in the future.",
+        "The researchers gave it a name: the end of history illusion.",
+        "Each of us, it seems, is standing at the moment when the story finally settles down.",
+        "And the belief has a price.",
+        "In the same paper, people were willing to overpay for future chances to indulge the tastes they held right now, as if the person collecting the reward would be exactly who they are today.",
+        "History, in other words, always seems to end today."
+      ],
+      "items": [
+        {
+          "type": "illustration",
+          "code": "SY-10",
+          "cue": {
+            "sentence": 0,
+            "offset": 0.0
+          },
+          "purpose": "Chapter 1 plate: the last empty frame",
+          "camera": "Slow forward dolly toward the empty frame.",
+          "transition_in": "fade up from black",
+          "transition_out": "film dissolve to SY-11",
+          "text_space": "The centre of the floor holds the chapter title."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-11",
+          "cue": {
+            "sentence": 1,
+            "offset": 0.0
+          },
+          "purpose": "Nineteen thousand people",
+          "camera": "Slow pan left to right.",
+          "transition_in": "film dissolve",
+          "transition_out": "cut to SY-12",
+          "text_space": "Upper third holds '19,000+ people · ages 18 to 68'."
+        },
+        {
+          "type": "type",
+          "code": "G-02",
+          "cue": {
+            "sentence": 1,
+            "offset": 0.0
+          },
+          "what": "Counter-style kicker '19,000+ people · ages 18 to 68' over SY-11; source caption 'Quoidbach, Gilbert & Wilson (2013), Science'."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-12",
+          "cue": {
+            "sentence": 2,
+            "offset": 0.0
+          },
+          "purpose": "Looking back: a long lit road",
+          "camera": "Slow pan left along the path.",
+          "transition_in": "cut",
+          "transition_out": "match cut to SY-13 (same hilltop, reversed)",
+          "match_cut": "SY-13: same hilltop and figure position, facing the other way",
+          "text_space": "Lower left holds the label 'Remembered change'."
+        },
+        {
+          "type": "type",
+          "code": "G-03",
+          "cue": {
+            "sentence": 2,
+            "offset": 0.0
+          },
+          "what": "Labels 'Remembered change (past 10 years)' on SY-12 and 'Predicted change (next 10 years)' on SY-13: no numbers, because the abstract gives none."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-13",
+          "cue": {
+            "sentence": 3,
+            "offset": 0.0
+          },
+          "purpose": "Looking forward: a short grey road",
+          "camera": "Locked, 1% drift.",
+          "transition_in": "match cut from SY-12",
+          "transition_out": "film dissolve to SY-14",
+          "match_cut": "SY-12",
+          "text_space": "Lower right holds the label 'Predicted change'."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-14",
+          "cue": {
+            "sentence": 5,
+            "offset": 0.0
+          },
+          "purpose": "Every age looks back",
+          "camera": "Slow lateral truck from right to left.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-15"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-15",
+          "cue": {
+            "sentence": 7,
+            "offset": 0.0
+          },
+          "purpose": "The story settles down",
+          "camera": "Slow push-in (1.00 to 1.06).",
+          "transition_in": "film dissolve",
+          "transition_out": "cut to SY-16"
+        },
+        {
+          "type": "type",
+          "code": "G-03b",
+          "cue": {
+            "sentence": 7,
+            "offset": 1.6
+          },
+          "what": "Name card 'THE END OF HISTORY ILLUSION' (title style, mask reveal) over the closed theatre curtain (SY-15), landing on the spoken name."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-16",
+          "cue": {
+            "sentence": 9,
+            "offset": 0.0
+          },
+          "purpose": "Paying for the future",
+          "camera": "Slow push-in (1.00 to 1.07).",
+          "transition_in": "cut",
+          "transition_out": "film dissolve to SY-17"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-17",
+          "cue": {
+            "sentence": 10,
+            "offset": 6.0
+          },
+          "purpose": "A gift for a future self",
+          "camera": "Slow push-in on the parcel (1.00 to 1.07).",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-18"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-18",
+          "cue": {
+            "sentence": 11,
+            "offset": 0.0
+          },
+          "purpose": "You are here: the map ends today",
+          "camera": "Slow push towards the pin (1.00 to 1.10); 8 s hold.",
+          "transition_in": "film dissolve",
+          "transition_out": "fade through black to chapter 2",
+          "hold": "end-of-chapter hold"
+        }
+      ]
+    },
+    {
+      "scene": "s03",
+      "chapter": "Chapter 2",
+      "title": "A trick of memory?",
+      "sentences": [
+        "But an honest film has to stop here and ask a hard question.",
+        "Is it really an illusion?",
+        "The 2013 study did not follow the same people for ten years.",
+        "It compared one group's predictions with another group's memories, and memory is a storyteller.",
+        "It may exaggerate how far we have travelled, just as surely as we underestimate the road ahead.",
+        "Other researchers followed people over time, looking at satisfaction with life, and challenged the original conclusion.",
+        "The original authors reanalysed the data and disagreed, and that argument is still unresolved.",
+        "Yet the basic pattern keeps reappearing.",
+        "In 2024, a team found it in children as young as four, though, intriguingly, not when those children were asked about other people.",
+        "It shows up across cultures, too, but its size varies: in one comparison it was larger among Americans than among Japanese participants.",
+        "So the feeling is real, and widespread.",
+        "What remains open is how wrong it is.",
+        "To answer that, we need people who were actually followed, for years, and sometimes for decades."
+      ],
+      "items": [
+        {
+          "type": "illustration",
+          "code": "SY-19",
+          "cue": {
+            "sentence": 0,
+            "offset": 0.0
+          },
+          "purpose": "Chapter 2 plate: the darkroom",
+          "camera": "Slow push-in towards the tray.",
+          "transition_in": "fade up from black",
+          "transition_out": "cut to SY-20",
+          "text_space": "The dark wall left of centre holds the chapter title."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-20",
+          "cue": {
+            "sentence": 2,
+            "offset": 0.0
+          },
+          "purpose": "Different people, compared",
+          "camera": "Fast lateral drift (4%) to sell motion.",
+          "transition_in": "cut",
+          "transition_out": "film dissolve to SY-21"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-21",
+          "cue": {
+            "sentence": 3,
+            "offset": 2.0
+          },
+          "purpose": "Memory is a storyteller",
+          "camera": "Slow pan from the lantern along the beam to the projection.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-22"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-22",
+          "cue": {
+            "sentence": 5,
+            "offset": 0.0
+          },
+          "purpose": "A dispute in print",
+          "camera": "Slow push-in to the centre.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-23"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-23",
+          "cue": {
+            "sentence": 7,
+            "offset": 0.0
+          },
+          "purpose": "The pattern keeps reappearing",
+          "camera": "Slow lateral truck along the lines.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-24"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-24",
+          "cue": {
+            "sentence": 8,
+            "offset": 2.5
+          },
+          "purpose": "Children see it too",
+          "camera": "Slow truck left along the wall.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-25"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-25",
+          "cue": {
+            "sentence": 9,
+            "offset": 0.0
+          },
+          "purpose": "Across cultures",
+          "camera": "Slow crane up (1.00 to 1.08).",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-26"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-26",
+          "cue": {
+            "sentence": 10,
+            "offset": 0.0
+          },
+          "purpose": "How wrong is it?",
+          "camera": "Very slow push-in (1.00 to 1.05).",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-27"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-27",
+          "cue": {
+            "sentence": 12,
+            "offset": 0.0
+          },
+          "purpose": "People actually followed",
+          "camera": "Slow forward dolly.",
+          "transition_in": "film dissolve",
+          "transition_out": "fade through black to chapter 3"
+        }
+      ]
+    },
+    {
+      "scene": "s04",
+      "chapter": "Chapter 3",
+      "title": "What actually changes",
+      "sentences": [
+        "Psychology has been doing exactly that for a long time.",
+        "In 2006, Brent Roberts and his colleagues combined ninety-two long-running studies that measured the same people more than once.",
+        "On average, people did change, and in a surprisingly consistent direction.",
+        "They became more socially assertive, more conscientious and more emotionally stable, especially between the ages of twenty and forty.",
+        "And the change did not stop at forty: four of the six kinds of traits they tracked still shifted in middle and old age.",
+        "Averages hide individual stories, of course.",
+        "So a second question matters just as much: if you were more anxious than your friends at twenty, will you still be more anxious than them at sixty?",
+        "In 2000, Roberts and Wendy DelVecchio pulled together a hundred and fifty-two studies to find out.",
+        "Over intervals of about seven years, the consistency of people's traits, measured as a correlation, rose from about 0.3 in childhood to about 0.5 at college age, and about 0.6 at thirty.",
+        "Then it levelled off, at roughly 0.7, between fifty and seventy.",
+        "In 1890, the philosopher William James wrote that by the age of thirty, the character has set like plaster, and will never soften again.",
+        "He was half right.",
+        "We do set, gradually, as the years go on.",
+        "But on these measures we never set completely, and the longer the gap between two measurements, the more room there is for change."
+      ],
+      "items": [
+        {
+          "type": "illustration",
+          "code": "SY-28",
+          "cue": {
+            "sentence": 0,
+            "offset": 0.0
+          },
+          "purpose": "Chapter 3 plate: the braided river",
+          "camera": "Slow drift downstream (tilt down 3%).",
+          "transition_in": "fade up from black",
+          "transition_out": "cut to diagram (92 studies)",
+          "text_space": "Centre sand holds the chapter title."
+        },
+        {
+          "type": "diagram",
+          "code": "G-04",
+          "cue": {
+            "sentence": 1,
+            "offset": 0.0
+          },
+          "diagram": {
+            "type": "dots",
+            "total": 92,
+            "duration": 1.8,
+            "counterLabel": "long-running studies",
+            "title": "Roberts, Walton & Viechtbauer (2006)",
+            "note": "Each dot: a sample measured more than once"
+          }
+        },
+        {
+          "type": "illustration",
+          "code": "SY-29",
+          "cue": {
+            "sentence": 2,
+            "offset": 0.0
+          },
+          "purpose": "A consistent direction",
+          "camera": "Slow pan left to right across the seasons.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-30"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-30",
+          "cue": {
+            "sentence": 3,
+            "offset": 0.0
+          },
+          "purpose": "Twenty to forty",
+          "camera": "Slow tilt up the staircase.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-31",
+          "text_space": "The sky upper left holds three labels: more assertive · more conscientious · more emotionally stable."
+        },
+        {
+          "type": "type",
+          "code": "G-05",
+          "cue": {
+            "sentence": 3,
+            "offset": 0.0
+          },
+          "what": "Three labels on SY-30, appearing in turn: 'More socially assertive', 'More conscientious', 'More emotionally stable'; small caption 'On average, especially between 20 and 40'."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-31",
+          "cue": {
+            "sentence": 4,
+            "offset": 0.0
+          },
+          "purpose": "Change after forty",
+          "camera": "Slow push-in (1.00 to 1.06).",
+          "transition_in": "film dissolve",
+          "transition_out": "cut to SY-32"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-32",
+          "cue": {
+            "sentence": 6,
+            "offset": 0.0
+          },
+          "purpose": "Will you still rank the same?",
+          "camera": "Slow tilt down from the friends to the reflection.",
+          "transition_in": "film dissolve",
+          "transition_out": "cut to diagram (152 studies)"
+        },
+        {
+          "type": "diagram",
+          "code": "G-06",
+          "cue": {
+            "sentence": 7,
+            "offset": 0.0
+          },
+          "diagram": {
+            "type": "dots",
+            "total": 152,
+            "duration": 1.8,
+            "counterLabel": "longitudinal studies",
+            "title": "Roberts & DelVecchio (2000)"
+          }
+        },
+        {
+          "type": "diagram",
+          "code": "G-07",
+          "cue": {
+            "sentence": 8,
+            "offset": 0.0
+          },
+          "diagram": {
+            "type": "bars",
+            "title": "How consistent traits stay over about 7 years (correlation)",
+            "unit": "",
+            "max": 1.0,
+            "items": [
+              {
+                "label": "Childhood",
+                "value": 0.31
+              },
+              {
+                "label": "College",
+                "value": 0.54
+              },
+              {
+                "label": "Age 30",
+                "value": 0.64
+              },
+              {
+                "label": "Ages 50 to 70",
+                "value": 0.74,
+                "highlight": true
+              }
+            ],
+            "note": "1.0 would mean nobody ever changes rank. Roberts & DelVecchio (2000)"
+          }
+        },
+        {
+          "type": "illustration",
+          "code": "SY-33",
+          "cue": {
+            "sentence": 9,
+            "offset": 0.0
+          },
+          "purpose": "Levelling off",
+          "camera": "Slow crane down to the boat.",
+          "transition_in": "maskWipe from the bars",
+          "transition_out": "cut to the James portrait"
+        },
+        {
+          "type": "archival+type",
+          "code": "G-08",
+          "cue": {
+            "sentence": 10,
+            "offset": 0.0
+          },
+          "what": "Archival portrait of William James (Notman, 1880; public domain; already licensed in this studio) for 4 s, then the quote card over SY-34: 'By the age of thirty, the character has set like plaster, and will never soften again.' William James, 1890."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-34",
+          "cue": {
+            "sentence": 10,
+            "offset": 4.0
+          },
+          "purpose": "Set like plaster",
+          "camera": "Very slow push-in (1.00 to 1.05).",
+          "transition_in": "cut after the James portrait",
+          "transition_out": "cut to SY-35",
+          "text_space": "Upper right holds the James quotation."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-35",
+          "cue": {
+            "sentence": 12,
+            "offset": 0.0
+          },
+          "purpose": "But never completely",
+          "camera": "Slow push into the crack.",
+          "transition_in": "cut",
+          "transition_out": "film dissolve to SY-36",
+          "match_cut": "SY-34 (same figure, closer)"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-36",
+          "cue": {
+            "sentence": 13,
+            "offset": 0.0
+          },
+          "purpose": "The longer the gap",
+          "camera": "Slow crane up and forward.",
+          "transition_in": "film dissolve",
+          "transition_out": "fade through black to chapter 4"
+        }
+      ]
+    },
+    {
+      "scene": "s05",
+      "chapter": "Chapter 4",
+      "title": "Sixty-three years",
+      "sentences": [
+        "Which brings us back to Scotland.",
+        "In 1947, more than seventy thousand Scottish schoolchildren, all born in 1936, sat the same test of mental ability.",
+        "From them, researchers later drew a representative sample of one thousand two hundred and eight.",
+        "Around the age of fourteen, their teachers rated each of them on six characteristics, including the stability of their moods and their conscientiousness.",
+        "Then the records waited.",
+        "In 2012, a team of psychologists traced as many of those pupils as they could.",
+        "One hundred and seventy-four of them, now around seventy-seven years old, agreed to take part.",
+        "They rated themselves on the same six characteristics, and each asked someone who knew them well to rate them too.",
+        "Then the researchers laid the two portraits side by side: the teenager, as a teacher saw them, and the older adult, as they and someone close to them saw them now.",
+        "In simple correlations, there was no significant stability, not for any of the six characteristics, across sixty-three years.",
+        "Only a more careful model, one that allowed for the different people doing the rating, found a thread: stability of moods had held, and conscientiousness nearly had.",
+        "It is tempting to say these people became strangers to their younger selves.",
+        "The evidence does not go that far.",
+        "Most of the original group could not be found, or did not take part.",
+        "And a teacher's view of a fourteen-year-old is not the same instrument as an older person's view of themselves.",
+        "The authors' own conclusion was careful: across a lifetime, personality stability seems generally quite low, but some parts of who we are in old age may still connect to who we were as children.",
+        "Not a stranger, then, but something like a distant relative."
+      ],
+      "items": [
+        {
+          "type": "illustration",
+          "code": "SY-37",
+          "cue": {
+            "sentence": 0,
+            "offset": 0.0
+          },
+          "purpose": "Chapter 4 plate: the schoolhouse",
+          "camera": "Slow push-in (1.00 to 1.08).",
+          "transition_in": "fade up from black",
+          "transition_out": "film dissolve to SY-38",
+          "text_space": "The misty glen on the left holds the chapter title."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-38",
+          "cue": {
+            "sentence": 1,
+            "offset": 0.0
+          },
+          "purpose": "1947: the same test",
+          "camera": "Slow lateral truck right.",
+          "transition_in": "film dissolve",
+          "transition_out": "cut to diagram (1,208 dots)",
+          "text_space": "Upper band holds '70,805 children · born 1936'."
+        },
+        {
+          "type": "type",
+          "code": "G-09",
+          "cue": {
+            "sentence": 1,
+            "offset": 0.0
+          },
+          "what": "Kicker over SY-38: '70,805 children · born 1936 · Scottish Mental Survey 1947'."
+        },
+        {
+          "type": "diagram",
+          "code": "G-10",
+          "cue": {
+            "sentence": 2,
+            "offset": 0.0
+          },
+          "diagram": {
+            "type": "dots",
+            "total": 1208,
+            "duration": 1.8,
+            "counterLabel": "pupils in the 6-Day Sample",
+            "title": "A representative sample"
+          }
+        },
+        {
+          "type": "illustration",
+          "code": "SY-39",
+          "cue": {
+            "sentence": 3,
+            "offset": 0.0
+          },
+          "purpose": "The pupil",
+          "camera": "Slow push-in (1.00 to 1.06).",
+          "transition_in": "film dissolve",
+          "transition_out": "cut to SY-40"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-40",
+          "cue": {
+            "sentence": 3,
+            "offset": 5.0
+          },
+          "purpose": "Six columns",
+          "camera": "Slow pan across the six columns.",
+          "transition_in": "cut",
+          "transition_out": "film dissolve to SY-41"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-41",
+          "cue": {
+            "sentence": 4,
+            "offset": 0.0
+          },
+          "purpose": "Then the records waited",
+          "camera": "Locked: an intentional 6 s hold.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-42",
+          "hold": "6 s silent hold"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-42",
+          "cue": {
+            "sentence": 5,
+            "offset": 0.0
+          },
+          "purpose": "2012: tracing the pupils",
+          "camera": "Slow push-in on the envelopes.",
+          "transition_in": "film dissolve",
+          "transition_out": "cut to SY-43"
+        },
+        {
+          "type": "diagram",
+          "code": "G-11",
+          "cue": {
+            "sentence": 6,
+            "offset": 0.0
+          },
+          "diagram": {
+            "type": "dots",
+            "total": 174,
+            "duration": 1.5,
+            "counterLabel": "took part at about 77",
+            "title": "Sixty-three years later",
+            "note": "of the 1,208 rated at 14"
+          }
+        },
+        {
+          "type": "illustration",
+          "code": "SY-43",
+          "cue": {
+            "sentence": 7,
+            "offset": 0.0
+          },
+          "purpose": "Seventy-seven",
+          "camera": "Slow lateral truck right.",
+          "transition_in": "film dissolve",
+          "transition_out": "cut to SY-44"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-44",
+          "cue": {
+            "sentence": 7,
+            "offset": 4.0
+          },
+          "purpose": "Sending the booklet back",
+          "camera": "Slow push-in (1.00 to 1.05).",
+          "transition_in": "film dissolve",
+          "transition_out": "cut to SY-45"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-45",
+          "cue": {
+            "sentence": 8,
+            "offset": 0.0
+          },
+          "purpose": "Two portraits side by side",
+          "camera": "Slow push-in to the gap between the frames.",
+          "transition_in": "film dissolve",
+          "transition_out": "cut to SY-46",
+          "text_space": "Above each frame: 'age 14 · teacher' and 'age 77 · self and someone close'."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-46",
+          "cue": {
+            "sentence": 9,
+            "offset": 0.0
+          },
+          "purpose": "Frayed threads",
+          "camera": "Slow drift right along the threads.",
+          "transition_in": "cut",
+          "transition_out": "cut to SY-47",
+          "match_cut": "SY-45 (same wall)"
+        },
+        {
+          "type": "type",
+          "code": "G-12",
+          "cue": {
+            "sentence": 9,
+            "offset": 0.0
+          },
+          "what": "Two-beat labels on SY-46/SY-47: 'Simple correlations: no significant stability' then 'Rater-controlled model: Stability of Moods held · Conscientiousness nearly'. Source caption 'Harris, Brett, Johnson & Deary (2016), Psychology and Aging'."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-47",
+          "cue": {
+            "sentence": 10,
+            "offset": 0.0
+          },
+          "purpose": "One golden thread",
+          "camera": "Slow push along the golden thread.",
+          "transition_in": "cut",
+          "transition_out": "film dissolve to SY-48",
+          "match_cut": "SY-46 (closer)"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-48",
+          "cue": {
+            "sentence": 11,
+            "offset": 0.0
+          },
+          "purpose": "Strangers to their younger selves?",
+          "camera": "Locked with a slow drift as the train passes.",
+          "transition_in": "cut",
+          "transition_out": "cut to SY-49"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-49",
+          "cue": {
+            "sentence": 13,
+            "offset": 0.0
+          },
+          "purpose": "Most could not be found",
+          "camera": "Locked, matching SY-38; 6 s hold.",
+          "transition_in": "match cut from SY-38 composition",
+          "transition_out": "cut to SY-50",
+          "match_cut": "SY-38"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-50",
+          "cue": {
+            "sentence": 14,
+            "offset": 0.0
+          },
+          "purpose": "Different instruments",
+          "camera": "Slow pan left to right.",
+          "transition_in": "cut",
+          "transition_out": "film dissolve to SY-51"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-51",
+          "cue": {
+            "sentence": 15,
+            "offset": 0.0
+          },
+          "purpose": "A careful conclusion",
+          "camera": "Slow push-in (1.00 to 1.06).",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-52"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-52",
+          "cue": {
+            "sentence": 15,
+            "offset": 9.0
+          },
+          "purpose": "A distant relative",
+          "camera": "Slow pan along the branch; 6 s hold on the far figure.",
+          "transition_in": "film dissolve",
+          "transition_out": "fade through black to chapter 5"
+        }
+      ]
+    },
+    {
+      "scene": "s06",
+      "chapter": "Chapter 5",
+      "title": "Meeting the future self",
+      "sentences": [
+        "If the self drifts this much, why does the future version feel so fixed?",
+        "Part of the answer may be that we hardly experience our future self as ourselves at all.",
+        "In 2009, Hal Ersner-Hershfield and his colleagues scanned people's brains while they rated their present selves and their future selves.",
+        "In some people, brain activity for the future self differed sharply from activity for the present self, in a region earlier research had linked to telling self from other.",
+        "A week later, those were the people more likely to prefer smaller rewards now over larger rewards later.",
+        "In a later set of studies, people met realistic, age-progressed renderings of themselves in virtual reality.",
+        "Afterwards, they were more willing to wait for later rewards instead of taking money immediately.",
+        "Decades earlier, the philosopher Derek Parfit had argued that what ties us to our future selves is psychological connection, and that connection comes in degrees.",
+        "Research on self-continuity echoes him: people feel less connected to selves that are further away in time, although that sense of continuity tends to be stronger in older age.",
+        "So the end of history illusion may not be arrogance.",
+        "It may be a failure of imagination.",
+        "We can remember, in detail, the person we used to be.",
+        "We cannot yet meet the person we will become."
+      ],
+      "items": [
+        {
+          "type": "illustration",
+          "code": "SY-53",
+          "cue": {
+            "sentence": 0,
+            "offset": 0.0
+          },
+          "purpose": "Chapter 5 plate: across the concourse",
+          "camera": "Slow push-in towards the elder.",
+          "transition_in": "fade up from black",
+          "transition_out": "cut to SY-54",
+          "parallax": {
+            "layer": "foreground",
+            "depth": 0.7,
+            "pairs_with": "concourse"
+          },
+          "text_space": "The haze above the elder holds the chapter title."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-54",
+          "cue": {
+            "sentence": 2,
+            "offset": 0.0
+          },
+          "purpose": "Inside the scanner",
+          "camera": "Slow push into the scanner bore.",
+          "transition_in": "cut",
+          "transition_out": "film dissolve to SY-55",
+          "text_space": "Left wall holds the labels 'present self' and 'future self'."
+        },
+        {
+          "type": "type",
+          "code": "G-13",
+          "cue": {
+            "sentence": 2,
+            "offset": 0.0
+          },
+          "what": "Labels 'present self' / 'future self' on SY-54; source caption 'Ersner-Hershfield, Wimmer & Knutson (2009)'."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-55",
+          "cue": {
+            "sentence": 3,
+            "offset": 0.0
+          },
+          "purpose": "Self and other",
+          "camera": "Slow lateral drift right (1%).",
+          "transition_in": "maskWipe",
+          "transition_out": "film dissolve to SY-56"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-56",
+          "cue": {
+            "sentence": 4,
+            "offset": 0.0
+          },
+          "purpose": "Smaller now or larger later",
+          "camera": "Rack focus from near dish to far dish (simulate with a slow push).",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-57"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-57",
+          "cue": {
+            "sentence": 5,
+            "offset": 0.0
+          },
+          "purpose": "Meeting an aged self",
+          "camera": "Slow push towards the doorway.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-58"
+        },
+        {
+          "type": "type",
+          "code": "G-14",
+          "cue": {
+            "sentence": 5,
+            "offset": 0.0
+          },
+          "what": "Source caption on SY-57: 'Hershfield et al. (2011), Journal of Marketing Research'."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-58",
+          "cue": {
+            "sentence": 7,
+            "offset": 0.0
+          },
+          "purpose": "Connection comes in degrees",
+          "camera": "Slow pan along the line towards the horizon.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-59"
+        },
+        {
+          "type": "type",
+          "code": "G-15",
+          "cue": {
+            "sentence": 7,
+            "offset": 0.0
+          },
+          "what": "Source caption on SY-58: 'Derek Parfit, Personal Identity (1971)': attribution only, no quotation."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-59",
+          "cue": {
+            "sentence": 8,
+            "offset": 0.0
+          },
+          "purpose": "Continuity in older age",
+          "camera": "Slow pull back (1.06 to 1.00).",
+          "transition_in": "film dissolve",
+          "transition_out": "cut to SY-60"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-60",
+          "cue": {
+            "sentence": 9,
+            "offset": 0.0
+          },
+          "purpose": "A failure of imagination",
+          "camera": "Slow pan from the painted half to the blank half.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-61"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-61",
+          "cue": {
+            "sentence": 11,
+            "offset": 0.0
+          },
+          "purpose": "We can remember",
+          "camera": "Slow push-in on the photographs.",
+          "transition_in": "film dissolve",
+          "transition_out": "match cut to SY-62",
+          "match_cut": "SY-62 (same desk)"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-62",
+          "cue": {
+            "sentence": 12,
+            "offset": 0.0
+          },
+          "purpose": "We cannot yet meet them",
+          "camera": "Locked; 8 s intentional hold.",
+          "transition_in": "match cut from SY-61",
+          "transition_out": "fade through black to chapter 6",
+          "match_cut": "SY-61",
+          "hold": "8 s hold on 'the person we will become'"
+        }
+      ]
+    },
+    {
+      "scene": "s07",
+      "chapter": "Chapter 6",
+      "title": "Room for a stranger",
+      "sentences": [
+        "Here is what the evidence, read carefully, seems to say.",
+        "You are likely to change more than you expect, though perhaps less dramatically than the boldest headlines suggest.",
+        "Some threads may run all the way through, like the weather of your moods.",
+        "Others will fray, and be rewoven by years you cannot see from here.",
+        "That is a quietly unsettling thought.",
+        "The opinions you would defend tonight, the things you are certain you could never want, may one day belong to someone you would struggle to recognise.",
+        "But it is also a kind of permission.",
+        "The person in that photograph from ten years ago did not know you were coming.",
+        "They made choices for a future they could not picture, and somehow, here you are.",
+        "Someone is coming for you, too.",
+        "They will inherit your promises and your mistakes, your habits and your half-finished plans.",
+        "You cannot know them yet.",
+        "But you can leave them room.",
+        "Perhaps that is what the end of history illusion really hides: not that we stop changing, but that we are never quite finished being introduced to ourselves.",
+        "Look at the photograph one more time.",
+        "Then look ahead, into the fog, at the stranger who will one day look back at you."
+      ],
+      "items": [
+        {
+          "type": "illustration",
+          "code": "SY-63",
+          "cue": {
+            "sentence": 0,
+            "offset": 0.0
+          },
+          "purpose": "Chapter 6 plate: fog lifting",
+          "camera": "Slow crane up (1.00 to 1.08).",
+          "transition_in": "fade up from black",
+          "transition_out": "film dissolve to SY-64",
+          "text_space": "The fog over the river holds the chapter title."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-64",
+          "cue": {
+            "sentence": 2,
+            "offset": 0.0
+          },
+          "purpose": "Threads that run through",
+          "camera": "Slow truck along the warp.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-65"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-65",
+          "cue": {
+            "sentence": 4,
+            "offset": 0.0
+          },
+          "purpose": "Someone you would struggle to recognise",
+          "camera": "Slow push into the room.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-66"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-66",
+          "cue": {
+            "sentence": 6,
+            "offset": 0.0
+          },
+          "purpose": "A kind of permission",
+          "camera": "Slow push towards the window.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-67"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-67",
+          "cue": {
+            "sentence": 7,
+            "offset": 0.0
+          },
+          "purpose": "The photograph again",
+          "camera": "Very slow push-in (1.00 to 1.08).",
+          "transition_in": "match cut from SY-01 framing",
+          "transition_out": "film dissolve to SY-68",
+          "match_cut": "SY-01"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-68",
+          "cue": {
+            "sentence": 9,
+            "offset": 0.0
+          },
+          "purpose": "Someone is coming",
+          "camera": "Slow forward dolly up the path.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-69"
+        },
+        {
+          "type": "illustration",
+          "code": "SY-69",
+          "cue": {
+            "sentence": 12,
+            "offset": 0.0
+          },
+          "purpose": "Leave them room",
+          "camera": "Very slow push along the pier; hold 10 s.",
+          "transition_in": "film dissolve",
+          "transition_out": "film dissolve to SY-70",
+          "hold": "10 s hold under the final philosophical line",
+          "parallax": {
+            "layer": "foreground",
+            "depth": 0.6,
+            "pairs_with": "pier"
+          }
+        },
+        {
+          "type": "reuse",
+          "code": "SY-01",
+          "cue": {
+            "sentence": 14,
+            "offset": 0.0
+          },
+          "what": "Callback: the opening photograph plate, re-graded to morning, on 'Look at the photograph one more time'."
+        },
+        {
+          "type": "illustration",
+          "code": "SY-70",
+          "cue": {
+            "sentence": 15,
+            "offset": 0.0
+          },
+          "purpose": "Bookend: three ages on the shore",
+          "camera": "Slow pull back and rise (1.10 to 1.00); fade to black.",
+          "transition_in": "film dissolve",
+          "transition_out": "fade to black (end)",
+          "text_space": "The sky holds the end card."
+        },
+        {
+          "type": "type",
+          "code": "G-16",
+          "cue": {
+            "sentence": 15,
+            "offset": 4.0
+          },
+          "what": "End card over SY-70: channel name, 'Sources in the description', fade to black."
+        }
+      ]
+    }
+  ],
+  "graphics": [
+    {
+      "id": "G-01",
+      "scene": "s01",
+      "cue": {
+        "sentence": 11,
+        "offset": 2.0
+      },
+      "kind": "type",
+      "what": "Film title 'THE STRANGER YOU WILL BECOME' (title style, mask reveal) over SY-09, blurred and dimmed; 4 s hold after the last word."
+    },
+    {
+      "id": "G-02",
+      "scene": "s02",
+      "cue": {
+        "sentence": 1,
+        "offset": 0.0
+      },
+      "kind": "type",
+      "what": "Counter-style kicker '19,000+ people · ages 18 to 68' over SY-11; source caption 'Quoidbach, Gilbert & Wilson (2013), Science'."
+    },
+    {
+      "id": "G-03",
+      "scene": "s02",
+      "cue": {
+        "sentence": 2,
+        "offset": 0.0
+      },
+      "kind": "type",
+      "what": "Labels 'Remembered change (past 10 years)' on SY-12 and 'Predicted change (next 10 years)' on SY-13: no numbers, because the abstract gives none."
+    },
+    {
+      "id": "G-03b",
+      "scene": "s02",
+      "cue": {
+        "sentence": 7,
+        "offset": 1.6
+      },
+      "kind": "type",
+      "what": "Name card 'THE END OF HISTORY ILLUSION' (title style, mask reveal) over the closed theatre curtain (SY-15), landing on the spoken name."
+    },
+    {
+      "id": "G-04",
+      "scene": "s04",
+      "cue": {
+        "sentence": 1,
+        "offset": 0.0
+      },
+      "kind": "diagram",
+      "diagram": {
+        "type": "dots",
+        "total": 92,
+        "duration": 1.8,
+        "counterLabel": "long-running studies",
+        "title": "Roberts, Walton & Viechtbauer (2006)",
+        "note": "Each dot: a sample measured more than once"
+      }
+    },
+    {
+      "id": "G-05",
+      "scene": "s04",
+      "cue": {
+        "sentence": 3,
+        "offset": 0.0
+      },
+      "kind": "type",
+      "what": "Three labels on SY-30, appearing in turn: 'More socially assertive', 'More conscientious', 'More emotionally stable'; small caption 'On average, especially between 20 and 40'."
+    },
+    {
+      "id": "G-06",
+      "scene": "s04",
+      "cue": {
+        "sentence": 7,
+        "offset": 0.0
+      },
+      "kind": "diagram",
+      "diagram": {
+        "type": "dots",
+        "total": 152,
+        "duration": 1.8,
+        "counterLabel": "longitudinal studies",
+        "title": "Roberts & DelVecchio (2000)"
+      }
+    },
+    {
+      "id": "G-07",
+      "scene": "s04",
+      "cue": {
+        "sentence": 8,
+        "offset": 0.0
+      },
+      "kind": "diagram",
+      "diagram": {
+        "type": "bars",
+        "title": "How consistent traits stay over about 7 years (correlation)",
+        "unit": "",
+        "max": 1.0,
+        "items": [
+          {
+            "label": "Childhood",
+            "value": 0.31
+          },
+          {
+            "label": "College",
+            "value": 0.54
+          },
+          {
+            "label": "Age 30",
+            "value": 0.64
+          },
+          {
+            "label": "Ages 50 to 70",
+            "value": 0.74,
+            "highlight": true
+          }
+        ],
+        "note": "1.0 would mean nobody ever changes rank. Roberts & DelVecchio (2000)"
+      }
+    },
+    {
+      "id": "G-08",
+      "scene": "s04",
+      "cue": {
+        "sentence": 10,
+        "offset": 0.0
+      },
+      "kind": "archival+type",
+      "what": "Archival portrait of William James (Notman, 1880; public domain; already licensed in this studio) for 4 s, then the quote card over SY-34: 'By the age of thirty, the character has set like plaster, and will never soften again.' William James, 1890."
+    },
+    {
+      "id": "G-09",
+      "scene": "s05",
+      "cue": {
+        "sentence": 1,
+        "offset": 0.0
+      },
+      "kind": "type",
+      "what": "Kicker over SY-38: '70,805 children · born 1936 · Scottish Mental Survey 1947'."
+    },
+    {
+      "id": "G-10",
+      "scene": "s05",
+      "cue": {
+        "sentence": 2,
+        "offset": 0.0
+      },
+      "kind": "diagram",
+      "diagram": {
+        "type": "dots",
+        "total": 1208,
+        "duration": 1.8,
+        "counterLabel": "pupils in the 6-Day Sample",
+        "title": "A representative sample"
+      }
+    },
+    {
+      "id": "G-11",
+      "scene": "s05",
+      "cue": {
+        "sentence": 6,
+        "offset": 0.0
+      },
+      "kind": "diagram",
+      "diagram": {
+        "type": "dots",
+        "total": 174,
+        "duration": 1.5,
+        "counterLabel": "took part at about 77",
+        "title": "Sixty-three years later",
+        "note": "of the 1,208 rated at 14"
+      }
+    },
+    {
+      "id": "G-12",
+      "scene": "s05",
+      "cue": {
+        "sentence": 9,
+        "offset": 0.0
+      },
+      "kind": "type",
+      "what": "Two-beat labels on SY-46/SY-47: 'Simple correlations: no significant stability' then 'Rater-controlled model: Stability of Moods held · Conscientiousness nearly'. Source caption 'Harris, Brett, Johnson & Deary (2016), Psychology and Aging'."
+    },
+    {
+      "id": "G-13",
+      "scene": "s06",
+      "cue": {
+        "sentence": 2,
+        "offset": 0.0
+      },
+      "kind": "type",
+      "what": "Labels 'present self' / 'future self' on SY-54; source caption 'Ersner-Hershfield, Wimmer & Knutson (2009)'."
+    },
+    {
+      "id": "G-14",
+      "scene": "s06",
+      "cue": {
+        "sentence": 5,
+        "offset": 0.0
+      },
+      "kind": "type",
+      "what": "Source caption on SY-57: 'Hershfield et al. (2011), Journal of Marketing Research'."
+    },
+    {
+      "id": "G-15",
+      "scene": "s06",
+      "cue": {
+        "sentence": 7,
+        "offset": 0.0
+      },
+      "kind": "type",
+      "what": "Source caption on SY-58: 'Derek Parfit, Personal Identity (1971)': attribution only, no quotation."
+    },
+    {
+      "id": "G-16",
+      "scene": "s07",
+      "cue": {
+        "sentence": 15,
+        "offset": 4.0
+      },
+      "kind": "type",
+      "what": "End card over SY-70: channel name, 'Sources in the description', fade to black."
+    }
+  ],
+  "sound": {
+    "bed": "Existing owned pad (assets/music/pad.wav, Am-F-C-G): low under narration (-24 dB under voice), using the plan's music automation (fade_in, swell, resolve).",
+    "cues": [
+      {
+        "at": "s01 start",
+        "what": "Fade up from silence: room tone and a soft single pad note; the voice starts at 0.35 s."
+      },
+      {
+        "at": "s01 sentence 9",
+        "what": "Music thins to a single held note under 'Around 1950'; classroom room tone, a pen scratch on SY-08."
+      },
+      {
+        "at": "title (G-01)",
+        "what": "Music swell (+3 dB over 1.4 s) as the title masks in; 1 s of near-silence before Chapter 1."
+      },
+      {
+        "at": "each chapter card",
+        "what": "0.6 s dip to near-silence and a low soft impact, then the bed resumes; chapter cards hold 2.5 s."
+      },
+      {
+        "at": "s05 sentence 4",
+        "what": "'Then the records waited': music drops out for the 6 s hold on SY-41; only clock-like room tone."
+      },
+      {
+        "at": "s05 sentence 10",
+        "what": "The golden thread (SY-47): the pad resolves to its major chord (C) as the thread appears."
+      },
+      {
+        "at": "s06 sentence 12",
+        "what": "8 s hold on SY-62: music falls back to a single note."
+      },
+      {
+        "at": "s07 sentence 13",
+        "what": "Final line: resolve cue (crossfade into the C passage), swell after the last word, 3.4 s fade over the shoreline; 1.6 s picture hold, then fade to black."
+      }
+    ],
+    "note": "Sound effects are limited to what the engine already mixes (narration, music bed, automation). Any room tone or pen-scratch SFX would need a licence-clean owned recording; if none is available these cues fall back to music dynamics only."
+  },
+  "chapter_cards": {
+    "s02": "1 · The end of history",
+    "s03": "2 · A trick of memory?",
+    "s04": "3 · What actually changes",
+    "s05": "4 · Sixty-three years",
+    "s06": "5 · Meeting the future self",
+    "s07": "6 · Room for a stranger"
+  }
+}

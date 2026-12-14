@@ -1,0 +1,350 @@
+{
+  "sources": [
+    {
+      "id": "quoidbach2013",
+      "citation": "Quoidbach, J., Gilbert, D. T., & Wilson, T. D. (2013). The end of history illusion. Science, 339(6115), 96-98.",
+      "doi": "10.1126/science.1229294",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23288539/"
+    },
+    {
+      "id": "harrisbusseri2019",
+      "citation": "Harris, M. A., & Busseri, M. A. (2019). Is there an 'end of history illusion' for life satisfaction? Evidence from a three-wave longitudinal study. Journal of Research in Personality, 83, 103869; reply to Quoidbach, Gilbert & Wilson: Busseri & Harris (2020), JRP, 88, 104013.",
+      "doi": "10.1016/j.jrp.2019.103869",
+      "url": "https://doi.org/10.1016/j.jrp.2019.103869"
+    },
+    {
+      "id": "sacchi2024",
+      "citation": "Sacchi, A., Sah, J., Finlay, M., & Starmans, C. (2024). Forever young: The end of history illusion in children. Cognition, 105867.",
+      "doi": "10.1016/j.cognition.2024.105867",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38954903/"
+    },
+    {
+      "id": "haas2022",
+      "citation": "Haas, B. W., & Omura, K. (2022). Cultural differences in susceptibility to the end of history illusion. Personality and Social Psychology Bulletin.",
+      "doi": "10.1177/01461672211036873",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34384297/"
+    },
+    {
+      "id": "roberts2006",
+      "citation": "Roberts, B. W., Walton, K. E., & Viechtbauer, W. (2006). Patterns of mean-level change in personality traits across the life course: a meta-analysis of longitudinal studies. Psychological Bulletin, 132(1), 1-25.",
+      "doi": "10.1037/0033-2909.132.1.1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16435954/"
+    },
+    {
+      "id": "roberts2000",
+      "citation": "Roberts, B. W., & DelVecchio, W. F. (2000). The rank-order consistency of personality traits from childhood to old age: a quantitative review of longitudinal studies. Psychological Bulletin, 126(1), 3-25.",
+      "doi": "10.1037/0033-2909.126.1.3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10668348/"
+    },
+    {
+      "id": "james1890",
+      "citation": "James, W. (1890). The Principles of Psychology, Chapter IV 'Habit'. Classics in the History of Psychology edition (public domain).",
+      "url": "https://psychclassics.yorku.ca/James/Principles/prin4.htm"
+    },
+    {
+      "id": "harris2016",
+      "citation": "Harris, M. A., Brett, C. E., Johnson, W., & Deary, I. J. (2016). Personality stability from age 14 to age 77 years. Psychology and Aging, 31(8), 862-874.",
+      "doi": "10.1037/pag0000133",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27929341/"
+    },
+    {
+      "id": "sixday2018",
+      "citation": "A study of the 6-Day Sample of the Scottish Mental Survey 1947 (2018). Educational and Psychological Measurement (abstract describes the sample).",
+      "doi": "10.1177/0013164417736092",
+      "url": "https://doi.org/10.1177/0013164417736092"
+    },
+    {
+      "id": "hershfield2009",
+      "citation": "Ersner-Hershfield, H., Wimmer, G. E., & Knutson, B. (2009). Saving for the future self: neural measures of future self-continuity predict temporal discounting. Social Cognitive and Affective Neuroscience, 4(1), 85-92.",
+      "doi": "10.1093/scan/nsn042",
+      "url": "https://doi.org/10.1093/scan/nsn042"
+    },
+    {
+      "id": "hershfield2011",
+      "citation": "Hershfield, H. E., Goldstein, D. G., Sharpe, W. F., Fox, J., Yeykelis, L., Carstensen, L. L., & Bailenson, J. N. (2011). Increasing saving behavior through age-progressed renderings of the future self. Journal of Marketing Research, 48(SPL), S23-S37.",
+      "doi": "10.1509/jmkr.48.spl.s23",
+      "url": "https://doi.org/10.1509/jmkr.48.spl.s23"
+    },
+    {
+      "id": "parfit1971",
+      "citation": "Parfit, D. (1971). Personal Identity. The Philosophical Review, 80(1), 3-27.",
+      "doi": "10.2307/2184309",
+      "url": "https://doi.org/10.2307/2184309"
+    },
+    {
+      "id": "lu2023",
+      "citation": "Lu, Y., Gerstorf, D., & Löckenhoff, C. E. (2023). Age differences in self-continuity in Germany and the United States. Journals of Gerontology: Series B.",
+      "doi": "10.1093/geronb/gbad002",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36617791/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-eohi",
+      "text": "In a 2013 study of more than 19,000 people aged 18 to 68, people of all ages reported large past change but predicted relatively little future change: the end of history illusion.",
+      "evidence": [
+        {
+          "source": "quoidbach2013",
+          "quote": "Young people, middle-aged people, and older people all believed they had changed a lot in the past but would change relatively little in the future.",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
+      "caveat": "Narrate as reported/predicted change; no effect sizes are narrated.",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-eohi-cost",
+      "text": "The same paper reports that people overpaid for future opportunities to indulge their current preferences.",
+      "evidence": [
+        {
+          "source": "quoidbach2013",
+          "quote": "This \"end of history illusion\" had practical consequences, leading people to overpay for future opportunities to indulge their current preferences.",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
+      "caveat": "The often-retold concert-ticket dollar amounts were NOT verified and are not narrated.",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-eohi-design",
+      "text": "The 2013 study compared one group's predictions with an older group's recollections rather than following the same people over ten years.",
+      "evidence": [
+        {
+          "source": "quoidbach2013",
+          "quote": "Young people, middle-aged people, and older people all believed they had changed a lot in the past but would change relatively little in the future.",
+          "locator": "abstract"
+        }
+      ],
+      "status": "secondary",
+      "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
+      "caveat": "The design point comes from the research notes on the paper's method (mostly cross-sectional), not from a quoted sentence; check against the paper's Methods before narration is generated.",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-eohi-dispute",
+      "text": "A longitudinal study of life satisfaction challenged the end-of-history conclusion; the original authors reanalysed and disagreed; the exchange is unresolved.",
+      "evidence": [
+        {
+          "source": "harrisbusseri2019",
+          "quote": "",
+          "locator": "Crossref metadata: titles of the 2019 article and the 2020 reply"
+        }
+      ],
+      "status": "secondary",
+      "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
+      "caveat": "Only titles and DOIs were confirmed. The script says only that the conclusion was challenged and disputed, which the titles establish.",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-eohi-children",
+      "text": "The pattern appears in children aged 4 to 11, but not when they judge other people.",
+      "evidence": [
+        {
+          "source": "sacchi2024",
+          "quote": "Two studies with 4- to 11-year-olds (N = 256) suggest that they do, even in a within-subject design where the same child is asked questions about the past and the future. A third study (N = 83) finds that this illusion does not persist when children are asked about other people.",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-eohi-culture",
+      "text": "The size of the illusion varies across cultures: larger among U.S. than Japanese participants in one comparison.",
+      "evidence": [
+        {
+          "source": "haas2022",
+          "quote": "the difference between reported past and predicted future change was greater for U.S. Americans than Japanese",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-meanlevel",
+      "text": "A meta-analysis of 92 longitudinal samples found people on average become more socially dominant, conscientious and emotionally stable, especially from 20 to 40, and 4 of 6 trait categories changed in middle and old age.",
+      "evidence": [
+        {
+          "source": "roberts2006",
+          "quote": "Results showed that people increase in measures of social dominance (a facet of extraversion), conscientiousness, and emotional stability, especially in young adulthood (age 20 to 40).",
+          "locator": "abstract"
+        },
+        {
+          "source": "roberts2006",
+          "quote": "Of the 6 trait categories, 4 demonstrated significant change in middle and old age.",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
+      "caveat": "Average (mean-level) change, not every individual.",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-rankorder",
+      "text": "Across 152 longitudinal studies, rank-order consistency of traits rose from .31 in childhood to .54 in college and .64 at 30, plateauing near .74 between 50 and 70 (interval held at 6.7 years).",
+      "evidence": [
+        {
+          "source": "roberts2000",
+          "quote": "trait consistency increased from .31 in childhood to .54 during the college years, to .64 at age 30, and then reached a plateau around .74 between ages 50 and 70 when time interval was held constant at 6.7 years.",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
+      "caveat": "Narration rounds to 0.3, 0.5, 0.6 and roughly 0.7; the on-screen chart shows the exact values.",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-james",
+      "text": "William James wrote in 1890 that by thirty the character has set like plaster.",
+      "evidence": [
+        {
+          "source": "james1890",
+          "quote": "It is well for the world that in most of us, by the age of thirty, the character has set like plaster, and will never soften again.",
+          "locator": "Ch. IV, p. 121"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "orchestrator (Claude) fetched the page and matched the sentence",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-sms1947",
+      "text": "The Scottish Mental Survey 1947 tested 70,805 Scottish schoolchildren born in 1936; the 6-Day Sample is a representative subsample of 1,208.",
+      "evidence": [
+        {
+          "source": "sixday2018",
+          "quote": "the 6-Day Sample, a representative subsample of 1,208 from the Scottish Mental Survey 1947 of cognitive ability in 1936-born Scottish schoolchildren (70,805).",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "orchestrator (Claude) matched the sentence in the Europe PMC abstract",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-sixday",
+      "text": "The 6-Day Sample were rated by their teachers on six personality characteristics at around age 14; in 2012 the researchers traced as many as possible and 174 took part at about 77, rating themselves and asking someone who knew them well to rate them.",
+      "evidence": [
+        {
+          "source": "harris2016",
+          "quote": "The 6-Day Sample (N = 1,208) were rated on six personality characteristics by their teachers at around age 14. In 2012, the authors traced as many of these participants as possible and invited them to take part in a follow-up study. Those who agreed (N = 174) completed a questionnaire booklet at age 77 years, which included rating themselves and asking someone who knew them well to rate them on the same 6 characteristics on which they were rated in adolescence.",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "orchestrator (Claude) re-read the Europe PMC abstract",
+      "caveat": "'Around 1950' in the cold open is inferred: born 1936, rated at about 14.",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-harris2016",
+      "text": "Simple correlations showed no significant 63-year stability for any of the six characteristics; a rater-controlled model found significant stability for Stability of Moods and near-significant stability for Conscientiousness; the authors conclude lifelong stability is generally quite low but some aspects may relate.",
+      "evidence": [
+        {
+          "source": "harris2016",
+          "quote": "correlations suggested no significant stability of any of the 6 characteristics or their underlying factor, dependability, over the 63-year interval. However, a more complex model, controlling rater effects, indicated significant 63-year stability of 1 personality characteristic, Stability of Moods, and near-significant stability of another, Conscientiousness.",
+          "locator": "abstract"
+        },
+        {
+          "source": "harris2016",
+          "quote": "Results suggest that lifelong differential stability of personality is generally quite low, but that some aspects of personality in older age may relate to personality in childhood.",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "orchestrator (Claude) re-read the Europe PMC abstract",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-harris-limits",
+      "text": "Limits: 174 of 1,208 took part at follow-up; teachers rated at 14 while the participant and someone close rated at 77.",
+      "evidence": [
+        {
+          "source": "harris2016",
+          "quote": "Those who agreed (N = 174) completed a questionnaire booklet at age 77 years, which included rating themselves and asking someone who knew them well to rate them",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "orchestrator (Claude) re-read the Europe PMC abstract",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-fmri2009",
+      "text": "In an fMRI study, individual differences in rostral anterior cingulate activation when rating the current versus the future self predicted temporal discounting measured a week later; prior work links this region to self-versus-other judgements.",
+      "evidence": [
+        {
+          "source": "hershfield2009",
+          "quote": "we predicted and found not only individual differences in rACC activation while rating the current vs future self, but also that individual differences in current vs future self activation predicted temporal discounting assessed behaviorally a week after scanning.",
+          "locator": "abstract"
+        },
+        {
+          "source": "hershfield2009",
+          "quote": "previous research indicates that self- vs other-judgments elicit activation in the rostral anterior cingulate (rACC).",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "orchestrator (Claude) matched both sentences in the Europe PMC abstract",
+      "caveat": "Small neuroimaging study; narrated as 'in some people', with no claim that the future self 'is' a stranger to the brain.",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-vr2011",
+      "text": "In four studies, people who interacted with age-progressed renderings of their future selves were more likely to accept later monetary rewards over immediate ones.",
+      "evidence": [
+        {
+          "source": "hershfield2011",
+          "quote": "In all cases, those who interacted with virtual future selves exhibited an increased tendency to accept later monetary rewards over immediate ones.",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "orchestrator (Claude) matched the sentence in the Europe PMC abstract",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-parfit",
+      "text": "Derek Parfit (1971) argued that what matters in survival is psychological connectedness and continuity, which can hold to different degrees.",
+      "evidence": [
+        {
+          "source": "parfit1971",
+          "quote": "",
+          "locator": "Crossref metadata (title, journal, year); argument paraphrased"
+        },
+        {
+          "source": "hershfield2011",
+          "quote": "In line with thinkers who have suggested that people may fail, through a lack of belief or imagination, to identify with their future selves (Parfit 1971; Schelling 1984)",
+          "locator": "abstract"
+        }
+      ],
+      "status": "secondary",
+      "verified_by": "orchestrator (Claude): citation confirmed via Crossref; the paraphrase follows the standard reading of the paper and Hershfield et al.'s summary",
+      "caveat": "Paraphrase only, no quotation; check wording against the paper before narration.",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    },
+    {
+      "id": "c-continuity",
+      "text": "Self-continuity is higher in older age and decreases with distance from the present.",
+      "evidence": [
+        {
+          "source": "lu2023",
+          "quote": "In both data sets, self-continuity was higher in older ages and decreased with distance from the present, especially for the past.",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
+      "verified_at": "2026-12-14T21:47:46+00:00"
+    }
+  ]
+}
