@@ -1,104 +1,262 @@
-"""Narration providers. Each writes one 48 kHz mono WAV per scene.
+"""Narration engine and provider adapters.
 
-  file   - human-recorded WAVs dropped into narration/<scene_id>.wav (production)
-  flite  - CMU Flite built into many FFmpeg builds; classic (non-neural) synthesis,
-           permissive licence; robotic, suitable for drafts / timing
-  sapi   - Windows built-in speech (System.Speech) via PowerShell; drafts only
-           until the voice licence is confirmed for commercial publishing
+Each scene is synthesised sentence by sentence and the pieces are joined with
+measured pauses, so we always know exactly when every sentence starts. Where a
+provider also returns word timestamps we keep those too. The result per scene:
 
-Generated narration is cached by text+voice hash, so edits only re-synthesise
-the scenes that changed.
+  narration/<scene>.wav   48 kHz mono PCM
+  narration/<scene>.json  {provider, voice, text, duration, sentences[], words[]|null}
+
+Providers are classed as PRODUCTION (natural neural voices, allowed in final
+renders) or PREVIEW (robotic/test voices, allowed only in preview renders).
+There is no fallback between the two classes: if the production provider is
+unavailable, narration fails loudly.
 """
 from __future__ import annotations
 
 import os
+import re
 import shutil
 import subprocess
+import wave
 from pathlib import Path
-
-from .util import StudioError, media_duration, read_json, run_ffmpeg, sha1, write_json
+from .util import StudioError, read_json, run_ffmpeg, sha1, write_json
 
 SAMPLE_RATE = 48000
+ENGINE_VERSION = 2
+SENTENCE_PAUSE = 0.28
 
 
-def _post(raw: Path, out: Path, tempo: float) -> None:
-    """Normalise any provider's output to 48 kHz mono, optional tempo, light padding trim."""
-    filters = [f"aresample={SAMPLE_RATE}"]
+def split_sentences(text: str) -> list[str]:
+    parts = re.split(r"(?<=[.!?])\s+(?=[\"'“‘(A-Z0-9])", text.strip())
+    return [p.strip() for p in parts if p.strip()]
+
+
+# ------------------------------------------------------------- providers ----
+class Provider:
+    name = "base"
+    production = False
+    min_interval = 0.0          # seconds between API calls (free-tier rate limits)
+
+    def synth(self, text: str, voice: dict, raw: Path, workdir: Path) -> list[dict] | None:
+        """Write audio for `text` to `raw`; return word timings [{w,start,end}] or None."""
+        raise NotImplementedError
+
+
+class FliteProvider(Provider):
+    """CMU Flite inside FFmpeg. Permissive licence, robotic: previews only."""
+    name = "flite"
+
+    def synth(self, text, voice, raw, workdir):
+        txt = workdir / "_tts.txt"
+        txt.write_text(text, encoding="utf-8")
+        run_ffmpeg(["-f", "lavfi", "-i", f"flite=textfile={txt.name}:voice={voice.get('preview_voice', 'slt')}",
+                    raw.name], cwd=workdir)
+        txt.unlink(missing_ok=True)
+        return None
+
+
+class SapiProvider(Provider):
+    """Windows System.Speech. Licence for commercial publishing unconfirmed: previews only."""
+    name = "sapi"
+
+    def synth(self, text, voice, raw, workdir):
+        ps = shutil.which("powershell") or shutil.which("pwsh")
+        if not ps:
+            raise StudioError("SAPI provider needs Windows PowerShell.")
+        txt = workdir / "_tts.txt"
+        txt.write_text(text, encoding="utf-8")
+        script = ("Add-Type -AssemblyName System.Speech;"
+                  "$s = New-Object System.Speech.Synthesis.SpeechSynthesizer;"
+                  "$s.SetOutputToWaveFile($env:STUDIO_OUT);"
+                  "$s.Speak([IO.File]::ReadAllText($env:STUDIO_TXT)); $s.Dispose()")
+        env = dict(os.environ, STUDIO_TXT=str(txt), STUDIO_OUT=str(raw))
+        proc = subprocess.run([ps, "-NoProfile", "-NonInteractive", "-Command", script],
+                              env=env, capture_output=True, text=True)
+        txt.unlink(missing_ok=True)
+        if proc.returncode != 0 or not raw.exists():
+            raise StudioError(f"SAPI synthesis failed: {proc.stderr.strip()}")
+        return None
+
+
+class TestProvider(Provider):
+    """Deterministic tone-per-word voice with exact word timings, for automated
+    tests. Production-class only when STUDIO_TEST_MODE=1."""
+    name = "test"
+
+    @property
+    def production(self):
+        return os.environ.get("STUDIO_TEST_MODE") == "1"
+
+    def synth(self, text, voice, raw, workdir):
+        import math
+        import struct
+        words, frames, t, timings = text.split(), bytearray(), 0.0, []
+        sr = 16000
+        for i, w in enumerate(words):
+            d = 0.12 + 0.045 * len(w)
+            n = int(d * sr)
+            f = 180 + 40 * (i % 5)
+            for k in range(n):
+                env = min(1, k / 200, (n - k) / 200)
+                frames += struct.pack("<h", int(9000 * env * math.sin(2 * math.pi * f * k / sr)))
+            timings.append({"w": w, "start": round(t, 3), "end": round(t + d, 3)})
+            gap = int(0.06 * sr)
+            frames += b"\0\0" * gap
+            t += d + 0.06
+        with wave.open(str(raw), "wb") as wf:
+            wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(sr)
+            wf.writeframes(bytes(frames))
+        return timings
+
+
+PROVIDERS: dict[str, Provider] = {p.name: p for p in (FliteProvider(), SapiProvider(), TestProvider())}
+
+
+def register(provider: Provider) -> None:
+    PROVIDERS[provider.name] = provider
+
+
+def get_provider(name: str) -> Provider:
+    from . import tts_cloud  # noqa: F401  (registers production providers)
+    if name not in PROVIDERS:
+        raise StudioError(f"Unknown voice provider {name!r}. Known: {sorted(PROVIDERS)}")
+    return PROVIDERS[name]
+
+
+# ------------------------------------------------------------ audio utils ----
+def _read_pcm(path: Path) -> bytes:
+    with wave.open(str(path), "rb") as wf:
+        assert wf.getframerate() == SAMPLE_RATE and wf.getnchannels() == 1 and wf.getsampwidth() == 2
+        return wf.readframes(wf.getnframes())
+
+
+def _normalise(raw: Path, out: Path, words: list[dict] | None, total_hint: float | None = None):
+    """Resample to 48 kHz mono and trim silence. With word timings we trim to the
+    first/last word exactly and shift the timings; without them we use
+    FFmpeg's silence detector."""
+    if words:
+        start = max(0.0, words[0]["start"] - 0.04)
+        end = words[-1]["end"] + 0.12
+        run_ffmpeg(["-i", str(raw), "-af", f"atrim={start:.3f}:{end:.3f},asetpts=N/SR/TB,"
+                    f"aresample={SAMPLE_RATE}", "-ac", "1", "-sample_fmt", "s16", str(out)])
+        return [{"w": w["w"], "start": round(w["start"] - start, 3), "end": round(w["end"] - start, 3)}
+                for w in words]
+    trim = "silenceremove=start_periods=1:start_threshold=-50dB"
+    run_ffmpeg(["-i", str(raw), "-af", f"aresample={SAMPLE_RATE},{trim},areverse,{trim},areverse",
+                "-ac", "1", "-sample_fmt", "s16", str(out)])
+    return None
+
+
+def _master(path: Path, tempo: float) -> None:
+    """Gentle voice processing, optional tempo; keeps duration semantics simple."""
+    tmp = path.with_name("_m_" + path.name)
+    chain = ["highpass=f=70", "acompressor=threshold=-20dB:ratio=2.5:attack=5:release=120"]
     if tempo and abs(tempo - 1.0) > 1e-3:
-        filters.append(f"atempo={tempo}")
-    filters += ["silenceremove=start_periods=1:start_threshold=-50dB",
-                "areverse", "silenceremove=start_periods=1:start_threshold=-50dB", "areverse",
-                "highpass=f=70", "acompressor=threshold=-20dB:ratio=3:attack=5:release=120"]
-    run_ffmpeg(["-i", str(raw), "-af", ",".join(filters), "-ac", "1", str(out)])
+        chain.insert(0, f"atempo={tempo}")
+    run_ffmpeg(["-i", str(path), "-af", ",".join(chain), "-ar", str(SAMPLE_RATE), "-ac", "1",
+                "-sample_fmt", "s16", str(tmp)])
+    os.replace(tmp, path)
 
 
-def _flite(text: str, voice: dict, workdir: Path, raw: Path) -> None:
-    txt = workdir / "_tts.txt"
-    txt.write_text(text, encoding="utf-8")
-    # Relative filenames avoid FFmpeg filter-graph escaping problems with Windows paths.
-    run_ffmpeg(["-f", "lavfi", "-i", f"flite=textfile={txt.name}:voice={voice.get('voice', 'slt')}",
-                raw.name], cwd=workdir)
-    txt.unlink(missing_ok=True)
-
-
-def _sapi(text: str, voice: dict, workdir: Path, raw: Path) -> None:
-    ps = shutil.which("powershell") or shutil.which("pwsh")
-    if not ps:
-        raise StudioError("SAPI provider needs Windows PowerShell.")
-    txt = workdir / "_tts.txt"
-    txt.write_text(text, encoding="utf-8")
-    script = (
-        "Add-Type -AssemblyName System.Speech;"
-        "$s = New-Object System.Speech.Synthesis.SpeechSynthesizer;"
-        "if ($env:STUDIO_VOICE) { $s.SelectVoice($env:STUDIO_VOICE) };"
-        "$s.Rate = [int]$env:STUDIO_RATE;"
-        "$s.SetOutputToWaveFile($env:STUDIO_OUT);"
-        "$s.Speak([IO.File]::ReadAllText($env:STUDIO_TXT));"
-        "$s.Dispose()"
-    )
-    env = dict(os.environ, STUDIO_TXT=str(txt), STUDIO_OUT=str(raw),
-               STUDIO_VOICE=voice.get("voice", ""), STUDIO_RATE=str(voice.get("rate", -1)))
-    proc = subprocess.run([ps, "-NoProfile", "-NonInteractive", "-Command", script],
-                          env=env, capture_output=True, text=True)
-    txt.unlink(missing_ok=True)
-    if proc.returncode != 0 or not raw.exists():
-        raise StudioError(f"SAPI synthesis failed: {proc.stderr.strip()}")
-
-
-PROVIDERS = {"flite": _flite, "sapi": _sapi}
-
-
-def narrate(project, script: dict, force: bool = False) -> dict:
-    """Produce narration/<scene>.wav for every scene; return {scene_id: seconds}."""
-    voice = script.get("voice") or {"provider": "file"}
-    provider = voice.get("provider", "file")
-    ndir: Path = project.narration_dir
-    ndir.mkdir(parents=True, exist_ok=True)
-    cache_file = ndir / "cache.json"
-    cache = read_json(cache_file) if cache_file.exists() else {}
-    durations = {}
+# ----------------------------------------------------------------- engine ----
+def narrate(project, script: dict, mode: str = "production", force: bool = False,
+            only: list[str] | None = None) -> dict:
+    """Produce narration for every scene; return {scene_id: timing dict}."""
+    voice = dict(script.get("voice") or {})
+    if mode == "production":
+        name, outdir = voice.get("provider", "azure"), project.narration_dir
+        provider = get_provider(name)
+        if not provider.production:
+            raise StudioError(
+                f"Voice provider {name!r} is preview-only and cannot narrate a production render. "
+                "Set voice.provider to a production provider (see docs/TTS.md).")
+    elif mode == "preview":
+        name, outdir = voice.get("preview_provider", "flite"), project.preview_narration_dir
+        provider = get_provider(name)
+    else:
+        raise StudioError(mode)
+    outdir.mkdir(parents=True, exist_ok=True)
+    work = project.build_dir / "tts"
+    work.mkdir(parents=True, exist_ok=True)
+    tempo = float(voice.get("tempo", 1.0)) if not provider.production else 1.0
+    results = {}
 
     for sc in script["scenes"]:
-        text = sc.get("narration", "").strip()
-        out = ndir / f"{sc['id']}.wav"
-        if not text:
-            durations[sc["id"]] = 0.0
+        if only and sc["id"] not in only:
             continue
-        if provider == "file":
-            if not out.exists():
-                raise StudioError(f"Missing recording {out} (voice.provider is 'file').")
-        else:
-            key = sha1(provider, voice, text)
-            if force or cache.get(sc["id"]) != key or not out.exists():
-                fn = PROVIDERS.get(provider)
-                if not fn:
-                    raise StudioError(f"Unknown voice provider '{provider}'.")
-                raw = ndir / f"_{sc['id']}_raw.wav"
-                fn(text, voice, ndir, raw)
-                _post(raw, out, float(voice.get("tempo", 1.0)))
-                raw.unlink(missing_ok=True)
-                cache[sc["id"]] = key
-                print(f"  narrated {sc['id']}")
-        durations[sc["id"]] = media_duration(out)
-    write_json(cache_file, cache)
-    return durations
+        text = sc.get("narration", "").strip()
+        wav, meta_path = outdir / f"{sc['id']}.wav", outdir / f"{sc['id']}.json"
+        if not text:
+            continue
+        key = sha1(ENGINE_VERSION, name, {k: v for k, v in voice.items() if k != "preview_provider"},
+                   text, tempo, mode)
+        if not force and wav.exists() and meta_path.exists():
+            meta = read_json(meta_path)
+            if meta.get("cache_key") == key:
+                results[sc["id"]] = meta
+                continue
+        pcm, sentences, words, t = bytearray(), [], [], 0.0
+        any_words = True
+        for i, sent in enumerate(split_sentences(text)):
+            raw, norm = work / f"{sc['id']}_{i}_raw.audio", work / f"{sc['id']}_{i}.wav"
+            raw.unlink(missing_ok=True)
+            w = provider.synth(sent, voice, raw, work)
+            w = _normalise(raw, norm, w)
+            chunk = _read_pcm(norm)
+            dur = len(chunk) / 2 / SAMPLE_RATE
+            sentences.append({"text": sent, "start": round(t, 3), "end": round(t + dur, 3)})
+            if w:
+                words += [{"w": x["w"], "start": round(x["start"] + t, 3), "end": round(x["end"] + t, 3)}
+                          for x in w]
+            else:
+                any_words = False
+            pcm += chunk
+            pause = int(SENTENCE_PAUSE * SAMPLE_RATE)
+            pcm += b"\0\0" * pause
+            t += dur + SENTENCE_PAUSE
+            raw.unlink(missing_ok=True); norm.unlink(missing_ok=True)
+        pcm = pcm[: len(pcm) - 2 * int(SENTENCE_PAUSE * SAMPLE_RATE)]       # no trailing pause
+        tmp = wav.with_name("_tmp_" + wav.name)
+        with wave.open(str(tmp), "wb") as wf:
+            wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SAMPLE_RATE)
+            wf.writeframes(bytes(pcm))
+        _master(tmp, tempo)
+        scale = 1.0 / tempo if tempo else 1.0
+        for item in sentences + (words if any_words else []):
+            item["start"] = round(item["start"] * scale, 3)
+            item["end"] = round(item["end"] * scale, 3)
+        with wave.open(str(tmp), "rb") as wf:
+            duration = wf.getnframes() / wf.getframerate()
+        os.replace(tmp, wav)
+        meta = {"provider": name, "production": bool(provider.production), "mode": mode,
+                "voice": {k: v for k, v in voice.items() if k not in ("preview_provider",)},
+                "text": text, "duration": round(duration, 3), "sentences": sentences,
+                "words": words if any_words else None, "cache_key": key}
+        write_json(meta_path, meta)
+        print(f"  narrated {sc['id']} with {name} ({duration:.1f}s"
+              f"{', word timings' if any_words else ', sentence timings'})")
+        results[sc["id"]] = meta
+    return results
+
+
+def load_timings(project, script: dict, mode: str = "production") -> dict:
+    outdir = project.narration_dir if mode == "production" else project.preview_narration_dir
+    out = {}
+    for sc in script["scenes"]:
+        if not sc.get("narration", "").strip():
+            continue
+        meta_path, wav = outdir / f"{sc['id']}.json", outdir / f"{sc['id']}.wav"
+        if not (meta_path.exists() and wav.exists()):
+            raise StudioError(f"Missing {mode} narration for scene {sc['id']}; run narrate first.")
+        meta = read_json(meta_path)
+        if meta.get("text") != sc["narration"].strip():
+            raise StudioError(f"Narration for {sc['id']} is out of date with the script; re-run narrate.")
+        if mode == "production" and not meta.get("production"):
+            raise StudioError(f"Narration for {sc['id']} was made with preview voice "
+                              f"{meta.get('provider')!r}; production renders need a production voice.")
+        out[sc["id"]] = meta
+    return out
+
+
+__all__ = ["narrate", "load_timings", "register", "Provider", "PROVIDERS", "split_sentences"]
