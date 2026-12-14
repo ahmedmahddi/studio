@@ -1,0 +1,201 @@
+{
+  "concept_id": "c06-friendship-recession",
+  "working_title": "The Friendship Recession",
+  "logline": "Americans now spend about a third as much time with friends as they did in 2003, and the film follows the data from time diaries to mortality meta-analyses while showing where the most viral claims go too far.",
+  "core_question": "Has time with friends really collapsed, how much does social connection matter for health, and what does it actually take to make and keep friends?",
+  "claims": [
+    {
+      "text": "In the American Time Use Survey, average time spent with friends fell from 60 minutes a day in 2003 to 34 minutes in 2019 and 20 minutes in 2020.",
+      "citation": "Kannan VD, Veazie PJ (2023). US trends in social isolation, social engagement, and companionship - nationally and by age, sex, race/ethnicity, family income, and work hours, 2003-2020. SSM - Population Health, 21, 101331.",
+      "doi_or_url": "https://doi.org/10.1016/j.ssmph.2022.101331",
+      "quote": "Average time spent socially engaged with friends decreased overall from 60-min/day in 2003 to 34-min/day in 2019 and continued to decrease to 20-min/day in 2020",
+      "locator": "Results section, friends subsection (full text via Europe PMC PMC9811250)",
+      "status": "verified",
+      "note": "Peer-reviewed, open access. 2020 is a pandemic year and ATUS collection was disrupted in spring 2020; use 2003 to 2019 (60 to 34 min) as the pre-pandemic trend. Time diaries count time 'with' friends during activities and may miss online contact."
+    },
+    {
+      "text": "The decline was steepest for the youngest Americans (ages 15-24): from 2003 to 2019 their time with friends fell by 377 hours a year.",
+      "citation": "Kannan VD, Veazie PJ (2023). SSM - Population Health.",
+      "doi_or_url": "https://doi.org/10.1016/j.ssmph.2022.101331",
+      "quote": "From 2003 to 2019, social engagement plummeted with friends (377-h), 'others' (195-h), and in companionship (298-h) for the youngest age group.",
+      "locator": "Results, age subsection (full text via Europe PMC PMC9811250)",
+      "status": "verified",
+      "note": "Read in context, hours appear to be per year (other figures in the paper are 'h/year'); confirm the unit in Fig. 4 before scripting. The Surgeon General's '70% less time with friends for 15-24 year olds' figure is consistent but we did not open the advisory itself."
+    },
+    {
+      "text": "The 2023 US Surgeon General advisory declared social connection a critical, underappreciated contributor to health and said far too many Americans lack it.",
+      "citation": "Office of the Surgeon General (2023). Our Epidemic of Loneliness and Isolation: The U.S. Surgeon General's Advisory on the Healing Effects of Social Connection and Community. US Department of Health and Human Services.",
+      "doi_or_url": "https://pubmed.ncbi.nlm.nih.gov/37792968/",
+      "quote": "Social connection— the structure, function, and quality of our relationships with others—is a critical and underappreciated contributor to individual and population health, community safety, resilience, and prosperity.",
+      "locator": "PubMed abstract (NBK record, PMID 37792968 via Europe PMC)",
+      "status": "verified",
+      "note": "Policy document, not primary research. US government work (public domain), so its charts may be reusable; check the rights basis."
+    },
+    {
+      "text": "Meta-analysis of 148 studies (308,849 people): stronger social relationships were associated with 50% greater odds of survival (OR 1.50); the effect was largest for complex measures of social integration (OR 1.91) and weakest for living alone vs with others (OR 1.19, not significant).",
+      "citation": "Holt-Lunstad J, Smith TB, Layton JB (2010). Social relationships and mortality risk: a meta-analytic review. PLoS Medicine, 7(7), e1000316.",
+      "doi_or_url": "https://doi.org/10.1371/journal.pmed.1000316",
+      "quote": "Across 148 studies (308,849 participants), the random effects weighted average effect size was OR = 1.50 (95% CI 1.42 to 1.59), indicating a 50% increased likelihood of survival for participants with stronger social relationships.",
+      "locator": "abstract (PubMed 20668659; also PLOS full text)",
+      "status": "verified",
+      "note": "Observational studies only; confounding (e.g. illness causing isolation) cannot be excluded, although results held across initial health status. OR = 1.50 means odds, not '50% longer life'."
+    },
+    {
+      "text": "Origin of the '15 cigarettes a day' line: Figure 6 of Holt-Lunstad et al. 2010 places the overall social-relationships effect (lnOR about 0.4) next to a bar labelled 'Smoking < 15 cigarettes daily' (lnOR about 0.53) from a separate smoking meta-analysis. The figure compares effect sizes; it does not show that loneliness equals smoking 15 cigarettes. In the figure the overall social effect bar is shorter than the <15-cigarettes bar, while the 'complex social integration' bar is longer.",
+      "citation": "Holt-Lunstad J, Smith TB, Layton JB (2010). PLoS Medicine, Figure 6.",
+      "doi_or_url": "https://doi.org/10.1371/journal.pmed.1000316.g006",
+      "quote": "Figure 6. Comparison of odds (lnOR) of decreased mortality across several conditions associated with mortality.",
+      "locator": "Figure 6 caption and bar labels (PLOS full text and figure image, opened)",
+      "status": "verified",
+      "note": "Bar values are read by eye from the image, so treat them as approximate. The smoking comparator comes from Shavelle et al. 2008 (ref 205), a different population and design. The exposure is 'social relationships' (mostly integration/support), NOT loneliness specifically."
+    },
+    {
+      "text": "When loneliness is measured specifically, the pooled mortality association is smaller: OR 1.26 for loneliness, 1.29 for social isolation, and 1.32 for living alone.",
+      "citation": "Holt-Lunstad J, Smith TB, Baker M, Harris T, Stephenson D (2015). Loneliness and social isolation as risk factors for mortality: a meta-analytic review. Perspectives on Psychological Science, 10(2), 227-237.",
+      "doi_or_url": "https://doi.org/10.1177/1745691614568352",
+      "quote": "social isolation odds ratio (OR) = 1.29, loneliness OR = 1.26, and living alone OR = 1.32, corresponding to an average of 29%, 26%, and 32% increased likelihood of mortality, respectively.",
+      "locator": "abstract (PubMed 25910392 via Europe PMC)",
+      "status": "verified",
+      "note": "Adjusted estimates. Observational; reverse causation and confounding are possible. This is the correct number for 'loneliness' claims."
+    },
+    {
+      "text": "The 2023 advisory states that the mortality impact of being socially disconnected is similar to smoking up to 15 cigarettes a day.",
+      "citation": "Office of the Surgeon General (2023). Our Epidemic of Loneliness and Isolation (HHS PDF).",
+      "doi_or_url": "https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf",
+      "quote": "",
+      "locator": "advisory text (quoted in search-result summary; PDF not opened, hhs.gov not an allowed host)",
+      "status": "secondary",
+      "note": "Note the wording: 'socially disconnected' and 'up to', not 'loneliness = 15 cigarettes'. Press (e.g. AP/PBS) compressed it to 'loneliness as deadly as smoking 15 cigarettes'. The Conversation published a critique calling the analogy sensationalist (not opened)."
+    },
+    {
+      "text": "Making friends takes time: in two studies (355 adults who had recently moved; 112 first-year students), more hours together, especially in leisure, predicted closer friendship.",
+      "citation": "Hall JA (2019). How many hours does it take to make a friend? Journal of Social and Personal Relationships, 36(4), 1278-1296 (online 2018).",
+      "doi_or_url": "https://doi.org/10.1177/0265407518761225",
+      "quote": "Hours together was associated with closer friendships. Time spent engaging in leisure activities also predicted closeness.",
+      "locator": "abstract (Crossref record)",
+      "status": "verified",
+      "note": "Self-reported hour estimates; MTurk and student samples; correlational. Issue number from our knowledge; volume and pages from Crossref."
+    },
+    {
+      "text": "Hall's headline thresholds: about 50 hours to go from acquaintance to casual friend, about 90 hours to friend, and more than 200 hours to close friend.",
+      "citation": "Hall JA (2019) as reported by University of Kansas news release (2018).",
+      "doi_or_url": "https://news.ku.edu/2018/03/06/study-reveals-number-hours-it-takes-make-friend",
+      "quote": "",
+      "locator": "press release via search summary; not opened",
+      "status": "secondary",
+      "note": "Not in the abstract we opened. Press coverage is ambiguous about whether 90 h is cumulative or incremental; confirm in the paper's results. These are probabilistic estimates (e.g. 50% likelihood points), not fixed thresholds."
+    },
+    {
+      "text": "Dunbar's number (~150) comes from extrapolating a primate neocortex-group-size regression; re-analysis with modern phylogenetic methods yields wildly different estimates with 95% intervals spanning roughly 2-520, so no single cognitive limit can be derived this way.",
+      "citation": "Lindenfors P, Wartel A, Lind J (2021). 'Dunbar's number' deconstructed. Biology Letters, 17(5), 20210158.",
+      "doi_or_url": "https://doi.org/10.1098/rsbl.2021.0158",
+      "quote": "However, enormous 95% confidence intervals (4–520 and 2–336, respectively) imply that specifying any one number is futile. A cognitive limit on human group size cannot be derived in this manner.",
+      "locator": "abstract (PubMed 33947220 via Europe PMC)",
+      "status": "verified",
+      "note": "Dunbar has defended the number (response not opened here). Present as a live debate; the layered 5/15/50/150 'circles' are separate claims that need their own sources."
+    }
+  ],
+  "replication_and_controversy": "The ATUS decline in time with friends is well documented. Use 2003 to 2019 to avoid pandemic distortion, and note that time diaries do not capture online interaction. We have NOT verified a long-run trend in self-reported loneliness itself (open research item), so do NOT equate 'less time with friends' with 'lonelier' without a source. The 'loneliness is as bad as 15 cigarettes' claim must NOT be stated as fact. Tracing it back: (1) Holt-Lunstad 2010 measured social relationships broadly (OR 1.50), not loneliness; (2) its Figure 6 placed that effect beside a 'smoking <15 cigarettes daily' bar from a different meta-analysis, and the overall social effect was in fact smaller; (3) the loneliness-specific estimate is OR about 1.26 (Holt-Lunstad 2015); (4) all evidence is observational, so confounding and reverse causation are possible. The defensible statement is: 'Weak social connection is associated with higher mortality, with effect sizes in the same broad range as some well-known risk factors.' Dunbar's number is contested (Lindenfors et al. 2021); present it as a hypothesis. Hall's hour counts come from self-reported estimates.",
+  "story_beats": [
+    "Hook: a painted diner booth set for four, with chairs slowly vanishing year by year (2003 to 2019). The scarf character sits alone with an amber coffee.",
+    "The number: 60 minutes a day with friends in 2003, 34 in 2019. Show it as a shrinking clock face. For 15-24 year olds the fall is the largest.",
+    "Why it matters (careful version): 148 studies, 308,849 people. Social integration predicts survival. Explain odds ratios plainly.",
+    "Turn: 'Loneliness = 15 cigarettes.' The viral line. We trace it back to Figure 6 of a 2010 paper and find that the comparison was effect-size bars, the exposure was not loneliness, and the overall bar was shorter than the cigarettes bar.",
+    "Correct the record without dismissing it: the loneliness-specific OR is about 1.26, observational, still meaningful. Being honest about the size of the risk makes it more credible, not less.",
+    "Mechanics of friendship: Hall's hours. Friendship is built slowly through leisure, not work tasks, and that hour budget is exactly what has been squeezed (work hours appear as a constraint in the ATUS paper).",
+    "The famous number: Dunbar's 150. Its origin in primate brains, and the 2021 re-analysis whose confidence intervals run from 2 to 520.",
+    "Synthesis: the friendship recession is a time recession. Friendships compete with work, screens and commuting, and the hours they need are no longer spent.",
+    "Payoff: the chairs return one by one as the narration totals the hours needed for a close friend. The ending is practical and quiet, not preachy."
+  ],
+  "visual_ideas": [
+    "Shrinking clock-face pie (60 to 34 min/day) in amber on slate",
+    "Painted bar chart recreating the logic of Holt-Lunstad Figure 6 (redrawn, values approximate and labelled), with the '15 cigarettes' bar highlighted and annotated 'different study, different exposure'",
+    "Hourglass filling from 'acquaintance' to 'close friend' (Hall), with labels marked as estimates",
+    "Primate silhouettes and a regression line extended beyond the data to '150', then the line dissolving into a wide fan of uncertainty (2 to 520)",
+    "Empty chairs and long-table compositions; city windows with lone figures",
+    "Public domain: US Surgeon General advisory graphics (US federal work, check rights basis); Library of Congress Farm Security Administration photos of community gatherings (public domain, to be selected and licence-logged)"
+  ],
+  "youtube": {
+    "queries": [
+      "[youtube.com] friendship recession why adults have no friends loneliness epidemic",
+      "[youtube.com] loneliness as bad as smoking 15 cigarettes youtube video",
+      "Kurzgesagt \"Loneliness\" video views 2019"
+    ],
+    "videos": [
+      {
+        "title": "Loneliness",
+        "channel": "Kurzgesagt - In a Nutshell",
+        "views": "about 27.8M (third-party aggregator snapshot; date unknown)",
+        "published": "2019-02-17",
+        "url": "unknown (project page: https://kurzgesagt.org/projects/loneliness)",
+        "angle": "Evolutionary and psychological explainer on loneliness; the giant in this space"
+      },
+      {
+        "title": "Why a growing number of American men say they are in a 'friendship recession'",
+        "channel": "unknown (news outlet)",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=XQqBh3q9sHY",
+        "angle": "Survey-based news segment on men's friendships"
+      },
+      {
+        "title": "The friendship recession: Are we losing our close connections?",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=sqjyJ0gpPng",
+        "angle": "News/explainer"
+      },
+      {
+        "title": "Adults are facing a 'Friendship Recession'",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=-2aI1H0sd4o",
+        "angle": "Short explainer"
+      },
+      {
+        "title": "The Friendship Recession is REAL",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=A2nE0IDxiKQ",
+        "angle": "Commentary"
+      },
+      {
+        "title": "No one wants friends anymore.",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=bvVqw9XzKL4",
+        "angle": "Commentary/video essay"
+      },
+      {
+        "title": "Loneliness: As Bad For Health As Smoking 15 Cigarettes A Day",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=V9j1h3X0wNA",
+        "angle": "Repeats the 15-cigarettes claim uncritically"
+      },
+      {
+        "title": "Loneliness poses risks as deadly as smoking: surgeon general",
+        "channel": "unknown (news outlet)",
+        "views": "unknown",
+        "published": "2023 (advisory coverage)",
+        "url": "https://www.youtube.com/watch?v=qAQQDbSRsDo",
+        "angle": "News coverage of the advisory"
+      }
+    ],
+    "saturation": "high",
+    "gap": "The topic is crowded (Kurzgesagt's 'Loneliness', many news segments, 'friendship recession' commentary) and most videos repeat the 15-cigarettes line. None we found traces that claim to Figure 6 of the 2010 paper or uses the ATUS time-diary data directly. Our angle is 'the friendship recession is a time recession', with a forensic debunk of the viral statistic and the Dunbar's-number debate. It is differentiated, but this is the most saturated of the three concepts."
+  },
+  "risks": [
+    "High saturation: needs a strong forensic hook (the Figure 6 trace) to stand out.",
+    "Mental-health sensitivity: loneliness content can reach vulnerable viewers; include signposting and avoid fatalistic framing.",
+    "Over-correction risk: debunking '15 cigarettes' must not suggest social connection does not matter.",
+    "Pandemic-year data (2020) can exaggerate trends; keep the headline on 2003-2019.",
+    "Gendered 'male loneliness' framing is politically charged; stay with the data (ATUS shows a steeper decline for men).",
+    "Public scientists named (Holt-Lunstad, Dunbar, Hall); describe their work accurately and fairly."
+  ]
+}

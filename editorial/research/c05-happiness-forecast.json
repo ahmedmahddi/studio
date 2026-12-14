@@ -1,0 +1,193 @@
+{
+  "concept_id": "c05-happiness-forecast",
+  "working_title": "You Are Bad at Predicting Your Own Happiness",
+  "logline": "We plan our lives around predictions of how things will feel, and decades of research show those predictions are systematically off, though not always in the direction the famous stories claim.",
+  "core_question": "How accurately can people predict their future feelings, why do they get it wrong, and which popular claims (such as 'lottery winners are no happier than paraplegics') survive scrutiny?",
+  "claims": [
+    {
+      "text": "People often show an 'impact bias': they overestimate how intense and how long their emotional reactions to future events will be. Two causes are focalism and underestimating how quickly they will make sense of events.",
+      "citation": "Wilson TD, Gilbert DT (2005). Affective Forecasting: Knowing What to Want. Current Directions in Psychological Science, 14, 131-134.",
+      "doi_or_url": "https://doi.org/10.1111/j.0963-7214.2005.00355.x",
+      "quote": "They often display an impact bias, overestimating the intensity and duration of their emotional reactions to such events. One cause of the impact bias is focalism, the tendency to underestimate the extent to which other events will influence our thoughts and feelings.",
+      "locator": "abstract (Crossref record)",
+      "status": "verified",
+      "note": "Review article by the field's founders, not new data. The subtitle 'Knowing What to Want' is from our knowledge; the Crossref title field read only 'Affective Forecasting'."
+    },
+    {
+      "text": "'Immune neglect': across 6 studies (romantic breakups, tenure denial, electoral defeat, negative feedback, a child's death, job rejection), people overestimated how long negative feelings would last because they ignored their own coping mechanisms.",
+      "citation": "Gilbert DT, Pinel EC, Wilson TD, Blumberg SJ, Wheatley TP (1998). Immune neglect: a source of durability bias in affective forecasting. Journal of Personality and Social Psychology, 75(3), 617-638.",
+      "doi_or_url": "https://doi.org/10.1037/0022-3514.75.3.617",
+      "quote": "People are generally unaware of the operation of the system of cognitive mechanisms that ameliorate their experience of negative affect (the psychological immune system), and thus they tend to overestimate the duration of their affective reactions to negative events.",
+      "locator": "abstract (PubMed 9781405 via Europe PMC)",
+      "status": "verified",
+      "note": "Classic; samples were mostly small (students, assistant professors). Several studies used scenarios rather than real events (e.g. 'an account of a child's death')."
+    },
+    {
+      "text": "Focusing illusion: Midwestern and Southern Californian students reported the same overall life satisfaction, yet both groups predicted Californians would be more satisfied, because climate looms large when you imagine another place.",
+      "citation": "Schkade DA, Kahneman D (1998). Does Living in California Make People Happy? A Focusing Illusion in Judgments of Life Satisfaction. Psychological Science, 9(5), 340-346.",
+      "doi_or_url": "https://doi.org/10.1111/1467-9280.00066",
+      "quote": "Self-reported overall life satisfaction was the same in both regions, but participants who rated a similar other expected Californians to be more satisfied than Midwesterners.",
+      "locator": "abstract (Crossref record)",
+      "status": "verified",
+      "note": "Student samples only (described as 'large samples'; exact N not opened). Cross-sectional; it does not show moving to California would not raise happiness."
+    },
+    {
+      "text": "Brickman et al. compared 22 major lottery winners with 22 controls and 29 paralysed accident victims; winners were not happier than controls and took less pleasure in mundane events.",
+      "citation": "Brickman P, Coates D, Janoff-Bulman R (1978). Lottery winners and accident victims: is happiness relative? Journal of Personality and Social Psychology, 36(8), 917-927.",
+      "doi_or_url": "https://doi.org/10.1037/0022-3514.36.8.917",
+      "quote": "Study 1 compared a sample of 22 major lottery winners with 22 controls and also with a group of 29 paralyzed accident victims who had been interviewed previously. As predicted, lottery winners were not happier than controls and took significantly less pleasure from a series of mundane events.",
+      "locator": "abstract (PubMed 690806 via Europe PMC)",
+      "status": "verified",
+      "note": "Tiny samples; cross-sectional. The abstract does NOT say paralysed victims were as happy as others. It says they idealised their past, 'which did not help their present happiness'. The popular claim 'paraplegics are as happy as lottery winners' is an overstatement; we did not open the full text for the exact ratings."
+    },
+    {
+      "text": "A preregistered study of Swedish lottery players found large-prize winners had sustained increases in life satisfaction 5-22 years later, with no sign of fading; effects on happiness and mental health were smaller.",
+      "citation": "Lindqvist E, Ostling R, Cesarini D (2020). Long-Run Effects of Lottery Wealth on Psychological Well-Being. Review of Economic Studies, 87(6), 2703-2726.",
+      "doi_or_url": "https://doi.org/10.1093/restud/rdaa006",
+      "quote": "Relative to matched controls, large-prize winners experience sustained increases in overall life satisfaction that persist for over a decade and show no evidence of dissipating over time. The estimated treatment effects on happiness and mental health are significantly smaller.",
+      "locator": "abstract (Crossref record)",
+      "status": "verified",
+      "note": "Much stronger design than Brickman (natural experiment, preregistered). A sample of 3,362 appears only in a YouTube video title we did not verify; take N from the paper. Distinguish life satisfaction (evaluative), which rose, from happiness (affective), which changed less."
+    },
+    {
+      "text": "Adaptation is not inevitable: in two national panel studies, people who acquired a long-term disability showed moderate-to-large drops in happiness followed by little adaptation.",
+      "citation": "Lucas RE (2007). Long-term disability is associated with lasting changes in subjective well-being: evidence from two nationally representative longitudinal studies. Journal of Personality and Social Psychology, 92(4), 717-730.",
+      "doi_or_url": "https://doi.org/10.1037/0022-3514.92.4.717",
+      "quote": "Disability was associated with moderate to large drops in happiness (effect sizes ranged from 0.40 to 1.27 standard deviations), followed by little adaptation over time.",
+      "locator": "abstract (PubMed 17469954 via Europe PMC)",
+      "status": "verified",
+      "note": "Panel data (N = 39,987 and 27,406). Directly counters the popular reading of Brickman. See also Lucas (2007) Current Directions 16:75-79, doi 10.1111/j.1467-8721.2007.00479.x: 'happiness levels do change, and adaptation is not inevitable.'"
+    },
+    {
+      "text": "Part of the impact bias may be a measurement artefact: people predict their feelings about the event but are later asked about their feelings in general. When the question was clarified, overestimation shrank.",
+      "citation": "Levine LJ, Lench HC, Kaplan RL, Safer MA (2012). Accuracy and artifact: reexamining the intensity bias in affective forecasting. Journal of Personality and Social Psychology, 103(4), 584-605.",
+      "doi_or_url": "https://doi.org/10.1037/a0029544",
+      "quote": "The results showed that participants accurately predicted the intensity of their feelings about events. They overestimated only when asked to predict how they would feel in general and later report their feelings without reference to the focal event.",
+      "locator": "abstract (PubMed 22889075 via Europe PMC)",
+      "status": "verified",
+      "note": "An important caveat that most popular videos omit. Includes a meta-analysis (Study 5). Volume/pages from our knowledge, not opened."
+    },
+    {
+      "text": "Using smartphone experience sampling, people's minds wandered from what they were doing almost as often as not, and mind-wandering typically made them less happy.",
+      "citation": "Killingsworth MA, Gilbert DT (2010). A wandering mind is an unhappy mind. Science, 330(6006), 932.",
+      "doi_or_url": "https://doi.org/10.1126/science.1192439",
+      "quote": "people are thinking about what is not happening almost as often as they are thinking about what is and (ii) found that doing so typically makes them unhappy.",
+      "locator": "abstract (PubMed 21071660 via Europe PMC)",
+      "status": "verified",
+      "note": "Large convenience sample of app volunteers (about 2,250 adults per the paper; not verified here). The widely quoted '46.9% of the time' figure is from the paper body, not opened (secondary). Causality is inferred from time-lagged analyses, not experiments."
+    },
+    {
+      "text": "Commonly quoted: mind-wandering occurred in 46.9% of samples.",
+      "citation": "Killingsworth MA, Gilbert DT (2010). Science.",
+      "doi_or_url": "https://doi.org/10.1126/science.1192439",
+      "quote": "",
+      "locator": "main text (not opened)",
+      "status": "unverified",
+      "note": "Widely cited number; confirm in the paper before using it on screen."
+    }
+  ],
+  "replication_and_controversy": "The impact bias is robust in many studies, but Levine et al. (2012) show part of it is a procedural artefact: forecasts about an event and later reports about general mood are not the same question. Do NOT claim that 'people adapt to everything'. Lucas's panel data show lasting drops after disability, divorce and unemployment, and Lindqvist et al. (2020) show lottery wealth produces lasting gains in life satisfaction. Brickman 1978 had 22 winners and 29 accident victims, was cross-sectional, and its abstract does not say that paralysed victims were as happy as others. The common 'paraplegics were as happy as lottery winners' line must NOT be used. Present Brickman as a historically influential small study whose popular retelling outran its data. The California study used student samples. Killingsworth & Gilbert is correlational experience-sampling with a self-selected app sample. Avoid presenting Gilbert's TED-talk framing ('synthetic happiness is as real') as settled science.",
+  "story_beats": [
+    "Hook: the scarf character stands at a fork, one road toward a sunlit California coast and one toward a snowy Midwestern town. 'Which one makes you happier?' Most viewers already have an answer.",
+    "Reveal: Schkade & Kahneman's students rated their own lives equally; only their predictions favoured California. That is the focusing illusion.",
+    "Mechanism 1: the impact bias and focalism (Wilson & Gilbert). We imagine the event and forget the rest of life that surrounds it.",
+    "Mechanism 2: immune neglect (Gilbert 1998). People overestimate how long breakups and rejections will hurt because they do not see their own coping system working.",
+    "The famous story: 1978, lottery winners and accident victims. Show what the paper actually found, with its tiny samples.",
+    "First turn: Lucas's panels show disability brings large, lasting drops. Lindqvist's Swedish winners are still more satisfied a decade later. Adaptation is real but partial. The myth was 'too good'.",
+    "Second turn: maybe we are not as bad at forecasting as claimed. Levine 2012's question-wording artefact.",
+    "Widening the lens: Killingsworth & Gilbert's mind-wandering data. The future we imagine competes with the present we are living in.",
+    "Synthesis: we are good at predicting which direction things will move us, and bad at predicting how long and how much, especially for things we fixate on.",
+    "Payoff: practical, evidence-based takeaways, such as asking people who have lived the outcome (surrogation, flagged as from Gilbert et al. 2009 and not verified here) and weighing the ordinary days, not the headline moment."
+  ],
+  "visual_ideas": [
+    "Split-screen painted landscapes: sunny coast vs snowy plain, with two identical 'satisfaction' gauges",
+    "An 'emotional weather forecast' map whose predicted storms are bigger than the actual clouds (impact bias)",
+    "Psychological immune system shown as amber cells repairing a bruise over time",
+    "Data reconstruction of Brickman's tiny sample (22/22/29 figures as countable silhouettes) next to large panels (tens of thousands of dots) to show the difference in evidence weight",
+    "Two-line chart: Lindqvist life-satisfaction gap persisting over 5-22 years (redrawn conceptually; get figure values from the paper before plotting)",
+    "Phone pings mid-scene as the character drifts into a thought-bubble future (experience sampling)",
+    "Public domain: 19th-century lottery posters and drawings via Library of Congress / Wikimedia Commons (to be located and licence-checked)"
+  ],
+  "youtube": {
+    "queries": [
+      "[youtube.com] affective forecasting why you can't predict your own happiness",
+      "[youtube.com] lottery winners paraplegics happiness study hedonic adaptation",
+      "Dan Gilbert TED talk \"The surprising science of happiness\" views"
+    ],
+    "videos": [
+      {
+        "title": "The surprising science of happiness (Dan Gilbert, TED2004)",
+        "channel": "TED",
+        "views": "about 20.7M views / 21.2M plays on ted.com (per search-result snapshots; YouTube count unknown)",
+        "published": "Feb 2004 talk",
+        "url": "https://www.ted.com/talks/dan_gilbert_the_surprising_science_of_happiness",
+        "angle": "Synthetic happiness, impact bias, uses lottery/paraplegic framing; the dominant reference work"
+      },
+      {
+        "title": "Why your brain is bad at predicting happiness",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=o2coI6d3LbA",
+        "angle": "Direct match to our premise"
+      },
+      {
+        "title": "We're wrong about what makes us happy with Dan Gilbert",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=vbRZwtdpkWY",
+        "angle": "Interview with Gilbert"
+      },
+      {
+        "title": "\"We are terrible at predicting our feelings\"",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=E-kzJqjNM0Y",
+        "angle": "Affective forecasting explainer"
+      },
+      {
+        "title": "Why humans are surprisingly bad at being happy",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=Kt2tydVnVvA",
+        "angle": "General happiness psychology"
+      },
+      {
+        "title": "Lottery Winners Aren't Happier - Science Proved It in 1978",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=TWiUWpetftU",
+        "angle": "Repeats the overstated Brickman myth, which our film can correct"
+      },
+      {
+        "title": "Lottery Winners Aren't Happier? A 3,362-Person Study Says Otherwise",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=DfO-W5Ispgk",
+        "angle": "Covers Lindqvist et al.; closest competitor to our corrective angle"
+      },
+      {
+        "title": "Would winning the lottery make you happier? - Hedonic Adaptation",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=EfkeYjO2b-4",
+        "angle": "Hedonic treadmill explainer"
+      }
+    ],
+    "saturation": "medium",
+    "gap": "The space is dominated by Gilbert's 2004 TED talk and small explainers that repeat the 1978 lottery/paraplegic myth. Few combine the classic findings with the corrections (Lucas's lasting effects of disability, Lindqvist's lasting lottery gains, Levine's measurement artefact). A cinematic film that teaches the bias and then audits its own famous examples is distinctive."
+  },
+  "risks": [
+    "Disability portrayal: avoid implying disabled lives are less worth living or that they 'should' adapt; consult disability-inclusive language guidance.",
+    "Do not repeat the Brickman myth even as a 'hook' without an immediate correction on screen.",
+    "Gilbert and Wilson are living public scientists; cite fairly and do not caricature them.",
+    "Self-help drift: keep takeaways tied to evidence; 'surrogation' advice (Gilbert et al. 2009, Science) is not verified in this pass.",
+    "Lottery imagery: no real lottery brands or logos."
+  ]
+}

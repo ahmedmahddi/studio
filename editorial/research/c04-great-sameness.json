@@ -1,0 +1,218 @@
+{
+  "concept_id": "c04-great-sameness",
+  "working_title": "Why Everything Looks the Same Now",
+  "logline": "From car paint to chart pop to teenage Saturday nights, several measurable dials of modern life have turned toward the middle, and the film asks whether that convergence is a loss, a relief, or both.",
+  "core_question": "Is modern life measurably becoming more uniform and less deviant, where is the evidence strong versus anecdotal, and is less variation a cost or a benefit?",
+  "claims": [
+    {
+      "text": "A large audio analysis of popular Western music (the Million Song Dataset, 1955-2010) found pitch transitions became more restricted, the timbral palette homogenised, and loudness rose, while many other patterns stayed stable for 50+ years.",
+      "citation": "Serra J, Corral A, Boguna M, Haro M, Arcos JL (2012). Measuring the evolution of contemporary western popular music. Scientific Reports.",
+      "doi_or_url": "https://doi.org/10.1038/srep00521",
+      "quote": "Many of these patterns and metrics have been consistently stable for a period of more than fifty years. However, we prove important changes or trends related to the restriction of pitch transitions, the homogenization of the timbral palette, and the growing loudness levels.",
+      "locator": "abstract (PubMed 22837813 via Europe PMC)",
+      "status": "verified",
+      "note": "Peer-reviewed. Dataset choice (Million Song Dataset) and audio-feature definitions matter; the paper itself stresses stability in many metrics, so do not say 'music got worse' or 'all songs are the same'. The 'Million Song Dataset' name and date range are from our knowledge of the paper, not from the abstract we opened."
+    },
+    {
+      "text": "Counterpoint: an analysis of ~17,000 Billboard Hot 100 recordings (1960-2010) rejected simple stories of steady decline and found pop evolved continuously with three bursts of rapid change (around 1964, 1983 and 1991).",
+      "citation": "Mauch M, MacCallum RM, Levy M, Leroi AM (2015). The evolution of popular music: USA 1960-2010. Royal Society Open Science.",
+      "doi_or_url": "https://doi.org/10.1098/rsos.150081",
+      "quote": "We show that, although pop music has evolved continuously, it did so with particular rapidity during three stylistic 'revolutions' around 1964, 1983 and 1991.",
+      "locator": "abstract (PubMed 26064663 via Europe PMC)",
+      "status": "verified",
+      "note": "Peer-reviewed, open access. Useful balance: musical diversity is not a simple downward line. Data end in 2010, before streaming dominance."
+    },
+    {
+      "text": "Lyrics of Western popular music became lexically simpler and more repetitive over five decades.",
+      "citation": "Parada-Cabaleiro E, Mayerl M, Brandl S, Skowron M, Schedl M, Lex E, Zangerle E (2024). Song lyrics have become simpler and more repetitive over the last five decades. Scientific Reports.",
+      "doi_or_url": "https://doi.org/10.1038/s41598-024-55742-x",
+      "quote": "We find that pop music lyrics have become simpler and easier to comprehend over time: not only does the lexical complexity of lyrics decrease (for instance, captured by vocabulary richness or readability of lyrics), but we also observe that the structural complexity (for instance, the repetitiveness of lyrics) has decreased.",
+      "locator": "abstract (PubMed 38548740 via Europe PMC)",
+      "status": "verified",
+      "note": "Peer-reviewed; an Author Correction exists (doi 10.1038/s41598-024-62519-9), contents not checked. 'Simpler' is a measured property, not a value judgement. Note the abstract's wording says structural complexity decreased (i.e. more repetition)."
+    },
+    {
+      "text": "Hollywood films measured 1935-2010 got shorter shots, more motion and darker frames; the authors argue this reflects filmmakers exerting more control over viewers' attention.",
+      "citation": "Cutting JE, Brunick KL, DeLong JE, Iricinschi C, Candan A (2011). Quicker, faster, darker: Changes in Hollywood film over 75 years. i-Perception.",
+      "doi_or_url": "https://doi.org/10.1068/i0441aap",
+      "quote": "First, shot lengths have gotten shorter, a trend also reported by others. Second, contemporary films have more motion and movement than earlier films. Third, in contemporary films shorter shots also have proportionately more motion than longer shots, whereas there is no such relation in older films. And finally films have gotten darker.",
+      "locator": "abstract (PubMed 23145246 via Europe PMC)",
+      "status": "verified",
+      "note": "Peer-reviewed; sample is 160 films. Shows convergence on an attention-optimised style, but the authors say these 'do not reflect changes in film style', so frame as craft evolution, not artistic decline."
+    },
+    {
+      "text": "Across seven nationally representative US surveys (8.44 million adolescents, 1976-2016), fewer teens in recent years had sex, dated, drank alcohol, worked for pay, went out without parents or drove.",
+      "citation": "Twenge JM, Park H (2019). The Decline in Adult Activities Among U.S. Adolescents, 1976-2016. Child Development.",
+      "doi_or_url": "https://doi.org/10.1111/cdev.12930",
+      "quote": "fewer adolescents in recent years engaged in adult activities such as having sex, dating, drinking alcohol, working for pay, going out without their parents, and driving, suggesting a slow life strategy.",
+      "locator": "abstract (PubMed 28925063 via Europe PMC)",
+      "status": "verified",
+      "note": "Peer-reviewed, very large N but correlational; the life-history ('slow life strategy') interpretation and any internet link are contested. Abstract says trends 'may or may not be linked to increased Internet use'."
+    },
+    {
+      "text": "In CDC Youth Risk Behavior Survey data, all six drug-related risk behaviours studied fell significantly at the national level between 2001 and 2021.",
+      "citation": "(2024). The Prevalence of and Trend in Drug Use among Adolescents in Mississippi and the United States: Youth Risk Behavior Surveillance System (YRBSS) 2001-2021. International Journal of Environmental Research and Public Health.",
+      "doi_or_url": "https://doi.org/10.3390/ijerph21070919",
+      "quote": "On the national level, all six drug-related risk behaviors being studied showed a significant decrease from 2001 to 2021.",
+      "locator": "abstract (PubMed 39063495 via Europe PMC)",
+      "status": "verified",
+      "note": "Peer-reviewed secondary analysis of CDC YRBS. The six items are lifetime marijuana, inhalant, heroin, methamphetamine, injected drugs, and being offered drugs at school. Author list not recorded; fill in before publication."
+    },
+    {
+      "text": "Balance: over the same period teen depressive symptoms rose sharply in YRBS (28.4% in 2007 to 42.3% in 2021), and rose faster among students with few risk behaviours. 'Less deviance' did not come with better mental health.",
+      "citation": "Bommersbach TJ, Olfson M, Rhee TG (2025). Trends in depressive symptoms among high school students with and without health-risk behaviors in the United States: A population-based study. Lancet Regional Health - Americas.",
+      "doi_or_url": "https://doi.org/10.1016/j.lana.2025.101000",
+      "quote": "depressive symptoms increased from 28.4% (2007) to 42.3% (2021)",
+      "locator": "abstract, Findings (PubMed 39906085 via Europe PMC)",
+      "status": "verified",
+      "note": "Peer-reviewed; n = 119,654. Associations only: do not imply that behaving 'better' caused depression. The 2021 wave was during the pandemic."
+    },
+    {
+      "text": "Counter-example to 'everything converges': US parents have increasingly given children less common first names (SSA data, 325 million births, 1880-2007).",
+      "citation": "Twenge JM, Abebe EM, Campbell WK (2010). Fitting In or Standing Out: Trends in American Parents' Choices for Children's Names, 1880-2007. Social Psychological and Personality Science.",
+      "doi_or_url": "https://doi.org/10.1177/1948550609349515",
+      "quote": "In an analysis of the first names of 325 million American babies born 1880 to 2007, parents have increasingly given their children less common names, suggesting a growing interest in uniqueness and individualism.",
+      "locator": "abstract (Crossref record)",
+      "status": "verified",
+      "note": "Peer-reviewed. Important twist for the film: individual-level choices diversify while mass-produced and algorithm-ranked goods converge."
+    },
+    {
+      "text": "Car colours: Axalta's 2025 Global Automotive Color Popularity Report puts white at 29%, black 23%, grey 22% and silver 7% of new vehicles globally (roughly four in five in greyscale).",
+      "citation": "Axalta Coating Systems (2025). Global Automotive Color Popularity Report (73rd edition). Industry report, via trade press.",
+      "doi_or_url": "https://www.specialchem.com/coatings/news/axalta-unveils-2025-global-automotive-color-popularity-report",
+      "quote": "",
+      "locator": "web search result summary of trade-press coverage; not opened",
+      "status": "secondary",
+      "note": "INDUSTRY DATA, not peer-reviewed; methodology (production vs. sales, regions weighted how) not public. The numbers came from search-result summaries of press coverage; confirm against Axalta's own release before use. Long-run historical series (e.g. 1990s colour shares) not yet sourced."
+    },
+    {
+      "text": "Film: franchise and sequel films dominate top box office. A University of Manchester analysis reported 86 of the 100 highest-grossing films worldwide since 2001 belong to franchises; other counts say about seven of the US top ten in 2010-2024 were sequels or remakes versus about two in the 1980s.",
+      "citation": "University of Manchester news release (n.d.). Relentless march of Hollywood franchise movies; Verdict (n.d.) secondary analysis.",
+      "doi_or_url": "https://www.manchester.ac.uk/discover/news/relentless-march-of-hollywood-franchise-movies/",
+      "quote": "",
+      "locator": "web search result summaries; pages not opened",
+      "status": "unverified",
+      "note": "INDUSTRY/JOURNALISTIC counts with inconsistent definitions (top 10 vs top 100; US vs worldwide; whether a first instalment counts as franchise). Before use, build our own count from a single box-office source with one stated definition. No peer-reviewed source found yet."
+    },
+    {
+      "text": "US high-school students who had ever had sexual intercourse: about 30% in 2021 (national YRBS), down from about half in the early 1990s.",
+      "citation": "CDC (2024). YRBS Data Summary & Trends Report 2013-2023.",
+      "doi_or_url": "https://www.cdc.gov/yrbs/dstr/index.html",
+      "quote": "",
+      "locator": "web search summary (state-hosted CDC fact sheet); not opened",
+      "status": "unverified",
+      "note": "cdc.gov not fetchable in this sandbox. The 30% (2021) figure came from a search summary; the early-1990s baseline is from memory and must be checked in CDC Youth Online. YRBS response rates fell 2011-2023 and the 2023 wave changed mode (paper to tablet), which complicates trend comparisons (mode change confirmed in MMWR Suppl 2024, doi 10.15585/mmwr.su7304a1)."
+    }
+  ],
+  "replication_and_controversy": "The music findings depend heavily on dataset and feature definitions: Serra et al. find homogenised timbre and restricted pitch transitions, but Mauch et al. reject a simple story of decline and find bursts of renewal; present them as a debate, not a verdict. 'Less deviance' among teens is robust across YRBS and Monitoring the Future, but its causes (smartphones, parenting, economics, 'slow life strategy') are disputed. Do NOT claim smartphones caused it, and do NOT claim teens are 'more boring' as if that were a measured trait. Car-colour and box-office numbers are industry or journalistic counts with opaque or inconsistent methods; label them on screen as industry data. Do not claim that architecture, logos or 'Instagram face' are measurably converging unless a peer-reviewed measure is found (none verified here). The YRBS 2023 mode change and falling response rates limit year-to-year comparisons. Counter-evidence exists: first names diversified (Twenge et al. 2010), so the story is 'convergence where markets and algorithms optimise, divergence where individuals choose freely', not 'everything is converging'.",
+  "story_beats": [
+    "Hook: an aerial painting of a car park, all grey, white, black and silver, with one yellow car. The scarf character walks towards it.",
+    "Setting the question: is the feeling that 'everything looks the same' measurable, or is it nostalgia? We set the rule that we will only show what has been measured.",
+    "Exhibit 1, sound: Serra 2012's homogenising timbre and rising loudness, then the 2024 lyrics study. Show the measures as instruments on a lab bench.",
+    "Turn: Mauch 2015 says pop did not decline in a straight line. It changes in revolutions. So sameness may be a phase, not an end state.",
+    "Exhibit 2, screen: Cutting's films get quicker, faster, darker, and franchise share rises (labelled as industry counts). The common thread is optimising for attention and reducing risk.",
+    "Exhibit 3, behaviour: teenagers drink, drive, date and take drugs less. The 'deviance' that every generation feared has dropped sharply. That is good news, and it should be said plainly.",
+    "Second turn: depressive symptoms rose over the same years, and rose fastest among teens with the fewest risk behaviours. Correlation, not cause, but the picture is more complicated.",
+    "Twist: baby names diversified for a century. Where individuals choose freely, variety grows; where markets, resale values and recommendation systems choose, things converge.",
+    "Synthesis: sameness is what optimisation looks like. Less variance means fewer flops and fewer deaths, but also fewer surprises. Which kinds of deviance does a society need?",
+    "Payoff: the yellow car in the grey car park. The film ends with the viewer's own small, deliberate deviations, not a lament."
+  ],
+  "visual_ideas": [
+    "Painted car park from above in greyscale, with one amber/yellow car; animated bars of the global colour shares (labelled 'industry data: Axalta')",
+    "Spectrogram-style painted ribbons narrowing over decades for timbre homogenisation, then bursting in 1964/1983/1991 (Mauch revolutions)",
+    "Film strip with frames darkening and shot-length bars shortening (Cutting 2011 trends, redrawn from the paper's description, not copied figures)",
+    "Teen silhouettes fading from party scenes into lit bedroom windows; line charts of declining risk behaviours crossing the rising depressive-symptoms line",
+    "A wall of baby-name tags diversifying over time as a counter-image",
+    "Public-domain archival: Library of Congress / Wikimedia Commons early-20th-century street photos showing varied car and coach colours (candidates to be located and licence-checked; none confirmed yet)"
+  ],
+  "youtube": {
+    "queries": [
+      "youtube why does everything look the same now video",
+      "youtube \"everything looks the same\" homogenization cars architecture movies video essay views",
+      "youtube why are cars all grey white black video",
+      "Kirby Ferguson New York Times video \"why does everything look the same\" 2024",
+      "youtube video \"why all new buildings look the same\" OR \"why do all cars look the same\" views channel",
+      "youtube \"why teenagers\" stopped drinking partying \"teens are less rebellious\" video essay",
+      "[youtube.com] why does everything look the same",
+      "[youtube.com] why does all pop music sound the same now",
+      "[youtube.com] why are all cars grey white black now"
+    ],
+    "videos": [
+      {
+        "title": "Why Everything Looks The Same",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=zrhgghvEMtg",
+        "angle": "General cultural-sameness essay; per search snippets, focuses on aesthetics and trends"
+      },
+      {
+        "title": "Why Did the World Lose Its Beauty? (Everything looks the same now!)",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=RLUvxnpLrhs",
+        "angle": "Architecture and 'copy-and-paste' city design, aesthetic lament"
+      },
+      {
+        "title": "Why All Fashion Trends Look the Same Now",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=N_JJDHlsal4",
+        "angle": "Fashion homogenisation via TikTok and fast fashion"
+      },
+      {
+        "title": "Why Everyone Has the SAME FACE and BODY Now... And It's Getting Worse",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=4ePlJKlkw1Q",
+        "angle": "Beauty standards / 'Instagram face'"
+      },
+      {
+        "title": "Is Creativity Dead? (NYT Opinion video, Kirby Ferguson; title unconfirmed)",
+        "channel": "The New York Times / Kirby Ferguson",
+        "views": "unknown",
+        "published": "around Dec 2024 (per newsletter coverage)",
+        "url": "unknown",
+        "angle": "Algorithms push culture to sameness; the strongest-branded competitor on this exact phrase"
+      },
+      {
+        "title": "Why Are All Cars Gray Now? (It's Not an Accident)",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=qiOXiJhlaCM",
+        "angle": "Car colours, resale value"
+      },
+      {
+        "title": "Why America's roads are turning gray as colorful cars fade away",
+        "channel": "unknown (news outlet)",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=kGcvKmQbWw4",
+        "angle": "News explainer on greyscale car share"
+      },
+      {
+        "title": "Why Modern Pop All Sounds The Same",
+        "channel": "unknown",
+        "views": "unknown",
+        "published": "unknown",
+        "url": "https://www.youtube.com/watch?v=Zb8OxVuPdD8",
+        "angle": "Music production sameness, opinion-led"
+      }
+    ],
+    "saturation": "medium",
+    "gap": "Existing videos each take one domain (faces, fashion, cars, pop, buildings) and are mostly opinion or nostalgia. None we found combines domains with peer-reviewed measures, includes the counter-evidence (Mauch's revolutions, diversifying baby names), or treats falling teen risk behaviour as convergence and asks whether less deviance is good. A balanced, data-led, cross-domain film with a clear thesis ('sameness is what optimisation looks like') is open."
+  },
+  "risks": [
+    "Nostalgia bias: the film must not imply the past was better. Present both the benefits (fewer teen deaths and drug use) and the costs.",
+    "Industry data (Axalta, box office counts) have opaque methods; label them on screen and avoid precise trend claims without a consistent source.",
+    "Causal over-reach on smartphones and teen behaviour; contested area with public disputes among researchers.",
+    "Teen mental-health content is sensitive; avoid suicide specifics and follow safe-messaging guidelines.",
+    "Trademarks: car models, film posters and logos must not appear; use generic painted shapes.",
+    "Music clips are copyrighted; use original or public-domain audio to illustrate timbre and loudness.",
+    "Saturation on 'everything looks the same' phrasing; the title may need differentiation (e.g. 'The Great Sameness')."
+  ]
+}
