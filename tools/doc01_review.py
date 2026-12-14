@@ -424,7 +424,7 @@ free Remotion individual licence, and local CPU.
     # ------------------------------------------------------------------ README.md
     w("README.md", f"""# Documentary 01 review package: The Stranger You Will Become
 
-Concept c01 (editorial ranking 8.60). Status: **revision 2, script and sources awaiting owner approval.**
+Concept c01 (editorial ranking 8.60). Status: **revision 2.1, script and sources awaiting the owner's explicit approval.**
 No narration has been generated and no gate has been approved. Title package A is selected.
 
 ## Revision 2 (after ChatGPT's independent review of b922bf6)
@@ -443,7 +443,13 @@ No narration has been generated and no gate has been approved. Title package A i
    correlation explained as a 0-to-1 "keeping your place" score, and a new plate (runners keeping or losing
    their place in a race) before the chart.
 6. **Shorts:** four individual 9:16 compositions, no full vertical render (see SHORTS.md).
-7. **Storyboard re-synchronised:** Chapter 3 cues moved, one plate added ({len(illus)} plates + 3 thumbnails).
+7. **Storyboard re-synchronised:** Chapter 3 cues moved, plates added ({len(illus)} plates + 3 thumbnails).
+
+## Revision 2.1 (owner's wording corrections; nothing else changed)
+
+- s04·3: personality change is described as an average ("The averages show people growing more self-assured…"),
+  not as something most individuals experience.
+- s04·8 and the chart note: a score of zero is "no consistent relationship between earlier and later rankings".
 
 | File | What |
 |---|---|
@@ -471,7 +477,7 @@ No narration has been generated and no gate has been approved. Title package A i
 
 ## Decisions for the owner
 
-1. Approve the script and sources (revision 2).
+1. Approve the script and sources (revision 2.1).
 2. Start image BATCH 1 in ChatGPT with `BATCH_01_PROMPTS.md` (its shots are in the cold open, which this
    revision changed only in wording, not in pictures).
 """)

@@ -2,7 +2,7 @@
 
 Documentary 01 · series *mind-and-time* · narrator Deepgram Aura-2 Pluto (not yet generated).
 
-**1552 words** · 9,108 characters · estimated **11:19** with chapter cards and holds (speech alone ≈ 9:56 at Pluto's measured 156 wpm).
+**1555 words** · 9,141 characters · estimated **11:20** with chapter cards and holds (speech alone ≈ 9:58 at Pluto's measured 156 wpm).
 
 Sentence numbers (`[s04·8]`) are the cue points the storyboard and the Remotion edit plan attach to; changing a sentence's wording is free, but adding or removing a sentence shifts the cues (re-run `tools/draft_stranger.py`, which checks them).
 
@@ -13,10 +13,10 @@ Sentence numbers (`[s04·8]`) are the cue points the storyboard and the Remotion
 | Cold open | The photograph | 0:00 | 169 | 1:12 | Hook: the photograph test, then the Scottish mystery as a promise |
 | Chapter 1 | The end of history | 1:13 | 192 | 1:23 | The core finding and its cost |
 | Chapter 2 | A trick of memory? | 2:38 | 202 | 1:24 | Counterarguments and limits: is it a trick of memory? |
-| Chapter 3 | What actually changes | 4:04 | 248 | 1:42 | Long-term evidence: average change and rank-order stability; James 'half right' |
-| Chapter 4 | Sixty-three years | 5:48 | 290 | 2:03 | The 63-year study: the centrepiece, with its caveats |
-| Chapter 5 | Meeting the future self | 7:53 | 244 | 1:43 | Why: the future self feels like someone else |
-| Chapter 6 | Room for a stranger | 9:38 | 207 | 1:39 | Philosophical close and bookend |
+| Chapter 3 | What actually changes | 4:04 | 251 | 1:43 | Long-term evidence: average change and rank-order stability; James 'half right' |
+| Chapter 4 | Sixty-three years | 5:49 | 290 | 2:03 | The 63-year study: the centrepiece, with its caveats |
+| Chapter 5 | Meeting the future self | 7:54 | 244 | 1:43 | Why: the future self feels like someone else |
+| Chapter 6 | Room for a stranger | 9:39 | 207 | 1:39 | Philosophical close and bookend |
 
 ## Cold open: The photograph (s01)
 
@@ -75,78 +75,78 @@ Sentence numbers (`[s04·8]`) are the cue points the storyboard and the Remotion
 `[s04·0]` 4:06  So psychologists did something slower: they followed the same people for years.  
 `[s04·1]` 4:11  In 2006, Brent Roberts and his colleagues brought together ninety-two of these long-running studies.  
 `[s04·2]` 4:17  On average, people did change, and in a surprisingly consistent direction.  
-`[s04·3]` 4:22  Most of us grow more self-assured with other people, more organised and dependable, and less easily shaken, especially between twenty and forty.  
+`[s04·3]` 4:22  The averages show people growing more self-assured with other people, more organised and dependable, and less easily shaken, especially between twenty and forty.  
 `[s04·4]` 4:31  And it does not stop at forty: four of the six broad kinds of traits they tracked were still shifting in middle and old age.  
-`[s04·5]` 4:40  But averages can hide individual stories.  
-`[s04·6]` 4:43  So here is a second question: if you were more anxious than your friends at twenty, will you still be more anxious than them at sixty?  
+`[s04·5]` 4:41  But averages can hide individual stories.  
+`[s04·6]` 4:44  So here is a second question: if you were more anxious than your friends at twenty, will you still be more anxious than them at sixty?  
 `[s04·7]` 4:54  In 2000, Roberts and Wendy DelVecchio brought together a hundred and fifty-two studies to find out.  
-`[s04·8]` 5:00  Picture a score that runs from zero, where everyone's place in the crowd is completely reshuffled, to one, where everyone keeps exactly the same place.  
-`[s04·9]` 5:10  Measured over gaps of about seven years, that score climbed from about 0.3 in childhood, to 0.5 at college age, to 0.6 at thirty.  
-`[s04·10]` 5:20  Then it levelled off, at roughly 0.7, between fifty and seventy: steadier, but never fixed.  
-`[s04·11]` 5:26  In 1890, the philosopher William James wrote that by the age of thirty, the character has set like plaster, and will never soften again.  
-`[s04·12]` 5:35  He was half right.  
-`[s04·13]` 5:37  We do settle as the years pass, but we never set completely, and the longer the gap, the more room there is to change.  
+`[s04·8]` 5:00  Picture a score that runs from zero, where there is no consistent relationship between earlier and later rankings, to one, where everyone keeps exactly the same place.  
+`[s04·9]` 5:11  Measured over gaps of about seven years, that score climbed from about 0.3 in childhood, to 0.5 at college age, to 0.6 at thirty.  
+`[s04·10]` 5:21  Then it levelled off, at roughly 0.7, between fifty and seventy: steadier, but never fixed.  
+`[s04·11]` 5:27  In 1890, the philosopher William James wrote that by the age of thirty, the character has set like plaster, and will never soften again.  
+`[s04·12]` 5:36  He was half right.  
+`[s04·13]` 5:38  We do settle as the years pass, but we never set completely, and the longer the gap, the more room there is to change.  
 
 ## Chapter 4: Sixty-three years (s05)
 
 *Claims:* `c-sms1947`, `c-sixday`, `c-harris2016`, `c-harris-limits`
 
-`[s05·0]` 5:50  Which brings us back to Scotland.  
-`[s05·1]` 5:53  In 1947, more than seventy thousand Scottish schoolchildren, all born in 1936, sat the same test of mental ability.  
-`[s05·2]` 6:01  From them, researchers later drew a representative sample of one thousand two hundred and eight.  
-`[s05·3]` 6:07  Around the age of fourteen, their teachers rated each of them on six characteristics, including the stability of their moods and their conscientiousness.  
-`[s05·4]` 6:16  Then the records waited.  
-`[s05·5]` 6:22  In 2012, a team of psychologists traced as many of those pupils as they could.  
-`[s05·6]` 6:28  One hundred and seventy-four of them, now around seventy-seven years old, agreed to take part.  
-`[s05·7]` 6:34  They rated themselves on the same six characteristics, and each asked someone who knew them well to rate them too.  
-`[s05·8]` 6:42  Then the researchers laid the two portraits side by side: the teenager, as a teacher saw them, and the older adult, as they and someone close to them saw them now.  
-`[s05·9]` 6:54  In simple correlations, there was no significant stability, not for any of the six characteristics, across sixty-three years.  
-`[s05·10]` 7:02  Only a more careful model, one that allowed for the different people doing the rating, found a thread: stability of moods had held, and conscientiousness nearly had.  
-`[s05·11]` 7:13  It is tempting to say these people became strangers to their younger selves.  
-`[s05·12]` 7:18  The evidence does not go that far.  
-`[s05·13]` 7:21  Most of the original group could not be found, or did not take part.  
-`[s05·14]` 7:27  And a teacher's view of a fourteen-year-old is not the same instrument as an older person's view of themselves.  
-`[s05·15]` 7:34  The authors' own conclusion was careful: across a lifetime, personality stability seems generally quite low, but some parts of who we are in old age may still connect to who we were as children.  
-`[s05·16]` 7:48  Not a stranger, then, but something like a distant relative.  
+`[s05·0]` 5:52  Which brings us back to Scotland.  
+`[s05·1]` 5:54  In 1947, more than seventy thousand Scottish schoolchildren, all born in 1936, sat the same test of mental ability.  
+`[s05·2]` 6:02  From them, researchers later drew a representative sample of one thousand two hundred and eight.  
+`[s05·3]` 6:08  Around the age of fourteen, their teachers rated each of them on six characteristics, including the stability of their moods and their conscientiousness.  
+`[s05·4]` 6:17  Then the records waited.  
+`[s05·5]` 6:23  In 2012, a team of psychologists traced as many of those pupils as they could.  
+`[s05·6]` 6:29  One hundred and seventy-four of them, now around seventy-seven years old, agreed to take part.  
+`[s05·7]` 6:35  They rated themselves on the same six characteristics, and each asked someone who knew them well to rate them too.  
+`[s05·8]` 6:43  Then the researchers laid the two portraits side by side: the teenager, as a teacher saw them, and the older adult, as they and someone close to them saw them now.  
+`[s05·9]` 6:56  In simple correlations, there was no significant stability, not for any of the six characteristics, across sixty-three years.  
+`[s05·10]` 7:03  Only a more careful model, one that allowed for the different people doing the rating, found a thread: stability of moods had held, and conscientiousness nearly had.  
+`[s05·11]` 7:14  It is tempting to say these people became strangers to their younger selves.  
+`[s05·12]` 7:19  The evidence does not go that far.  
+`[s05·13]` 7:22  Most of the original group could not be found, or did not take part.  
+`[s05·14]` 7:28  And a teacher's view of a fourteen-year-old is not the same instrument as an older person's view of themselves.  
+`[s05·15]` 7:35  The authors' own conclusion was careful: across a lifetime, personality stability seems generally quite low, but some parts of who we are in old age may still connect to who we were as children.  
+`[s05·16]` 7:49  Not a stranger, then, but something like a distant relative.  
 
 ## Chapter 5: Meeting the future self (s06)
 
 *Claims:* `c-fmri2009`, `c-vr2011`, `c-parfit`, `c-continuity`
 
-`[s06·0]` 7:56  If the self drifts this much, why does the future version feel so fixed?  
-`[s06·1]` 8:01  Part of the answer may be that we hardly experience our future self as ourselves at all.  
-`[s06·2]` 8:08  In 2009, Hal Ersner-Hershfield and his colleagues scanned people's brains while they rated their present selves and their future selves.  
-`[s06·3]` 8:16  In some people, brain activity for the future self differed sharply from activity for the present self, in a region earlier research had linked to telling self from other.  
-`[s06·4]` 8:28  A week later, those were the people more likely to prefer smaller rewards now over larger rewards later.  
-`[s06·5]` 8:35  In a later set of four studies, people interacted with realistic, age-progressed renderings of their future selves, through immersive virtual reality and interactive decision aids.  
-`[s06·6]` 8:45  In every study, those who met their future selves became more willing to accept later rewards over immediate ones.  
-`[s06·7]` 8:53  Decades earlier, the philosopher Derek Parfit had argued that what links us to our future selves is psychological connection, which is a matter of degree, and which is nearly always weaker over long periods of time.  
-`[s06·8]` 9:07  Research on self-continuity echoes him: people feel less connected to selves that are further away in time, although that sense of continuity tends to be stronger in older age.  
-`[s06·9]` 9:18  So the end of history illusion may not be arrogance.  
-`[s06·10]` 9:23  It may be a failure of imagination.  
-`[s06·11]` 9:26  We can remember, in detail, the person we used to be.  
-`[s06·12]` 9:30  We cannot yet meet the person we will become.  
+`[s06·0]` 7:57  If the self drifts this much, why does the future version feel so fixed?  
+`[s06·1]` 8:03  Part of the answer may be that we hardly experience our future self as ourselves at all.  
+`[s06·2]` 8:09  In 2009, Hal Ersner-Hershfield and his colleagues scanned people's brains while they rated their present selves and their future selves.  
+`[s06·3]` 8:17  In some people, brain activity for the future self differed sharply from activity for the present self, in a region earlier research had linked to telling self from other.  
+`[s06·4]` 8:29  A week later, those were the people more likely to prefer smaller rewards now over larger rewards later.  
+`[s06·5]` 8:36  In a later set of four studies, people interacted with realistic, age-progressed renderings of their future selves, through immersive virtual reality and interactive decision aids.  
+`[s06·6]` 8:46  In every study, those who met their future selves became more willing to accept later rewards over immediate ones.  
+`[s06·7]` 8:54  Decades earlier, the philosopher Derek Parfit had argued that what links us to our future selves is psychological connection, which is a matter of degree, and which is nearly always weaker over long periods of time.  
+`[s06·8]` 9:08  Research on self-continuity echoes him: people feel less connected to selves that are further away in time, although that sense of continuity tends to be stronger in older age.  
+`[s06·9]` 9:20  So the end of history illusion may not be arrogance.  
+`[s06·10]` 9:24  It may be a failure of imagination.  
+`[s06·11]` 9:27  We can remember, in detail, the person we used to be.  
+`[s06·12]` 9:31  We cannot yet meet the person we will become.  
 
 ## Chapter 6: Room for a stranger (s07)
 
 *Claims:* `c-harris2016`, `c-meanlevel`
 
-`[s07·0]` 9:41  Here is what the evidence, read carefully, seems to say.  
-`[s07·1]` 9:45  You are likely to change more than you expect, though perhaps less dramatically than the boldest headlines suggest.  
-`[s07·2]` 9:52  Some threads may run all the way through, like the weather of your moods.  
-`[s07·3]` 9:58  Others will fray, and be rewoven by years you cannot see from here.  
-`[s07·4]` 10:03  That is a quietly unsettling thought.  
-`[s07·5]` 10:06  The opinions you would defend tonight, the things you are certain you could never want, may one day belong to someone you would struggle to recognise.  
-`[s07·6]` 10:16  But it is also a kind of permission.  
-`[s07·7]` 10:21  The person in that photograph from ten years ago did not know you were coming.  
-`[s07·8]` 10:27  They made choices for a future they could not picture, and somehow, here you are.  
-`[s07·9]` 10:33  Someone is coming for you, too.  
-`[s07·10]` 10:36  They will inherit your promises and your mistakes, your habits and your half-finished plans.  
-`[s07·11]` 10:42  You cannot know them yet.  
-`[s07·12]` 10:44  But you can leave them room.  
-`[s07·13]` 10:47  Perhaps that is what the end of history illusion really hides: not that we stop changing, but that we are never quite finished being introduced to ourselves.  
-`[s07·14]` 11:00  Look at the photograph one more time.  
-`[s07·15]` 11:05  Then look ahead, into the fog, at the stranger who will one day look back at you.  
+`[s07·0]` 9:42  Here is what the evidence, read carefully, seems to say.  
+`[s07·1]` 9:46  You are likely to change more than you expect, though perhaps less dramatically than the boldest headlines suggest.  
+`[s07·2]` 9:53  Some threads may run all the way through, like the weather of your moods.  
+`[s07·3]` 9:59  Others will fray, and be rewoven by years you cannot see from here.  
+`[s07·4]` 10:04  That is a quietly unsettling thought.  
+`[s07·5]` 10:07  The opinions you would defend tonight, the things you are certain you could never want, may one day belong to someone you would struggle to recognise.  
+`[s07·6]` 10:17  But it is also a kind of permission.  
+`[s07·7]` 10:22  The person in that photograph from ten years ago did not know you were coming.  
+`[s07·8]` 10:28  They made choices for a future they could not picture, and somehow, here you are.  
+`[s07·9]` 10:35  Someone is coming for you, too.  
+`[s07·10]` 10:37  They will inherit your promises and your mistakes, your habits and your half-finished plans.  
+`[s07·11]` 10:43  You cannot know them yet.  
+`[s07·12]` 10:45  But you can leave them room.  
+`[s07·13]` 10:48  Perhaps that is what the end of history illusion really hides: not that we stop changing, but that we are never quite finished being introduced to ourselves.  
+`[s07·14]` 11:02  Look at the photograph one more time.  
+`[s07·15]` 11:06  Then look ahead, into the fog, at the stranger who will one day look back at you.  
 
 ## What the script deliberately does not say
 

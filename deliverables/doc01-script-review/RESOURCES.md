@@ -7,7 +7,7 @@ free Remotion individual licence, and local CPU.
 |---|---|---|
 | Illustrations | 72 plates + 3 thumbnails in 8 ChatGPT batches; owner time about 2–3 h (mostly waiting), possibly spread over 2 days if ChatGPT's image limits apply | existing subscription |
 | Image QC, retouch notes, placement | about 1–2 h machine time; contact sheet for owner review | none |
-| Narration | 9,108 characters ≈ $0.27 of the free Deepgram credit at $0.030 per 1k characters; one regeneration of a few sentences adds cents | free credit (only after script approval) |
+| Narration | 9,141 characters ≈ $0.27 of the free Deepgram credit at $0.030 per 1k characters; one regeneration of a few sentences adds cents | free credit (only after script approval) |
 | Edit plan (`cinematic.json`) | about 80 visual events cued to sentences and words; built from this storyboard | none |
 | Stills check (16:9 and 9:16) | about 15 min | none |
 | Final render 16:9 | about 87 min CPU (measured 7.7× real time on the previous film) | none |
@@ -27,6 +27,6 @@ free Remotion individual licence, and local CPU.
 
 - Image consistency across 72 plates (the scarf and the elder): mitigated by the character sheet in every
   prompt, batches of 10 in one conversation, and retouch or regenerate notes for outliers.
-- Runtime: 11:19 estimated; if the real narration runs short of 10 minutes, the holds and chapter
+- Runtime: 11:20 estimated; if the real narration runs short of 10 minutes, the holds and chapter
   cards stretch first (no padding of the script).
 - Scientific nuance: all claims verified; the two notes in SOURCES_AND_VERIFICATION.md say where wording rests on quotations rather than full texts.

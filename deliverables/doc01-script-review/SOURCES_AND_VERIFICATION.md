@@ -120,7 +120,7 @@ Across 152 longitudinal studies, rank-order consistency of traits rose from .31 
 > "trait consistency increased from .31 in childhood to .54 during the college years, to .64 at age 30, and then reached a plateau around .74 between ages 50 and 70 when time interval was held constant at 6.7 years."
 > *Roberts, B. W., & DelVecchio, W. F. (2000). The rank-order consistency of personality traits from childhood to old age: a quantitative review of longitudinal studies. Psychological Bulletin, 126(1), 3-25.* · abstract
 
-**Caveat:** Narration rounds to 0.3, 0.5, 0.6 and roughly 0.7; the on-screen chart shows the exact values. The zero-to-one description is a plain-language gloss of a rank-order correlation (0 = no relation between earlier and later rank order; 1 = identical order).
+**Caveat:** Narration rounds to 0.3, 0.5, 0.6 and roughly 0.7; the on-screen chart shows the exact values. The zero-to-one description is a plain-language gloss of a rank-order correlation (0 = no consistent relationship between earlier and later rankings; 1 = identical order).
 
 *Checked by:* research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)
 

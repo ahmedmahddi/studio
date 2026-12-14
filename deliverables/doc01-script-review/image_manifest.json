@@ -2540,7 +2540,7 @@
     },
     {
       "scene": "s04",
-      "what": "{\"type\": \"bars\", \"title\": \"Do people keep their place? (over about 7 years)\", \"unit\": \"\", \"max\": 1.0, \"items\": [{\"label\": \"Childhood\", \"value\": 0.31}, {\"label\": \"College\", \"value\": 0.54}, {\"label\": \"Age 30\", \"value\": 0.64}, {\"label\": \"Ages 50 to 70\", \"value\": 0.74, \"highlight\": true}], \"note\": \"0 = the order is completely reshuffled \\u00b7 1 = everyone keeps their place. Roberts & DelVecchio (2000)\"}"
+      "what": "{\"type\": \"bars\", \"title\": \"Do people keep their place? (over about 7 years)\", \"unit\": \"\", \"max\": 1.0, \"items\": [{\"label\": \"Childhood\", \"value\": 0.31}, {\"label\": \"College\", \"value\": 0.54}, {\"label\": \"Age 30\", \"value\": 0.64}, {\"label\": \"Ages 50 to 70\", \"value\": 0.74, \"highlight\": true}], \"note\": \"0 = no consistent link between earlier and later rankings \\u00b7 1 = everyone keeps their place. Roberts & DelVecchio (2000)\"}"
     },
     {
       "scene": "s05",
@@ -2551,5 +2551,5 @@
       "what": "{\"type\": \"dots\", \"total\": 174, \"duration\": 1.5, \"counterLabel\": \"took part at about 77\", \"title\": \"Sixty-three years later\", \"note\": \"of the 1,208 rated at 14\"}"
     }
   ],
-  "brief_generated_at": "2026-12-14T22:07:09+00:00"
+  "brief_generated_at": "2026-12-14T22:19:47+00:00"
 }

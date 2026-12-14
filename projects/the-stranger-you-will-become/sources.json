@@ -128,7 +128,7 @@
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
       "caveat": "Narrate as reported/predicted change; no effect sizes are narrated.",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-eohi-cost",
@@ -143,7 +143,7 @@
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
       "caveat": "The often-retold concert-ticket dollar amounts were NOT verified and are not narrated.",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-eohi-design",
@@ -168,7 +168,7 @@
       "status": "verified",
       "verified_by": "orchestrator (Claude) matched each sentence in the Europe PMC abstract or open-access full text",
       "caveat": "Narrated as 'did not follow the same people for ten years' and 'compared one group's predictions with another group's memories'.",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-eohi-dispute",
@@ -198,7 +198,7 @@
       "status": "verified",
       "verified_by": "orchestrator (Claude): titles from Crossref; the method sentence matched in the open-access full text of Foad, Maio & Hanel (2021)",
       "caveat": "The full text of the 2019-2020 exchange is paywalled and was not read. The narration therefore says only that the argument is unresolved and 'partly' turns on measurement, which the exchange's framing (magnitude of change) and the 2013 method (absolute change only) support; it does not summarise either side's statistics.",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-eohi-children",
@@ -212,7 +212,7 @@
       ],
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-eohi-culture",
@@ -226,7 +226,7 @@
       ],
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-meanlevel",
@@ -246,7 +246,7 @@
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
       "caveat": "Average (mean-level) change, not every individual. Plain-language mapping used in narration: social dominance = more self-assured with other people; conscientiousness = more organised and dependable; emotional stability = less easily shaken. The technical terms appear on screen.",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-rankorder",
@@ -260,8 +260,8 @@
       ],
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
-      "caveat": "Narration rounds to 0.3, 0.5, 0.6 and roughly 0.7; the on-screen chart shows the exact values. The zero-to-one description is a plain-language gloss of a rank-order correlation (0 = no relation between earlier and later rank order; 1 = identical order).",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "caveat": "Narration rounds to 0.3, 0.5, 0.6 and roughly 0.7; the on-screen chart shows the exact values. The zero-to-one description is a plain-language gloss of a rank-order correlation (0 = no consistent relationship between earlier and later rankings; 1 = identical order).",
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-james",
@@ -275,7 +275,7 @@
       ],
       "status": "verified",
       "verified_by": "orchestrator (Claude) fetched the page and matched the sentence",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-sms1947",
@@ -289,7 +289,7 @@
       ],
       "status": "verified",
       "verified_by": "orchestrator (Claude) matched the sentence in the Europe PMC abstract",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-sixday",
@@ -304,7 +304,7 @@
       "status": "verified",
       "verified_by": "orchestrator (Claude) re-read the Europe PMC abstract",
       "caveat": "'Around 1950' in the cold open is inferred: born 1936, rated at about 14.",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-harris2016",
@@ -323,7 +323,7 @@
       ],
       "status": "verified",
       "verified_by": "orchestrator (Claude) re-read the Europe PMC abstract",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-harris-limits",
@@ -337,7 +337,7 @@
       ],
       "status": "verified",
       "verified_by": "orchestrator (Claude) re-read the Europe PMC abstract",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-fmri2009",
@@ -357,7 +357,7 @@
       "status": "verified",
       "verified_by": "orchestrator (Claude) matched both sentences in the Europe PMC abstract",
       "caveat": "Small neuroimaging study; narrated as 'in some people', with no claim that the future self 'is' a stranger to the brain.",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-vr2011",
@@ -376,7 +376,7 @@
       ],
       "status": "verified",
       "verified_by": "orchestrator (Claude) matched both sentences in the Europe PMC abstract",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-parfit",
@@ -401,7 +401,7 @@
       "status": "verified",
       "verified_by": "orchestrator (Claude) matched Parfit's own words as quoted in two open-access peer-reviewed articles (Europe PMC full text)",
       "caveat": "Parfit's words are taken from verbatim quotations in peer-reviewed articles, not from the books themselves. The narration paraphrases them closely ('a matter of degree', 'nearly always weaker over long periods').",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     },
     {
       "id": "c-continuity",
@@ -415,7 +415,7 @@
       ],
       "status": "verified",
       "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
-      "verified_at": "2026-12-14T22:07:09+00:00"
+      "verified_at": "2026-12-14T22:19:47+00:00"
     }
   ]
 }

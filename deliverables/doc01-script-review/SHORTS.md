@@ -26,12 +26,12 @@
 
 ## 3 · Set like plaster?
 
-- **Span:** `[s04·7]` to `[s04·13]` ≈ 51 s of narration
+- **Span:** `[s04·7]` to `[s04·13]` ≈ 52 s of narration
 - **On-screen hook (first 2 s):** A famous psychologist said your character sets by 30. Was he right?
 - **Shots:** G-06 (152 dots) → SY-34 → G-07 (bars) → SY-35 → James portrait → SY-36 → SY-37 → SY-38
 - **Notes:** Bars diagram in its vertical layout; ends on 'more room for change'.
 
-> In 2000, Roberts and Wendy DelVecchio brought together a hundred and fifty-two studies to find out. Picture a score that runs from zero, where everyone's place in the crowd is completely reshuffled, to one, where everyone keeps exactly the same place. Measured over gaps of about seven years, that score climbed from about 0.3 in childhood, to 0.5 at college age, to 0.6 at thirty. Then it levelled off, at roughly 0.7, between fifty and seventy: steadier, but never fixed. In 1890, the philosopher William James wrote that by the age of thirty, the character has set like plaster, and will never soften again. He was half right. We do settle as the years pass, but we never set completely, and the longer the gap, the more room there is to change.
+> In 2000, Roberts and Wendy DelVecchio brought together a hundred and fifty-two studies to find out. Picture a score that runs from zero, where there is no consistent relationship between earlier and later rankings, to one, where everyone keeps exactly the same place. Measured over gaps of about seven years, that score climbed from about 0.3 in childhood, to 0.5 at college age, to 0.6 at thirty. Then it levelled off, at roughly 0.7, between fifty and seventy: steadier, but never fixed. In 1890, the philosopher William James wrote that by the age of thirty, the character has set like plaster, and will never soften again. He was half right. We do settle as the years pass, but we never set completely, and the longer the gap, the more room there is to change.
 
 ## 4 · Meet your future self
 
