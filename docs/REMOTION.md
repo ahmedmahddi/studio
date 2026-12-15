@@ -178,3 +178,19 @@ placed on its cue (any cue form the plan uses, plus an optional `offset`), mixed
 ducking and before loudness normalisation. Every file must be registered in `assets.json` with an
 accepted licence and an unchanged sha256, or the render stops. `tools/make_sfx.py` synthesises the
 studio's own effects with FFmpeg (no samples), registered as "Owned (generated in-house)".
+
+## Animated (drawn) style: `AnimatedHook` (prototype)
+
+A second composition, separate from `Documentary` (which is unchanged). Everything is drawn in code:
+rough.js shapes draw themselves on with a pencil tip, with a slight wobble redrawn every 4 frames;
+characters are our own (`remotion/src/animated/Characters.tsx`, yellow-scarf motif); kinetic
+word-by-word subtitles; fast whip/punch/drop cuts; sound effects on each beat. Scene beats are read
+from the narration's word timings, so re-narrating moves the animation with it.
+
+Inputs (props): `{words: [{w, start, end, para}], duration, music?}`; public dir holds
+`narration.wav`, `music.mp3`, `sfx/*`, and `fonts/` (Inter, Kalam).
+
+Licences: rough.js MIT; Kalam font OFL 1.1 (@fontsource/kalam); sound effects from
+soundza/soundkit, audio CC0 1.0 per its LICENSE-AUDIO (no per-sound creator named; keep that file
+with the register entry); pencil scribble synthesised in-house; characters and drawings owned.
+Rejected: ctskool/chase-animations (no licence); whiteboard tools needing AI line art or GPU models.
