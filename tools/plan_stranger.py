@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import re
+import filecmp
 import shutil
 import sys
 from pathlib import Path
@@ -418,9 +419,9 @@ def build_main() -> dict:
         "hits": [{**phrase_cue("s01", "The story of the stranger", 0.0), "label": "title lands"},
                  {**phrase_cue("s05", "found a thread"), "label": "the golden thread"},
                  {**phrase_cue("s07", "Look at the photo one more"), "label": "the photograph again"}],
+        # the score (tools/make_score_stranger.py) is already cut to the chapters: no resolve needed
         "music": {"start_offset": 0.0, "fade_in": 0.25, "fade_out": 3.4,
-                  "resolve": {"cue": phrase_cue("s07", "Then look ahead"), "chord_at": 60.0, "lead": 6.0, "xfade": 2.0},
-                  "swell": {"cue": {"scene": "s07", "sentence": len(SENTS["s07"]) - 1, "edge": "end"}, "db": 3.5, "ramp": 1.4}},
+                  "swell": {"cue": {"scene": "s07", "sentence": len(SENTS["s07"]) - 1, "edge": "end"}, "db": 2.0, "ramp": 1.4}},
         "shots": shots,
         "sfx": sfx_plan(),
     }
@@ -505,6 +506,9 @@ def remap_cue(c: dict, scene: str, first: int) -> dict:
 
 def build_short(sh: dict, main: dict, manifest: dict, sources: dict, register: dict) -> tuple[str, dict]:
     sid = f"{PID}-short{sh['n']}"
+    music_rel = f"assets/music/score_short{sh['n']}.mp3"     # cut by tools/make_score_stranger.py
+    short_music = ({"file": music_rel, "volume": SCRIPT["music"]["volume"]}
+                   if SCRIPT.get("music") and (PDIR / music_rel).exists() else None)
     sc = sh["scene"]
     a, b = (phrase_cue(sc, ph)["sentence"] for ph in sh["span"])
     # keep the film's paragraph breaks and per-paragraph delivery for the sentences in the span
@@ -521,7 +525,7 @@ def build_short(sh: dict, main: dict, manifest: dict, sources: dict, register: d
     assert split_sentences(text) == SENTS[sc][a:b + 1], f"Short {sh['n']}: span does not split cleanly"
     script = {
         "id": sid, "title": sh["title"], "kind": "short", "format": {"width": 1080, "height": 1920, "fps": 30},
-        "voice": SCRIPT["voice"], "music": SCRIPT["music"], "transition": {"type": "fade", "duration": 0.6},
+        "voice": SCRIPT["voice"], "music": short_music, "transition": {"type": "fade", "duration": 0.6},
         "subtitles": {"burn": True}, "series": SCRIPT.get("series", "general"),
         "source_film": PID, "source_span": f"{sc} sentences {a}-{b} (verbatim from the approved script)",
         "scenes": [{"id": "s1", "chapter": sh["title"], "narration": text, "claims": sh["claims"],
@@ -579,6 +583,17 @@ def build_short(sh: dict, main: dict, manifest: dict, sources: dict, register: d
     for t in shots[0].get("texts", []) + ([shots[0]["diagram"]] if "diagram" in shots[0] else []):
         if t.get("cue", {}).get("sentence", 99) == 0 and t["cue"].get("offset", 0) < 3.1:
             t["cue"]["offset"] = 3.1     # keep the opening shot's own texts and diagram clear of the hook
+    if shots[0]["kind"] == "diagram":
+        # a diagram draws its title and counter from the first frame: open on its plate alone,
+        # with the hook, and wipe to the diagram once the hook has gone
+        d = shots[0]
+        shots.insert(0, {"id": f"{d['id']}-hook", "scene": "s1", "kind": "plate", "src": d["src"],
+                         "dim": d.get("dim", 0.62), "blur": d.get("blur", 6), "camera": d["camera"],
+                         "atmosphere": d.get("atmosphere", ATMOS)})
+        if "vfocus" in d:
+            shots[0]["vfocus"] = d["vfocus"]
+        d["start"] = {"scene": "s1", "sentence": 0, "offset": 2.9}
+        d["transition"] = {"kind": "maskWipe", "duration": 0.7}
     shots[0].setdefault("texts", []).insert(0, hook)
     shots[-1].setdefault("texts", []).append(
         {"text": "Full film on the channel", "style": "label", "align": "center",
@@ -599,7 +614,7 @@ def build_short(sh: dict, main: dict, manifest: dict, sources: dict, register: d
     # image manifest subset and licence register subset
     codes = {s["src"] for s in shots if s.get("src", "").startswith("SY-")}
     man = dict(manifest, project=sid, shots=[s for s in manifest["shots"] if s["code"] in codes])
-    paths = {fx["file"] for fx in sfx} | ({JAMES} if sh.get("james") else set())
+    paths = {fx["file"] for fx in sfx} | ({JAMES} if sh.get("james") else set()) | ({music_rel} if short_music else set())
     for s in man["shots"]:
         stem = Path(s["file"]).stem
         paths.add(f"assets/generated/{stem}.jpg")
@@ -709,7 +724,7 @@ def main(check_only: bool) -> int:
     dump(PDIR / "cinematic.json", plan)
     for sid, parts in out:
         d = ROOT / "projects" / sid
-        for sub in ("assets/generated", "assets/provenance", "assets/sfx", "assets/visuals"):
+        for sub in ("assets/generated", "assets/provenance", "assets/sfx", "assets/visuals", "assets/music"):
             (d / sub).mkdir(parents=True, exist_ok=True)
         dump(d / "script.json", parts["script"])
         dump(d / "cinematic.json", parts["plan"])
@@ -717,7 +732,7 @@ def main(check_only: bool) -> int:
         dump(d / "image_manifest.json", parts["manifest"])
         dump(d / "assets.json", parts["register"])
         for rel in parts["paths"]:
-            if not (d / rel).exists():
+            if not (d / rel).exists() or not filecmp.cmp(PDIR / rel, d / rel, shallow=False):
                 shutil.copy2(PDIR / rel, d / rel)
         for r in parts["register"]["assets"]:
             pf = r.get("provenance_file")

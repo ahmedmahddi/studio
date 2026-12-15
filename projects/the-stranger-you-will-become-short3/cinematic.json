@@ -10,6 +10,43 @@
   },
   "shots": [
     {
+      "id": "s04-g-06-hook",
+      "scene": "s1",
+      "kind": "plate",
+      "src": "SY-33",
+      "dim": 0.62,
+      "blur": 6,
+      "camera": [
+        {
+          "t": 0,
+          "scale": 1.06,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "t": 6.6,
+          "scale": 1.1,
+          "x": 0,
+          "y": 0
+        }
+      ],
+      "atmosphere": {
+        "grain": 0.22,
+        "vignette": 0.8
+      },
+      "texts": [
+        {
+          "text": "“Character sets like\nplaster by 30.”\nWas he right?",
+          "style": "quote",
+          "reveal": "words",
+          "at": 0.15,
+          "until": 2.9,
+          "x": 0.5,
+          "y": 0.45
+        }
+      ]
+    },
+    {
       "id": "s04-g-06",
       "scene": "s1",
       "kind": "diagram",
@@ -46,17 +83,15 @@
         "grain": 0.22,
         "vignette": 0.8
       },
-      "texts": [
-        {
-          "text": "“Character sets like\nplaster by 30.”\nWas he right?",
-          "style": "quote",
-          "reveal": "words",
-          "at": 0.15,
-          "until": 2.9,
-          "x": 0.5,
-          "y": 0.45
-        }
-      ]
+      "start": {
+        "scene": "s1",
+        "sentence": 0,
+        "offset": 2.9
+      },
+      "transition": {
+        "kind": "maskWipe",
+        "duration": 0.7
+      }
     },
     {
       "id": "s04-sy-34",

@@ -27,23 +27,13 @@
     "start_offset": 0.0,
     "fade_in": 0.25,
     "fade_out": 3.4,
-    "resolve": {
-      "cue": {
-        "scene": "s07",
-        "sentence": 22,
-        "offset": 0.0
-      },
-      "chord_at": 60.0,
-      "lead": 6.0,
-      "xfade": 2.0
-    },
     "swell": {
       "cue": {
         "scene": "s07",
         "sentence": 22,
         "edge": "end"
       },
-      "db": 3.5,
+      "db": 2.0,
       "ramp": 1.4
     }
   },

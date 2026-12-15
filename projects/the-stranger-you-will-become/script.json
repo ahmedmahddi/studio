@@ -16,7 +16,10 @@
     "chunking": "paragraph",
     "expressivity": 1
   },
-  "music": null,
+  "music": {
+    "file": "assets/music/score.mp3",
+    "volume": 0.35
+  },
   "transition": {
     "type": "fade",
     "duration": 0.15

@@ -24,4 +24,8 @@ Narrated with Sienna (Flux, paragraph takes, per-paragraph expressivity; ending 
 
 | 2026-12-15 | assets (pad removed, 8 sound effects added) for the film and Shorts 1-4 | owner | "approved, render the review videos" |
 
-Pending: music tracks from the owner (assets re-approval when added), narration approval, final.
+| 2026-12-15 | narration (Sienna, Flux) for the film and Shorts 1-4 | owner | "approved, fix short 3 and search for alternative for music" |
+
+Music: score cut from Kevin MacLeod's "On the Passing of Time", "Clean Soul" and "Meditation Impromptu 02" (CC BY 4.0, archive.org item incompetech-music-archive-2022-a), registered with attribution; Shorts use excerpts of the same score. Short 3 now opens on a plain plate under its hook (the chart wipes in after it).
+
+Pending: assets re-approval (music added), final.
