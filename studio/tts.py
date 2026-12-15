@@ -34,21 +34,52 @@ def split_sentences(text: str) -> list[str]:
     return [p.strip() for p in parts if p.strip()]
 
 
-def chunk_text(text: str, max_chars: int = CHUNK_CHARS) -> list[list[str]]:
+def chunk_paragraphs(text: str, max_chars: int = CHUNK_CHARS) -> list[tuple[int, list[str]]]:
     """Paragraph mode: group sentences into chunks voiced in one request each, so the voice keeps
     its natural flow across sentences. Blank lines in the narration mark paragraph breaks; a
-    paragraph longer than `max_chars` is split at sentence boundaries."""
+    paragraph longer than `max_chars` is split at sentence boundaries. Returns
+    (paragraph index, sentences) pairs."""
     chunks = []
-    for para in re.split(r"\n\s*\n", text.strip()):
+    for p, para in enumerate(re.split(r"\n\s*\n", text.strip())):
         cur: list[str] = []
         for sent in split_sentences(para):
             if cur and len(" ".join(cur + [sent])) > max_chars:
-                chunks.append(cur)
+                chunks.append((p, cur))
                 cur = []
             cur.append(sent)
         if cur:
-            chunks.append(cur)
+            chunks.append((p, cur))
     return chunks
+
+
+def chunk_text(text: str, max_chars: int = CHUNK_CHARS) -> list[list[str]]:
+    return [sents for _, sents in chunk_paragraphs(text, max_chars)]
+
+
+def scene_voice(voice: dict, scene: dict) -> dict:
+    """The voice settings for one scene. A scene's `expressivity` (Flux voices only) overrides the
+    voice default: an integer for the whole scene, or a list with one value per paragraph, so the
+    delivery follows the emotion of each passage."""
+    expr = scene.get("expressivity")
+    if expr is None:
+        return voice
+    paras = len(re.split(r"\n\s*\n", scene.get("narration", "").strip()))
+    if isinstance(expr, list) and len(expr) != paras:
+        raise StudioError(f"scene {scene.get('id')}: expressivity lists {len(expr)} values "
+                          f"but the narration has {paras} paragraphs")
+    for e in (expr if isinstance(expr, list) else [expr]):
+        if not isinstance(e, int) or isinstance(e, bool) or not -2 <= e <= 2:
+            raise StudioError(f"scene {scene.get('id')}: expressivity must be integers from -2 to 2")
+    return dict(voice, scene_expressivity=expr)
+
+
+def _chunk_voice(voice: dict, para: int) -> dict:
+    expr = voice.get("scene_expressivity")
+    if expr is None:
+        return voice
+    v = {k: x for k, x in voice.items() if k != "scene_expressivity"}
+    v["expressivity"] = expr[para] if isinstance(expr, list) else expr
+    return v
 
 
 def _sentence_spans(sents: list[str], words: list[dict] | None, dur: float) -> list[tuple[float, float]]:
@@ -213,7 +244,7 @@ def _preflight(project, script, voice, name, outdir, mode, tempo, force, only) -
         text = sc.get("narration", "").strip()
         if not text or (only and sc["id"] not in only):
             continue
-        key = _cache_key(name, voice, text, tempo, mode)
+        key = _cache_key(name, scene_voice(voice, sc), text, tempo, mode)
         meta_path = outdir / f"{sc['id']}.json"
         if not force and meta_path.exists() and (outdir / f"{sc['id']}.wav").exists() \
                 and read_json(meta_path).get("cache_key") == key:
@@ -261,7 +292,10 @@ def narrate(project, script: dict, mode: str = "production", force: bool = False
         wav, meta_path = outdir / f"{sc['id']}.wav", outdir / f"{sc['id']}.json"
         if not text:
             continue
-        key = _cache_key(name, voice, text, tempo, mode)
+        sv = scene_voice(voice, sc)
+        if sv is not voice and voice.get("chunking") != "paragraph":
+            raise StudioError(f"scene {sc['id']}: per-scene expressivity needs voice.chunking 'paragraph'")
+        key = _cache_key(name, sv, text, tempo, mode)
         if not force and wav.exists() and meta_path.exists():
             meta = read_json(meta_path)
             if meta.get("cache_key") == key:
@@ -270,10 +304,10 @@ def narrate(project, script: dict, mode: str = "production", force: bool = False
         pcm, sentences, words, t = bytearray(), [], [], 0.0
         any_words = True
         if voice.get("chunking") == "paragraph":
-            for i, sents in enumerate(chunk_text(text)):
+            for i, (para, sents) in enumerate(chunk_paragraphs(text)):
                 raw, norm = work / f"{sc['id']}_p{i}_raw{provider.raw_ext}", work / f"{sc['id']}_p{i}.wav"
                 raw.unlink(missing_ok=True)
-                w = provider.synth(" ".join(sents), voice, raw, work)
+                w = provider.synth(" ".join(sents), _chunk_voice(sv, para), raw, work)
                 w = _normalise(raw, norm, w)
                 chunk = _read_pcm(norm)
                 dur = len(chunk) / 2 / SAMPLE_RATE
@@ -321,7 +355,7 @@ def narrate(project, script: dict, mode: str = "production", force: bool = False
             duration = wf.getnframes() / wf.getframerate()
         os.replace(tmp, wav)
         meta = {"provider": name, "production": bool(provider.production), "mode": mode,
-                "voice": {k: v for k, v in voice.items() if k not in ("preview_provider",)},
+                "voice": {k: v for k, v in sv.items() if k not in ("preview_provider",)},
                 "text": text, "duration": round(duration, 3), "sentences": sentences,
                 "words": words if any_words else None, "cache_key": key}
         write_json(meta_path, meta)

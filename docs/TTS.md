@@ -94,6 +94,9 @@ remain open:
 - **Flux voices.** A `voice.voice` of the form `flux-<name>-en` uses Deepgram Flux TTS
   (`/v2/speak`, $0.045 per 1k characters, metered as `tts_flux`). `"expressivity"` is an
   integer from -2 (calm) to 2 (animated); it is refused for Aura-2 voices.
+  A scene may set its own `"expressivity"`: one integer, or a list with one value per
+  paragraph, so the delivery follows the emotion of each passage (calm for reflection, more
+  animated for a reveal). A changed delivery invalidates that scene's cached take.
 - **Caching.** Narration is cached by text, voice and provider, so re-renders cost no credit.
 
 ## Choosing the narrator

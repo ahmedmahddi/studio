@@ -551,3 +551,31 @@ class NaturalNarrationTest(TempStudioDB):
         self.assertLess(sents[1]["start"] - sents[0]["end"], PARAGRAPH_PAUSE)
         self.assertGreaterEqual(sents[2]["start"] - sents[1]["end"], PARAGRAPH_PAUSE - 0.01)
         self.assertLessEqual(sents[-1]["end"], meta["duration"] + 0.01)
+
+    def test_scene_expressivity_follows_each_paragraph(self):
+        import tempfile
+        from types import SimpleNamespace
+        from studio import tts
+        root = Path(tempfile.mkdtemp())
+        proj = SimpleNamespace(id="p", narration_dir=root / "n", preview_narration_dir=root / "pn",
+                               build_dir=root / "build")
+        seen, orig = [], tts.TestProvider.synth
+
+        def spy(self, text, voice, raw, workdir):
+            seen.append(voice.get("expressivity"))
+            return orig(self, text, voice, raw, workdir)
+        text = "Calm words here.\n\nNow something urgent!\n\nAnd quiet again."
+        script = {"voice": {"provider": "test", "preview_provider": "test", "chunking": "paragraph",
+                            "expressivity": 1},
+                  "scenes": [{"id": "s1", "narration": text, "expressivity": [0, 2, -1]}]}
+        with mock.patch.object(tts.TestProvider, "synth", spy):
+            tts.narrate(proj, script, mode="preview")
+        self.assertEqual(seen, [0, 2, -1])
+        # a changed delivery is a new take, not a cache hit
+        script["scenes"][0]["expressivity"] = [0, 1, -1]
+        with mock.patch.object(tts.TestProvider, "synth", spy):
+            tts.narrate(proj, script, mode="preview")
+        self.assertEqual(seen[3:], [0, 1, -1])
+        script["scenes"][0]["expressivity"] = [0, 1]
+        with self.assertRaises(StudioError):
+            tts.narrate(proj, script, mode="preview")
