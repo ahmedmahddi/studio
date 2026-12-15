@@ -486,3 +486,68 @@ class RemotionPlanTest(unittest.TestCase):
         self.assertEqual(props["watermark"], "DRAFT")
         with self.assertRaises(StudioError):
             build_props(p, {"shots": [{"id": "a", "scene": "s1", "src": "missing.jpg"}]}, "preview", None, None)
+
+
+class NaturalNarrationTest(TempStudioDB):
+    """Paragraph mode (voice.chunking = "paragraph") and Flux TTS voices."""
+
+    def test_flux_request_uses_v2_expressivity_and_its_own_price(self):
+        from studio import credits
+        calls = []
+
+        def fake(url, **kw):
+            calls.append(url)
+            if "/speak" in url:
+                return b"RIFF....WAVEfmt ", {"Content-Type": "audio/wav"}
+            return json.dumps({"results": {"channels": [{"alternatives": [{"words": []}]}]}}).encode(), {}
+
+        with mock.patch.dict("os.environ", {"DEEPGRAM_API_KEY": "k"}), \
+                mock.patch("studio.tts_cloud.http.request", side_effect=fake):
+            import tempfile
+            raw = Path(tempfile.mkdtemp()) / "a.wav"
+            DeepgramProvider().synth("Hello there.", {"voice": "flux-cliff-en", "expressivity": 1,
+                                                      "_project": "p", "align": False}, raw, raw.parent)
+            with self.assertRaisesRegex(StudioError, "expressivity"):
+                DeepgramProvider().synth("Hi.", {"voice": "flux-cliff-en", "expressivity": 3}, raw, raw.parent)
+            DeepgramProvider().synth("Hello there.", {"voice": "aura-2-pluto-en", "expressivity": 1,
+                                                      "_project": "p", "align": False}, raw, raw.parent)
+        self.assertIn("/v2/speak?", calls[0])
+        self.assertIn("model=flux-cliff-en", calls[0])
+        self.assertIn("expressivity=1", calls[0])
+        self.assertIn("/v1/speak?", calls[1])                 # Aura-2 never gets expressivity
+        self.assertNotIn("expressivity", calls[1])
+        self.assertAlmostEqual(credits.summary()["deepgram"]["lifetime"]["usd"],
+                               12 * 0.045 / 1000 + 12 * 0.030 / 1000, places=8)
+
+    def test_chunks_follow_paragraphs_and_the_request_limit(self):
+        from studio.tts import chunk_text
+        text = "One is here. Two is here.\n\nThree starts a paragraph. Four ends it."
+        self.assertEqual(chunk_text(text), [["One is here.", "Two is here."],
+                                            ["Three starts a paragraph.", "Four ends it."]])
+        long = " ".join(f"Sentence number {i} is a little longer than the others." for i in range(60))
+        chunks = chunk_text(long, max_chars=400)
+        self.assertGreater(len(chunks), 1)
+        self.assertTrue(all(len(" ".join(c)) <= 400 for c in chunks))
+        self.assertEqual(sum(len(c) for c in chunks), 60)
+
+    def test_paragraph_mode_keeps_exact_sentence_and_word_timings(self):
+        import tempfile
+        from types import SimpleNamespace
+        from studio.tts import PARAGRAPH_PAUSE, narrate, split_sentences
+        root = Path(tempfile.mkdtemp())
+        proj = SimpleNamespace(id="p", narration_dir=root / "n", preview_narration_dir=root / "pn",
+                               build_dir=root / "build")
+        text = "First line here. Second line follows.\n\nA new paragraph begins. It ends now."
+        script = {"voice": {"provider": "test", "preview_provider": "test", "chunking": "paragraph"},
+                  "scenes": [{"id": "s1", "narration": text}]}
+        meta = narrate(proj, script, mode="preview")["s1"]
+        sents, words = meta["sentences"], meta["words"]
+        self.assertEqual([s["text"] for s in sents], split_sentences(text))
+        self.assertEqual(len(words), len(text.split()))
+        self.assertEqual(sents[0]["start"], words[0]["start"])
+        self.assertEqual(sents[2]["start"], words[6]["start"])             # first word of paragraph two
+        self.assertTrue(all(a["start"] < b["start"] for a, b in zip(sents, sents[1:])))
+        # within a paragraph there is no inserted pause; between paragraphs there is one
+        self.assertLess(sents[1]["start"] - sents[0]["end"], PARAGRAPH_PAUSE)
+        self.assertGreaterEqual(sents[2]["start"] - sents[1]["end"], PARAGRAPH_PAUSE - 0.01)
+        self.assertLessEqual(sents[-1]["end"], meta["duration"] + 0.01)

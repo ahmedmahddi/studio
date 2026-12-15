@@ -1,0 +1,44 @@
+{
+  "id": "doc01-voice-audition",
+  "title": "Doc 01 voice audition",
+  "kind": "long",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-pluto-en",
+    "preview_provider": "flite",
+    "chunking": "paragraph",
+    "expressivity": 1
+  },
+  "music": null,
+  "transition": {
+    "type": "fade",
+    "duration": 0.7
+  },
+  "subtitles": {
+    "burn": true
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "narration": "Find a photo of yourself from ten years ago.\n\nLook at the face. You know that person completely. The songs they played too loud. The friend they were sure they'd never lose. The future they'd already decided on.\n\nAnd you know, with a strange kind of tenderness, how much of it turned out differently.\n\nNow try something harder. Picture yourself ten years from now.\n\nMost of us see someone familiar. Same tastes. Same values. Same self, just a little older. It feels like a safe guess.\n\nBut the research says that guess may be less reliable than it feels. And, as we'll see, the full story is more complicated than that.\n\nAround 1950, teachers across Scotland rated about twelve hundred fourteen-year-olds on six qualities of character. More than sixty years later, researchers went looking for those children.\n\nWhat they found, and what they couldn't find, is the story of this film. The story of the stranger you will become.",
+      "claims": [],
+      "background": {
+        "type": "color",
+        "color": "#101018",
+        "color2": "#2a2040"
+      },
+      "layers": [
+        {
+          "type": "text",
+          "text": "Doc 01 voice audition",
+          "style": "title"
+        }
+      ]
+    }
+  ]
+}

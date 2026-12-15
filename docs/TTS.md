@@ -85,12 +85,21 @@ remain open:
   aligned back to the script text with difflib. If fewer than 60% of words align, the word
   timings are dropped and subtitles fall back to sentence timings. `qc` reports which source was
   used.
+- **Paragraph mode (natural delivery).** Set `"chunking": "paragraph"` in the script's `voice`
+  block. Each paragraph (separated by a blank line in the narration) is voiced in one request,
+  up to 1,800 characters, so the voice keeps its intonation across sentences instead of
+  restarting at every full stop. Paragraphs are joined with a 0.5 s pause. Sentence timings
+  come from the aligned word timings, with a proportional fallback. Sentence mode remains the
+  default for older projects.
+- **Flux voices.** A `voice.voice` of the form `flux-<name>-en` uses Deepgram Flux TTS
+  (`/v2/speak`, $0.045 per 1k characters, metered as `tts_flux`). `"expressivity"` is an
+  integer from -2 (calm) to 2 (animated); it is refused for Aura-2 voices.
 - **Caching.** Narration is cached by text, voice and provider, so re-renders cost no credit.
 
 ## Choosing the narrator
 
 `python -m studio audition <project> --voices a,b,c --scene s1 --scene s2` reads the same passage
-in several Aura-2 voices into `projects/<id>/auditions/`, metered like any narration (about $0.01
+in several Aura-2 or Flux voices into `projects/<id>/auditions/`, metered like any narration (about $0.01
 per voice). The chosen voice goes into the script's `voice.voice`; it is the channel's narrator.
 
 ## Owner setup (about 5 minutes, one time, free)

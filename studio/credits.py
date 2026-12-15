@@ -29,6 +29,7 @@ from .util import ROOT, NoRetryError
 # of the Model Improvement Program has no price impact since 2026-03-05.
 PRICES = {
     ("deepgram", "tts"): {"unit": "char", "usd_per_unit": 0.030 / 1000, "model": "Aura-2"},
+    ("deepgram", "tts_flux"): {"unit": "char", "usd_per_unit": 0.045 / 1000, "model": "Flux TTS"},
     ("deepgram", "stt"): {"unit": "second", "usd_per_unit": 0.0043 / 60, "model": "Nova-3 pre-recorded"},
     # Cloudflare free plan: 10,000 neurons/day; aura-1 = 1,363.64 neurons per 1k characters.
     ("cloudflare", "tts"): {"unit": "char", "neurons_per_unit": 1363.64 / 1000, "model": "@cf/deepgram/aura-1"},
@@ -153,9 +154,10 @@ def record(provider: str, kind: str, units: float, project: str, model: str = ""
     return est
 
 
-def preflight(provider: str, project: str, chars: int, speech_seconds: float, align: bool) -> dict:
+def preflight(provider: str, project: str, chars: int, speech_seconds: float, align: bool,
+              kind: str = "tts") -> dict:
     """Check a whole run before anything is sent. Returns the estimate."""
-    tts = estimate(provider, "tts", chars)
+    tts = estimate(provider, kind, chars)
     stt = estimate(provider, "stt", speech_seconds) if align else {"usd": 0.0, "neurons": 0.0}
     total = {"usd": round(tts["usd"] + stt["usd"], 6), "neurons": round(tts["neurons"] + stt["neurons"], 2)}
     with db.connect() as conn:

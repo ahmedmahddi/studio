@@ -111,20 +111,28 @@ class DeepgramProvider(Provider):
         key = _env("DEEPGRAM_API_KEY")
         project = voice.get("_project", "_unassigned")
         model = voice.get("voice", "aura-2-thalia-en")
-        credits.guard("deepgram", "tts", len(text), project, chars=len(text))
+        flux = model.startswith("flux-")            # Flux TTS (/v2/speak): supports `expressivity`
+        kind = "tts_flux" if flux else "tts"
+        credits.guard("deepgram", kind, len(text), project, chars=len(text))
         params = {"model": model, "encoding": "linear16",
                   "container": "wav", "sample_rate": 48000}
         if voice.get("speed"):
             params["speed"] = voice["speed"]
+        if flux and voice.get("expressivity") is not None:
+            e = int(voice["expressivity"])
+            if not -2 <= e <= 2:
+                raise StudioError("voice.expressivity must be an integer from -2 (calm) to 2 (animated)")
+            params["expressivity"] = e
         if voice.get("mip_opt_out", True):
             params["mip_opt_out"] = "true"
-        body, headers = _call("deepgram", f"{DEEPGRAM}/v1/speak?{urllib.parse.urlencode(params)}", method="POST",
+        endpoint = "v2/speak" if flux else "v1/speak"
+        body, headers = _call("deepgram", f"{DEEPGRAM}/{endpoint}?{urllib.parse.urlencode(params)}", method="POST",
                                      headers={"Authorization": f"Token {key}", "Content-Type": "application/json"},
                                      data=json.dumps({"text": text}).encode(), min_interval=self.min_interval)
         if not body[:4] == b"RIFF":
             raise StudioError(f"Deepgram returned non-WAV audio ({headers.get('Content-Type')})")
         raw.write_bytes(body)
-        credits.record("deepgram", "tts", len(text), project, model)
+        credits.record("deepgram", kind, len(text), project, model)
         if not voice.get("align", True):
             return None
         return align_words(text, self.transcribe(raw, key, voice))

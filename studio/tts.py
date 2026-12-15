@@ -25,11 +25,49 @@ from .util import StudioError, now_iso, read_json, run_ffmpeg, sha1, write_json
 SAMPLE_RATE = 48000
 ENGINE_VERSION = 2
 SENTENCE_PAUSE = 0.28
+PARAGRAPH_PAUSE = 0.5        # between chunks in paragraph mode
+CHUNK_CHARS = 1800           # under the providers' 2,000-character request limit
 
 
 def split_sentences(text: str) -> list[str]:
     parts = re.split(r"(?<=[.!?])\s+(?=[\"'“‘(A-Z0-9])", text.strip())
     return [p.strip() for p in parts if p.strip()]
+
+
+def chunk_text(text: str, max_chars: int = CHUNK_CHARS) -> list[list[str]]:
+    """Paragraph mode: group sentences into chunks voiced in one request each, so the voice keeps
+    its natural flow across sentences. Blank lines in the narration mark paragraph breaks; a
+    paragraph longer than `max_chars` is split at sentence boundaries."""
+    chunks = []
+    for para in re.split(r"\n\s*\n", text.strip()):
+        cur: list[str] = []
+        for sent in split_sentences(para):
+            if cur and len(" ".join(cur + [sent])) > max_chars:
+                chunks.append(cur)
+                cur = []
+            cur.append(sent)
+        if cur:
+            chunks.append(cur)
+    return chunks
+
+
+def _sentence_spans(sents: list[str], words: list[dict] | None, dur: float) -> list[tuple[float, float]]:
+    """Start/end of each sentence inside one voiced chunk: from word timings when present
+    (each sentence's first and last word), otherwise in proportion to characters."""
+    counts = [len(s.split()) for s in sents]
+    if words and len(words) == sum(counts):
+        out, i = [], 0
+        for n in counts:
+            out.append((words[i]["start"], words[i + n - 1]["end"]))
+            i += n
+        return out
+    total = sum(len(s) for s in sents) or 1
+    out, t = [], 0.0
+    for s in sents:
+        d = dur * len(s) / total
+        out.append((t, t + d))
+        t += d
+    return out
 
 
 # ------------------------------------------------------------- providers ----
@@ -182,8 +220,9 @@ def _preflight(project, script, voice, name, outdir, mode, tempo, force, only) -
             continue
         chars += len(text)
     if chars:
+        kind = "tts_flux" if str(voice.get("voice", "")).startswith("flux-") else "tts"
         est = credits.preflight(name, project.id, chars, speech_seconds=chars / 14.0,
-                                align=voice.get("align", True) and name == "deepgram")
+                                align=voice.get("align", True) and name == "deepgram", kind=kind)
         print(f"Credit pre-flight OK: {chars} characters, estimated ${est['usd']:.4f}"
               + (f" / {est['neurons']:.0f} neurons" if est["neurons"] else "") + " of free allowance.")
 
@@ -230,7 +269,26 @@ def narrate(project, script: dict, mode: str = "production", force: bool = False
                 continue
         pcm, sentences, words, t = bytearray(), [], [], 0.0
         any_words = True
-        for i, sent in enumerate(split_sentences(text)):
+        if voice.get("chunking") == "paragraph":
+            for i, sents in enumerate(chunk_text(text)):
+                raw, norm = work / f"{sc['id']}_p{i}_raw{provider.raw_ext}", work / f"{sc['id']}_p{i}.wav"
+                raw.unlink(missing_ok=True)
+                w = provider.synth(" ".join(sents), voice, raw, work)
+                w = _normalise(raw, norm, w)
+                chunk = _read_pcm(norm)
+                dur = len(chunk) / 2 / SAMPLE_RATE
+                for sent, (a, b) in zip(sents, _sentence_spans(sents, w, dur)):
+                    sentences.append({"text": sent, "start": round(t + a, 3), "end": round(t + min(b, dur), 3)})
+                if w:
+                    words += [{"w": x["w"], "start": round(x["start"] + t, 3), "end": round(x["end"] + t, 3)}
+                              for x in w]
+                else:
+                    any_words = False
+                pcm += chunk + b"\0\0" * int(PARAGRAPH_PAUSE * SAMPLE_RATE)
+                t += dur + PARAGRAPH_PAUSE
+                raw.unlink(missing_ok=True); norm.unlink(missing_ok=True)
+            pcm = pcm[: len(pcm) - 2 * int(PARAGRAPH_PAUSE * SAMPLE_RATE)]   # no trailing pause
+        for i, sent in enumerate([] if voice.get("chunking") == "paragraph" else split_sentences(text)):
             raw, norm = work / f"{sc['id']}_{i}_raw{provider.raw_ext}", work / f"{sc['id']}_{i}.wav"
             raw.unlink(missing_ok=True)
             w = provider.synth(sent, voice, raw, work)
@@ -248,7 +306,8 @@ def narrate(project, script: dict, mode: str = "production", force: bool = False
             pcm += b"\0\0" * pause
             t += dur + SENTENCE_PAUSE
             raw.unlink(missing_ok=True); norm.unlink(missing_ok=True)
-        pcm = pcm[: len(pcm) - 2 * int(SENTENCE_PAUSE * SAMPLE_RATE)]       # no trailing pause
+        if voice.get("chunking") != "paragraph":
+            pcm = pcm[: len(pcm) - 2 * int(SENTENCE_PAUSE * SAMPLE_RATE)]   # no trailing pause
         tmp = wav.with_name("_tmp_" + wav.name)
         with wave.open(str(tmp), "wb") as wf:
             wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SAMPLE_RATE)
@@ -301,8 +360,8 @@ def audition(project, script: dict, voices: list[str], scenes: list[str]) -> lis
     are never used for rendering. Credit use goes through the same safeguards as narration;
     word alignment is skipped (not needed to judge a voice)."""
     for name in voices:                 # validate every id before spending anything
-        if not re.fullmatch(r"aura-2-[a-z]+-en", name):
-            raise StudioError(f"Not an Aura-2 English voice id: {name!r}")
+        if not re.fullmatch(r"(aura-2|flux)-[a-z]+-en", name):
+            raise StudioError(f"Not an Aura-2 or Flux English voice id: {name!r}")
     root = project.dir / "auditions"
     out = []
     for name in voices:
