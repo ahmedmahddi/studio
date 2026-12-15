@@ -66,3 +66,33 @@ Consistency: scarf, coat and hair match Batch 1.
 | SY-38 | ok | Two boats diverging from the jetty, lighthouse and fog. |
 | SY-39 | ok | Stone schoolhouse in mist; a tiny pupil with the scarf on the road. |
 | SY-40 | ok | 1947 test hall from behind; papers blank. |
+
+## Batch 5 (SY-41 to SY-50): imported 2026-12-15, all 10 matched by code, all technical checks passed
+
+| Code | Verdict | Notes |
+|---|---|---|
+| SY-41 | ok | Pupil at the window, from behind. |
+| SY-42 | ok | Ledger of tally marks, dots and dashes only; no legible writing (checked at full size). |
+| SY-43 | ok | Tied ledger in a box under a seasonal tree. |
+| SY-44 | ok | Envelopes blank. |
+| SY-45 | ok | Elder from behind with the yellow scarf; face turned away (checked at full size). |
+| SY-46 | ok | Red pillar box with an aged hand posting the booklet; no crown, cypher or lettering visible (checked at full size). |
+| SY-47 | ok | Thread wall; matches SY-48 and SY-49. |
+| SY-48 | ok | Same wall, frayed threads. |
+| SY-49 | ok | Golden-thread close-up; also used as the callback at s06·6. |
+| SY-50 | ok | Pupil and elder on facing platforms, steam train between. |
+
+## Batch 6 (SY-51 to SY-60): imported 2026-12-15, all 10 matched by code, all technical checks passed
+
+| Code | Verdict | Notes |
+|---|---|---|
+| SY-51 | ok | The SY-40 hall, almost empty; the callback works. |
+| SY-52 | ok | Two pairs of glasses. |
+| SY-53 | ok | Open journal of pseudo-text lines with two ticks; nothing legible (checked at full size). |
+| SY-54 | ok | Tapestry with two tiny figures. |
+| SY-55 | ok | Station concourse; the clock face is blank; child seen from behind (checked at full size). |
+| SY-56 | ok | Scanner. |
+| SY-57 | ok | Amber and slate figures. |
+| SY-58 | ok | Coins with no readable inscriptions. |
+| SY-59 | ok | VR headset; elder in the doorway. |
+| SY-60 | ok | Lanterns. |
