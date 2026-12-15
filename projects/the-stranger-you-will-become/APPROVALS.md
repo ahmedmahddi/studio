@@ -22,4 +22,6 @@ Owner rejected the Pluto narration and the pad music (2026-12-15): "it feels lik
 
 Narrated with Sienna (Flux, paragraph takes, per-paragraph expressivity; ending at speed 0.9). The pad music was removed (owner: "the song is irritating") and 8 in-house synthesised sound effects were registered; this changes the assets fingerprint, so review renders wait for the owner's assets re-approval.
 
-Pending: assets re-approval (pad removed, sound effects added; music tracks to follow), narration approval, final.
+| 2026-12-15 | assets (pad removed, 8 sound effects added) for the film and Shorts 1-4 | owner | "approved, render the review videos" |
+
+Pending: music tracks from the owner (assets re-approval when added), narration approval, final.
