@@ -23,10 +23,9 @@ from studio.tts import split_sentences  # noqa: E402
 
 PID = "the-stranger-you-will-become"
 PDIR = ROOT / "projects" / PID
-WPM, GAP = 156.0, 0.28
+WPM, GAP = 170.0, 0.3
 JAMES = "assets/visuals/james_notman_1880.jpg"
 JAMES_SRC = ROOT / "projects/why-life-feels-shorter/assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg"
-CARD_COLORS = ["#0E1116", "#1F2A36"]
 
 
 def load(p):
@@ -45,15 +44,16 @@ SENTS = {s["id"]: split_sentences(s["narration"]) for s in SCRIPT["scenes"]}
 
 # ------------------------------------------------------------------ timing estimate --
 NARR = {}
+_TEXT = {s["id"]: s["narration"].strip() for s in SCRIPT["scenes"]}
 for _sc in SENTS:
     _f = PDIR / "narration" / f"{_sc}.json"
-    if _f.exists():
+    if _f.exists() and load(_f).get("text") == _TEXT[_sc]:     # a take of the current wording only
         NARR[_sc] = load(_f)
 
 
 def est(scene: str, sentence: int, offset: float = 0.0) -> float:
-    """Seconds from the scene's first word to a cue: the real Pluto timings when recorded,
-    otherwise an estimate (156 wpm, 0.28 s between sentences)."""
+    """Seconds from the scene's first word to a cue: the real narration timings when recorded,
+    otherwise an estimate (170 wpm, 0.3 s between sentences)."""
     if scene in NARR:
         sents = NARR[scene]["sentences"]
         return (sents[sentence]["start"] if sentence < len(sents) else NARR[scene]["duration"] + GAP) + offset
@@ -159,14 +159,14 @@ V_SRC = {"x": 0.08, "y": 0.07}
 
 # Texts attached to the illustration shot they sit on (the storyboard's G-xx type cards).
 TEXTS: dict[str, list[dict]] = {
-    "SY-11": [{"text": "19,000+ people · ages 18 to 68", "style": "kicker", "cue": cue("s02", 1, 0.3),
+    "SY-11": [{"text": "19,000+ people · ages 18 to 68", "style": "kicker", "cue": phrase_cue("s02", "They asked more", 0.3),
                "x": 0.5, "y": 0.2, "v": {"x": 0.5, "y": 0.18}},
-              SRC("Quoidbach, Gilbert & Wilson (2013), Science", cue("s02", 1, 1.2), y=0.29, v={"x": 0.08, "y": 0.25})],
+              SRC("Quoidbach, Gilbert & Wilson (2013), Science", phrase_cue("s02", "They asked more", 1.2), y=0.29, v={"x": 0.08, "y": 0.25})],
     "SY-12": [L("Remembered change\n(past 10 years)", phrase_cue("s02", "how much their personality"), x=0.07, y=0.62,
                 v={"x": 0.08, "y": 0.5})],
     "SY-13": [L("Predicted change\n(next 10 years)", phrase_cue("s02", "predicted how much"), x=0.62, y=0.62,
                 v={"x": 0.08, "y": 0.5})],
-    "SY-15": [{"text": "The End of\nHistory Illusion", "style": "title", "cue": cue("s02", 7, 1.6), "x": 0.5, "y": 0.42,
+    "SY-15": [{"text": "The End of\nHistory Illusion", "style": "title", "cue": phrase_cue("s02", "The end of history illusion", 0.0), "x": 0.5, "y": 0.42,
                "v": {"x": 0.5, "y": 0.3}}],
     "SY-23": [L("How much we change\n(any direction)", phrase_cue("s03", "how much people changed"), x=0.52, y=0.15,
                 until_cue=phrase_cue("s03", "which way their lives"), v=V_TOP),
@@ -177,25 +177,25 @@ TEXTS: dict[str, list[dict]] = {
               L("More organised and dependable", phrase_cue("s04", "more organised", 0.0), y=0.22, v={"x": 0.08, "y": 0.22}),
               L("Less easily shaken", phrase_cue("s04", "less easily", 0.0), y=0.32, v={"x": 0.08, "y": 0.31}),
               SRC("On average · especially between 20 and 40 · Roberts, Walton & Viechtbauer (2006)",
-                  cue("s04", 3, 0.8), y=0.05, v={"x": 0.08, "y": 0.06})],
+                  phrase_cue("s04", "The averages show", 0.8), y=0.05, v={"x": 0.08, "y": 0.06})],
     "SY-36": [{"text": "“by the age of thirty, the character has set like plaster, and will never soften again”",
-               "style": "quote", "cue": cue("s04", 11, 4.2), "x": 0.47, "y": 0.27, "align": "left", "v": {"x": 0.08, "y": 0.13}},
-              SRC("William James, The Principles of Psychology (1890)", cue("s04", 11, 5.5), x=0.47, y=0.53,
+               "style": "quote", "cue": phrase_cue("s04", "the character has set", 0.0), "x": 0.47, "y": 0.27, "align": "left", "v": {"x": 0.08, "y": 0.13}},
+              SRC("William James, The Principles of Psychology (1890)", phrase_cue("s04", "the character has set", 1.3), x=0.47, y=0.53,
                   v={"x": 0.08, "y": 0.235})],
-    "SY-40": [{"text": "70,805 children · born 1936\nScottish Mental Survey 1947", "style": "label", "cue": cue("s05", 1, 0.4),
+    "SY-40": [{"text": "70,805 children · born 1936\nScottish Mental Survey 1947", "style": "label", "cue": phrase_cue("s05", "In 1947", 0.4),
                "x": 0.5, "y": 0.15, "align": "center", "v": {"x": 0.5, "y": 0.15}}],
-    "SY-47": [L("Age 14 · teacher", cue("s05", 8, 1.0), x=0.2, y=0.12, v={"x": 0.08, "y": 0.13}),
-              L("Age 77 · self and someone close", cue("s05", 8, 3.0), x=0.56, y=0.12, v={"x": 0.08, "y": 0.21})],
-    "SY-48": [L("Simple correlations:\nno significant stability", cue("s05", 9, 0.6), y=0.14, v=V_TOP),
-              SRC("Harris, Brett, Johnson & Deary (2016), Psychology and Aging", cue("s05", 9, 1.4), y=0.05, v=V_SRC)],
+    "SY-47": [L("Age 14 · teacher", phrase_cue("s05", "The teenager, as a teacher", 0.0), x=0.2, y=0.12, v={"x": 0.08, "y": 0.13}),
+              L("Age 77 · self and someone close", phrase_cue("s05", "And the older adult", 0.0), x=0.56, y=0.12, v={"x": 0.08, "y": 0.21})],
+    "SY-48": [L("Simple correlations:\nno significant stability", phrase_cue("s05", "In simple correlations", 0.6), y=0.14, v=V_TOP),
+              SRC("Harris, Brett, Johnson & Deary (2016), Psychology and Aging", phrase_cue("s05", "In simple correlations", 1.4), y=0.05, v=V_SRC)],
     "SY-49": [L("Rater-controlled model:\nStability of Moods held\nConscientiousness nearly", phrase_cue("s05", "found a thread"),
                 y=0.16, v={"x": 0.08, "y": 0.16})],
-    "SY-56": [L("present self", cue("s06", 2, 3.0), x=0.07, y=0.3, v={"x": 0.08, "y": 0.14}),
-              L("future self", cue("s06", 2, 3.8), x=0.07, y=0.4, v={"x": 0.08, "y": 0.21}),
-              SRC("Ersner-Hershfield, Wimmer & Knutson (2009)", cue("s06", 2, 1.0), y=0.07, v=V_SRC)],
-    "SY-59": [SRC("Hershfield et al. (2011), Journal of Marketing Research", cue("s06", 5, 1.0), y=0.07, v=V_SRC)],
-    "SY-60": [SRC("Derek Parfit, Personal Identity (1971)", cue("s06", 7, 1.0), y=0.07, v=V_SRC)],
-    "SY-72": [{"text": "Sources in the description", "style": "label", "align": "center", "cue": cue("s07", 15, 4.0), "x": 0.5, "y": 0.2,
+    "SY-56": [L("present self", phrase_cue("s06", "rated their present self", 0.0), x=0.07, y=0.3, v={"x": 0.08, "y": 0.14}),
+              L("future self", phrase_cue("s06", "and their future self", 0.0), x=0.07, y=0.4, v={"x": 0.08, "y": 0.21}),
+              SRC("Ersner-Hershfield, Wimmer & Knutson (2009)", phrase_cue("s06", "In 2009", 1.0), y=0.07, v=V_SRC)],
+    "SY-59": [SRC("Hershfield et al. (2011), Journal of Marketing Research", phrase_cue("s06", "In a later set", 1.0), y=0.07, v=V_SRC)],
+    "SY-60": [SRC("Derek Parfit, Personal Identity (1971)", phrase_cue("s06", "Decades earlier", 1.0), y=0.07, v=V_SRC)],
+    "SY-72": [{"text": "Sources in the description", "style": "label", "align": "center", "cue": phrase_cue("s07", "at the stranger", 0.0), "x": 0.5, "y": 0.2,
                "v": {"x": 0.5, "y": 0.2}}],
 }
 
@@ -203,7 +203,7 @@ TEXTS: dict[str, list[dict]] = {
 def _g07_texts():
     rows = [("Childhood", "0.31", "0.3 in childhood"), ("College", "0.54", "0.5 at college"),
             ("Age 30", "0.64", "0.6 at thirty"), ("Ages 50 to 70", "0.74", "roughly 0.7")]
-    out = [{"text": "Do people keep their place? (over about 7 years)", "style": "kicker", "cue": cue("s04", 9, 0.2),
+    out = [{"text": "Do people keep their place? (over about 7 years)", "style": "kicker", "cue": phrase_cue("s04", "Measured over gaps", 0.2),
             "x": 0.5, "y": 0.2, "v": {"x": 0.5, "y": 0.13}}]
     for i, (lab, val, ph) in enumerate(rows):
         c = phrase_cue("s04", ph, 0.0)
@@ -213,7 +213,7 @@ def _g07_texts():
         out.append({"text": lab, "style": "label", "cue": c, "x": x, "y": 0.53, "align": "center",
                     "v": {"x": 0.44, "y": vy, "align": "left"}})
     out.append(SRC("0 = no consistent link between earlier and later rankings · 1 = everyone keeps their place · "
-                   "Roberts & DelVecchio (2000)", cue("s04", 9, 1.0), x=0.07, y=0.66, v={"x": 0.08, "y": 0.56}))
+                   "Roberts & DelVecchio (2000)", phrase_cue("s04", "Measured over gaps", 1.0), x=0.07, y=0.66, v={"x": 0.08, "y": 0.56}))
     return out
 
 
@@ -227,9 +227,61 @@ START_OVERRIDE = {"SY-35": phrase_cue("s04", "steadier", 0.0)}    # let G-07's l
 VCAMERA = {"SY-36": [{"t": 0, "scale": 1.3, "x": 0, "y": 8}, {"t": 8, "scale": 1.34, "x": 0, "y": 8}]}
 
 # ------------------------------------------------------------------------ build --
+# Each storyboard item lands on a phrase of the spoken-style script (revision 2.2), so shots follow
+# the words rather than sentence numbers. Keyed by (scene, storyboard code).
+ANCHOR = {
+    ("s01", "SY-01"): "Find a photo", ("s01", "SY-02"): "The songs they played",
+    ("s01", "SY-03"): "The friend they were sure", ("s01", "SY-04"): "And you know, with",
+    ("s01", "SY-05"): "Now try something harder", ("s01", "SY-06"): "It feels like a safe guess",
+    ("s01", "SY-07"): "Around 1950", ("s01", "SY-08"): "More than sixty years later",
+    ("s01", "SY-09"): "What they found", ("s01", "G-01"): "The story of the stranger",
+    ("s02", "SY-10"): "In 2013, three", ("s02", "SY-11"): "They asked more", ("s02", "G-02"): "They asked more",
+    ("s02", "SY-12"): "Some told them", ("s02", "G-03"): "Some told them", ("s02", "SY-13"): "Others predicted",
+    ("s02", "SY-14"): "And the pattern was the same", ("s02", "SY-15"): "The researchers gave it a name",
+    ("s02", "G-03b"): "The end of history illusion", ("s02", "SY-16"): "And that belief has a price",
+    ("s02", "SY-17"): "As if the person collecting", ("s02", "SY-18"): "History, in other words",
+    ("s03", "SY-19"): "But an honest film", ("s03", "SY-20"): "The 2013 study didn't",
+    ("s03", "SY-21"): "And memory is a storyteller", ("s03", "SY-22"): "Later, other researchers",
+    ("s03", "SY-23"): "partly because it turns", ("s03", "G-03c"): "how much people changed",
+    ("s03", "SY-24"): "Still, the basic pattern", ("s03", "SY-25"): "a team found it in children",
+    ("s03", "SY-26"): "It shows up across cultures", ("s03", "SY-27"): "So the feeling is real",
+    ("s03", "SY-28"): "To answer that",
+    ("s04", "SY-29"): "So psychologists did", ("s04", "G-04"): "In 2006", ("s04", "SY-30"): "And on average",
+    ("s04", "SY-31"): "The averages show", ("s04", "G-05"): "The averages show",
+    ("s04", "SY-32"): "And it doesn't stop at forty", ("s04", "SY-33"): "So here's a second question",
+    ("s04", "G-06"): "In 2000, two researchers", ("s04", "SY-34"): "Picture a score",
+    ("s04", "G-07"): "Measured over gaps", ("s04", "SY-35"): "Then it levelled off", ("s04", "G-08"): "In 1890",
+    ("s04", "SY-36"): "the character has set", ("s04", "SY-37"): "He was half right",
+    ("s04", "SY-38"): "We do settle",
+    ("s05", "SY-39"): "Which brings us back", ("s05", "SY-40"): "In 1947", ("s05", "G-09"): "In 1947",
+    ("s05", "G-10"): "From them, researchers", ("s05", "SY-41"): "At around fourteen",
+    ("s05", "SY-42"): "Things like how stable", ("s05", "SY-43"): "Then the records waited",
+    ("s05", "SY-44"): "In 2012", ("s05", "G-11"): "A hundred and seventy-four",
+    ("s05", "SY-45"): "They rated themselves", ("s05", "SY-46"): "And each asked someone",
+    ("s05", "SY-47"): "Then the researchers laid", ("s05", "SY-48"): "In simple correlations",
+    ("s05", "G-12"): "In simple correlations", ("s05", "SY-49"): "Only a more careful model",
+    ("s05", "SY-50"): "It's tempting", ("s05", "SY-51"): "Most of the original group",
+    ("s05", "SY-52"): "And a teacher's view", ("s05", "SY-53"): "The authors' own conclusion",
+    ("s05", "SY-54"): "But some parts of who we are",
+    ("s06", "SY-55"): "If the self drifts", ("s06", "SY-56"): "In 2009", ("s06", "G-13"): "In 2009",
+    ("s06", "SY-57"): "In some people", ("s06", "SY-58"): "A week later", ("s06", "SY-59"): "In a later set",
+    ("s06", "G-14"): "In a later set", ("s06", "SY-58*"): "In every study", ("s06", "SY-60"): "Decades earlier",
+    ("s06", "G-15"): "Decades earlier", ("s06", "SY-61"): "Research on self-continuity",
+    ("s06", "SY-62"): "So the end of history illusion", ("s06", "SY-63"): "We can remember",
+    ("s06", "SY-64"): "We just can't meet",
+    ("s07", "SY-65"): "So here's what", ("s07", "SY-66"): "Some threads may run",
+    ("s07", "SY-67"): "That's a quietly", ("s07", "SY-68"): "But it's also a kind",
+    ("s07", "SY-69"): "The person in that photo", ("s07", "SY-70"): "Someone is coming",
+    ("s07", "SY-71"): "But you can leave", ("s07", "SY-01*"): "Look at the photo one more",
+    ("s07", "SY-72"): "Then look ahead", ("s07", "G-16"): "at the stranger",
+}
+
+
 def items_in_order():
     for ch in BOARD["chapters"]:
         for it in ch["items"]:
+            key = (ch["scene"], it.get("code") + ("*" if it["type"] == "reuse" else ""))
+            it = dict(it, cue=phrase_cue(ch["scene"], ANCHOR[key]))
             yield ch["scene"], it
 
 
@@ -253,17 +305,15 @@ def build_main() -> dict:
         dur = (t_of(sc, nxt[1]["cue"]) - t0) if nxt and nxt[0] == sc else (scene_speech(sc) - t0 + 1.4)
         first_of_chapter = sc != "s01" and c["sentence"] == 0 and c.get("offset", 0) == 0 and (n == 0 or seq[n - 1][0] != sc)
 
+        chapter_text = None
         if first_of_chapter:
-            prev = scenes[scenes.index(sc) - 1]
-            shots.append({
-                "id": f"{sc}-card", "scene": sc, "kind": "color", "colors": CARD_COLORS,
-                "start": {"scene": prev, "at": "end", "offset": -0.9},
-                "transition": {"kind": "fade", "duration": 0.8},
-                "texts": [{"text": BOARD["chapter_cards"][sc], "style": "kicker", "cue": {"scene": prev, "at": "end", "offset": -0.4},
-                           "x": 0.5, "y": 0.47, "v": {"x": 0.5, "y": 0.42}}],
-                "atmosphere": {"grain": 0.25, "vignette": 0.85},
-            })
-            start = {"scene": sc, "at": "start", "offset": 1.4}
+            # Pace first: no black card. The chapter's first plate dissolves in at the scene start and
+            # carries the chapter title for its first seconds, while the picture keeps moving.
+            start = {"scene": sc, "at": "start", "offset": 0.0}
+            chapter_text = {"text": BOARD["chapter_cards"][sc], "style": "label", "align": "center",
+                            "cue": {"scene": sc, "at": "start", "offset": 0.25},
+                            "until_cue": {"scene": sc, "at": "start", "offset": 3.6},
+                            "x": 0.5, "y": 0.44, "v": {"x": 0.5, "y": 0.42}}
         else:
             start = {"scene": sc, **c}
         if code in START_OVERRIDE:
@@ -308,7 +358,7 @@ def build_main() -> dict:
         else:
             spec = {"id": f"{sc}-{code.lower()}", "scene": sc, "kind": "plate", "src": code,
                     "camera": camera(it.get("camera", ""), dur, code), "atmosphere": atm}
-            tr = {"kind": "fade", "duration": 0.9} if first_of_chapter else transition(it.get("transition_in", ""))
+            tr = {"kind": "filmDissolve", "duration": 0.8} if first_of_chapter else transition(it.get("transition_in", ""))
             if code in TEXTS:
                 spec["texts"] = TEXTS[code]
             if code in VCAMERA:
@@ -316,14 +366,16 @@ def build_main() -> dict:
         if n:
             spec["start"] = start
             spec["transition"] = tr
+        if chapter_text:
+            spec.setdefault("texts", []).insert(0, chapter_text)
         shots.append(spec)
 
         if code == "SY-09":        # title: a defocused, dimmed second take of the same plate
             shots.append({"id": "s01-title", "scene": "s01", "kind": "plate", "src": "SY-09", "blur": 8, "dim": 0.35,
-                          "start": cue("s01", 11, 1.6), "transition": {"kind": "fade", "duration": 1.0},
+                          "start": phrase_cue("s01", "The story of the stranger", -0.5), "transition": {"kind": "fade", "duration": 1.0},
                           "camera": [{"t": 0, "scale": 1.05, "x": 0, "y": 0}, {"t": 8, "scale": 1.0, "x": 0, "y": 0}],
                           "atmosphere": {**ATMOS, "dust": 14},
-                          "texts": [{"text": "The Stranger\nYou Will Become", "style": "title", "cue": cue("s01", 11, 2.0),
+                          "texts": [{"text": "The Stranger\nYou Will Become", "style": "title", "cue": phrase_cue("s01", "The story of the stranger", 0.0),
                                      "x": 0.5, "y": 0.4, "v": {"x": 0.5, "y": 0.3}}]})
 
     # A shot starting on a dissolve from a diagram etc. keeps its own transition; sanity: ids unique
@@ -338,12 +390,12 @@ def build_main() -> dict:
         "lead_in": 0.35,
         "outro_extra": OUTRO_EXTRA,
         "fade_out": 2.2,
-        "hits": [{**cue("s01", 11, 2.0), "label": "title lands"},
+        "hits": [{**phrase_cue("s01", "The story of the stranger", 0.0), "label": "title lands"},
                  {**phrase_cue("s05", "found a thread"), "label": "the golden thread"},
-                 {**cue("s07", 14, 0.0), "label": "the photograph again"}],
+                 {**phrase_cue("s07", "Look at the photo one more"), "label": "the photograph again"}],
         "music": {"start_offset": 0.0, "fade_in": 0.25, "fade_out": 3.4,
-                  "resolve": {"cue": cue("s07", 15, 0.0), "chord_at": 60.0, "lead": 6.0, "xfade": 2.0},
-                  "swell": {"cue": {"scene": "s07", "sentence": 15, "edge": "end"}, "db": 3.5, "ramp": 1.4}},
+                  "resolve": {"cue": phrase_cue("s07", "Then look ahead"), "chord_at": 60.0, "lead": 6.0, "xfade": 2.0},
+                  "swell": {"cue": {"scene": "s07", "sentence": len(SENTS["s07"]) - 1, "edge": "end"}, "db": 3.5, "ramp": 1.4}},
         "shots": shots,
     }
 
@@ -395,17 +447,17 @@ def check_plan(plan: dict, script: dict, manifest_codes: set[str], pdir: Path) -
 
 # ----------------------------------------------------------------------- Shorts --
 SHORTS = [
-    {"n": 1, "title": "You think you're done changing", "scene": "s02", "span": (1, 7),
+    {"n": 1, "title": "You think you're done changing", "scene": "s02", "span": ("They asked more", "The end of history illusion"),
      "hook": "Most of us think we're done changing.\nAre we?", "claims": ["c-eohi"],
      "codes": ["SY-11", "SY-12", "SY-13", "SY-14", "SY-15"]},
-    {"n": 2, "title": "Found 63 years later", "scene": "s05", "span": (3, 10),
+    {"n": 2, "title": "Found 63 years later", "scene": "s05", "span": ("At around fourteen", "And conscientiousness nearly had"),
      "hook": "Rated at 14.\nFound again at 77.\nHad they changed?", "end_y": 0.36, "claims": ["c-sixday", "c-harris2016", "c-harris-limits"],
      "codes": ["SY-41", "SY-42", "SY-43", "SY-44", "SY-45", "SY-46", "SY-47", "SY-48", "SY-49"],
-     "extra_text": {"SY-45": [SRC("174 of 1,208 took part", cue("s1", 4, 0.8), v={"x": 0.08, "y": 0.07})]}},
-    {"n": 3, "title": "Set like plaster?", "scene": "s04", "span": (7, 13),
+     "extra_text": {"SY-45": [SRC("174 of 1,208 took part", ("They rated themselves", 0.8), v={"x": 0.08, "y": 0.07})]}},
+    {"n": 3, "title": "Set like plaster?", "scene": "s04", "span": ("In 2000, two researchers", "the more room there is to change"),
      "hook": "“Character sets like\nplaster by 30.”\nWas he right?", "hook_y": 0.45, "claims": ["c-rankorder", "c-james"],
      "codes": ["SY-34", "SY-35", "SY-36", "SY-37", "SY-38"], "james": True},
-    {"n": 4, "title": "Meet your future self", "scene": "s06", "span": (2, 6),
+    {"n": 4, "title": "Meet your future self", "scene": "s06", "span": ("In 2009", "In every study, those who met"),
      "hook": "Why future-you can feel\nlike someone else", "claims": ["c-fmri2009", "c-vr2011"],
      "codes": ["SY-56", "SY-57", "SY-58", "SY-59"]},
 ]
@@ -427,14 +479,27 @@ def remap_cue(c: dict, scene: str, first: int) -> dict:
 
 def build_short(sh: dict, main: dict, manifest: dict, sources: dict, register: dict) -> tuple[str, dict]:
     sid = f"{PID}-short{sh['n']}"
-    sc, (a, b) = sh["scene"], sh["span"]
-    text = " ".join(SENTS[sc][a:b + 1])
+    sc = sh["scene"]
+    a, b = (phrase_cue(sc, ph)["sentence"] for ph in sh["span"])
+    # keep the film's paragraph breaks and per-paragraph delivery for the sentences in the span
+    from studio.tts import chunk_paragraphs
+    scene = next(x for x in SCRIPT["scenes"] if x["id"] == sc)
+    paras, expr, k = {}, [], 0
+    for p, sents in chunk_paragraphs(scene["narration"]):
+        for sent in sents:
+            if a <= k <= b:
+                paras.setdefault(p, []).append(sent)
+            k += 1
+    text = "\n\n".join(" ".join(v) for v in paras.values())
+    expr = [scene["expressivity"][p] for p in paras] if isinstance(scene.get("expressivity"), list) else None
+    assert split_sentences(text) == SENTS[sc][a:b + 1], f"Short {sh['n']}: span does not split cleanly"
     script = {
         "id": sid, "title": sh["title"], "kind": "short", "format": {"width": 1080, "height": 1920, "fps": 30},
         "voice": SCRIPT["voice"], "music": SCRIPT["music"], "transition": {"type": "fade", "duration": 0.6},
         "subtitles": {"burn": True}, "series": SCRIPT.get("series", "general"),
         "source_film": PID, "source_span": f"{sc} sentences {a}-{b} (verbatim from the approved script)",
         "scenes": [{"id": "s1", "chapter": sh["title"], "narration": text, "claims": sh["claims"],
+                    **({"expressivity": expr} if expr else {}),
                     "direction": f"Short {sh['n']}: verbatim span of {PID} {sc}·{a}–{sc}·{b}. See cinematic.json.",
                     "background": {"type": "color", "color": "#0e1116", "color2": "#1f2a36", "motion": "static"},
                     "layers": []}],
@@ -471,7 +536,9 @@ def build_short(sh: dict, main: dict, manifest: dict, sources: dict, register: d
             s2["vfocus"] = VFOCUS[s2["src"]]
         s2["texts"] = [t for t in s2.get("texts", []) if t["cue"].get("sentence", 0) >= 0
                        and t["cue"].get("sentence", 0) <= b - a]
-        s2["texts"] += sh.get("extra_text", {}).get(s2.get("src"), [])
+        for t in sh.get("extra_text", {}).get(s2.get("src"), []):
+            ph, off = t["cue"]
+            s2["texts"].append(dict(t, cue=remap_cue(phrase_cue(sc, ph, off), sc, a)))
         if not s2["texts"]:
             s2.pop("texts")
         shots.append(s2)
@@ -515,8 +582,8 @@ def build_short(sh: dict, main: dict, manifest: dict, sources: dict, register: d
 # Storyboard holds at the end of each scene (seconds added to the natural end): the 4 s title hold,
 # end-of-chapter holds on SY-18, SY-54 and SY-64, and about 2.5 s chapter cards. Applied as each scene's
 # `min_duration` once the real narration exists (outside the approved script and assets fingerprints).
-HOLDS = {"s01": 3.5, "s02": 4.5, "s03": 2.2, "s04": 2.2, "s05": 3.5, "s06": 4.5}
-OUTRO_EXTRA = 3.2       # closing shoreline hold after the last word
+HOLDS = {}              # pace first (owner, v2): no storyboard holds; pauses stay under a second
+OUTRO_EXTRA = 1.5       # short closing hold on the shoreline after the last word
 
 
 def apply_holds(check_only: bool) -> float | None:

@@ -22,7 +22,7 @@
           "y": 0.0
         },
         {
-          "t": 5.5,
+          "t": 5.4,
           "scale": 1.08,
           "x": -1.6,
           "y": 0.0
@@ -92,7 +92,7 @@
           "y": 0.0
         },
         {
-          "t": 7.4,
+          "t": 7.5,
           "scale": 1.08,
           "x": 1.6,
           "y": 0.0
@@ -109,7 +109,7 @@
           "cue": {
             "scene": "s1",
             "sentence": 1,
-            "offset": 0.82
+            "offset": 0.96
           },
           "x": 0.07,
           "y": 0.62,
@@ -147,7 +147,7 @@
           "y": 0.0
         },
         {
-          "t": 11.9,
+          "t": 13.4,
           "scale": 1.03,
           "x": -0.4,
           "y": 0.0
@@ -164,7 +164,7 @@
           "cue": {
             "scene": "s1",
             "sentence": 2,
-            "offset": 0.34
+            "offset": 0.25
           },
           "x": 0.62,
           "y": 0.62,
@@ -202,7 +202,7 @@
           "y": 0.0
         },
         {
-          "t": 10.5,
+          "t": 12.3,
           "scale": 1.08,
           "x": 1.6,
           "y": 0.0
@@ -214,7 +214,7 @@
       },
       "start": {
         "scene": "s1",
-        "sentence": 4,
+        "sentence": 5,
         "offset": 0.0
       },
       "transition": {
@@ -239,7 +239,7 @@
           "y": 0.0
         },
         {
-          "t": 9.3,
+          "t": 10.9,
           "scale": 1.06,
           "x": 0.0,
           "y": 0.0
@@ -255,8 +255,8 @@
           "style": "title",
           "cue": {
             "scene": "s1",
-            "sentence": 6,
-            "offset": 1.6
+            "sentence": 9,
+            "offset": 0.0
           },
           "x": 0.5,
           "y": 0.42,
@@ -271,7 +271,7 @@
           "align": "center",
           "cue": {
             "scene": "s1",
-            "sentence": 6,
+            "sentence": 9,
             "edge": "end",
             "offset": 0.3
           },
@@ -281,7 +281,7 @@
       ],
       "start": {
         "scene": "s1",
-        "sentence": 6,
+        "sentence": 8,
         "offset": 0.0
       },
       "transition": {

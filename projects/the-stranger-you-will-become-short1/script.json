@@ -9,10 +9,12 @@
   },
   "voice": {
     "provider": "deepgram",
-    "voice": "aura-2-pluto-en",
+    "voice": "flux-sienna-en",
     "preview_provider": "flite",
     "preview_voice": "slt",
-    "tempo": 1.0
+    "tempo": 1.0,
+    "chunking": "paragraph",
+    "expressivity": 1
   },
   "music": {
     "file": "assets/music/pad.wav",
@@ -27,16 +29,22 @@
   },
   "series": "mind-and-time",
   "source_film": "the-stranger-you-will-become",
-  "source_span": "s02 sentences 1-7 (verbatim from the approved script)",
+  "source_span": "s02 sentences 1-10 (verbatim from the approved script)",
   "scenes": [
     {
       "id": "s1",
       "chapter": "You think you're done changing",
-      "narration": "They had asked more than nineteen thousand people, aged eighteen to sixty-eight, about change. Some described how much their personality, their values and their preferences had changed over the past ten years. Others predicted how much those same things would change over the next ten. Then the researchers lined the answers up, comparing what people of one age predicted with what people ten years older remembered. The pattern was the same at every age. Young, middle-aged and older people all believed they had changed a lot in the past, but would change relatively little in the future. The researchers gave it a name: the end of history illusion.",
+      "narration": "They asked more than nineteen thousand people, aged eighteen to sixty-eight, about change. Some told them how much their personality, their values and their tastes had changed over the past ten years. Others predicted how much those same things would change over the next ten.\n\nThen the researchers lined the answers up. What people of one age predicted, next to what people ten years older remembered.\n\nAnd the pattern was the same at every age. Young, middle-aged, older: everyone believed they'd changed a lot in the past. But they thought they'd change relatively little in the future.\n\nThe researchers gave it a name. The end of history illusion.",
       "claims": [
         "c-eohi"
       ],
-      "direction": "Short 1: verbatim span of the-stranger-you-will-become s02·1–s02·7. See cinematic.json.",
+      "expressivity": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "direction": "Short 1: verbatim span of the-stranger-you-will-become s02·1–s02·10. See cinematic.json.",
       "background": {
         "type": "color",
         "color": "#0e1116",

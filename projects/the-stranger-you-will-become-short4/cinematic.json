@@ -22,7 +22,7 @@
           "y": 0.0
         },
         {
-          "t": 9.7,
+          "t": 6.8,
           "scale": 1.06,
           "x": 0.0,
           "y": 0.0
@@ -48,7 +48,7 @@
           "cue": {
             "scene": "s1",
             "sentence": 0,
-            "offset": 3.1
+            "offset": 3.18
           },
           "x": 0.07,
           "y": 0.3,
@@ -64,7 +64,7 @@
           "cue": {
             "scene": "s1",
             "sentence": 0,
-            "offset": 3.8
+            "offset": 4.59
           },
           "x": 0.07,
           "y": 0.4,
@@ -109,7 +109,7 @@
           "y": 0.0
         },
         {
-          "t": 10.3,
+          "t": 12.7,
           "scale": 1.08,
           "x": -0.5,
           "y": 0.0
@@ -146,7 +146,7 @@
           "y": 0.0
         },
         {
-          "t": 6.8,
+          "t": 7.9,
           "scale": 1.06,
           "x": 0.0,
           "y": 0.0
@@ -158,7 +158,7 @@
       },
       "start": {
         "scene": "s1",
-        "sentence": 2,
+        "sentence": 3,
         "offset": 0.0
       },
       "transition": {
@@ -183,7 +183,7 @@
           "y": 0.0
         },
         {
-          "t": 12.9,
+          "t": 10.3,
           "scale": 1.06,
           "x": 0.0,
           "y": 0.0
@@ -199,7 +199,7 @@
           "style": "source",
           "cue": {
             "scene": "s1",
-            "sentence": 3,
+            "sentence": 4,
             "offset": 1.0
           },
           "x": 0.07,
@@ -213,7 +213,7 @@
       ],
       "start": {
         "scene": "s1",
-        "sentence": 3,
+        "sentence": 4,
         "offset": 0.0
       },
       "transition": {
@@ -242,7 +242,7 @@
           "y": 0
         },
         {
-          "t": 6.9,
+          "t": 8.2,
           "scale": 1.16,
           "x": -4,
           "y": 1
@@ -258,7 +258,7 @@
       ],
       "start": {
         "scene": "s1",
-        "sentence": 4,
+        "sentence": 5,
         "offset": 0.0
       },
       "transition": {
@@ -272,7 +272,7 @@
           "align": "center",
           "cue": {
             "scene": "s1",
-            "sentence": 4,
+            "sentence": 5,
             "edge": "end",
             "offset": 0.3
           },

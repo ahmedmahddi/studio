@@ -9,10 +9,12 @@
   },
   "voice": {
     "provider": "deepgram",
-    "voice": "aura-2-pluto-en",
+    "voice": "flux-sienna-en",
     "preview_provider": "flite",
     "preview_voice": "slt",
-    "tempo": 1.0
+    "tempo": 1.0,
+    "chunking": "paragraph",
+    "expressivity": 1
   },
   "music": {
     "file": "assets/music/pad.wav",
@@ -31,7 +33,7 @@
       "chapter": "Cold open",
       "chapter_title": "The photograph",
       "claims": [],
-      "narration": "Find a photograph of yourself from ten years ago. Look closely at the face. You know that person completely: the songs they played too loud, the friend they were sure they would never lose, the future they had already decided on. And you know, with a strange kind of tenderness, how much of it turned out differently. Now try something harder. Picture yourself ten years from now. Most of us see someone familiar: the same tastes, the same values, the same self, only a little older. It feels like a reasonable guess. Research suggests that this guess may be less reliable than it feels, though, as we will see, the evidence is more complicated than it first appears. Around 1950, teachers in schools across Scotland rated some twelve hundred fourteen-year-olds on six qualities of character. More than sixty years later, researchers went looking for those children. What they found, and what they could not find, is the story of this film: the story of the stranger you will become.",
+      "narration": "Find a photo of yourself from ten years ago.\n\nLook at the face. You know that person completely. The songs they played too loud. The friend they were sure they'd never lose. The future they'd already decided on.\n\nAnd you know, with a strange kind of tenderness, how much of it turned out differently.\n\nNow try something harder. Picture yourself ten years from now.\n\nMost of us see someone familiar. Same tastes. Same values. Same self, just a little older. It feels like a safe guess.\n\nBut the research says that guess may be less reliable than it feels. And, as we'll see, the full story is more complicated than that.\n\nAround 1950, teachers across Scotland rated about twelve hundred fourteen-year-olds on six qualities of character. More than sixty years later, researchers went looking for those children.\n\nWhat they found, and what they couldn't find, is the story of this film. The story of the stranger you will become.",
       "direction": "Cold open: The photograph. See storyboard.json for the shot-by-shot plan.",
       "background": {
         "type": "color",
@@ -47,7 +49,16 @@
           "start": 50.0
         }
       ],
-      "min_duration": 66.5
+      "expressivity": [
+        1,
+        0,
+        -1,
+        1,
+        0,
+        2,
+        1,
+        1
+      ]
     },
     {
       "id": "s02",
@@ -57,7 +68,7 @@
         "c-eohi",
         "c-eohi-cost"
       ],
-      "narration": "In 2013, three psychologists, Jordi Quoidbach, Daniel Gilbert and Timothy Wilson, published a short paper in the journal Science. They had asked more than nineteen thousand people, aged eighteen to sixty-eight, about change. Some described how much their personality, their values and their preferences had changed over the past ten years. Others predicted how much those same things would change over the next ten. Then the researchers lined the answers up, comparing what people of one age predicted with what people ten years older remembered. The pattern was the same at every age. Young, middle-aged and older people all believed they had changed a lot in the past, but would change relatively little in the future. The researchers gave it a name: the end of history illusion. Each of us, it seems, is standing at the moment when the story finally settles down. And the belief has a price. In the same paper, people were willing to overpay for future chances to indulge the tastes they held right now, as if the person collecting the reward would be exactly who they are today. History, in other words, always seems to end today.",
+      "narration": "In 2013, three psychologists published a short paper with a big idea.\n\nThey asked more than nineteen thousand people, aged eighteen to sixty-eight, about change. Some told them how much their personality, their values and their tastes had changed over the past ten years. Others predicted how much those same things would change over the next ten.\n\nThen the researchers lined the answers up. What people of one age predicted, next to what people ten years older remembered.\n\nAnd the pattern was the same at every age. Young, middle-aged, older: everyone believed they'd changed a lot in the past. But they thought they'd change relatively little in the future.\n\nThe researchers gave it a name. The end of history illusion.\n\nEach of us, it seems, is standing at the exact moment the story finally settles down.\n\nAnd that belief has a price. In the same paper, people were willing to overpay for future chances to enjoy the tastes they had right now. As if the person collecting the reward would be exactly who they are today.\n\nHistory, in other words, always seems to end today.",
       "direction": "Chapter 1: The end of history. See storyboard.json for the shot-by-shot plan.",
       "background": {
         "type": "color",
@@ -73,7 +84,16 @@
           "start": 0.3
         }
       ],
-      "min_duration": 74.17
+      "expressivity": [
+        1,
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        1
+      ]
     },
     {
       "id": "s03",
@@ -85,7 +105,7 @@
         "c-eohi-children",
         "c-eohi-culture"
       ],
-      "narration": "But an honest film has to stop here and ask a hard question. Is it really an illusion? The 2013 study did not follow the same people for ten years. It compared one group's predictions with another group's memories, and memory is a storyteller. It may exaggerate how far we have travelled, just as surely as we underestimate the road ahead. Other researchers then surveyed the same people on three separate occasions, asking about their satisfaction with life, and challenged the original conclusion. The original authors replied, and the argument is still unresolved, partly because it turns on how change is measured: the 2013 study counted how much people changed, in any direction, not which way their lives were heading. Yet the basic pattern keeps reappearing. In 2024, a team found it in children as young as four, though, intriguingly, not when those children were asked about other people. It shows up across cultures, too, but its size varies: in one comparison it was larger among Americans than among Japanese participants. So the feeling is real, and widespread. What remains open is how wrong it is. To answer that, we need people who were actually followed, for years, and sometimes for decades.",
+      "narration": "But an honest film has to stop here and ask a hard question. Is it really an illusion?\n\nThe 2013 study didn't follow the same people for ten years. It compared one group's predictions with another group's memories. And memory is a storyteller. It may exaggerate how far we've come, just as surely as we underestimate the road ahead.\n\nLater, other researchers surveyed the same people on three separate occasions, about how satisfied they were with life. And they challenged the original conclusion.\n\nThe original authors replied. And the argument still isn't settled, partly because it turns on how you measure change. The 2013 study counted how much people changed, in any direction. Not which way their lives were heading.\n\nStill, the basic pattern keeps coming back. In 2024, a team found it in children as young as four. Though, intriguingly, not when those children were asked about other people.\n\nIt shows up across cultures too, but its size varies. In one comparison, it was larger among Americans than among Japanese participants.\n\nSo the feeling is real. And it's widespread. What's still open is how wrong it is.\n\nTo answer that, we need people who were actually followed. For years. Sometimes for decades.",
       "direction": "Chapter 2: A trick of memory?. See storyboard.json for the shot-by-shot plan.",
       "background": {
         "type": "color",
@@ -101,7 +121,16 @@
           "start": 0.3
         }
       ],
-      "min_duration": 81.7
+      "expressivity": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
     },
     {
       "id": "s04",
@@ -112,7 +141,7 @@
         "c-rankorder",
         "c-james"
       ],
-      "narration": "So psychologists did something slower: they followed the same people for years. In 2006, Brent Roberts and his colleagues brought together ninety-two of these long-running studies. On average, people did change, and in a surprisingly consistent direction. The averages show people growing more self-assured with other people, more organised and dependable, and less easily shaken, especially between twenty and forty. And it does not stop at forty: four of the six broad kinds of traits they tracked were still shifting in middle and old age. But averages can hide individual stories. So here is a second question: if you were more anxious than your friends at twenty, will you still be more anxious than them at sixty? In 2000, Roberts and Wendy DelVecchio brought together a hundred and fifty-two studies to find out. Picture a score that runs from zero, where there is no consistent relationship between earlier and later rankings, to one, where everyone keeps exactly the same place. Measured over gaps of about seven years, that score climbed from about 0.3 in childhood, to 0.5 at college age, to 0.6 at thirty. Then it levelled off, at roughly 0.7, between fifty and seventy: steadier, but never fixed. In 1890, the philosopher William James wrote that by the age of thirty, the character has set like plaster, and will never soften again. He was half right. We do settle as the years pass, but we never set completely, and the longer the gap, the more room there is to change.",
+      "narration": "So psychologists did something slower. They followed the same people, for years.\n\nIn 2006, one team brought together ninety-two of these long-running studies. And on average, people did change. In a surprisingly consistent direction.\n\nThe averages show people growing more self-assured with others, more organised and dependable, and less easily shaken. Especially between twenty and forty. And it doesn't stop at forty. Four of the six broad kinds of traits they tracked were still shifting in middle and old age.\n\nBut averages can hide individual stories. So here's a second question. If you were more anxious than your friends at twenty, will you still be more anxious than them at sixty?\n\nIn 2000, two researchers pulled together a hundred and fifty-two studies to find out.\n\nPicture a score that runs from zero to one. Zero means there's no consistent link between how people rank early on and how they rank later. One means everyone keeps exactly the same place.\n\nMeasured over gaps of about seven years, that score climbed. From about 0.3 in childhood, to 0.5 at college age, to 0.6 at thirty. Then it levelled off, at roughly 0.7, between fifty and seventy. Steadier, but never fixed.\n\nIn 1890, the philosopher William James wrote that by the age of thirty, the character has set like plaster, and will never soften again.\n\nHe was half right. We do settle as the years go by. But we never set completely. And the longer the gap, the more room there is to change.",
       "direction": "Chapter 3: What actually changes. See storyboard.json for the shot-by-shot plan.",
       "background": {
         "type": "color",
@@ -128,7 +157,17 @@
           "start": 0.3
         }
       ],
-      "min_duration": 98.2
+      "expressivity": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
     },
     {
       "id": "s05",
@@ -140,7 +179,7 @@
         "c-harris2016",
         "c-harris-limits"
       ],
-      "narration": "Which brings us back to Scotland. In 1947, more than seventy thousand Scottish schoolchildren, all born in 1936, sat the same test of mental ability. From them, researchers later drew a representative sample of one thousand two hundred and eight. Around the age of fourteen, their teachers rated each of them on six characteristics, including the stability of their moods and their conscientiousness. Then the records waited. In 2012, a team of psychologists traced as many of those pupils as they could. One hundred and seventy-four of them, now around seventy-seven years old, agreed to take part. They rated themselves on the same six characteristics, and each asked someone who knew them well to rate them too. Then the researchers laid the two portraits side by side: the teenager, as a teacher saw them, and the older adult, as they and someone close to them saw them now. In simple correlations, there was no significant stability, not for any of the six characteristics, across sixty-three years. Only a more careful model, one that allowed for the different people doing the rating, found a thread: stability of moods had held, and conscientiousness nearly had. It is tempting to say these people became strangers to their younger selves. The evidence does not go that far. Most of the original group could not be found, or did not take part. And a teacher's view of a fourteen-year-old is not the same instrument as an older person's view of themselves. The authors' own conclusion was careful: across a lifetime, personality stability seems generally quite low, but some parts of who we are in old age may still connect to who we were as children. Not a stranger, then, but something like a distant relative.",
+      "narration": "Which brings us back to Scotland.\n\nIn 1947, more than seventy thousand Scottish schoolchildren, all born in 1936, sat the same test of mental ability. From them, researchers later drew a representative sample of twelve hundred and eight.\n\nAt around fourteen, their teachers rated each of them on six characteristics. Things like how stable their moods were, and how conscientious they were.\n\nThen the records waited.\n\nIn 2012, a team of psychologists traced as many of those pupils as they could. A hundred and seventy-four of them, now around seventy-seven years old, agreed to take part. They rated themselves on the same six characteristics. And each asked someone who knew them well to rate them too.\n\nThen the researchers laid the two portraits side by side. The teenager, as a teacher saw them. And the older adult, through their own eyes, and the eyes of someone close to them.\n\nIn simple correlations, there was no significant stability. Not for any of the six characteristics. Across sixty-three years.\n\nOnly a more careful model, one that allowed for the different people doing the rating, found a thread. Stability of moods had held. And conscientiousness nearly had.\n\nIt's tempting to say these people became strangers to their younger selves. But the evidence doesn't go that far.\n\nMost of the original group couldn't be found, or didn't take part. And a teacher's view of a fourteen-year-old isn't the same instrument as an older person's view of themselves.\n\nThe authors' own conclusion was careful. Across a lifetime, personality stability seems generally quite low. But some parts of who we are in old age may still connect to who we were as children.\n\nNot a stranger, then. More like a distant relative.",
       "direction": "Chapter 4: Sixty-three years. See storyboard.json for the shot-by-shot plan.",
       "background": {
         "type": "color",
@@ -156,7 +195,20 @@
           "start": 0.3
         }
       ],
-      "min_duration": 113.37
+      "expressivity": [
+        1,
+        0,
+        0,
+        -1,
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1
+      ]
     },
     {
       "id": "s06",
@@ -168,7 +220,7 @@
         "c-parfit",
         "c-continuity"
       ],
-      "narration": "If the self drifts this much, why does the future version feel so fixed? Part of the answer may be that we hardly experience our future self as ourselves at all. In 2009, Hal Ersner-Hershfield and his colleagues scanned people's brains while they rated their present selves and their future selves. In some people, brain activity for the future self differed sharply from activity for the present self, in a region earlier research had linked to telling self from other. A week later, those were the people more likely to prefer smaller rewards now over larger rewards later. In a later set of four studies, people interacted with realistic, age-progressed renderings of their future selves, through immersive virtual reality and interactive decision aids. In every study, those who met their future selves became more willing to accept later rewards over immediate ones. Decades earlier, the philosopher Derek Parfit had argued that what links us to our future selves is psychological connection, which is a matter of degree, and which is nearly always weaker over long periods of time. Research on self-continuity echoes him: people feel less connected to selves that are further away in time, although that sense of continuity tends to be stronger in older age. So the end of history illusion may not be arrogance. It may be a failure of imagination. We can remember, in detail, the person we used to be. We cannot yet meet the person we will become.",
+      "narration": "If the self drifts this much, why does the future version feel so fixed?\n\nPart of the answer may be that we hardly experience our future self as ourselves at all.\n\nIn 2009, a team scanned people's brains while they rated their present self, and their future self. In some people, brain activity for the future self looked sharply different from activity for the present self. And it differed in a region earlier research had linked to telling self from other.\n\nA week later, those same people were more likely to take a smaller reward now, over a larger one later.\n\nIn a later set of four studies, people came face to face with realistic, digitally aged images of themselves, in immersive virtual reality and interactive decision aids. In every study, those who met their future selves became more willing to choose a later reward over an immediate one.\n\nDecades earlier, the philosopher Derek Parfit had argued that what links us to our future selves is psychological connection. Something that's a matter of degree. And something that's nearly always weaker over long stretches of time.\n\nResearch on self-continuity echoes him. People feel less connected to selves that are further away in time. Though that sense of continuity tends to be stronger in older age.\n\nSo the end of history illusion may not be arrogance. It may be a failure of imagination.\n\nWe can remember, in detail, the person we used to be. We just can't meet the person we'll become. Not yet.",
       "direction": "Chapter 5: Meeting the future self. See storyboard.json for the shot-by-shot plan.",
       "background": {
         "type": "color",
@@ -184,7 +236,17 @@
           "start": 0.3
         }
       ],
-      "min_duration": 96.7
+      "expressivity": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        -1
+      ]
     },
     {
       "id": "s07",
@@ -194,7 +256,7 @@
         "c-harris2016",
         "c-meanlevel"
       ],
-      "narration": "Here is what the evidence, read carefully, seems to say. You are likely to change more than you expect, though perhaps less dramatically than the boldest headlines suggest. Some threads may run all the way through, like the weather of your moods. Others will fray, and be rewoven by years you cannot see from here. That is a quietly unsettling thought. The opinions you would defend tonight, the things you are certain you could never want, may one day belong to someone you would struggle to recognise. But it is also a kind of permission. The person in that photograph from ten years ago did not know you were coming. They made choices for a future they could not picture, and somehow, here you are. Someone is coming for you, too. They will inherit your promises and your mistakes, your habits and your half-finished plans. You cannot know them yet. But you can leave them room. Perhaps that is what the end of history illusion really hides: not that we stop changing, but that we are never quite finished being introduced to ourselves. Look at the photograph one more time. Then look ahead, into the fog, at the stranger who will one day look back at you.",
+      "narration": "So here's what the evidence, read carefully, seems to say.\n\nYou'll probably change more than you expect. Though maybe less dramatically than the boldest headlines suggest. Some threads may run all the way through, like the weather of your moods. Others will fray, and be rewoven by years you can't see from here.\n\nThat's a quietly unsettling thought. The opinions you'd defend tonight. The things you're certain you could never want. One day they may belong to someone you'd struggle to recognise.\n\nBut it's also a kind of permission.\n\nThe person in that photo from ten years ago didn't know you were coming. They made choices for a future they couldn't picture. And somehow, here you are.\n\nSomeone is coming for you, too. They'll inherit your promises and your mistakes. Your habits, and your half-finished plans. You can't know them yet. But you can leave them room.\n\nMaybe that's what the end of history illusion really hides. Not that we stop changing. But that we're never quite finished being introduced to ourselves.\n\nLook at the photo one more time. Then look ahead, into the fog, at the stranger who'll one day look back at you.",
       "direction": "Chapter 6: Room for a stranger. See storyboard.json for the shot-by-shot plan.",
       "background": {
         "type": "color",
@@ -209,6 +271,16 @@
           "style": "kicker",
           "start": 0.3
         }
+      ],
+      "expressivity": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
       ]
     }
   ],

@@ -9,10 +9,12 @@
   },
   "voice": {
     "provider": "deepgram",
-    "voice": "aura-2-pluto-en",
+    "voice": "flux-sienna-en",
     "preview_provider": "flite",
     "preview_voice": "slt",
-    "tempo": 1.0
+    "tempo": 1.0,
+    "chunking": "paragraph",
+    "expressivity": 1
   },
   "music": {
     "file": "assets/music/pad.wav",
@@ -27,18 +29,26 @@
   },
   "series": "mind-and-time",
   "source_film": "the-stranger-you-will-become",
-  "source_span": "s05 sentences 3-10 (verbatim from the approved script)",
+  "source_span": "s05 sentences 3-18 (verbatim from the approved script)",
   "scenes": [
     {
       "id": "s1",
       "chapter": "Found 63 years later",
-      "narration": "Around the age of fourteen, their teachers rated each of them on six characteristics, including the stability of their moods and their conscientiousness. Then the records waited. In 2012, a team of psychologists traced as many of those pupils as they could. One hundred and seventy-four of them, now around seventy-seven years old, agreed to take part. They rated themselves on the same six characteristics, and each asked someone who knew them well to rate them too. Then the researchers laid the two portraits side by side: the teenager, as a teacher saw them, and the older adult, as they and someone close to them saw them now. In simple correlations, there was no significant stability, not for any of the six characteristics, across sixty-three years. Only a more careful model, one that allowed for the different people doing the rating, found a thread: stability of moods had held, and conscientiousness nearly had.",
+      "narration": "At around fourteen, their teachers rated each of them on six characteristics. Things like how stable their moods were, and how conscientious they were.\n\nThen the records waited.\n\nIn 2012, a team of psychologists traced as many of those pupils as they could. A hundred and seventy-four of them, now around seventy-seven years old, agreed to take part. They rated themselves on the same six characteristics. And each asked someone who knew them well to rate them too.\n\nThen the researchers laid the two portraits side by side. The teenager, as a teacher saw them. And the older adult, through their own eyes, and the eyes of someone close to them.\n\nIn simple correlations, there was no significant stability. Not for any of the six characteristics. Across sixty-three years.\n\nOnly a more careful model, one that allowed for the different people doing the rating, found a thread. Stability of moods had held. And conscientiousness nearly had.",
       "claims": [
         "c-sixday",
         "c-harris2016",
         "c-harris-limits"
       ],
-      "direction": "Short 2: verbatim span of the-stranger-you-will-become s05·3–s05·10. See cinematic.json.",
+      "expressivity": [
+        0,
+        -1,
+        1,
+        0,
+        1,
+        2
+      ],
+      "direction": "Short 2: verbatim span of the-stranger-you-will-become s05·3–s05·18. See cinematic.json.",
       "background": {
         "type": "color",
         "color": "#0e1116",
