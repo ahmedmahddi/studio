@@ -1,12 +1,10 @@
 // Animated (drawn) style: fast cuts, hand-drawn scenes that draw themselves, kinetic
 // subtitles and sound effects on every beat. Timings come from the narration's word times.
-import React, {useEffect, useState} from 'react';
+import React from 'react';
 import {
   AbsoluteFill,
   Audio,
   Sequence,
-  continueRender,
-  delayRender,
   interpolate,
   staticFile,
   useCurrentFrame,
@@ -16,26 +14,10 @@ import {
 import {Sketch, Hand, Pop, popK, ink, paper, red, scarf, blue} from './Sketch';
 import type {Shape} from './Sketch';
 import {kid, old, teacher, adult, stranger, cross} from './Characters';
+import {Fonts, Paper} from './Common';
 
 export type Word = {w: string; start: number; end: number; para: number};
 export type AnimatedHookProps = {words: Word[]; duration: number; music?: string};
-
-// ---------------------------------------------------------------- fonts
-const FACES: [string, string, string][] = [
-  ['Inter', 'fonts/Inter-Bold.otf', '700'],
-  ['InterDisplay', 'fonts/InterDisplay-Bold.otf', '700'],
-  ['Kalam', 'fonts/kalam-latin-700-normal.woff2', '700'],
-  ['Kalam', 'fonts/kalam-latin-400-normal.woff2', '400'],
-];
-const Fonts: React.FC = () => {
-  const [h] = useState(() => delayRender('fonts'));
-  useEffect(() => {
-    Promise.all(FACES.map(([f, file, w]) => new FontFace(f, `url(${staticFile(file)})`, {weight: w}).load().then((x) => (document.fonts as unknown as {add: (f: FontFace) => void}).add(x))))
-      .then(() => continueRender(h))
-      .catch(() => continueRender(h));
-  }, [h]);
-  return null;
-};
 
 // ---------------------------------------------------------------- cues
 const norm = (s: string) => s.replace(/[^A-Za-z0-9-]/g, '');
@@ -70,23 +52,6 @@ const Scene: React.FC<{from: number; to: number; enter?: Enter; children: React.
     </AbsoluteFill>
   );
 };
-
-const Paper: React.FC = () => (
-  <AbsoluteFill style={{background: paper}}>
-    <svg width={1920} height={1080}>
-      <filter id="grain">
-        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={4} />
-        <feColorMatrix values="0 0 0 0 0.35  0 0 0 0 0.28  0 0 0 0 0.2  0 0 0 0.10 0" />
-      </filter>
-      <rect width={1920} height={1080} filter="url(#grain)" />
-      <radialGradient id="vig" cx="50%" cy="50%" r="75%">
-        <stop offset="60%" stopColor="#000" stopOpacity={0} />
-        <stop offset="100%" stopColor="#5a3e1b" stopOpacity={0.22} />
-      </radialGradient>
-      <rect width={1920} height={1080} fill="url(#vig)" />
-    </svg>
-  </AbsoluteFill>
-);
 
 const Stamp: React.FC<{at: number; x: number; y: number; text: string; size?: number; rotate?: number; color?: string}> = ({at, x, y, text, size = 120, rotate = -8, color = red}) => {
   const frame = useCurrentFrame();
