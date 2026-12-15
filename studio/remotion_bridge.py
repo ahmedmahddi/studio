@@ -366,7 +366,8 @@ def mix_audio(project, script: dict, timeline: dict, timings: dict, voice_mode: 
             names.append(f"[fx{k}]")
         graph.append(f"{last}{''.join(names)}amix=inputs={len(names) + 1}:normalize=0:duration=first[withfx]")
         last = "[withfx]"
-    graph.append(f"{last}loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")
+    # TP=-3.0, not -1.5: the AAC 192k encode adds ~1 dB of true peak, and QC wants <= -1 dBTP.
+    graph.append(f"{last}loudnorm=I=-14:TP=-3.0:LRA=11,aresample=48000[aout]")
     run_ffmpeg([*inputs, "-filter_complex", ";".join(graph), "-map", "[aout]", "-t", f"{total:.3f}",
                 "-c:a", "pcm_s16le", str(out)], log=log)
     return True
