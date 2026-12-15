@@ -121,15 +121,18 @@ def cmd_approve(a):
 def _check_final(conn, p: Project, script: dict) -> None:
     """Final approval re-verifies everything instead of trusting earlier state."""
     from .util import sha256_file
-    qc_path = p.output_dir / "qc_final.json"
+    kind = p.final_kind(script)                          # a Short is approved on its vertical render
+    flag = " --shorts" if kind == "shorts" else ""
+    qc_path = p.output_dir / f"qc_{kind}.json"
     if not qc_path.exists():
-        raise StudioError("No QC report for the final render (python -m studio qc <project>).")
+        raise StudioError(f"No QC report for the {kind} render (python -m studio qc <project>{flag}).")
     qc = read_json(qc_path)
     if not qc.get("passed"):
         raise StudioError("QC did not pass; final approval refused.")
-    if not p.output_mp4.exists() or sha256_file(p.output_mp4) != qc.get("output_sha256"):
+    out = p.final_mp4(script)
+    if not out.exists() or sha256_file(out) != qc.get("output_sha256"):
         raise StudioError("The MP4 differs from the one QC examined (sha256 mismatch). Re-run QC.")
-    rmeta = p.output_dir / "render_final.json"
+    rmeta = p.output_dir / f"render_{kind}.json"
     extra = read_json(rmeta).get("extra_inputs", []) if rmeta.exists() else []
     if p.input_manifest(script, extra)["digest"] != qc.get("inputs_digest"):
         raise StudioError("Production inputs changed after QC (manifest digest mismatch). Re-render and re-run QC.")

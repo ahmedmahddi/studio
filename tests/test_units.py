@@ -620,3 +620,13 @@ class NaturalNarrationTest(TempStudioDB):
         self.assertEqual(tts.scene_voice({"voice": "x"}, {"id": "s", "narration": "a", "speed": 0.9})["speed"], 0.9)
         with self.assertRaises(StudioError):
             tts.scene_voice({}, {"id": "s", "narration": "a", "speed": 2})
+
+
+class FinalDeliverableTest(unittest.TestCase):
+    def test_short_is_approved_on_its_vertical_render(self):
+        from studio.project import Project
+        p = Project("demo-short")
+        self.assertEqual(p.final_kind({"kind": "short"}), "shorts")
+        self.assertEqual(p.final_mp4({"kind": "short"}).name, "demo-short_shorts.mp4")
+        self.assertEqual(p.final_kind({"kind": "long"}), "final")
+        self.assertEqual(p.final_mp4({}).name, "demo-short.mp4")

@@ -50,6 +50,15 @@ class Project:
     output_dir = property(lambda self: self.dir / "output")
     output_mp4 = property(lambda self: self.dir / "output" / f"{self.id}.mp4")
 
+    @staticmethod
+    def final_kind(script: dict) -> str:
+        """The publishable render a project is approved on: the vertical one for a Short."""
+        return "shorts" if script.get("kind") == "short" else "final"
+
+    def final_mp4(self, script: dict) -> Path:
+        name = f"{self.id}_shorts.mp4" if self.final_kind(script) == "shorts" else f"{self.id}.mp4"
+        return self.output_dir / name
+
     def path(self, rel: str) -> Path:
         return safe_path(self.dir, rel)
 
@@ -130,7 +139,8 @@ class Project:
                           | {"voice": script.get("voice")})
         if stage == "final":
             qc = self.output_dir / "qc.json"
-            return digest({"output": sha256_file(self.output_mp4) if self.output_mp4.exists() else None,
+            out = self.final_mp4(script)
+            return digest({"output": sha256_file(out) if out.exists() else None,
                            "qc": sha256_file(qc) if qc.exists() else None})
         raise StudioError(f"Unknown stage {stage}")
 

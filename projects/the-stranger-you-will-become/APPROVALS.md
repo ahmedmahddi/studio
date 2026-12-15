@@ -14,7 +14,7 @@ On a fresh machine they must be re-recorded from the owner's words below; they a
 register entry as in why-life-feels-shorter) to this project's licence register. Its storyboard item is G-08. The change to
 `assets.json` marks the assets approval as changed. Re-confirmed by the owner (row above).
 
-Shorts (`the-stranger-you-will-become-short1` to `short4`): script, sources and assets approved; narration and final pending.
+Shorts (`the-stranger-you-will-become-short1` to `short4`): script, sources, assets, narration and final approved (see below).
 
 Owner rejected the Pluto narration and the pad music (2026-12-15): "it feels like a monologue or someone reading not speaking no emotions, and the song is irritating, there is a lot of pauses". Chosen fixes: spoken-style rewrite, voice audition (owner picked Sienna: "sienna and adapt to the emotions"), pace first, new music.
 
@@ -34,4 +34,8 @@ Remotion licence: free licence for individuals, confirmed by the owner on 2026-1
 
 Owner in chat, 2026-12-15: "okay start the publishable files" (clean Remotion finals of the film and Shorts 1-4, then QC).
 
-Pending: final (after QC).
+QC passed for all five publishable files on 2026-12-15: the film (`output/the-stranger-you-will-become.mp4`, 9:18, -14.3 LUFS, -1.9 dBTP) and Shorts 1-4 (`*_shorts.mp4`, checked with `qc --shorts`).
+
+Final approved by the owner in chat, 2026-12-15: "approved, record the final approval". Recorded with `--by owner` for the film and Shorts 1-4; all five are ready_to_publish.
+
+Description credit required on every upload (CC BY 4.0): see `deliverables/doc01-script-review/MUSIC_CREDITS.md`.
