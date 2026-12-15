@@ -28,4 +28,6 @@ Narrated with Sienna (Flux, paragraph takes, per-paragraph expressivity; ending 
 
 Music: score cut from Kevin MacLeod's "On the Passing of Time", "Clean Soul" and "Meditation Impromptu 02" (CC BY 4.0, archive.org item incompetech-music-archive-2022-a), registered with attribution; Shorts use excerpts of the same score. Short 3 now opens on a plain plate under its hook (the chart wipes in after it).
 
-Pending: assets re-approval (music added), final.
+| 2026-12-15 | assets re-approval (main documentary score + four Shorts excerpts; Kevin MacLeod tracks, CC BY 4.0, attribution required) | owner (chat) | "no i approve of music" | approval explicitly given; GitHub durable record updated. Claude must sync this approval into the active local `studio.db` gate before rendering. |
+
+Pending: final.
