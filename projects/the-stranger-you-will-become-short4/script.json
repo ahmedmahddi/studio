@@ -16,10 +16,7 @@
     "chunking": "paragraph",
     "expressivity": 1
   },
-  "music": {
-    "file": "assets/music/pad.wav",
-    "volume": 0.3
-  },
+  "music": null,
   "transition": {
     "type": "fade",
     "duration": 0.6

@@ -16,13 +16,10 @@
     "chunking": "paragraph",
     "expressivity": 1
   },
-  "music": {
-    "file": "assets/music/pad.wav",
-    "volume": 0.3
-  },
+  "music": null,
   "transition": {
     "type": "fade",
-    "duration": 0.6
+    "duration": 0.15
   },
   "subtitles": {
     "burn": true
@@ -281,7 +278,8 @@
         1,
         0,
         0
-      ]
+      ],
+      "speed": 0.9
     }
   ],
   "series": "mind-and-time"

@@ -259,6 +259,44 @@ class AcquisitionTest(unittest.TestCase):
         self.assertEqual(c["file_url"], "https://thumb.test/1280px-A.jpg")
 
 
+class SoundEffectsMixTest(unittest.TestCase):
+    """remotion_bridge.mix_audio places the plan's sound effects on their cues."""
+
+    def test_effect_lands_on_its_cue(self):
+        import tempfile
+        import wave
+        from types import SimpleNamespace
+        from studio.remotion_bridge import mix_audio
+        from studio.util import run_ffmpeg
+        root = Path(tempfile.mkdtemp())
+        (root / "assets").mkdir()
+        run_ffmpeg(["-f", "lavfi", "-i", "sine=frequency=220:duration=6", "-af", "volume=1.0",
+                    str(root / "assets" / "bed.wav")])
+        run_ffmpeg(["-f", "lavfi", "-i", "anoisesrc=d=0.3:a=0.8", str(root / "assets" / "hit.wav")])
+        proj = SimpleNamespace(narration_dir=root / "n", preview_narration_dir=root / "n",
+                               path=lambda rel: root / rel)
+        timeline = {"scenes": [{"id": "s1", "start": 0.0, "duration": 6.0, "speech_start": 0.3,
+                                "speech_duration": 0.0}]}
+        import array
+
+        def mixed(effects):
+            out = root / f"mix{len(effects)}.wav"
+            self.assertTrue(mix_audio(proj, {"music": {"file": "assets/bed.wav", "volume": 1.0}}, timeline, {},
+                                      "preview", 6.0, out, root / "log.txt",
+                                      scoring={"fade_in": 0.1, "fade_out": 0.1}, sfx=effects))
+            with wave.open(str(out)) as w:
+                sr, ch = w.getframerate(), w.getnchannels()
+                a = array.array("h", w.readframes(w.getnframes()))
+            def crossings(t0, t1):      # zero crossings per second, left channel: a 220 Hz tone ~440, noise far more
+                seg = a[int(t0 * sr) * ch:int(t1 * sr) * ch:ch]
+                return sum((x < 0) != (y < 0) for x, y in zip(seg, seg[1:])) / (t1 - t0)
+            return crossings
+        plain = mixed([])
+        fx = mixed([{"file": "assets/hit.wav", "cue": {"scene": "s1", "at": "start", "offset": 3.0}}])
+        self.assertGreater(fx(3.05, 3.25), 4 * plain(3.05, 3.25))     # the burst sits on its cue
+        self.assertLess(fx(2.0, 2.9), 2 * plain(2.0, 2.9))           # and nowhere before it
+
+
 if __name__ == "__main__":
     unittest.main()
 
@@ -579,3 +617,6 @@ class NaturalNarrationTest(TempStudioDB):
         script["scenes"][0]["expressivity"] = [0, 1]
         with self.assertRaises(StudioError):
             tts.narrate(proj, script, mode="preview")
+        self.assertEqual(tts.scene_voice({"voice": "x"}, {"id": "s", "narration": "a", "speed": 0.9})["speed"], 0.9)
+        with self.assertRaises(StudioError):
+            tts.scene_voice({}, {"id": "s", "narration": "a", "speed": 2})

@@ -57,9 +57,15 @@ def chunk_text(text: str, max_chars: int = CHUNK_CHARS) -> list[list[str]]:
 
 
 def scene_voice(voice: dict, scene: dict) -> dict:
-    """The voice settings for one scene. A scene's `expressivity` (Flux voices only) overrides the
-    voice default: an integer for the whole scene, or a list with one value per paragraph, so the
-    delivery follows the emotion of each passage."""
+    """The voice settings for one scene. A scene's `speed` (0.7 to 1.3, sent to the provider, not a
+    tempo change) and `expressivity` (Flux voices only) override the voice default. Expressivity is
+    an integer for the whole scene, or a list with one value per paragraph, so the delivery
+    follows the emotion of each passage."""
+    sp = scene.get("speed")
+    if sp is not None:
+        if not isinstance(sp, (int, float)) or isinstance(sp, bool) or not 0.7 <= sp <= 1.3:
+            raise StudioError(f"scene {scene.get('id')}: speed must be a number from 0.7 to 1.3")
+        voice = dict(voice, speed=sp)
     expr = scene.get("expressivity")
     if expr is None:
         return voice
@@ -293,7 +299,7 @@ def narrate(project, script: dict, mode: str = "production", force: bool = False
         if not text:
             continue
         sv = scene_voice(voice, sc)
-        if sv is not voice and voice.get("chunking") != "paragraph":
+        if sv.get("scene_expressivity") is not None and voice.get("chunking") != "paragraph":
             raise StudioError(f"scene {sc['id']}: per-scene expressivity needs voice.chunking 'paragraph'")
         key = _cache_key(name, sv, text, tempo, mode)
         if not force and wav.exists() and meta_path.exists():

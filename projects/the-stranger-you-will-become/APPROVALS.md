@@ -16,4 +16,10 @@ register entry as in why-life-feels-shorter) to this project's licence register.
 
 Shorts (`the-stranger-you-will-become-short1` to `short4`): script, sources and assets approved; narration and final pending.
 
-Pending: narration approval (Pluto narration generated 2026-12-15; the owner judges it in the review renders), final.
+Owner rejected the Pluto narration and the pad music (2026-12-15): "it feels like a monologue or someone reading not speaking no emotions, and the song is irritating, there is a lot of pauses". Chosen fixes: spoken-style rewrite, voice audition (owner picked Sienna: "sienna and adapt to the emotions"), pace first, new music.
+
+| 2026-12-15 | script (revision 2.2, spoken style) for the film and Shorts 1-4 | owner | "approved, start the narration with sienna and the music also, and add sound effects" |
+
+Narrated with Sienna (Flux, paragraph takes, per-paragraph expressivity; ending at speed 0.9). The pad music was removed (owner: "the song is irritating") and 8 in-house synthesised sound effects were registered; this changes the assets fingerprint, so review renders wait for the owner's assets re-approval.
+
+Pending: assets re-approval (pad removed, sound effects added; music tracks to follow), narration approval, final.

@@ -266,13 +266,35 @@ def stage_public(project, props: dict, public: Path) -> None:
 
 
 # ------------------------------------------------------------------ render --
+def _check_sfx_register(project, plan: dict) -> None:
+    """Every sound effect the plan places must be registered in assets.json with an accepted
+    licence and an unchanged file, like every other asset."""
+    from .licensing import check_entry
+    register = {a["path"]: a for a in read_json(project.assets_path).get("assets", [])}
+    problems = []
+    for rel in dict.fromkeys(fx["file"] for fx in plan.get("sfx", [])):
+        entry = register.get(rel)
+        if not entry:
+            problems.append(f"{rel}: not in assets.json register")
+            continue
+        problems += [f"{rel}: {p}" for p in check_entry(entry)]
+        path = project.path(rel)
+        if not path.exists() or sha256_file(path) != entry.get("sha256"):
+            problems.append(f"{rel}: missing, or changed since it was registered")
+    if problems:
+        raise StudioError("Sound effects not cleared for use:\n  " + "\n  ".join(problems))
+
+
 def mix_audio(project, script: dict, timeline: dict, timings: dict, voice_mode: str, total: float,
-              out: Path, log: Path, scoring: dict | None = None) -> bool:
+              out: Path, log: Path, scoring: dict | None = None, sfx: list | None = None) -> bool:
     """Narration + ducked music + loudness normalisation: the same chain as render.py.
 
     `scoring` (the plan's "music" block) only shapes how the approved music bed is used:
     `start_offset` (s into the bed, e.g. to land a chord resolution on the last word),
     `fade_in`/`fade_out` (s), and `swell` {"cue": ..., "db": +dB, "ramp": s} for the ending.
+    `sfx` (the plan's sound effects) is a list of {"file", "cue", "offset"?, "db"?}: each registered
+    clip is placed on its cue, after the ducking (effects are not ducked) and before loudness
+    normalisation.
     """
     scoring = scoring or {}
     d = project.narration_dir if voice_mode == "production" else project.preview_narration_dir
@@ -328,6 +350,22 @@ def mix_audio(project, script: dict, timeline: dict, timings: dict, voice_mode: 
         last = "[mix]"
     else:
         last = "[voice]" if has_voice else "[mus]"
+    placed = []
+    for fx in sfx or []:
+        t = _cue_time(fx["cue"], timeline, timings) + float(fx.get("offset", 0.0))
+        if 0 <= t < total:
+            placed.append((t, project.path(fx["file"]), float(fx.get("db", 0.0))))
+    if placed:
+        first = len([a for a in inputs if a == "-i"])
+        names = []
+        for k, (t, path, db) in enumerate(placed):
+            inputs += ["-i", str(path)]
+            ms = int(round(t * 1000))
+            graph.append(f"[{first + k}:a]aresample=48000,aformat=channel_layouts=stereo,volume={db:.2f}dB,"
+                         f"adelay={ms}|{ms}[fx{k}]")
+            names.append(f"[fx{k}]")
+        graph.append(f"{last}{''.join(names)}amix=inputs={len(names) + 1}:normalize=0:duration=first[withfx]")
+        last = "[withfx]"
     graph.append(f"{last}loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[aout]")
     run_ffmpeg([*inputs, "-filter_complex", ";".join(graph), "-map", "[aout]", "-t", f"{total:.3f}",
                 "-c:a", "pcm_s16le", str(out)], log=log)
@@ -341,6 +379,7 @@ def render(project, plan_name: str, voice_mode: str = "preview", until: float | 
         raise StudioError("Remotion is not installed: run `npm ci` in remotion/ (see docs/REMOTION.md)")
     plan_path = project.dir / plan_name
     plan = read_json(plan_path)
+    _check_sfx_register(project, plan)
     script = project.load_script()
     if review:      # natural voice, before its approval: watermarked, never the publishable file
         label = "REVIEW COPY - NARRATION NOT YET APPROVED"
@@ -385,7 +424,7 @@ def render(project, plan_name: str, voice_mode: str = "preview", until: float | 
 
     audio = build / "mix.wav"
     has_audio = mix_audio(project, script, timeline, timings, voice_mode, props["duration"], audio, log,
-                          scoring=plan.get("music"))
+                          scoring=plan.get("music"), sfx=plan.get("sfx"))
     if publishable and vertical:    # the Shorts adaptation: its own file, metadata and QC (`qc --shorts`)
         out = project.output_dir / f"{project.id}_shorts.mp4"
     elif publishable:   # the same file name and metadata as the FFmpeg final, so QC and approval apply unchanged

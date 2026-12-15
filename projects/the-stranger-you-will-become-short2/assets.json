@@ -199,17 +199,56 @@
       }
     },
     {
-      "path": "assets/music/pad.wav",
-      "type": "music",
+      "path": "assets/sfx/whoosh.wav",
+      "type": "sfx",
       "source": "generated",
-      "generator": "studio.sample.make_music (procedural numpy synthesis)",
+      "generator": "tools/make_sfx.py (FFmpeg audio synthesis, seeded, no samples)",
       "license": "Owned (generated in-house)",
       "commercial_use": true,
-      "retrieved_at": "2026-12-14T11:43:40+00:00",
-      "sha256": "c88bde24126924b3db1d6594ca71cd37b89ec5b528f78d582c5e03a43c0bde97",
       "attribution_required": false,
-      "title": "Ambient pad (original)",
-      "note": "Byte-identical copy of the owned pad registered in why-life-feels-shorter (same sha256)."
+      "title": "Sound effect: whoosh (original)",
+      "note": "soft air whoosh for chapter transitions (filtered pink noise, swelling and falling)",
+      "retrieved_at": "2026-12-15T11:36:40+00:00",
+      "sha256": "0bd6eaa7662994c5fd1b329ea302e60d6fc44c520212fb4abdb33505ba36eb62"
+    },
+    {
+      "path": "assets/sfx/page.wav",
+      "type": "sfx",
+      "source": "generated",
+      "generator": "tools/make_sfx.py (FFmpeg audio synthesis, seeded, no samples)",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "title": "Sound effect: page (original)",
+      "note": "paper rustle / page turn (band-passed noise with an irregular flutter)",
+      "retrieved_at": "2026-12-15T11:36:40+00:00",
+      "sha256": "63e441d2267d53bd21a1820dfb00e00c17e5f51b964231d92e8043c56a1ab94f"
+    },
+    {
+      "path": "assets/sfx/tick.wav",
+      "type": "sfx",
+      "source": "generated",
+      "generator": "tools/make_sfx.py (FFmpeg audio synthesis, seeded, no samples)",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "title": "Sound effect: tick (original)",
+      "note": "slow clock ticks (once every 0.6 s, fading)",
+      "retrieved_at": "2026-12-15T11:36:40+00:00",
+      "sha256": "c6c3d311d49a99a8986b67f6ff112caa24ce3d5148737254870db4096820ec65"
+    },
+    {
+      "path": "assets/sfx/chime.wav",
+      "type": "sfx",
+      "source": "generated",
+      "generator": "tools/make_sfx.py (FFmpeg audio synthesis, seeded, no samples)",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "title": "Sound effect: chime (original)",
+      "note": "warm shimmering chime for the 'golden thread' reveal (A major triad with tremolo)",
+      "retrieved_at": "2026-12-15T11:36:40+00:00",
+      "sha256": "6c85d7b15a73daa5638ecfc3646072e941625ab4f2bc1ede53407a6afe5c8af8"
     }
   ]
 }

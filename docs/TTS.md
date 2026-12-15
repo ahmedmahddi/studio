@@ -97,6 +97,8 @@ remain open:
   A scene may set its own `"expressivity"`: one integer, or a list with one value per
   paragraph, so the delivery follows the emotion of each passage (calm for reflection, more
   animated for a reveal). A changed delivery invalidates that scene's cached take.
+  A scene may also set `"speed"` (0.7 to 1.3, sent to the provider; production never time-stretches),
+  for example a slower, more reflective ending.
 - **Caching.** Narration is cached by text, voice and provider, so re-renders cost no credit.
 
 ## Choosing the narrator

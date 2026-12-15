@@ -81,7 +81,7 @@ cinematic.json (shots anchored to sentences)                        │
 image_manifest.json (WL-xx → assets/generated/…)                    ▼
                                          npx remotion render (silent picture, pinned 4.0.550)
                                                                     │
-narration + music ──► FFmpeg mix (same chain as render.py) ──► mux ─┴─► output/<id>_remotion_*.mp4
+narration + music + sfx ──► FFmpeg mix (same chain as render.py) ──► mux ─┴─► output/<id>_remotion_*.mp4
 ```
 
 - **Shared timing:** it uses the same timeline (`render.build_timeline`), subtitle cues and audio
@@ -170,3 +170,11 @@ Everything else runs from the studio as before.
    - The metadata lists every extra input (edit plan, image manifest, images) in `extra_inputs`, hashed in `inputs`.
    - So `qc` and `approve final` work unchanged, and they refuse if any of those files changes afterwards.
    - The visual-variety QC check is judged per shot (camera move, transition, kind).
+
+## Sound effects
+
+A plan may carry `"sfx": [{"file": "assets/sfx/whoosh.wav", "cue": {...}, "db": -14}]`. Each clip is
+placed on its cue (any cue form the plan uses, plus an optional `offset`), mixed after the music
+ducking and before loudness normalisation. Every file must be registered in `assets.json` with an
+accepted licence and an unchanged sha256, or the render stops. `tools/make_sfx.py` synthesises the
+studio's own effects with FFmpeg (no samples), registered as "Owned (generated in-house)".

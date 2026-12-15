@@ -111,17 +111,17 @@
       }
     },
     {
-      "path": "assets/music/pad.wav",
-      "type": "music",
+      "path": "assets/sfx/impact.wav",
+      "type": "sfx",
       "source": "generated",
-      "generator": "studio.sample.make_music (procedural numpy synthesis)",
+      "generator": "tools/make_sfx.py (FFmpeg audio synthesis, seeded, no samples)",
       "license": "Owned (generated in-house)",
       "commercial_use": true,
-      "retrieved_at": "2026-12-14T11:43:40+00:00",
-      "sha256": "c88bde24126924b3db1d6594ca71cd37b89ec5b528f78d582c5e03a43c0bde97",
       "attribution_required": false,
-      "title": "Ambient pad (original)",
-      "note": "Byte-identical copy of the owned pad registered in why-life-feels-shorter (same sha256)."
+      "title": "Sound effect: impact (original)",
+      "note": "deep, soft cinematic hit under the title (decaying low sine with a short room echo)",
+      "retrieved_at": "2026-12-15T11:36:40+00:00",
+      "sha256": "648ac828f55cabe14cf614796b15064cfb860509016b646fc0ba5a22656d01b4"
     }
   ]
 }
