@@ -2207,14 +2207,15 @@
       "texts": [
         {
           "text": "70,805 children · born 1936\nScottish Mental Survey 1947",
-          "style": "kicker",
+          "style": "label",
           "cue": {
             "scene": "s05",
             "sentence": 1,
             "offset": 0.4
           },
           "x": 0.5,
-          "y": 0.13,
+          "y": 0.15,
+          "align": "center",
           "v": {
             "x": 0.5,
             "y": 0.15
@@ -3726,7 +3727,8 @@
       "texts": [
         {
           "text": "Sources in the description",
-          "style": "kicker",
+          "style": "label",
+          "align": "center",
           "cue": {
             "scene": "s07",
             "sentence": 15,

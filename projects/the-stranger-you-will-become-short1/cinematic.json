@@ -267,7 +267,8 @@
         },
         {
           "text": "Full film on the channel",
-          "style": "kicker",
+          "style": "label",
+          "align": "center",
           "cue": {
             "scene": "s1",
             "sentence": 6,
@@ -275,7 +276,7 @@
             "offset": 0.3
           },
           "x": 0.5,
-          "y": 0.2
+          "y": 0.5
         }
       ],
       "start": {

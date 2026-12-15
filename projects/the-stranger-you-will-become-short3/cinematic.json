@@ -39,7 +39,7 @@
         "cue": {
           "scene": "s1",
           "sentence": 0,
-          "offset": 0.3
+          "offset": 3.1
         }
       },
       "atmosphere": {
@@ -48,13 +48,13 @@
       },
       "texts": [
         {
-          "text": "A famous psychologist said character\nsets by 30. Was he right?",
+          "text": "“Character sets like\nplaster by 30.”\nWas he right?",
           "style": "quote",
           "reveal": "words",
           "at": 0.15,
           "until": 2.9,
           "x": 0.5,
-          "y": 0.2
+          "y": 0.45
         }
       ]
     },
@@ -568,7 +568,8 @@
       "texts": [
         {
           "text": "Full film on the channel",
-          "style": "kicker",
+          "style": "label",
+          "align": "center",
           "cue": {
             "scene": "s1",
             "sentence": 6,
@@ -576,7 +577,7 @@
             "offset": 0.3
           },
           "x": 0.5,
-          "y": 0.2
+          "y": 0.5
         }
       ]
     }
