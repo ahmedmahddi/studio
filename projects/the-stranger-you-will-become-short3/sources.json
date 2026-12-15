@@ -1,0 +1,46 @@
+{
+  "sources": [
+    {
+      "id": "roberts2000",
+      "citation": "Roberts, B. W., & DelVecchio, W. F. (2000). The rank-order consistency of personality traits from childhood to old age: a quantitative review of longitudinal studies. Psychological Bulletin, 126(1), 3-25.",
+      "doi": "10.1037/0033-2909.126.1.3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10668348/"
+    },
+    {
+      "id": "james1890",
+      "citation": "James, W. (1890). The Principles of Psychology, Chapter IV 'Habit'. Classics in the History of Psychology edition (public domain).",
+      "url": "https://psychclassics.yorku.ca/James/Principles/prin4.htm"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-rankorder",
+      "text": "Across 152 longitudinal studies, rank-order consistency of traits rose from .31 in childhood to .54 in college and .64 at 30, plateauing near .74 between 50 and 70 (interval held at 6.7 years).",
+      "evidence": [
+        {
+          "source": "roberts2000",
+          "quote": "trait consistency increased from .31 in childhood to .54 during the college years, to .64 at age 30, and then reached a plateau around .74 between ages 50 and 70 when time interval was held constant at 6.7 years.",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
+      "caveat": "Narration rounds to 0.3, 0.5, 0.6 and roughly 0.7; the on-screen chart shows the exact values. The zero-to-one description is a plain-language gloss of a rank-order correlation (0 = no consistent relationship between earlier and later rankings; 1 = identical order).",
+      "verified_at": "2026-12-14T22:19:47+00:00"
+    },
+    {
+      "id": "c-james",
+      "text": "William James wrote in 1890 that by thirty the character has set like plaster.",
+      "evidence": [
+        {
+          "source": "james1890",
+          "quote": "It is well for the world that in most of us, by the age of thirty, the character has set like plaster, and will never soften again.",
+          "locator": "Ch. IV, p. 121"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "orchestrator (Claude) fetched the page and matched the sentence",
+      "verified_at": "2026-12-14T22:19:47+00:00"
+    }
+  ]
+}

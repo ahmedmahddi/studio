@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "id": "quoidbach2013",
+      "citation": "Quoidbach, J., Gilbert, D. T., & Wilson, T. D. (2013). The end of history illusion. Science, 339(6115), 96-98.",
+      "doi": "10.1126/science.1229294",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23288539/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-eohi",
+      "text": "In a 2013 study of more than 19,000 people aged 18 to 68, people of all ages reported large past change but predicted relatively little future change: the end of history illusion.",
+      "evidence": [
+        {
+          "source": "quoidbach2013",
+          "quote": "Young people, middle-aged people, and older people all believed they had changed a lot in the past but would change relatively little in the future.",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "research subagent (Claude) matched the quote against the opened abstract (editorial/research/c01-person-you-become.json)",
+      "caveat": "Narrate as reported/predicted change; no effect sizes are narrated.",
+      "verified_at": "2026-12-14T22:19:47+00:00"
+    }
+  ]
+}

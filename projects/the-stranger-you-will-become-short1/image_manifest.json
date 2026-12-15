@@ -1,0 +1,268 @@
+{
+  "manifest_version": 1,
+  "project": "the-stranger-you-will-become-short1",
+  "title": "The Stranger You Will Become",
+  "generator": "ChatGPT (image generation, owner's existing subscription)",
+  "delivery": {
+    "how": "Paste the whole of IMAGE_PRODUCTION_BRIEF.md into ONE new ChatGPT conversation. ChatGPT generates BATCH 1 (10 images); download them; reply 'next batch' for the next ten, and so on to BATCH 8 (the thumbnails). Put all downloads into one ZIP (or one ZIP per batch) and give it to Claude. Nothing needs renaming, resizing or sorting.",
+    "matching": "The importer matches each file by the shot code in its name (e.g. 'SY-07') when present; otherwise by download order, checked against each slot's shape and transparency, and writes a labelled contact sheet for review.",
+    "landscape_size": "1536x1024 (ChatGPT landscape). The video uses a 16:9 crop of the middle 1536x864 band, so nothing important may sit in the top or bottom 80 pixels.",
+    "layer_size": "1536x1024 PNG with a transparent background."
+  },
+  "identity": {
+    "name": "Lantern of Memory: The Stranger You Will Become",
+    "logline": "A life seen as one long walk into fog: the past is lit in warm amber and crowded with detail; the future is soft slate-grey mist with a single figure waiting in it.",
+    "style": "Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.",
+    "palette": [
+      {
+        "name": "Lantern amber",
+        "hex": "#E8A33D",
+        "use": "the remembered past, warmth, the scarf, the one golden thread"
+      },
+      {
+        "name": "Ember",
+        "hex": "#B5532E",
+        "use": "deep warm shadows, lamplight interiors"
+      },
+      {
+        "name": "Parchment",
+        "hex": "#F2E6CF",
+        "use": "paper, photographs, highlights"
+      },
+      {
+        "name": "Routine slate",
+        "hex": "#5B6B7A",
+        "use": "the imagined future, institutions, records"
+      },
+      {
+        "name": "Fog",
+        "hex": "#A9B4BE",
+        "use": "the future, distance, mist"
+      },
+      {
+        "name": "Night ink",
+        "hex": "#0E1116",
+        "use": "deep backgrounds, vignettes"
+      }
+    ],
+    "characters": {
+      "adult": "THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.",
+      "elder": "THE ELDER: the same person at about seventy-five, seen only from behind or as a soft silhouette in mist; slightly stooped, silver hair, long grey coat, and the same mustard-yellow scarf, now faded towards #C9A25A. Face never visible.",
+      "child": "THE CHILD: the same person at about nine, seen only from behind or far away, wearing a faded yellow sun hat (#E8A33D) and a white summer shirt. Face never visible.",
+      "pupil": "THE PUPIL: a fictional Scottish fourteen-year-old in about 1950, seen only from behind or as a small figure; grey wool school blazer, short hair, and a hand-knitted mustard-yellow scarf (#E8A33D). A dramatised stand-in, not any real person. Face never visible."
+    },
+    "motifs": [
+      "Amber = the remembered past (detailed, warm, crowded); slate fog = the imagined future (smooth, sparse).",
+      "The mustard scarf links the pupil, the child, the adult and the elder: the same yellow in every era.",
+      "Threads: a single golden thread for what persists (stability of moods); frayed grey threads for what does not.",
+      "The photograph from ten years ago opens and closes the film (bookend, same hands, same angle).",
+      "Fog always lies ahead of a walking figure, never behind."
+    ],
+    "rules": [
+      "No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks).",
+      "No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters.",
+      "Do not imitate the style of any named living artist or studio.",
+      "Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify.",
+      "Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important).",
+      "Leave calm negative space where the shot notes say text will be placed.",
+      "Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records."
+    ]
+  },
+  "shots": [
+    {
+      "code": "SY-11",
+      "file": "sy11_nineteen_thousand_people.png",
+      "scene": "s02",
+      "cue": {
+        "sentence": 1,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Nineteen thousand people",
+      "scene_prompt": "A wide night view over a sprawling city from a hill: thousands of tiny lit windows, each a small amber point, spreading to the horizon under a slate sky.",
+      "composition": "City fills the lower two-thirds; sky upper third for a counter.",
+      "camera_angle": "High angle looking down, 35 mm lens feel.",
+      "lighting": "Cool blue-slate dusk from the window with one small warm practical light; the scarf is the only strong yellow.",
+      "layers": {
+        "foreground": "dark hilltop grass",
+        "midground": "city lights",
+        "background": "horizon and sky"
+      },
+      "camera_move": "Slow pan left to right.",
+      "transition": {
+        "in": "film dissolve",
+        "out": "cut to SY-12"
+      },
+      "text_space": "Upper third holds '19,000+ people · ages 18 to 68'.",
+      "batch": 2,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A wide night view over a sprawling city from a hill: thousands of tiny lit windows, each a small amber point, spreading to the horizon under a slate sky.\nCOMPOSITION: City fills the lower two-thirds; sky upper third for a counter.\nCAMERA: High angle looking down, 35 mm lens feel.\nLIGHTING: Cool blue-slate dusk from the window with one small warm practical light; the scarf is the only strong yellow.\nDEPTH: foreground: dark hilltop grass; midground: city lights; background: horizon and sky.\nNEGATIVE SPACE: Upper third holds '19,000+ people · ages 18 to 68'. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-12",
+      "file": "sy12_looking_back.png",
+      "scene": "s02",
+      "cue": {
+        "sentence": 2,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Looking back: a long lit road",
+      "scene_prompt": "THE ADULT standing on a hilltop at dusk, seen from behind but turned to look back over the shoulder at the way they came: a long winding path behind them crowded with dozens of warm lanterns, small scenes of a life glowing along it (a school, a first flat, a wedding table, a hospital window).",
+      "composition": "The adult right third; the lit path winds from far left into the distance.",
+      "camera_angle": "Behind and slightly above the figure, 35 mm lens feel.",
+      "lighting": "Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.",
+      "layers": {
+        "foreground": "grass tufts",
+        "midground": "the adult",
+        "background": "the long lit path"
+      },
+      "camera_move": "Slow pan left along the path.",
+      "transition": {
+        "in": "cut",
+        "out": "match cut to SY-13 (same hilltop, reversed)"
+      },
+      "text_space": "Lower left holds the label 'Remembered change'.",
+      "match_cut": "SY-13: same hilltop and figure position, facing the other way",
+      "batch": 2,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.\nSCENE: THE ADULT standing on a hilltop at dusk, seen from behind but turned to look back over the shoulder at the way they came: a long winding path behind them crowded with dozens of warm lanterns, small scenes of a life glowing along it (a school, a first flat, a wedding table, a hospital window).\nCOMPOSITION: The adult right third; the lit path winds from far left into the distance.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: grass tufts; midground: the adult; background: the long lit path.\nNEGATIVE SPACE: Lower left holds the label 'Remembered change'. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-13",
+      "file": "sy13_looking_forward.png",
+      "scene": "s02",
+      "cue": {
+        "sentence": 3,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Looking forward: a short grey road",
+      "scene_prompt": "The same hilltop and THE ADULT in the same position, now facing forward: ahead, a short straight path with only two or three dim lanterns before it disappears into flat slate-grey mist.",
+      "composition": "Mirror of SY-12: the adult in the left third, the short path running right into fog.",
+      "camera_angle": "Behind and slightly above the figure, 35 mm lens feel.",
+      "lighting": "Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.",
+      "layers": {
+        "foreground": "grass tufts",
+        "midground": "the adult",
+        "background": "short path into mist"
+      },
+      "camera_move": "Locked, 1% drift.",
+      "transition": {
+        "in": "match cut from SY-12",
+        "out": "film dissolve to SY-14"
+      },
+      "text_space": "Lower right holds the label 'Predicted change'.",
+      "match_cut": "SY-12",
+      "batch": 2,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.\nSCENE: The same hilltop and THE ADULT in the same position, now facing forward: ahead, a short straight path with only two or three dim lanterns before it disappears into flat slate-grey mist.\nCOMPOSITION: Mirror of SY-12: the adult in the left third, the short path running right into fog.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.\nDEPTH: foreground: grass tufts; midground: the adult; background: short path into mist.\nNEGATIVE SPACE: Lower right holds the label 'Predicted change'. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-14",
+      "file": "sy14_every_age_looks_back.png",
+      "scene": "s02",
+      "cue": {
+        "sentence": 5,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Every age looks back",
+      "scene_prompt": "Three figures of different ages seen from behind on a long ridge at sunset: a man of about twenty, a woman of about forty-five, a man of about seventy with a cane, each standing apart and each looking back over a long, bright valley behind them.",
+      "composition": "The three spaced across the ridge on the lower third; the bright valley fills the left.",
+      "camera_angle": "Wide, eye level, 24 mm lens feel.",
+      "lighting": "Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.",
+      "layers": {
+        "foreground": "ridge grass",
+        "midground": "three figures",
+        "background": "valley and sunset"
+      },
+      "camera_move": "Slow lateral truck from right to left.",
+      "transition": {
+        "in": "film dissolve",
+        "out": "film dissolve to SY-15"
+      },
+      "batch": 2,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Three figures of different ages seen from behind on a long ridge at sunset: a man of about twenty, a woman of about forty-five, a man of about seventy with a cane, each standing apart and each looking back over a long, bright valley behind them.\nCOMPOSITION: The three spaced across the ridge on the lower third; the bright valley fills the left.\nCAMERA: Wide, eye level, 24 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: ridge grass; midground: three figures; background: valley and sunset.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-15",
+      "file": "sy15_the_story_settles_down.png",
+      "scene": "s02",
+      "cue": {
+        "sentence": 7,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "The story settles down",
+      "scene_prompt": "An old theatre just after the final curtain: the heavy red-brown curtain down, house lights coming up warm, rows of empty seats, a single small figure, THE ADULT, still seated in the stalls, seen from behind.",
+      "composition": "Curtain fills the top half; the adult small, centre, in the stalls.",
+      "camera_angle": "Behind and slightly above the figure, 35 mm lens feel.",
+      "lighting": "A single warm lamp; deep ember shadows; dust in the light.",
+      "layers": {
+        "foreground": "seat backs",
+        "midground": "the adult",
+        "background": "curtain and stage"
+      },
+      "camera_move": "Slow push-in (1.00 to 1.06).",
+      "transition": {
+        "in": "film dissolve",
+        "out": "cut to SY-16"
+      },
+      "batch": 2,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.\nSCENE: An old theatre just after the final curtain: the heavy red-brown curtain down, house lights coming up warm, rows of empty seats, a single small figure, THE ADULT, still seated in the stalls, seen from behind.\nCOMPOSITION: Curtain fills the top half; the adult small, centre, in the stalls.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: seat backs; midground: the adult; background: curtain and stage.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    }
+  ],
+  "archival": [
+    {
+      "scene": "s04",
+      "asset": "projects/why-life-feels-shorter/assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg",
+      "why": "William James is a real historical person: the authentic 1880 Notman portrait (public domain) already licensed and stored in this studio; no new acquisition."
+    }
+  ],
+  "procedural": [
+    {
+      "scene": "s04",
+      "what": "{\"type\": \"dots\", \"total\": 92, \"duration\": 1.8, \"counterLabel\": \"long-running studies\", \"title\": \"Roberts, Walton & Viechtbauer (2006)\", \"note\": \"Each dot: a sample measured more than once\"}"
+    },
+    {
+      "scene": "s04",
+      "what": "{\"type\": \"dots\", \"total\": 152, \"duration\": 1.8, \"counterLabel\": \"longitudinal studies\", \"title\": \"Roberts & DelVecchio (2000)\"}"
+    },
+    {
+      "scene": "s04",
+      "what": "{\"type\": \"bars\", \"title\": \"Do people keep their place? (over about 7 years)\", \"unit\": \"\", \"max\": 1.0, \"items\": [{\"label\": \"Childhood\", \"value\": 0.31}, {\"label\": \"College\", \"value\": 0.54}, {\"label\": \"Age 30\", \"value\": 0.64}, {\"label\": \"Ages 50 to 70\", \"value\": 0.74, \"highlight\": true}], \"note\": \"0 = no consistent link between earlier and later rankings \\u00b7 1 = everyone keeps their place. Roberts & DelVecchio (2000)\"}"
+    },
+    {
+      "scene": "s05",
+      "what": "{\"type\": \"dots\", \"total\": 1208, \"duration\": 1.8, \"counterLabel\": \"pupils in the 6-Day Sample\", \"title\": \"A representative sample\"}"
+    },
+    {
+      "scene": "s05",
+      "what": "{\"type\": \"dots\", \"total\": 174, \"duration\": 1.5, \"counterLabel\": \"took part at about 77\", \"title\": \"Sixty-three years later\", \"note\": \"of the 1,208 rated at 14\"}"
+    }
+  ],
+  "brief_generated_at": "2026-12-14T22:19:47+00:00"
+}

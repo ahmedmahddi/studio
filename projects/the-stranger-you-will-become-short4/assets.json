@@ -1,0 +1,105 @@
+{
+  "assets": [
+    {
+      "path": "assets/generated/sy56_inside_the_scanner.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-56",
+      "title": "SY-56: Inside the scanner",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-15T08:42:01+00:00",
+      "provenance_file": "assets/provenance/sy56_inside_the_scanner.json",
+      "sha256": "28f7814fd454f6eb6c90382fb2d3d8c1ca1e31a600bc9b914c95bec123d999a0",
+      "download": {
+        "original_sha256": "1bad951c91d47e828a680a265cd3301a726e73ca4e7562804215ed54c823a506",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy57_self_and_other.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-57",
+      "title": "SY-57: Self and other",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-15T08:42:01+00:00",
+      "provenance_file": "assets/provenance/sy57_self_and_other.json",
+      "sha256": "08af89ec7c1f9ad7e26583011aaffae15d538d662ccdb89dc92ae2bc7e544268",
+      "download": {
+        "original_sha256": "0c6897bda1e49c40f9b09cd47c8277fd14b68890f2f2465a1c71f287437f5e09",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy58_smaller_now_or_larger_later.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-58",
+      "title": "SY-58: Smaller now or larger later",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-15T08:42:01+00:00",
+      "provenance_file": "assets/provenance/sy58_smaller_now_or_larger_later.json",
+      "sha256": "fd25967762780abf526d0a7a82fd40656cfd82736d453db35593989cedbe84fd",
+      "download": {
+        "original_sha256": "02a6e64be133deacfbea8f54bb0f395f087eb00bec44b62ce4377f630c1987f7",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy59_meeting_an_aged_self.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-59",
+      "title": "SY-59: Meeting an aged self",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-15T08:42:01+00:00",
+      "provenance_file": "assets/provenance/sy59_meeting_an_aged_self.json",
+      "sha256": "9e84b6ae6a11c04451bae66784e9074a28e5fc7c2f76fd26ad66f86cd89e1c39",
+      "download": {
+        "original_sha256": "aa5448e0aa89a2e339f59d9e29a8b62cec0d067c7c1db024064d6244f5cd905e",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/music/pad.wav",
+      "type": "music",
+      "source": "generated",
+      "generator": "studio.sample.make_music (procedural numpy synthesis)",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T11:43:40+00:00",
+      "sha256": "c88bde24126924b3db1d6594ca71cd37b89ec5b528f78d582c5e03a43c0bde97",
+      "attribution_required": false,
+      "title": "Ambient pad (original)",
+      "note": "Byte-identical copy of the owned pad registered in why-life-feels-shorter (same sha256)."
+    }
+  ]
+}

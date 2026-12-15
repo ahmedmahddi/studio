@@ -1,0 +1,127 @@
+{
+  "assets": [
+    {
+      "path": "assets/generated/sy11_nineteen_thousand_people.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-11",
+      "title": "SY-11: Nineteen thousand people",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:00+00:00",
+      "provenance_file": "assets/provenance/sy11_nineteen_thousand_people.json",
+      "sha256": "d3250bc3e1407a2c674e0f58a9d140a0e75b4236262d58615fb944cca2488391",
+      "download": {
+        "original_sha256": "cec6ff3f0db0fa1c256240df6c4bfe24d4ac50475ef9b796a0d22e14e736d206",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy12_looking_back.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-12",
+      "title": "SY-12: Looking back: a long lit road",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:00+00:00",
+      "provenance_file": "assets/provenance/sy12_looking_back.json",
+      "sha256": "99f9ed3f142b8c5ff115d41f0999c318f1b695801b3e746161baa4d66073fa6f",
+      "download": {
+        "original_sha256": "65d8dbbacee2c6daa033760d075fec928defd46b9ec48c2715c2e8ac1c2c0cc3",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy13_looking_forward.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-13",
+      "title": "SY-13: Looking forward: a short grey road",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:01+00:00",
+      "provenance_file": "assets/provenance/sy13_looking_forward.json",
+      "sha256": "6c737bb03ebca53469942eae706d930d6aa878d506b13264b047084a93f2612b",
+      "download": {
+        "original_sha256": "b66ddf1bf7e29bcc194ad4ee7596c6e991d74c6a04e345d2ba26a124a9564a7b",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy14_every_age_looks_back.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-14",
+      "title": "SY-14: Every age looks back",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:01+00:00",
+      "provenance_file": "assets/provenance/sy14_every_age_looks_back.json",
+      "sha256": "823028100723e03cbe828640a97c4f5813ac588a29a102d90b5947336dcb5325",
+      "download": {
+        "original_sha256": "2a8114768e6ddbbe024aaf3b1efe9b57c3c6ee917252fe5d2f4a4600bd04ab1f",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy15_the_story_settles_down.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-15",
+      "title": "SY-15: The story settles down",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-14T23:03:01+00:00",
+      "provenance_file": "assets/provenance/sy15_the_story_settles_down.json",
+      "sha256": "37d0e0684b1a7ca92b82f47d947890de30c3c2767eaf9331d454011239c50877",
+      "download": {
+        "original_sha256": "3c1647514fd16294b87175562a4375b139df3ff6336f525aca594486698e7e61",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/music/pad.wav",
+      "type": "music",
+      "source": "generated",
+      "generator": "studio.sample.make_music (procedural numpy synthesis)",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T11:43:40+00:00",
+      "sha256": "c88bde24126924b3db1d6594ca71cd37b89ec5b528f78d582c5e03a43c0bde97",
+      "attribution_required": false,
+      "title": "Ambient pad (original)",
+      "note": "Byte-identical copy of the owned pad registered in why-life-feels-shorter (same sha256)."
+    }
+  ]
+}

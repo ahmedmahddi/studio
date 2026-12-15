@@ -1,0 +1,49 @@
+{
+  "id": "the-stranger-you-will-become-short1",
+  "title": "You think you're done changing",
+  "kind": "short",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-pluto-en",
+    "preview_provider": "flite",
+    "preview_voice": "slt",
+    "tempo": 1.0
+  },
+  "music": {
+    "file": "assets/music/pad.wav",
+    "volume": 0.3
+  },
+  "transition": {
+    "type": "fade",
+    "duration": 0.6
+  },
+  "subtitles": {
+    "burn": true
+  },
+  "series": "mind-and-time",
+  "source_film": "the-stranger-you-will-become",
+  "source_span": "s02 sentences 1-7 (verbatim from the approved script)",
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": "You think you're done changing",
+      "narration": "They had asked more than nineteen thousand people, aged eighteen to sixty-eight, about change. Some described how much their personality, their values and their preferences had changed over the past ten years. Others predicted how much those same things would change over the next ten. Then the researchers lined the answers up, comparing what people of one age predicted with what people ten years older remembered. The pattern was the same at every age. Young, middle-aged and older people all believed they had changed a lot in the past, but would change relatively little in the future. The researchers gave it a name: the end of history illusion.",
+      "claims": [
+        "c-eohi"
+      ],
+      "direction": "Short 1: verbatim span of the-stranger-you-will-become s02·1–s02·7. See cinematic.json.",
+      "background": {
+        "type": "color",
+        "color": "#0e1116",
+        "color2": "#1f2a36",
+        "motion": "static"
+      },
+      "layers": []
+    }
+  ]
+}

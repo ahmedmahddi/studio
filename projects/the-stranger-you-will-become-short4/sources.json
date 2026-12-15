@@ -1,0 +1,57 @@
+{
+  "sources": [
+    {
+      "id": "hershfield2009",
+      "citation": "Ersner-Hershfield, H., Wimmer, G. E., & Knutson, B. (2009). Saving for the future self: neural measures of future self-continuity predict temporal discounting. Social Cognitive and Affective Neuroscience, 4(1), 85-92.",
+      "doi": "10.1093/scan/nsn042",
+      "url": "https://doi.org/10.1093/scan/nsn042"
+    },
+    {
+      "id": "hershfield2011",
+      "citation": "Hershfield, H. E., Goldstein, D. G., Sharpe, W. F., Fox, J., Yeykelis, L., Carstensen, L. L., & Bailenson, J. N. (2011). Increasing saving behavior through age-progressed renderings of the future self. Journal of Marketing Research, 48(SPL), S23-S37.",
+      "doi": "10.1509/jmkr.48.spl.s23",
+      "url": "https://doi.org/10.1509/jmkr.48.spl.s23"
+    }
+  ],
+  "claims": [
+    {
+      "id": "c-fmri2009",
+      "text": "In an fMRI study, individual differences in rostral anterior cingulate activation when rating the current versus the future self predicted temporal discounting measured a week later; prior work links this region to self-versus-other judgements.",
+      "evidence": [
+        {
+          "source": "hershfield2009",
+          "quote": "we predicted and found not only individual differences in rACC activation while rating the current vs future self, but also that individual differences in current vs future self activation predicted temporal discounting assessed behaviorally a week after scanning.",
+          "locator": "abstract"
+        },
+        {
+          "source": "hershfield2009",
+          "quote": "previous research indicates that self- vs other-judgments elicit activation in the rostral anterior cingulate (rACC).",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "orchestrator (Claude) matched both sentences in the Europe PMC abstract",
+      "caveat": "Small neuroimaging study; narrated as 'in some people', with no claim that the future self 'is' a stranger to the brain.",
+      "verified_at": "2026-12-14T22:19:47+00:00"
+    },
+    {
+      "id": "c-vr2011",
+      "text": "In four studies, participants interacted with realistic age-progressed renderings of their future selves using immersive virtual reality hardware and interactive decision aids; in all cases they became more likely to accept later monetary rewards over immediate ones.",
+      "evidence": [
+        {
+          "source": "hershfield2011",
+          "quote": "In four studies, participants interacted with realistic computer renderings of their future selves using immersive virtual reality hardware and interactive decision aids.",
+          "locator": "abstract"
+        },
+        {
+          "source": "hershfield2011",
+          "quote": "In all cases, those who interacted with virtual future selves exhibited an increased tendency to accept later monetary rewards over immediate ones.",
+          "locator": "abstract"
+        }
+      ],
+      "status": "verified",
+      "verified_by": "orchestrator (Claude) matched both sentences in the Europe PMC abstract",
+      "verified_at": "2026-12-14T22:19:47+00:00"
+    }
+  ]
+}

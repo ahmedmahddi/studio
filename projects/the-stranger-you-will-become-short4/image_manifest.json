@@ -1,0 +1,232 @@
+{
+  "manifest_version": 1,
+  "project": "the-stranger-you-will-become-short4",
+  "title": "The Stranger You Will Become",
+  "generator": "ChatGPT (image generation, owner's existing subscription)",
+  "delivery": {
+    "how": "Paste the whole of IMAGE_PRODUCTION_BRIEF.md into ONE new ChatGPT conversation. ChatGPT generates BATCH 1 (10 images); download them; reply 'next batch' for the next ten, and so on to BATCH 8 (the thumbnails). Put all downloads into one ZIP (or one ZIP per batch) and give it to Claude. Nothing needs renaming, resizing or sorting.",
+    "matching": "The importer matches each file by the shot code in its name (e.g. 'SY-07') when present; otherwise by download order, checked against each slot's shape and transparency, and writes a labelled contact sheet for review.",
+    "landscape_size": "1536x1024 (ChatGPT landscape). The video uses a 16:9 crop of the middle 1536x864 band, so nothing important may sit in the top or bottom 80 pixels.",
+    "layer_size": "1536x1024 PNG with a transparent background."
+  },
+  "identity": {
+    "name": "Lantern of Memory: The Stranger You Will Become",
+    "logline": "A life seen as one long walk into fog: the past is lit in warm amber and crowded with detail; the future is soft slate-grey mist with a single figure waiting in it.",
+    "style": "Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.",
+    "palette": [
+      {
+        "name": "Lantern amber",
+        "hex": "#E8A33D",
+        "use": "the remembered past, warmth, the scarf, the one golden thread"
+      },
+      {
+        "name": "Ember",
+        "hex": "#B5532E",
+        "use": "deep warm shadows, lamplight interiors"
+      },
+      {
+        "name": "Parchment",
+        "hex": "#F2E6CF",
+        "use": "paper, photographs, highlights"
+      },
+      {
+        "name": "Routine slate",
+        "hex": "#5B6B7A",
+        "use": "the imagined future, institutions, records"
+      },
+      {
+        "name": "Fog",
+        "hex": "#A9B4BE",
+        "use": "the future, distance, mist"
+      },
+      {
+        "name": "Night ink",
+        "hex": "#0E1116",
+        "use": "deep backgrounds, vignettes"
+      }
+    ],
+    "characters": {
+      "adult": "THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.",
+      "elder": "THE ELDER: the same person at about seventy-five, seen only from behind or as a soft silhouette in mist; slightly stooped, silver hair, long grey coat, and the same mustard-yellow scarf, now faded towards #C9A25A. Face never visible.",
+      "child": "THE CHILD: the same person at about nine, seen only from behind or far away, wearing a faded yellow sun hat (#E8A33D) and a white summer shirt. Face never visible.",
+      "pupil": "THE PUPIL: a fictional Scottish fourteen-year-old in about 1950, seen only from behind or as a small figure; grey wool school blazer, short hair, and a hand-knitted mustard-yellow scarf (#E8A33D). A dramatised stand-in, not any real person. Face never visible."
+    },
+    "motifs": [
+      "Amber = the remembered past (detailed, warm, crowded); slate fog = the imagined future (smooth, sparse).",
+      "The mustard scarf links the pupil, the child, the adult and the elder: the same yellow in every era.",
+      "Threads: a single golden thread for what persists (stability of moods); frayed grey threads for what does not.",
+      "The photograph from ten years ago opens and closes the film (bookend, same hands, same angle).",
+      "Fog always lies ahead of a walking figure, never behind."
+    ],
+    "rules": [
+      "No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks).",
+      "No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters.",
+      "Do not imitate the style of any named living artist or studio.",
+      "Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify.",
+      "Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important).",
+      "Leave calm negative space where the shot notes say text will be placed.",
+      "Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records."
+    ]
+  },
+  "shots": [
+    {
+      "code": "SY-56",
+      "file": "sy56_inside_the_scanner.png",
+      "scene": "s06",
+      "cue": {
+        "sentence": 2,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Inside the scanner",
+      "scene_prompt": "A dim research brain-scanning room in cool slate light: a large ring-shaped scanner with a person lying on the bed, only their feet and legs visible, a small mirror above where the head would be; a control window with a soft glow.",
+      "composition": "Scanner centre; control window upper right.",
+      "camera_angle": "Eye level, 35 mm lens feel.",
+      "lighting": "Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.",
+      "layers": {
+        "foreground": "bed and legs",
+        "midground": "scanner ring",
+        "background": "control window"
+      },
+      "camera_move": "Slow push into the scanner bore.",
+      "transition": {
+        "in": "cut",
+        "out": "film dissolve to SY-57"
+      },
+      "text_space": "Left wall holds the labels 'present self' and 'future self'.",
+      "batch": 6,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A dim research brain-scanning room in cool slate light: a large ring-shaped scanner with a person lying on the bed, only their feet and legs visible, a small mirror above where the head would be; a control window with a soft glow.\nCOMPOSITION: Scanner centre; control window upper right.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.\nDEPTH: foreground: bed and legs; midground: scanner ring; background: control window.\nNEGATIVE SPACE: Left wall holds the labels 'present self' and 'future self'. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-57",
+      "file": "sy57_self_and_other.png",
+      "scene": "s06",
+      "cue": {
+        "sentence": 3,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Self and other",
+      "scene_prompt": "Two translucent painted figures standing side by side against deep night ink: the near one glowing warm amber (the present self), the far one in cool slate, partly dissolving into fog at the edges (the future self); the same scarf on both, the far one faded. Abstract, dreamlike, no faces.",
+      "composition": "The amber figure left of centre, the slate figure right of centre, a gap between them.",
+      "camera_angle": "Eye level, 35 mm lens feel.",
+      "lighting": "Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.",
+      "layers": {
+        "foreground": "drifting mist",
+        "midground": "the two figures",
+        "background": "night ink"
+      },
+      "camera_move": "Slow lateral drift right (1%).",
+      "transition": {
+        "in": "maskWipe",
+        "out": "film dissolve to SY-58"
+      },
+      "batch": 6,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Two translucent painted figures standing side by side against deep night ink: the near one glowing warm amber (the present self), the far one in cool slate, partly dissolving into fog at the edges (the future self); the same scarf on both, the far one faded. Abstract, dreamlike, no faces.\nCOMPOSITION: The amber figure left of centre, the slate figure right of centre, a gap between them.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.\nDEPTH: foreground: drifting mist; midground: the two figures; background: night ink.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-58",
+      "file": "sy58_smaller_now_or_larger_later.png",
+      "scene": "s06",
+      "cue": {
+        "sentence": 4,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Smaller now or larger later",
+      "scene_prompt": "Two dishes on a dark table: a single coin in a small dish lit warmly near the camera, and a tall stack of coins in a dish further away, partly in shadow; a hand hovers between them.",
+      "composition": "Near dish lower left, far dish upper right; the hand at the centre.",
+      "camera_angle": "Close-up, 85 mm macro feel, shallow depth of field.",
+      "lighting": "A single warm lamp; deep ember shadows; dust in the light.",
+      "layers": {
+        "foreground": "near dish",
+        "midground": "the hand",
+        "background": "far dish"
+      },
+      "camera_move": "Rack focus from near dish to far dish (simulate with a slow push).",
+      "transition": {
+        "in": "film dissolve",
+        "out": "film dissolve to SY-59"
+      },
+      "batch": 6,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Two dishes on a dark table: a single coin in a small dish lit warmly near the camera, and a tall stack of coins in a dish further away, partly in shadow; a hand hovers between them.\nCOMPOSITION: Near dish lower left, far dish upper right; the hand at the centre.\nCAMERA: Close-up, 85 mm macro feel, shallow depth of field.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: near dish; midground: the hand; background: far dish.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-59",
+      "file": "sy59_meeting_an_aged_self.png",
+      "scene": "s06",
+      "cue": {
+        "sentence": 5,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Meeting an aged self",
+      "scene_prompt": "THE ADULT seen from behind wearing a virtual-reality headset in a dark room; in front of them a glowing rectangular doorway of light in which stands a soft silhouette of THE ELDER, same scarf, facing them.",
+      "composition": "Adult lower left foreground; the doorway centre-right.",
+      "camera_angle": "Behind and slightly above the figure, 35 mm lens feel.",
+      "lighting": "Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.",
+      "layers": {
+        "foreground": "the adult",
+        "midground": "the glowing doorway",
+        "background": "dark room"
+      },
+      "camera_move": "Slow push towards the doorway.",
+      "transition": {
+        "in": "film dissolve",
+        "out": "film dissolve to SY-60"
+      },
+      "batch": 6,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nCHARACTER: THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.\nCHARACTER: THE ELDER: the same person at about seventy-five, seen only from behind or as a soft silhouette in mist; slightly stooped, silver hair, long grey coat, and the same mustard-yellow scarf, now faded towards #C9A25A. Face never visible.\nSCENE: THE ADULT seen from behind wearing a virtual-reality headset in a dark room; in front of them a glowing rectangular doorway of light in which stands a soft silhouette of THE ELDER, same scarf, facing them.\nCOMPOSITION: Adult lower left foreground; the doorway centre-right.\nCAMERA: Behind and slightly above the figure, 35 mm lens feel.\nLIGHTING: Soft diffuse fog light, slate and pale grey; any warmth comes only from the scarf.\nDEPTH: foreground: the adult; midground: the glowing doorway; background: dark room.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    }
+  ],
+  "archival": [
+    {
+      "scene": "s04",
+      "asset": "projects/why-life-feels-shorter/assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg",
+      "why": "William James is a real historical person: the authentic 1880 Notman portrait (public domain) already licensed and stored in this studio; no new acquisition."
+    }
+  ],
+  "procedural": [
+    {
+      "scene": "s04",
+      "what": "{\"type\": \"dots\", \"total\": 92, \"duration\": 1.8, \"counterLabel\": \"long-running studies\", \"title\": \"Roberts, Walton & Viechtbauer (2006)\", \"note\": \"Each dot: a sample measured more than once\"}"
+    },
+    {
+      "scene": "s04",
+      "what": "{\"type\": \"dots\", \"total\": 152, \"duration\": 1.8, \"counterLabel\": \"longitudinal studies\", \"title\": \"Roberts & DelVecchio (2000)\"}"
+    },
+    {
+      "scene": "s04",
+      "what": "{\"type\": \"bars\", \"title\": \"Do people keep their place? (over about 7 years)\", \"unit\": \"\", \"max\": 1.0, \"items\": [{\"label\": \"Childhood\", \"value\": 0.31}, {\"label\": \"College\", \"value\": 0.54}, {\"label\": \"Age 30\", \"value\": 0.64}, {\"label\": \"Ages 50 to 70\", \"value\": 0.74, \"highlight\": true}], \"note\": \"0 = no consistent link between earlier and later rankings \\u00b7 1 = everyone keeps their place. Roberts & DelVecchio (2000)\"}"
+    },
+    {
+      "scene": "s05",
+      "what": "{\"type\": \"dots\", \"total\": 1208, \"duration\": 1.8, \"counterLabel\": \"pupils in the 6-Day Sample\", \"title\": \"A representative sample\"}"
+    },
+    {
+      "scene": "s05",
+      "what": "{\"type\": \"dots\", \"total\": 174, \"duration\": 1.5, \"counterLabel\": \"took part at about 77\", \"title\": \"Sixty-three years later\", \"note\": \"of the 1,208 rated at 14\"}"
+    }
+  ],
+  "brief_generated_at": "2026-12-14T22:19:47+00:00"
+}

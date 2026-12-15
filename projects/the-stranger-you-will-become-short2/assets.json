@@ -1,0 +1,215 @@
+{
+  "assets": [
+    {
+      "path": "assets/generated/sy41_the_pupil.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-41",
+      "title": "SY-41: The pupil",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-15T08:41:59+00:00",
+      "provenance_file": "assets/provenance/sy41_the_pupil.json",
+      "sha256": "339eba2c5364fb2b0adc90c720279bba97a0cb76baa754c5cbe1f83d8470af57",
+      "download": {
+        "original_sha256": "93c3a46e9a8c0fafb60dd27029b030ab855e3e4807b65926755c135989eff56c",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy42_six_columns.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-42",
+      "title": "SY-42: Six columns",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-15T08:41:59+00:00",
+      "provenance_file": "assets/provenance/sy42_six_columns.json",
+      "sha256": "6f05ac36ee87ab0cf24b98509b718f9d93f3b5494ee34f423fd3b62d3fd1f61a",
+      "download": {
+        "original_sha256": "38ff80b9327101d033e210b01a8d494c4d19c9fde9d72d95287f2df24bb45e3c",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy43_then_the_records_waited.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-43",
+      "title": "SY-43: Then the records waited",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-15T08:41:59+00:00",
+      "provenance_file": "assets/provenance/sy43_then_the_records_waited.json",
+      "sha256": "2e1d89b190534b390046c6c3eb862173d40adaf842b04bfa8b7db77fa0fcbd0e",
+      "download": {
+        "original_sha256": "699a650abea3bce9c06951b34a23b9a1e94a3654aa462040d8cd0b9a8dcc4f12",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy44_2012.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-44",
+      "title": "SY-44: 2012: tracing the pupils",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-15T08:41:59+00:00",
+      "provenance_file": "assets/provenance/sy44_2012.json",
+      "sha256": "ef04268266524f7554c776d411ef700296ef7dbf63f72064bf91ad5b892a2026",
+      "download": {
+        "original_sha256": "cd349f6e862399c11af15e411c1dd705f64e8d12f41802d9d57e5576a11c250d",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy45_seventy_seven.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-45",
+      "title": "SY-45: Seventy-seven",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-15T08:41:59+00:00",
+      "provenance_file": "assets/provenance/sy45_seventy_seven.json",
+      "sha256": "c3a99e9520c0310032eb6226a2a0ea9ae8a7102f37d3f293aaea24c9af4bfada",
+      "download": {
+        "original_sha256": "0c4e2c482720310d6bb691149ff51a5c83a5c5791648d6c6329e6982a1d56669",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy46_sending_the_booklet_back.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-46",
+      "title": "SY-46: Sending the booklet back",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-15T08:41:59+00:00",
+      "provenance_file": "assets/provenance/sy46_sending_the_booklet_back.json",
+      "sha256": "575f28aba04f0a507513e97a1e3c4f4c671afe53b67e3bd2611a544273056b53",
+      "download": {
+        "original_sha256": "b9773af3c7329c995f5c143fa50d03b1b678d0c4b4a0f708fac8fb7a71e25d17",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy47_two_portraits_side_by_side.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-47",
+      "title": "SY-47: Two portraits side by side",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-15T08:41:59+00:00",
+      "provenance_file": "assets/provenance/sy47_two_portraits_side_by_side.json",
+      "sha256": "1286c9070157ce17ee942da778d06fbcc20ad6437aebd623178e440c4c532219",
+      "download": {
+        "original_sha256": "bf169ab3bb2951a9bed5ad44048b0a1af512836bb59e9377ad8580effe352e45",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy48_frayed_threads.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-48",
+      "title": "SY-48: Frayed threads",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-15T08:41:59+00:00",
+      "provenance_file": "assets/provenance/sy48_frayed_threads.json",
+      "sha256": "10373ba32bc0533c4ff4113c34dc67bfd809ffa98f20498b00279f57af3464aa",
+      "download": {
+        "original_sha256": "1b6e734bd6c8403724ad23c5d5306ddb4d13e91132cd332214aa3ee3c4e8d65d",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/generated/sy49_one_golden_thread.jpg",
+      "type": "image",
+      "source": "chatgpt",
+      "source_id": "SY-49",
+      "title": "SY-49: One golden thread",
+      "author": "Generated with ChatGPT for this channel",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "attribution_required": false,
+      "attribution": "",
+      "license_url": "https://openai.com/policies/terms-of-use",
+      "license_evidence": "Original image generated with ChatGPT from this project's prompt. OpenAI Terms of Use: as between the user and OpenAI, the user owns the output. Prompt forbids real people, brands and named-artist styles.",
+      "rights_basis": "original generated work owned by the channel under the OpenAI Terms of Use",
+      "retrieved_at": "2026-12-15T08:41:59+00:00",
+      "provenance_file": "assets/provenance/sy49_one_golden_thread.json",
+      "sha256": "cc87defd649a66b7e7bcdd325bfd83ca9754681f1bdc58e3123b6b68137dcb3e",
+      "download": {
+        "original_sha256": "5d488157eae3e9d4e084c5200d480bdcd56694fba61d594eb3688dc667e35fbe",
+        "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
+      }
+    },
+    {
+      "path": "assets/music/pad.wav",
+      "type": "music",
+      "source": "generated",
+      "generator": "studio.sample.make_music (procedural numpy synthesis)",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T11:43:40+00:00",
+      "sha256": "c88bde24126924b3db1d6594ca71cd37b89ec5b528f78d582c5e03a43c0bde97",
+      "attribution_required": false,
+      "title": "Ambient pad (original)",
+      "note": "Byte-identical copy of the owned pad registered in why-life-feels-shorter (same sha256)."
+    }
+  ]
+}

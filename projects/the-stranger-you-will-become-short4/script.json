@@ -1,0 +1,50 @@
+{
+  "id": "the-stranger-you-will-become-short4",
+  "title": "Meet your future self",
+  "kind": "short",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-pluto-en",
+    "preview_provider": "flite",
+    "preview_voice": "slt",
+    "tempo": 1.0
+  },
+  "music": {
+    "file": "assets/music/pad.wav",
+    "volume": 0.3
+  },
+  "transition": {
+    "type": "fade",
+    "duration": 0.6
+  },
+  "subtitles": {
+    "burn": true
+  },
+  "series": "mind-and-time",
+  "source_film": "the-stranger-you-will-become",
+  "source_span": "s06 sentences 2-6 (verbatim from the approved script)",
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": "Meet your future self",
+      "narration": "In 2009, Hal Ersner-Hershfield and his colleagues scanned people's brains while they rated their present selves and their future selves. In some people, brain activity for the future self differed sharply from activity for the present self, in a region earlier research had linked to telling self from other. A week later, those were the people more likely to prefer smaller rewards now over larger rewards later. In a later set of four studies, people interacted with realistic, age-progressed renderings of their future selves, through immersive virtual reality and interactive decision aids. In every study, those who met their future selves became more willing to accept later rewards over immediate ones.",
+      "claims": [
+        "c-fmri2009",
+        "c-vr2011"
+      ],
+      "direction": "Short 4: verbatim span of the-stranger-you-will-become s06·2–s06·6. See cinematic.json.",
+      "background": {
+        "type": "color",
+        "color": "#0e1116",
+        "color2": "#1f2a36",
+        "motion": "static"
+      },
+      "layers": []
+    }
+  ]
+}

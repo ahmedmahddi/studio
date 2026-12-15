@@ -1,0 +1,297 @@
+{
+  "manifest_version": 1,
+  "project": "the-stranger-you-will-become-short3",
+  "title": "The Stranger You Will Become",
+  "generator": "ChatGPT (image generation, owner's existing subscription)",
+  "delivery": {
+    "how": "Paste the whole of IMAGE_PRODUCTION_BRIEF.md into ONE new ChatGPT conversation. ChatGPT generates BATCH 1 (10 images); download them; reply 'next batch' for the next ten, and so on to BATCH 8 (the thumbnails). Put all downloads into one ZIP (or one ZIP per batch) and give it to Claude. Nothing needs renaming, resizing or sorting.",
+    "matching": "The importer matches each file by the shot code in its name (e.g. 'SY-07') when present; otherwise by download order, checked against each slot's shape and transparency, and writes a labelled contact sheet for review.",
+    "landscape_size": "1536x1024 (ChatGPT landscape). The video uses a 16:9 crop of the middle 1536x864 band, so nothing important may sit in the top or bottom 80 pixels.",
+    "layer_size": "1536x1024 PNG with a transparent background."
+  },
+  "identity": {
+    "name": "Lantern of Memory: The Stranger You Will Become",
+    "logline": "A life seen as one long walk into fog: the past is lit in warm amber and crowded with detail; the future is soft slate-grey mist with a single figure waiting in it.",
+    "style": "Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.",
+    "palette": [
+      {
+        "name": "Lantern amber",
+        "hex": "#E8A33D",
+        "use": "the remembered past, warmth, the scarf, the one golden thread"
+      },
+      {
+        "name": "Ember",
+        "hex": "#B5532E",
+        "use": "deep warm shadows, lamplight interiors"
+      },
+      {
+        "name": "Parchment",
+        "hex": "#F2E6CF",
+        "use": "paper, photographs, highlights"
+      },
+      {
+        "name": "Routine slate",
+        "hex": "#5B6B7A",
+        "use": "the imagined future, institutions, records"
+      },
+      {
+        "name": "Fog",
+        "hex": "#A9B4BE",
+        "use": "the future, distance, mist"
+      },
+      {
+        "name": "Night ink",
+        "hex": "#0E1116",
+        "use": "deep backgrounds, vignettes"
+      }
+    ],
+    "characters": {
+      "adult": "THE ADULT: the channel's recurring figure, about forty-five, seen only from behind, in silhouette or in three-quarter rear view; average build, short dark hair, charcoal wool coat, and a mustard-yellow scarf (colour #E8A33D). Face never visible. When described as 'ten years younger', the same person at about thirty-five with fuller dark hair, a lighter brown jacket and the same mustard scarf.",
+      "elder": "THE ELDER: the same person at about seventy-five, seen only from behind or as a soft silhouette in mist; slightly stooped, silver hair, long grey coat, and the same mustard-yellow scarf, now faded towards #C9A25A. Face never visible.",
+      "child": "THE CHILD: the same person at about nine, seen only from behind or far away, wearing a faded yellow sun hat (#E8A33D) and a white summer shirt. Face never visible.",
+      "pupil": "THE PUPIL: a fictional Scottish fourteen-year-old in about 1950, seen only from behind or as a small figure; grey wool school blazer, short hair, and a hand-knitted mustard-yellow scarf (#E8A33D). A dramatised stand-in, not any real person. Face never visible."
+    },
+    "motifs": [
+      "Amber = the remembered past (detailed, warm, crowded); slate fog = the imagined future (smooth, sparse).",
+      "The mustard scarf links the pupil, the child, the adult and the elder: the same yellow in every era.",
+      "Threads: a single golden thread for what persists (stability of moods); frayed grey threads for what does not.",
+      "The photograph from ten years ago opens and closes the film (bookend, same hands, same angle).",
+      "Fog always lies ahead of a walking figure, never behind."
+    ],
+    "rules": [
+      "No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks).",
+      "No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters.",
+      "Do not imitate the style of any named living artist or studio.",
+      "Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify.",
+      "Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important).",
+      "Leave calm negative space where the shot notes say text will be placed.",
+      "Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records."
+    ]
+  },
+  "shots": [
+    {
+      "code": "SY-33",
+      "file": "sy33_will_you_still_rank_the_same.png",
+      "scene": "s04",
+      "cue": {
+        "sentence": 6,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Will you still rank the same?",
+      "scene_prompt": "A park bench beside a still pond in spring: two young friends of about twenty sit on it, seen from behind; in the pond's reflection the same two friends appear about forty years older on the same bench, in autumn colours. No faces.",
+      "composition": "Bench and friends upper half; the reflection fills the lower half.",
+      "camera_angle": "Eye level, 35 mm lens feel.",
+      "lighting": "Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.",
+      "layers": {
+        "foreground": "pond edge",
+        "midground": "bench and friends",
+        "background": "trees"
+      },
+      "camera_move": "Slow tilt down from the friends to the reflection.",
+      "transition": {
+        "in": "film dissolve",
+        "out": "cut to diagram (152 studies)"
+      },
+      "batch": 4,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A park bench beside a still pond in spring: two young friends of about twenty sit on it, seen from behind; in the pond's reflection the same two friends appear about forty years older on the same bench, in autumn colours. No faces.\nCOMPOSITION: Bench and friends upper half; the reflection fills the lower half.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: pond edge; midground: bench and friends; background: trees.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-34",
+      "file": "sy34_keeping_your_place_in_the_cr.png",
+      "scene": "s04",
+      "cue": {
+        "sentence": 8,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Keeping your place in the crowd",
+      "scene_prompt": "A long-distance running race seen from high above on a winding country road at golden hour: a strung-out pack of small runners; a few, including one with a mustard-yellow scarf tied at the wrist, hold their positions, while others are clearly moving up or dropping back through the pack. No numbers or text on bibs.",
+      "composition": "The road curves from lower left to upper right; the pack fills the middle band.",
+      "camera_angle": "High angle looking down, 35 mm lens feel.",
+      "lighting": "Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.",
+      "layers": {
+        "foreground": "roadside grass",
+        "midground": "the pack of runners",
+        "background": "hills"
+      },
+      "camera_move": "Slow lateral drift following the pack.",
+      "transition": {
+        "in": "film dissolve",
+        "out": "maskWipe into the bars"
+      },
+      "batch": 4,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A long-distance running race seen from high above on a winding country road at golden hour: a strung-out pack of small runners; a few, including one with a mustard-yellow scarf tied at the wrist, hold their positions, while others are clearly moving up or dropping back through the pack. No numbers or text on bibs.\nCOMPOSITION: The road curves from lower left to upper right; the pack fills the middle band.\nCAMERA: High angle looking down, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: roadside grass; midground: the pack of runners; background: hills.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-35",
+      "file": "sy35_levelling_off.png",
+      "scene": "s04",
+      "cue": {
+        "sentence": 10,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Levelling off",
+      "scene_prompt": "A river that has run fast through a gorge widens into a broad, calm lake at evening; one rowing boat rests still on the smooth water; the gorge and rapids are visible far behind.",
+      "composition": "The calm lake fills the lower two-thirds; the gorge small at the back.",
+      "camera_angle": "High angle looking down, 35 mm lens feel.",
+      "lighting": "Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.",
+      "layers": {
+        "foreground": "reeds",
+        "midground": "boat on the lake",
+        "background": "gorge and rapids"
+      },
+      "camera_move": "Slow crane down to the boat.",
+      "transition": {
+        "in": "maskWipe from the bars",
+        "out": "cut to the James portrait"
+      },
+      "batch": 4,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A river that has run fast through a gorge widens into a broad, calm lake at evening; one rowing boat rests still on the smooth water; the gorge and rapids are visible far behind.\nCOMPOSITION: The calm lake fills the lower two-thirds; the gorge small at the back.\nCAMERA: High angle looking down, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: reeds; midground: boat on the lake; background: gorge and rapids.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-36",
+      "file": "sy36_set_like_plaster.png",
+      "scene": "s04",
+      "cue": {
+        "sentence": 11,
+        "offset": 4.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "Set like plaster",
+      "scene_prompt": "A sculptor's studio: a white plaster cast of a seated figure drying on a turntable, a bowl of plaster, tools and dust on a workbench; light through a skylight.",
+      "composition": "The cast centre-left; tools lower right; calm wall upper right for a quote.",
+      "camera_angle": "Eye level, 35 mm lens feel.",
+      "lighting": "Cool overhead light, slate shelving, a single shaft of warm light across the dust.",
+      "layers": {
+        "foreground": "tools and plaster bowl",
+        "midground": "the plaster figure",
+        "background": "studio wall"
+      },
+      "camera_move": "Very slow push-in (1.00 to 1.05).",
+      "transition": {
+        "in": "cut after the James portrait",
+        "out": "cut to SY-37"
+      },
+      "text_space": "Upper right holds the James quotation.",
+      "batch": 4,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: A sculptor's studio: a white plaster cast of a seated figure drying on a turntable, a bowl of plaster, tools and dust on a workbench; light through a skylight.\nCOMPOSITION: The cast centre-left; tools lower right; calm wall upper right for a quote.\nCAMERA: Eye level, 35 mm lens feel.\nLIGHTING: Cool overhead light, slate shelving, a single shaft of warm light across the dust.\nDEPTH: foreground: tools and plaster bowl; midground: the plaster figure; background: studio wall.\nNEGATIVE SPACE: Upper right holds the James quotation. Keep that area calm and uncluttered.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-37",
+      "file": "sy37_but_never_completely.png",
+      "scene": "s04",
+      "cue": {
+        "sentence": 12,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "But never completely",
+      "scene_prompt": "Close-up of the same plaster figure's shoulder: a fine crack runs across it and warm amber light glows through the crack from inside.",
+      "composition": "Crack runs diagonally through centre.",
+      "camera_angle": "Close-up, 85 mm macro feel, shallow depth of field.",
+      "lighting": "A single warm lamp; deep ember shadows; dust in the light.",
+      "layers": {
+        "foreground": "plaster surface",
+        "midground": "the glowing crack",
+        "background": "dark background"
+      },
+      "camera_move": "Slow push into the crack.",
+      "transition": {
+        "in": "cut",
+        "out": "film dissolve to SY-38"
+      },
+      "match_cut": "SY-36 (same figure, closer)",
+      "batch": 4,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Close-up of the same plaster figure's shoulder: a fine crack runs across it and warm amber light glows through the crack from inside.\nCOMPOSITION: Crack runs diagonally through centre.\nCAMERA: Close-up, 85 mm macro feel, shallow depth of field.\nLIGHTING: A single warm lamp; deep ember shadows; dust in the light.\nDEPTH: foreground: plaster surface; midground: the glowing crack; background: dark background.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    },
+    {
+      "code": "SY-38",
+      "file": "sy38_the_longer_the_gap.png",
+      "scene": "s04",
+      "cue": {
+        "sentence": 13,
+        "offset": 0.0
+      },
+      "role": "plate",
+      "transparent": false,
+      "aspect": "3:2 landscape",
+      "size": "1536x1024",
+      "required": true,
+      "purpose": "The longer the gap",
+      "scene_prompt": "Two small rowing boats leaving the same wooden jetty at dawn on a wide estuary: near the jetty they are side by side, further out their wakes diverge widely, one heading towards a lit lighthouse, one into soft fog.",
+      "composition": "Jetty lower centre; the two wakes spread in a V to the horizon.",
+      "camera_angle": "High angle looking down, 35 mm lens feel.",
+      "lighting": "Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.",
+      "layers": {
+        "foreground": "jetty planks",
+        "midground": "two boats and wakes",
+        "background": "estuary horizon"
+      },
+      "camera_move": "Slow crane up and forward.",
+      "transition": {
+        "in": "film dissolve",
+        "out": "fade through black to chapter 4"
+      },
+      "batch": 4,
+      "prompt": "Create one image: 1536x1024 pixels, 3:2 landscape.\nSTYLE: Cinematic painted illustration in the manner of a hand-painted film matte painting: soft gouache and oil textures, visible but fine brushwork, gentle film grain, shallow depth of field, anamorphic-style soft highlights, restrained realism (not cartoon, not anime, not photoreal). Calm, contemplative, premium documentary mood.\nPALETTE: Lantern amber #E8A33D, Ember #B5532E, Parchment #F2E6CF, Routine slate #5B6B7A, Fog #A9B4BE, Night ink #0E1116.\nSCENE: Two small rowing boats leaving the same wooden jetty at dawn on a wide estuary: near the jetty they are side by side, further out their wakes diverge widely, one heading towards a lit lighthouse, one into soft fog.\nCOMPOSITION: Jetty lower centre; the two wakes spread in a V to the horizon.\nCAMERA: High angle looking down, 35 mm lens feel.\nLIGHTING: Low golden-hour sun, long shadows, warm amber highlights, cool blue-grey shadows.\nDEPTH: foreground: jetty planks; midground: two boats and wakes; background: estuary horizon.\nRULES: No text, letters, numbers, logos, signatures or watermarks anywhere in the image (papers, ledgers, screens, signs and tickets are blank or show only illegible marks). No real or recognisable people, no celebrities, no brand names or trademarks, no copyrighted characters. Do not imitate the style of any named living artist or studio. Faces are never shown in detail: people are seen from behind, in silhouette, or too small to identify. Keep the main subject inside the central 16:9 band (leave the top and bottom 80 px free of anything important). Leave calm negative space where the shot notes say text will be placed. Historical scenes are fictional reconstructions: no real school names, uniform crests, forms or records.",
+      "intended_time": null
+    }
+  ],
+  "archival": [
+    {
+      "scene": "s04",
+      "asset": "projects/why-life-feels-shorter/assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg",
+      "why": "William James is a real historical person: the authentic 1880 Notman portrait (public domain) already licensed and stored in this studio; no new acquisition."
+    }
+  ],
+  "procedural": [
+    {
+      "scene": "s04",
+      "what": "{\"type\": \"dots\", \"total\": 92, \"duration\": 1.8, \"counterLabel\": \"long-running studies\", \"title\": \"Roberts, Walton & Viechtbauer (2006)\", \"note\": \"Each dot: a sample measured more than once\"}"
+    },
+    {
+      "scene": "s04",
+      "what": "{\"type\": \"dots\", \"total\": 152, \"duration\": 1.8, \"counterLabel\": \"longitudinal studies\", \"title\": \"Roberts & DelVecchio (2000)\"}"
+    },
+    {
+      "scene": "s04",
+      "what": "{\"type\": \"bars\", \"title\": \"Do people keep their place? (over about 7 years)\", \"unit\": \"\", \"max\": 1.0, \"items\": [{\"label\": \"Childhood\", \"value\": 0.31}, {\"label\": \"College\", \"value\": 0.54}, {\"label\": \"Age 30\", \"value\": 0.64}, {\"label\": \"Ages 50 to 70\", \"value\": 0.74, \"highlight\": true}], \"note\": \"0 = no consistent link between earlier and later rankings \\u00b7 1 = everyone keeps their place. Roberts & DelVecchio (2000)\"}"
+    },
+    {
+      "scene": "s05",
+      "what": "{\"type\": \"dots\", \"total\": 1208, \"duration\": 1.8, \"counterLabel\": \"pupils in the 6-Day Sample\", \"title\": \"A representative sample\"}"
+    },
+    {
+      "scene": "s05",
+      "what": "{\"type\": \"dots\", \"total\": 174, \"duration\": 1.5, \"counterLabel\": \"took part at about 77\", \"title\": \"Sixty-three years later\", \"note\": \"of the 1,208 rated at 14\"}"
+    }
+  ],
+  "brief_generated_at": "2026-12-14T22:19:47+00:00"
+}

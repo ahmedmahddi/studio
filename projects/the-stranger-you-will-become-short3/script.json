@@ -1,0 +1,50 @@
+{
+  "id": "the-stranger-you-will-become-short3",
+  "title": "Set like plaster?",
+  "kind": "short",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "voice": {
+    "provider": "deepgram",
+    "voice": "aura-2-pluto-en",
+    "preview_provider": "flite",
+    "preview_voice": "slt",
+    "tempo": 1.0
+  },
+  "music": {
+    "file": "assets/music/pad.wav",
+    "volume": 0.3
+  },
+  "transition": {
+    "type": "fade",
+    "duration": 0.6
+  },
+  "subtitles": {
+    "burn": true
+  },
+  "series": "mind-and-time",
+  "source_film": "the-stranger-you-will-become",
+  "source_span": "s04 sentences 7-13 (verbatim from the approved script)",
+  "scenes": [
+    {
+      "id": "s1",
+      "chapter": "Set like plaster?",
+      "narration": "In 2000, Roberts and Wendy DelVecchio brought together a hundred and fifty-two studies to find out. Picture a score that runs from zero, where there is no consistent relationship between earlier and later rankings, to one, where everyone keeps exactly the same place. Measured over gaps of about seven years, that score climbed from about 0.3 in childhood, to 0.5 at college age, to 0.6 at thirty. Then it levelled off, at roughly 0.7, between fifty and seventy: steadier, but never fixed. In 1890, the philosopher William James wrote that by the age of thirty, the character has set like plaster, and will never soften again. He was half right. We do settle as the years pass, but we never set completely, and the longer the gap, the more room there is to change.",
+      "claims": [
+        "c-rankorder",
+        "c-james"
+      ],
+      "direction": "Short 3: verbatim span of the-stranger-you-will-become s04·7–s04·13. See cinematic.json.",
+      "background": {
+        "type": "color",
+        "color": "#0e1116",
+        "color2": "#1f2a36",
+        "motion": "static"
+      },
+      "layers": []
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+"""Build the Remotion edit plan for "The Stranger You Will Become" from its approved storyboard,
+and set up the four Shorts as separate small projects.
+
+Data only: no change to the studio engine. Run from the repository root:
+
+    python3 tools/plan_stranger.py            # write cinematic.json + the four Short projects
+    python3 tools/plan_stranger.py --check    # validate only
+
+Camera keyframes are timed from an estimate of the narration (156 wpm, 0.28 s between
+sentences). They are re-checked against the real Pluto timings after narration is authorised.
+"""
+from __future__ import annotations
+
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from studio.tts import split_sentences  # noqa: E402
+
+PID = "the-stranger-you-will-become"
+PDIR = ROOT / "projects" / PID
+WPM, GAP = 156.0, 0.28
+JAMES = "assets/visuals/james_notman_1880.jpg"
+JAMES_SRC = ROOT / "projects/why-life-feels-shorter/assets/visuals/s5_commons-file-houghton-2002m-44-james-by-notman-1880-jpg.jpg"
+CARD_COLORS = ["#0E1116", "#1F2A36"]
+
+
+def load(p):
+    return json.loads(Path(p).read_text(encoding="utf-8"))
+
+
+def dump(p, data):
+    Path(p).parent.mkdir(parents=True, exist_ok=True)
+    Path(p).write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+SCRIPT = load(PDIR / "script.json")
+BOARD = load(PDIR / "storyboard.json")
+SENTS = {s["id"]: split_sentences(s["narration"]) for s in SCRIPT["scenes"]}
+
+
+# ------------------------------------------------------------------ timing estimate --
+def est(scene: str, sentence: int, offset: float = 0.0) -> float:
+    """Estimated seconds from the scene's first word to a cue."""
+    t = 0.0
+    for s in SENTS[scene][:sentence]:
+        t += len(s.split()) / WPM * 60 + GAP
+    return t + offset
+
+
+def scene_speech(scene: str) -> float:
+    return est(scene, len(SENTS[scene])) - GAP
+
+
+def phrase_cue(scene: str, phrase: str, lead: float = -0.1) -> dict:
+    """Cue on the first word of `phrase` (a sentence cue plus an estimated offset)."""
+    for i, s in enumerate(SENTS[scene]):
+        k = s.lower().find(phrase.lower())
+        if k >= 0:
+            words_before = len(s[:k].split())
+            return {"scene": scene, "sentence": i, "offset": round(max(0.0, words_before * 60 / WPM + lead), 2)}
+    raise SystemExit(f"phrase not found in {scene}: {phrase!r}")
+
+
+def cue(scene, sentence, offset=0.0):
+    return {"scene": scene, "sentence": sentence, "offset": offset}
+
+
+# ----------------------------------------------------------------------- camera --
+def camera(desc: str, dur: float, code: str) -> list[dict]:
+    d = desc.lower()
+    end = round(max(dur, 3.0) + 0.5, 1)
+    m = re.search(r"\((\d\.\d+) to (\d\.\d+)\)", d)
+    if code == "SY-01":
+        return [{"t": 0, "scale": 1.35, "x": 0, "y": 0}, {"t": 3.5, "scale": 1.03, "x": 0, "y": 0},
+                {"t": end, "scale": 1.02, "x": 0, "y": 0}]
+    pan = re.search(r"\((\d+)%", d)
+    amp = (int(pan.group(1)) / 2) if pan else 1.6
+    x0 = x1 = y0 = y1 = 0.0
+    if any(w in d for w in ("pan", "truck", "drift")) and ("right" in d or "left" in d or "along" in d or "across" in d):
+        x0, x1 = (-amp, amp) if ("right to left" in d or ("left" in d and "right" not in d)) else (amp, -amp)
+    if "tilt up" in d or "crane up" in d:
+        y0, y1 = -1.4, 1.4
+    elif "tilt down" in d or "crane down" in d or "downstream" in d:
+        y0, y1 = 1.4, -1.4
+    if m:
+        s0, s1 = float(m.group(1)), float(m.group(2))
+    elif "locked" in d:
+        s0, s1 = 1.02, 1.03
+        x0, x1 = (0.4, -0.4) if "drift" in d else (x0, x1)
+    elif "pull" in d:
+        s0, s1 = 1.10, 1.00
+    elif "very slow" in d:
+        s0, s1 = 1.00, 1.04
+    elif "dolly" in d or "push" in d or "rack focus" in d:
+        s0, s1 = 1.00, (1.10 if "dolly" in d else 1.06)
+    else:
+        s0, s1 = 1.06, 1.08
+    if x0 or y0:  # a pan needs headroom so the frame never shows an edge
+        need = 1.0 + 2 * max(abs(x0), abs(y0)) / 100 + 0.02
+        s0, s1 = max(s0, need), max(s1, need)
+    return [{"t": 0, "scale": round(s0, 3), "x": x0, "y": y0}, {"t": end, "scale": round(s1, 3), "x": x1, "y": y1}]
+
+
+def transition(desc: str) -> dict:
+    d = (desc or "").lower()
+    if "zoom-through" in d:
+        return {"kind": "zoomThrough", "duration": 0.6}
+    if "maskwipe" in d or "mask wipe" in d:
+        return {"kind": "maskWipe", "duration": 0.8}
+    if "dissolve" in d:
+        return {"kind": "filmDissolve", "duration": 0.8}
+    if "fade" in d:
+        return {"kind": "fade", "duration": 0.9}
+    return {"kind": "cut", "duration": 0}
+
+
+ATMOS = {"grain": 0.28, "vignette": 0.75}
+ATMOS_SCENE = {"s01": {"dust": 12}, "s03": {"leak": 0.35}, "s07": {"leak": 0.45, "dust": 10}}
+
+
+# ---------------------------------------------------------------- on-screen text --
+def L(text, c, x=0.07, y=0.14, v=None, **kw):
+    t = {"text": text, "style": "label", "cue": c, "x": x, "y": y, "align": "left", **kw}
+    if v is not None:
+        t["v"] = v
+    return t
+
+
+def SRC(text, c, x=0.07, y=0.08, v=None, **kw):
+    t = {"text": text, "style": "source", "cue": c, "x": x, "y": y, "align": "left", **kw}
+    if v is not None:
+        t["v"] = v
+    return t
+
+
+V_TOP = {"x": 0.08, "y": 0.13}
+V_SRC = {"x": 0.08, "y": 0.07}
+
+# Texts attached to the illustration shot they sit on (the storyboard's G-xx type cards).
+TEXTS: dict[str, list[dict]] = {
+    "SY-11": [{"text": "19,000+ people · ages 18 to 68", "style": "kicker", "cue": cue("s02", 1, 0.3),
+               "x": 0.5, "y": 0.2, "v": {"x": 0.5, "y": 0.18}},
+              SRC("Quoidbach, Gilbert & Wilson (2013), Science", cue("s02", 1, 1.2), y=0.29, v={"x": 0.08, "y": 0.25})],
+    "SY-12": [L("Remembered change\n(past 10 years)", phrase_cue("s02", "how much their personality"), x=0.07, y=0.62,
+                v={"x": 0.08, "y": 0.5})],
+    "SY-13": [L("Predicted change\n(next 10 years)", phrase_cue("s02", "predicted how much"), x=0.62, y=0.62,
+                v={"x": 0.08, "y": 0.5})],
+    "SY-15": [{"text": "The End of\nHistory Illusion", "style": "title", "cue": cue("s02", 7, 1.6), "x": 0.5, "y": 0.42,
+               "v": {"x": 0.5, "y": 0.3}}],
+    "SY-23": [L("How much we change\n(any direction)", phrase_cue("s03", "how much people changed"), x=0.52, y=0.15,
+                until_cue=phrase_cue("s03", "which way their lives"), v=V_TOP),
+              L("Which way we change", phrase_cue("s03", "which way their lives"), x=0.52, y=0.15, v=V_TOP),
+              SRC("Harris & Busseri (2019) · Quoidbach, Gilbert & Wilson (2020) · Busseri & Harris (2020)",
+                  phrase_cue("s03", "how much people changed", 0.6), x=0.07, y=0.07, v=V_SRC)],
+    "SY-31": [L("More self-assured", phrase_cue("s04", "more self-assured", 0.0), y=0.12, v={"x": 0.08, "y": 0.13}),
+              L("More organised and dependable", phrase_cue("s04", "more organised", 0.0), y=0.22, v={"x": 0.08, "y": 0.22}),
+              L("Less easily shaken", phrase_cue("s04", "less easily", 0.0), y=0.32, v={"x": 0.08, "y": 0.31}),
+              SRC("On average · especially between 20 and 40 · Roberts, Walton & Viechtbauer (2006)",
+                  cue("s04", 3, 0.8), y=0.05, v={"x": 0.08, "y": 0.06})],
+    "SY-36": [{"text": "“by the age of thirty, the character has set like plaster, and will never soften again”",
+               "style": "quote", "cue": cue("s04", 11, 4.2), "x": 0.47, "y": 0.27, "align": "left", "v": {"x": 0.08, "y": 0.13}},
+              SRC("William James, The Principles of Psychology (1890)", cue("s04", 11, 5.5), x=0.47, y=0.53,
+                  v={"x": 0.08, "y": 0.235})],
+    "SY-40": [{"text": "70,805 children · born 1936\nScottish Mental Survey 1947", "style": "kicker", "cue": cue("s05", 1, 0.4),
+               "x": 0.5, "y": 0.13, "v": {"x": 0.5, "y": 0.15}}],
+    "SY-47": [L("Age 14 · teacher", cue("s05", 8, 1.0), x=0.2, y=0.12, v={"x": 0.08, "y": 0.13}),
+              L("Age 77 · self and someone close", cue("s05", 8, 3.0), x=0.56, y=0.12, v={"x": 0.08, "y": 0.21})],
+    "SY-48": [L("Simple correlations:\nno significant stability", cue("s05", 9, 0.6), y=0.14, v=V_TOP),
+              SRC("Harris, Brett, Johnson & Deary (2016), Psychology and Aging", cue("s05", 9, 1.4), y=0.05, v=V_SRC)],
+    "SY-49": [L("Rater-controlled model:\nStability of Moods held\nConscientiousness nearly", phrase_cue("s05", "found a thread"),
+                y=0.16, v={"x": 0.08, "y": 0.16})],
+    "SY-56": [L("present self", cue("s06", 2, 3.0), x=0.07, y=0.3, v={"x": 0.08, "y": 0.14}),
+              L("future self", cue("s06", 2, 3.8), x=0.07, y=0.4, v={"x": 0.08, "y": 0.21}),
+              SRC("Ersner-Hershfield, Wimmer & Knutson (2009)", cue("s06", 2, 1.0), y=0.07, v=V_SRC)],
+    "SY-59": [SRC("Hershfield et al. (2011), Journal of Marketing Research", cue("s06", 5, 1.0), y=0.07, v=V_SRC)],
+    "SY-60": [SRC("Derek Parfit, Personal Identity (1971)", cue("s06", 7, 1.0), y=0.07, v=V_SRC)],
+    "SY-72": [{"text": "Sources in the description", "style": "kicker", "cue": cue("s07", 15, 4.0), "x": 0.5, "y": 0.2,
+               "v": {"x": 0.5, "y": 0.2}}],
+}
+
+# G-07 as four exact figures landing on the spoken values (the bar component rounds to whole numbers).
+def _g07_texts():
+    rows = [("Childhood", "0.31", "0.3 in childhood"), ("College", "0.54", "0.5 at college"),
+            ("Age 30", "0.64", "0.6 at thirty"), ("Ages 50 to 70", "0.74", "roughly 0.7")]
+    out = [{"text": "Do people keep their place? (over about 7 years)", "style": "kicker", "cue": cue("s04", 9, 0.2),
+            "x": 0.5, "y": 0.2, "v": {"x": 0.5, "y": 0.13}}]
+    for i, (lab, val, ph) in enumerate(rows):
+        c = phrase_cue("s04", ph, 0.0)
+        x = 0.14 + i * 0.24
+        vy = round(0.25 + i * 0.085, 3)
+        out.append({"text": val, "style": "stat", "cue": c, "x": x, "y": 0.42, "v": {"x": 0.24, "y": vy}})
+        out.append({"text": lab, "style": "label", "cue": c, "x": x, "y": 0.53, "align": "center",
+                    "v": {"x": 0.44, "y": vy, "align": "left"}})
+    out.append(SRC("0 = no consistent link between earlier and later rankings · 1 = everyone keeps their place · "
+                   "Roberts & DelVecchio (2000)", cue("s04", 9, 1.0), x=0.07, y=0.66, v={"x": 0.08, "y": 0.56}))
+    return out
+
+
+# Diagram shots (storyboard G-04, G-06, G-07, G-10, G-11), placed over a dimmed, defocused plate.
+DIAGRAM_PLATE = {"G-04": "SY-29", "G-06": "SY-33", "G-07": "SY-34", "G-10": "SY-40", "G-11": "SY-44"}
+
+
+
+# Small re-cues found in the frame checks (the storyboard's intent is kept).
+START_OVERRIDE = {"SY-35": phrase_cue("s04", "steadier", 0.0)}    # let G-07's last figure (0.74) land first
+VCAMERA = {"SY-36": [{"t": 0, "scale": 1.3, "x": 0, "y": 8}, {"t": 8, "scale": 1.34, "x": 0, "y": 8}]}
+
+# ------------------------------------------------------------------------ build --
+def items_in_order():
+    for ch in BOARD["chapters"]:
+        for it in ch["items"]:
+            yield ch["scene"], it
+
+
+def build_main() -> dict:
+    graphics = {g["id"]: g for g in BOARD["graphics"]}
+    seq = []          # (scene, item) for picture items only
+    for sc, it in items_in_order():
+        if it["type"] in ("illustration", "reuse", "diagram", "archival+type"):
+            seq.append((sc, it))
+
+    # estimated durations for camera timing
+    def t_of(sc, c):
+        return est(sc, c["sentence"], c.get("offset", 0.0))
+
+    shots, scenes = [], [s["id"] for s in SCRIPT["scenes"]]
+    for n, (sc, it) in enumerate(seq):
+        code = it.get("code")
+        c = it["cue"]
+        t0 = t_of(sc, c)
+        nxt = seq[n + 1] if n + 1 < len(seq) else None
+        dur = (t_of(sc, nxt[1]["cue"]) - t0) if nxt and nxt[0] == sc else (scene_speech(sc) - t0 + 1.4)
+        first_of_chapter = sc != "s01" and c["sentence"] == 0 and c.get("offset", 0) == 0 and (n == 0 or seq[n - 1][0] != sc)
+
+        if first_of_chapter:
+            prev = scenes[scenes.index(sc) - 1]
+            shots.append({
+                "id": f"{sc}-card", "scene": sc, "kind": "color", "colors": CARD_COLORS,
+                "start": {"scene": prev, "at": "end", "offset": -0.9},
+                "transition": {"kind": "fade", "duration": 0.8},
+                "texts": [{"text": BOARD["chapter_cards"][sc], "style": "kicker", "cue": {"scene": prev, "at": "end", "offset": -0.4},
+                           "x": 0.5, "y": 0.47, "v": {"x": 0.5, "y": 0.42}}],
+                "atmosphere": {"grain": 0.25, "vignette": 0.85},
+            })
+            start = {"scene": sc, "at": "start", "offset": 1.4}
+        else:
+            start = {"scene": sc, **c}
+        if code in START_OVERRIDE:
+            start = START_OVERRIDE[code]
+
+        atm = {**ATMOS, **ATMOS_SCENE.get(sc, {})}
+        if it["type"] == "diagram" and code == "G-07":
+            spec = {"id": f"{sc}-{code.lower()}", "scene": sc, "kind": "plate", "src": DIAGRAM_PLATE[code],
+                    "dim": 0.62, "blur": 6,
+                    "camera": [{"t": 0, "scale": 1.06, "x": 0, "y": 0}, {"t": round(max(dur, 3) + 0.5, 1), "scale": 1.1, "x": 0, "y": 0}],
+                    "atmosphere": {"grain": 0.22, "vignette": 0.8}, "texts": _g07_texts()}
+            start = {"scene": sc, **c, "offset": c.get("offset", 0) - 0.3}
+            tr = {"kind": "maskWipe", "duration": 0.7}
+        elif it["type"] == "diagram":
+            g = graphics[code]
+            spec = {"id": f"{sc}-{code.lower()}", "scene": sc, "kind": "diagram", "src": DIAGRAM_PLATE[code],
+                    "dim": 0.62, "blur": 6,
+                    "camera": [{"t": 0, "scale": 1.06, "x": 0, "y": 0}, {"t": round(max(dur, 3) + 0.5, 1), "scale": 1.1, "x": 0, "y": 0}],
+                    "diagram": {**g["diagram"], "cue": {"scene": sc, **c, "offset": c.get("offset", 0) + 0.3}},
+                    "atmosphere": {"grain": 0.22, "vignette": 0.8}}
+            start = {"scene": sc, **c, "offset": c.get("offset", 0) - 0.3}
+            tr = {"kind": "maskWipe", "duration": 0.7}
+        elif it["type"] == "archival+type":     # G-08: William James, then the quote over SY-36
+            spec = {"id": f"{sc}-james", "scene": sc, "kind": "plate", "src": JAMES, "grade": "sepia",
+                    "camera": [{"t": 0, "scale": 1.08, "x": 0, "y": 0}, {"t": 5, "scale": 1.15, "x": 0, "y": 0.6}],
+                    "focus": [0.5, 0.3], "vfocus": [0.5, 0.32],
+                    "vcamera": [{"t": 0, "scale": 1.3, "x": 0, "y": 5}, {"t": 5, "scale": 1.38, "x": 0, "y": 6}],
+                    "atmosphere": {"grain": 0.35, "vignette": 0.9, "dust": 12},
+                    "texts": [L("William James, 1890", cue(sc, c["sentence"], 0.3), x=0.08, y=0.14, v=V_TOP)]}
+            tr = {"kind": "filmDissolve", "duration": 0.8}
+        elif it["type"] == "reuse":
+            spec = {"id": f"{sc}-{code.lower()}-callback", "scene": sc, "kind": "plate", "src": code, "atmosphere": atm}
+            if code == "SY-58":     # push towards the larger, later reward (right-hand dish)
+                spec["camera"] = [{"t": 0, "scale": 1.04, "x": 0, "y": 0}, {"t": round(dur + 0.5, 1), "scale": 1.16, "x": -4, "y": 1}]
+                spec["focus"] = spec["vfocus"] = [0.78, 0.35]
+            else:                   # SY-01 in morning light
+                spec["camera"] = [{"t": 0, "scale": 1.03, "x": 0, "y": 0}, {"t": round(dur + 0.5, 1), "scale": 1.12, "x": 0, "y": 0}]
+                spec["grade"] = "warm"
+                spec["tint"] = {"color": "#E8B04A", "strength": 0.12}
+                spec["vfocus"] = [0.45, 0.45]
+            tr = {"kind": "filmDissolve", "duration": 0.9}
+        else:
+            spec = {"id": f"{sc}-{code.lower()}", "scene": sc, "kind": "plate", "src": code,
+                    "camera": camera(it.get("camera", ""), dur, code), "atmosphere": atm}
+            tr = {"kind": "fade", "duration": 0.9} if first_of_chapter else transition(it.get("transition_in", ""))
+            if code in TEXTS:
+                spec["texts"] = TEXTS[code]
+            if code in VCAMERA:
+                spec["vcamera"] = VCAMERA[code]
+        if n:
+            spec["start"] = start
+            spec["transition"] = tr
+        shots.append(spec)
+
+        if code == "SY-09":        # title: a defocused, dimmed second take of the same plate
+            shots.append({"id": "s01-title", "scene": "s01", "kind": "plate", "src": "SY-09", "blur": 8, "dim": 0.35,
+                          "start": cue("s01", 11, 1.6), "transition": {"kind": "fade", "duration": 1.0},
+                          "camera": [{"t": 0, "scale": 1.05, "x": 0, "y": 0}, {"t": 8, "scale": 1.0, "x": 0, "y": 0}],
+                          "atmosphere": {**ATMOS, "dust": 14},
+                          "texts": [{"text": "The Stranger\nYou Will Become", "style": "title", "cue": cue("s01", 11, 2.0),
+                                     "x": 0.5, "y": 0.4, "v": {"x": 0.5, "y": 0.3}}]})
+
+    # A shot starting on a dissolve from a diagram etc. keeps its own transition; sanity: ids unique
+    ids = [s["id"] for s in shots]
+    assert len(ids) == len(set(ids)), "duplicate shot ids"
+
+    return {
+        "about": ("Edit plan for 'The Stranger You Will Become' (Remotion backend), generated by "
+                  "tools/plan_stranger.py from the approved storyboard.json. Codes SY-xx resolve to the imported "
+                  "ChatGPT plates. Every shot and text is anchored to a narration sentence; camera keyframes are timed "
+                  "from an estimate and are re-checked against the real narration timings."),
+        "lead_in": 0.35,
+        "outro_extra": 1.6,
+        "fade_out": 2.2,
+        "hits": [{**cue("s01", 11, 2.0), "label": "title lands"},
+                 {**phrase_cue("s05", "found a thread"), "label": "the golden thread"},
+                 {**cue("s07", 14, 0.0), "label": "the photograph again"}],
+        "music": {"start_offset": 0.0, "fade_in": 0.25, "fade_out": 3.4,
+                  "resolve": {"cue": cue("s07", 15, 0.0), "chord_at": 60.0, "lead": 6.0, "xfade": 2.0},
+                  "swell": {"cue": {"scene": "s07", "sentence": 15, "edge": "end"}, "db": 3.5, "ramp": 1.4}},
+        "shots": shots,
+    }
+
+
+# ----------------------------------------------------------------------- checks --
+def check_plan(plan: dict, script: dict, manifest_codes: set[str], pdir: Path) -> list[str]:
+    sents = {s["id"]: split_sentences(s["narration"]) for s in script["scenes"]}
+    probs = []
+
+    def chk(c, where):
+        if c["scene"] not in sents:
+            probs.append(f"{where}: unknown scene {c['scene']}")
+        elif "sentence" in c and not 0 <= c["sentence"] < len(sents[c["scene"]]):
+            probs.append(f"{where}: sentence {c['sentence']} out of range for {c['scene']}")
+
+    order = list(sents)
+
+    def key(c):
+        if c.get("at") == "start":
+            return (order.index(c["scene"]), -1, c.get("offset", 0))
+        if c.get("at") == "end":
+            return (order.index(c["scene"]), 999, c.get("offset", 0))
+        return (order.index(c["scene"]), c.get("sentence", 0), c.get("offset", 0))
+
+    last = None
+    for i, s in enumerate(plan["shots"]):
+        if i:
+            chk(s["start"], s["id"])
+            k = key(s["start"])
+            if last and k < last:
+                probs.append(f"{s['id']}: starts before the previous shot")
+            last = k
+        src = s.get("src")
+        if src and src.upper().startswith("SY-") and src.upper() not in manifest_codes:
+            probs.append(f"{s['id']}: {src} not in manifest")
+        if src and not src.upper().startswith("SY-") and not (pdir / src).exists():
+            probs.append(f"{s['id']}: missing file {src}")
+        for t in s.get("texts", []):
+            if "cue" in t:
+                chk(t["cue"], s["id"] + " text")
+            if "until_cue" in t:
+                chk(t["until_cue"], s["id"] + " text until")
+        if "diagram" in s and "cue" in s["diagram"]:
+            chk(s["diagram"]["cue"], s["id"] + " diagram")
+    for h in plan.get("hits", []):
+        chk(h, "hit")
+    return probs
+
+
+# ----------------------------------------------------------------------- Shorts --
+SHORTS = [
+    {"n": 1, "title": "You think you're done changing", "scene": "s02", "span": (1, 7),
+     "hook": "Most of us think we're done changing.\nAre we?", "claims": ["c-eohi"],
+     "codes": ["SY-11", "SY-12", "SY-13", "SY-14", "SY-15"]},
+    {"n": 2, "title": "Found 63 years later", "scene": "s05", "span": (3, 10),
+     "hook": "A teacher rated them at 14.\nScientists found them at 77.", "claims": ["c-sixday", "c-harris2016", "c-harris-limits"],
+     "codes": ["SY-41", "SY-42", "SY-43", "SY-44", "SY-45", "SY-46", "SY-47", "SY-48", "SY-49"],
+     "extra_text": {"SY-45": [SRC("174 of 1,208 took part", cue("s1", 4, 0.8), v={"x": 0.08, "y": 0.07})]}},
+    {"n": 3, "title": "Set like plaster?", "scene": "s04", "span": (7, 13),
+     "hook": "A famous psychologist said character\nsets by 30. Was he right?", "claims": ["c-rankorder", "c-james"],
+     "codes": ["SY-34", "SY-35", "SY-36", "SY-37", "SY-38"], "james": True},
+    {"n": 4, "title": "Meet your future self", "scene": "s06", "span": (2, 6),
+     "hook": "Why future-you can feel\nlike someone else", "claims": ["c-fmri2009", "c-vr2011"],
+     "codes": ["SY-56", "SY-57", "SY-58", "SY-59"]},
+]
+
+# 9:16 crop centres for plates used in the Shorts (image x, y in 0..1)
+VFOCUS = {"SY-11": [0.5, 0.5], "SY-12": [0.62, 0.5], "SY-13": [0.4, 0.5], "SY-14": [0.5, 0.55], "SY-15": [0.5, 0.5],
+          "SY-41": [0.3, 0.5], "SY-42": [0.45, 0.5], "SY-43": [0.45, 0.6], "SY-44": [0.5, 0.55], "SY-45": [0.4, 0.45],
+          "SY-46": [0.7, 0.5], "SY-47": [0.5, 0.5], "SY-48": [0.5, 0.5], "SY-49": [0.5, 0.5], "SY-34": [0.5, 0.5],
+          "SY-35": [0.55, 0.6], "SY-36": [0.4, 0.5], "SY-37": [0.5, 0.45], "SY-38": [0.5, 0.55], "SY-56": [0.6, 0.5],
+          "SY-57": [0.5, 0.5], "SY-58": [0.5, 0.45], "SY-59": [0.4, 0.5]}
+
+
+def remap_cue(c: dict, scene: str, first: int) -> dict:
+    out = dict(c, scene="s1")
+    if "sentence" in out:
+        out["sentence"] = out["sentence"] - first
+    return out
+
+
+def build_short(sh: dict, main: dict, manifest: dict, sources: dict, register: dict) -> tuple[str, dict]:
+    sid = f"{PID}-short{sh['n']}"
+    sc, (a, b) = sh["scene"], sh["span"]
+    text = " ".join(SENTS[sc][a:b + 1])
+    script = {
+        "id": sid, "title": sh["title"], "kind": "short", "format": {"width": 1080, "height": 1920, "fps": 30},
+        "voice": SCRIPT["voice"], "music": SCRIPT["music"], "transition": {"type": "fade", "duration": 0.6},
+        "subtitles": {"burn": True}, "series": SCRIPT.get("series", "general"),
+        "source_film": PID, "source_span": f"{sc} sentences {a}-{b} (verbatim from the approved script)",
+        "scenes": [{"id": "s1", "chapter": sh["title"], "narration": text, "claims": sh["claims"],
+                    "direction": f"Short {sh['n']}: verbatim span of {PID} {sc}·{a}–{sc}·{b}. See cinematic.json.",
+                    "background": {"type": "color", "color": "#0e1116", "color2": "#1f2a36", "motion": "static"},
+                    "layers": []}],
+    }
+    # shots: the main plan's shots in this span, re-anchored to the Short's single scene
+    picked = []
+    for s in main["shots"]:
+        if s["scene"] != sc or s["kind"] == "color":
+            continue
+        st = s.get("start", {})
+        if st.get("at") == "start":
+            continue
+        k = st.get("sentence", 0)
+        if s["id"].endswith("-james") or s.get("src") in sh["codes"] or (s["kind"] == "diagram" and sh["n"] in (2, 3)):
+            if a <= k <= b:
+                picked.append(s)
+            elif k < a and s.get("src") in sh["codes"]:
+                picked.append(s)    # a shot already running when the span begins
+    shots = []
+    for i, s in enumerate(picked):
+        s2 = json.loads(json.dumps(s))
+        s2["scene"] = "s1"
+        if i == 0:
+            s2.pop("start", None); s2.pop("transition", None)
+        else:
+            s2["start"] = remap_cue(s2["start"], sc, a)
+        for t in s2.get("texts", []):
+            t["cue"] = remap_cue(t["cue"], sc, a)
+            if "until_cue" in t:
+                t["until_cue"] = remap_cue(t["until_cue"], sc, a)
+        if "diagram" in s2 and "cue" in s2["diagram"]:
+            s2["diagram"]["cue"] = remap_cue(s2["diagram"]["cue"], sc, a)
+        if s2.get("src") in VFOCUS and "vfocus" not in s2:
+            s2["vfocus"] = VFOCUS[s2["src"]]
+        s2["texts"] = [t for t in s2.get("texts", []) if t["cue"].get("sentence", 0) >= 0
+                       and t["cue"].get("sentence", 0) <= b - a]
+        s2["texts"] += sh.get("extra_text", {}).get(s2.get("src"), [])
+        if not s2["texts"]:
+            s2.pop("texts")
+        shots.append(s2)
+    # drop shots whose start fell before the span (keep only the last such one, as the opener)
+    while len(shots) > 1 and shots[1].get("start", {}).get("sentence", 0) < 0:
+        shots.pop(0)
+        shots[0].pop("start", None); shots[0].pop("transition", None)
+    for s in shots[1:]:
+        if s["start"].get("sentence", 0) < 0:
+            s["start"]["sentence"] = 0
+    hook = {"text": sh["hook"], "style": "quote", "reveal": "words", "at": 0.15, "until": 2.9, "x": 0.5, "y": 0.2}
+    for t in shots[0].get("texts", []):     # keep the opening shot's own texts clear of the hook
+        if t.get("cue", {}).get("sentence", 99) == 0 and t["cue"].get("offset", 0) < 3.1:
+            t["cue"]["offset"] = 3.1
+    shots[0].setdefault("texts", []).insert(0, hook)
+    shots[-1].setdefault("texts", []).append(
+        {"text": "Full film on the channel", "style": "kicker",
+         "cue": {"scene": "s1", "sentence": b - a, "edge": "end", "offset": 0.3}, "x": 0.5, "y": 0.2})
+    plan = {"about": f"9:16 Short {sh['n']} of {PID}: shots, texts and diagrams reused from the main film's plan "
+                     f"(generated by tools/plan_stranger.py). Render with remotion-render --vertical.",
+            "lead_in": 0.3, "outro_extra": 1.2, "fade_out": 1.2,
+            "music": {"start_offset": 0.0, "fade_in": 0.2, "fade_out": 1.6},
+            "shots": shots}
+
+    # sources and claims: only what this Short's narration uses
+    claims = [c for c in sources["claims"] if c["id"] in sh["claims"]]
+    used_src = {ev["source"] for c in claims for ev in c["evidence"]}
+    src_json = {"sources": [s for s in sources["sources"] if s["id"] in used_src], "claims": claims}
+
+    # image manifest subset and licence register subset
+    codes = {s["src"] for s in shots if s.get("src", "").startswith("SY-")}
+    man = dict(manifest, project=sid, shots=[s for s in manifest["shots"] if s["code"] in codes])
+    paths = {"assets/music/pad.wav"} | ({JAMES} if sh.get("james") else set())
+    for s in man["shots"]:
+        stem = Path(s["file"]).stem
+        paths.add(f"assets/generated/{stem}.jpg")
+    reg = {"assets": [r for r in register["assets"] if r["path"] in paths]}
+    return sid, {"script": script, "plan": plan, "sources": src_json, "manifest": man, "register": reg, "paths": paths}
+
+
+# ------------------------------------------------------------------------- main --
+def main(check_only: bool) -> int:
+    manifest = load(PDIR / "image_manifest.json")
+    codes = {s["code"] for s in manifest["shots"]}
+    register = load(PDIR / "assets.json")
+
+    # the William James portrait: same public-domain file and register entry as in why-life-feels-shorter
+    if not check_only and not (PDIR / JAMES).exists():
+        (PDIR / JAMES).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(JAMES_SRC, PDIR / JAMES)
+    if not any(r["path"] == JAMES for r in register["assets"]):
+        src = next(r for r in load(ROOT / "projects/why-life-feels-shorter/assets.json")["assets"]
+                   if r["path"].endswith("james-by-notman-1880-jpg.jpg"))
+        entry = {k: v for k, v in src.items() if k != "provenance_file"}
+        entry["path"] = JAMES
+        entry["note"] = "Byte-identical copy of the public-domain portrait registered in why-life-feels-shorter (same sha256)."
+        register["assets"].append(entry)
+        if not check_only:
+            dump(PDIR / "assets.json", register)
+
+    plan = build_main()
+    probs = check_plan(plan, SCRIPT, codes, PDIR)
+    out = []
+    for sh in SHORTS:
+        sid, parts = build_short(sh, plan, manifest, load(PDIR / "sources.json"), register)
+        p2 = check_plan(parts["plan"], parts["script"], {s["code"] for s in parts["manifest"]["shots"]}, PDIR)
+        probs += [f"{sid}: {x}" for x in p2]
+        out.append((sid, parts))
+    if probs:
+        print("PROBLEMS:\n  " + "\n  ".join(probs))
+        return 1
+    print(f"main plan: {len(plan['shots'])} shots, "
+          f"{sum(len(s.get('texts', [])) for s in plan['shots'])} texts, "
+          f"{sum('diagram' in s for s in plan['shots'])} diagrams")
+    for sid, parts in out:
+        words = len(parts["script"]["scenes"][0]["narration"].split())
+        print(f"{sid}: {len(parts['plan']['shots'])} shots, {words} words ≈ {words / WPM * 60:.0f} s narration, "
+              f"{len(parts['manifest']['shots'])} plates, {len(parts['sources']['claims'])} claims")
+    if check_only:
+        return 0
+
+    dump(PDIR / "cinematic.json", plan)
+    for sid, parts in out:
+        d = ROOT / "projects" / sid
+        for sub in ("assets/generated", "assets/provenance", "assets/music", "assets/visuals"):
+            (d / sub).mkdir(parents=True, exist_ok=True)
+        dump(d / "script.json", parts["script"])
+        dump(d / "cinematic.json", parts["plan"])
+        dump(d / "sources.json", parts["sources"])
+        dump(d / "image_manifest.json", parts["manifest"])
+        dump(d / "assets.json", parts["register"])
+        for rel in parts["paths"]:
+            if not (d / rel).exists():
+                shutil.copy2(PDIR / rel, d / rel)
+        for r in parts["register"]["assets"]:
+            pf = r.get("provenance_file")
+            if pf and (PDIR / pf).exists():
+                shutil.copy2(PDIR / pf, d / pf)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main("--check" in sys.argv))

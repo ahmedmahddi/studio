@@ -1662,6 +1662,38 @@
       "attribution_required": false,
       "title": "Ambient pad (original)",
       "note": "Byte-identical copy of the owned pad registered in why-life-feels-shorter (same sha256)."
+    },
+    {
+      "path": "assets/visuals/james_notman_1880.jpg",
+      "type": "image",
+      "source": "Wikimedia Commons",
+      "source_id": "commons:File:Houghton 2002M-44 - James by Notman, 1880.jpg",
+      "title": "Houghton 2002M-44 - James by Notman, 1880",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Houghton_2002M-44_-_James_by_Notman,_1880.jpg",
+      "file_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Houghton_2002M-44_-_James_by_Notman%2C_1880.jpg/1280px-Houghton_2002M-44_-_James_by_Notman%2C_1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "license": "Public domain",
+      "license_evidence": "Public domain",
+      "license_url": null,
+      "author": "J. Notman, Boston (photographer)",
+      "rights_basis": "created 1880: more than 120 years ago",
+      "attribution_required": false,
+      "attribution": "J. Notman, Boston (photographer) / Wikimedia Commons / Public domain",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T14:22:01+00:00",
+      "sha256": "4c8d0e3d132cf104de8f02b9a91fe32e847038d118c241fd8f32a8080cd1e486",
+      "download": {
+        "downloaded_bytes": 361742,
+        "original_sha256": "978f448eb7464de470607042432f6422b69bacebb9d54713d11607eaadd291f5",
+        "original_size": [
+          1280,
+          1945
+        ],
+        "size": [
+          1280,
+          1945
+        ]
+      },
+      "note": "Byte-identical copy of the public-domain portrait registered in why-life-feels-shorter (same sha256)."
     }
   ]
 }
