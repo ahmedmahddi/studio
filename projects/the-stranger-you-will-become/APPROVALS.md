@@ -30,4 +30,8 @@ Music: score cut from Kevin MacLeod's "On the Passing of Time", "Clean Soul" and
 
 | 2026-12-15 | assets re-approval (main documentary score + four Shorts excerpts; Kevin MacLeod tracks, CC BY 4.0, attribution required) | owner (chat) | "no i approve of music" | approval explicitly given; GitHub durable record updated. Claude must sync this approval into the active local `studio.db` gate before rendering. |
 
-Pending: final.
+Remotion licence: free licence for individuals, confirmed by the owner on 2026-12-14 ("3 c and its just me remotion", see projects/why-life-feels-shorter/APPROVALS.md). No licence key; no paid licence.
+
+Owner in chat, 2026-12-15: "okay start the publishable files" (clean Remotion finals of the film and Shorts 1-4, then QC).
+
+Pending: final (after QC).
