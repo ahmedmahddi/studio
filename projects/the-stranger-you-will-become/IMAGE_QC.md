@@ -96,3 +96,40 @@ Consistency: scarf, coat and hair match Batch 1.
 | SY-58 | ok | Coins with no readable inscriptions. |
 | SY-59 | ok | VR headset; elder in the doorway. |
 | SY-60 | ok | Lanterns. |
+
+## Batch 7 (SY-61 to SY-70): imported 2026-12-15, all 10 matched by code, all technical checks passed
+
+| Code | Verdict | Notes |
+|---|---|---|
+| SY-61 | ok | Older couple on a seafront bench at sunset, from behind. |
+| SY-62 | ok | Adult before a large, mostly blank canvas. |
+| SY-63 | ok | Over-the-shoulder at the desk; postcards of earlier scenes, blank letter. |
+| SY-64 | ok | Same desk, the page fading into mist; matches SY-63. |
+| SY-65 | ok | Adult on a ridge above a misty valley; sky free for the chapter title. |
+| SY-66 | ok | Loom with the golden thread running through; echoes SY-49. |
+| SY-67 | ok | Teenage bedroom; noticeboard tickets blank, no legible text (checked at full size). |
+| SY-68 | ok | Open window, curtains moving, garden at dawn. |
+| SY-69 | ok | Matches SY-01 closely: same hands, photograph, cup and glasses, now in daylight. Everyone in the photograph is seen from behind (checked at full size). |
+| SY-70 | ok | Lit cottage door, path inviting. |
+
+## Batch 8 (SY-71, SY-72, SY-T1 to SY-T3): imported 2026-12-15, all 5 matched by code, all technical checks passed
+
+| Code | Verdict | Notes |
+|---|---|---|
+| SY-71 | ok | Adult on a misty pier, a distant figure ahead. |
+| SY-72 | ok | Bookend: child (sun hat), adult and elder on the beach, all with the scarf. |
+| SY-T1 | ok | Thumbnail A: adult facing a mirror holding the elder; dark left third for the title. |
+| SY-T2 | ok | Thumbnail B: two frames joined by the golden thread. |
+| SY-T3 | ok | Thumbnail C: photograph dissolving into embers; large dark area for text. |
+
+## Cross-batch consistency (all 75)
+
+Full sheet: deliverables/doc01-script-review/ALL_75_contact_sheet.jpg.
+
+- The yellow scarf, amber and slate palette and painted texture hold across all eight batches.
+- The adult is consistent: dark curly hair, charcoal coat, seen from behind or over the shoulder.
+- The planned pairs and callbacks match: SY-01/SY-69, SY-12/SY-13/SY-14, SY-36/SY-37, SY-40/SY-51, SY-47/SY-48/SY-49/SY-66.
+- Open items:
+  - SY-01 (optional redo): one laughing face is visible inside the photograph. SY-69 shows the cleaner version, so a redo could use SY-69's photograph.
+  - No required redos.
+- Asset approval is the owner's decision. Not recorded.
