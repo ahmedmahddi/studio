@@ -224,6 +224,8 @@ DIAGRAM_PLATE = {"G-04": "SY-29", "G-06": "SY-33", "G-07": "SY-34", "G-10": "SY-
 
 
 # Small re-cues found in the frame checks (the storyboard's intent is kept).
+CAMERA_OVERRIDE = {"s02-sy-18": (1.12, 1.02),             # "the map ends today": pull back from the edge
+                   "s07-sy-01-callback": (1.14, 1.02)}    # the photograph again: a slow reveal
 START_OVERRIDE = {"SY-35": phrase_cue("s04", "steadier", 0.0)}    # let G-07's last figure (0.74) land first
 VCAMERA = {"SY-36": [{"t": 0, "scale": 1.3, "x": 0, "y": 8}, {"t": 8, "scale": 1.34, "x": 0, "y": 8}]}
 
@@ -403,6 +405,12 @@ def build_main() -> dict:
                           "atmosphere": {**ATMOS, "dust": 14},
                           "texts": [{"text": "The Stranger\nYou Will Become", "style": "title", "cue": phrase_cue("s01", "The story of the stranger", 0.0),
                                      "x": 0.5, "y": 0.4, "v": {"x": 0.5, "y": 0.3}}]})
+
+    # Variety QC (no three identical moves in a row): two shots pull out instead of pushing in.
+    for sid, (s0, s1) in CAMERA_OVERRIDE.items():
+        sh = next(x for x in shots if x["id"] == sid)
+        end = sh["camera"][-1]["t"]
+        sh["camera"] = [{"t": 0, "scale": s0, "x": 0, "y": 0}, {"t": end, "scale": s1, "x": 0, "y": 0}]
 
     # A shot starting on a dissolve from a diagram etc. keeps its own transition; sanity: ids unique
     ids = [s["id"] for s in shots]
