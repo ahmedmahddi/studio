@@ -1649,6 +1649,19 @@
         "original_sha256": "7bc928c51caedd01b93ea4612782e270f690b0bb92296f1fd39f19a1ff0decf8",
         "derivative": "converted to RGB JPEG q93 4:4:4 (no resizing)"
       }
+    },
+    {
+      "path": "assets/music/pad.wav",
+      "type": "music",
+      "source": "generated",
+      "generator": "studio.sample.make_music (procedural numpy synthesis)",
+      "license": "Owned (generated in-house)",
+      "commercial_use": true,
+      "retrieved_at": "2026-12-14T11:43:40+00:00",
+      "sha256": "c88bde24126924b3db1d6594ca71cd37b89ec5b528f78d582c5e03a43c0bde97",
+      "attribution_required": false,
+      "title": "Ambient pad (original)",
+      "note": "Byte-identical copy of the owned pad registered in why-life-feels-shorter (same sha256)."
     }
   ]
 }
