@@ -46,7 +46,8 @@
           "style": "title",
           "start": 50.0
         }
-      ]
+      ],
+      "min_duration": 66.5
     },
     {
       "id": "s02",
@@ -71,7 +72,8 @@
           "style": "kicker",
           "start": 0.3
         }
-      ]
+      ],
+      "min_duration": 74.17
     },
     {
       "id": "s03",
@@ -98,7 +100,8 @@
           "style": "kicker",
           "start": 0.3
         }
-      ]
+      ],
+      "min_duration": 81.7
     },
     {
       "id": "s04",
@@ -124,7 +127,8 @@
           "style": "kicker",
           "start": 0.3
         }
-      ]
+      ],
+      "min_duration": 98.2
     },
     {
       "id": "s05",
@@ -151,7 +155,8 @@
           "style": "kicker",
           "start": 0.3
         }
-      ]
+      ],
+      "min_duration": 113.37
     },
     {
       "id": "s06",
@@ -178,7 +183,8 @@
           "style": "kicker",
           "start": 0.3
         }
-      ]
+      ],
+      "min_duration": 96.7
     },
     {
       "id": "s07",

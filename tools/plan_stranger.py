@@ -44,8 +44,19 @@ SENTS = {s["id"]: split_sentences(s["narration"]) for s in SCRIPT["scenes"]}
 
 
 # ------------------------------------------------------------------ timing estimate --
+NARR = {}
+for _sc in SENTS:
+    _f = PDIR / "narration" / f"{_sc}.json"
+    if _f.exists():
+        NARR[_sc] = load(_f)
+
+
 def est(scene: str, sentence: int, offset: float = 0.0) -> float:
-    """Estimated seconds from the scene's first word to a cue."""
+    """Seconds from the scene's first word to a cue: the real Pluto timings when recorded,
+    otherwise an estimate (156 wpm, 0.28 s between sentences)."""
+    if scene in NARR:
+        sents = NARR[scene]["sentences"]
+        return (sents[sentence]["start"] if sentence < len(sents) else NARR[scene]["duration"] + GAP) + offset
     t = 0.0
     for s in SENTS[scene][:sentence]:
         t += len(s.split()) / WPM * 60 + GAP
@@ -53,16 +64,21 @@ def est(scene: str, sentence: int, offset: float = 0.0) -> float:
 
 
 def scene_speech(scene: str) -> float:
-    return est(scene, len(SENTS[scene])) - GAP
+    return NARR[scene]["duration"] if scene in NARR else est(scene, len(SENTS[scene])) - GAP
 
 
 def phrase_cue(scene: str, phrase: str, lead: float = -0.1) -> dict:
-    """Cue on the first word of `phrase` (a sentence cue plus an estimated offset)."""
+    """Cue on the first word of `phrase` (a sentence cue plus the offset of that word)."""
     for i, s in enumerate(SENTS[scene]):
         k = s.lower().find(phrase.lower())
         if k >= 0:
             words_before = len(s[:k].split())
-            return {"scene": scene, "sentence": i, "offset": round(max(0.0, words_before * 60 / WPM + lead), 2)}
+            if scene in NARR:
+                g = sum(len(x.split()) for x in SENTS[scene][:i]) + words_before
+                off = NARR[scene]["words"][g]["start"] - NARR[scene]["sentences"][i]["start"]
+            else:
+                off = words_before * 60 / WPM
+            return {"scene": scene, "sentence": i, "offset": round(max(0.0, off + lead), 2)}
     raise SystemExit(f"phrase not found in {scene}: {phrase!r}")
 
 
@@ -320,7 +336,7 @@ def build_main() -> dict:
                   "ChatGPT plates. Every shot and text is anchored to a narration sentence; camera keyframes are timed "
                   "from an estimate and are re-checked against the real narration timings."),
         "lead_in": 0.35,
-        "outro_extra": 1.6,
+        "outro_extra": OUTRO_EXTRA,
         "fade_out": 2.2,
         "hits": [{**cue("s01", 11, 2.0), "label": "title lands"},
                  {**phrase_cue("s05", "found a thread"), "label": "the golden thread"},
@@ -496,6 +512,35 @@ def build_short(sh: dict, main: dict, manifest: dict, sources: dict, register: d
     return sid, {"script": script, "plan": plan, "sources": src_json, "manifest": man, "register": reg, "paths": paths}
 
 
+# Storyboard holds at the end of each scene (seconds added to the natural end): the 4 s title hold,
+# end-of-chapter holds on SY-18, SY-54 and SY-64, and about 2.5 s chapter cards. Applied as each scene's
+# `min_duration` once the real narration exists (outside the approved script and assets fingerprints).
+HOLDS = {"s01": 3.5, "s02": 4.5, "s03": 2.2, "s04": 2.2, "s05": 3.5, "s06": 4.5}
+OUTRO_EXTRA = 3.2       # closing shoreline hold after the last word
+
+
+def apply_holds(check_only: bool) -> float | None:
+    if len(NARR) != len(SENTS):
+        return None
+    from studio.render import build_timeline
+    script = load(PDIR / "script.json")
+    base = {k: v for k, v in script.items()}
+    base["scenes"] = [{k: v for k, v in sc.items() if k != "min_duration"} for sc in script["scenes"]]
+    tl = build_timeline(base, {k: v["duration"] for k, v in NARR.items()}, lead_first=0.35, outro_extra=OUTRO_EXTRA)
+    changed = False
+    for sc, t in zip(script["scenes"], tl["scenes"]):
+        want = round(t["duration"] + HOLDS.get(sc["id"], 0.0), 2) if sc["id"] in HOLDS else None
+        if want is None:
+            changed |= sc.pop("min_duration", None) is not None
+        elif sc.get("min_duration") != want:
+            sc["min_duration"] = want
+            changed = True
+    if changed and not check_only:
+        dump(PDIR / "script.json", script)
+    tl2 = build_timeline(script, {k: v["duration"] for k, v in NARR.items()}, lead_first=0.35, outro_extra=OUTRO_EXTRA)
+    return tl2["total"]
+
+
 # ------------------------------------------------------------------------- main --
 def main(check_only: bool) -> int:
     manifest = load(PDIR / "image_manifest.json")
@@ -516,6 +561,9 @@ def main(check_only: bool) -> int:
         if not check_only:
             dump(PDIR / "assets.json", register)
 
+    total = apply_holds(check_only)
+    if total:
+        print(f"runtime with storyboard holds: {int(total // 60)}:{total % 60:04.1f}")
     plan = build_main()
     probs = check_plan(plan, SCRIPT, codes, PDIR)
     out = []
